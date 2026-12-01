@@ -2,7 +2,7 @@
   "line": "259",
   "trips": [
     {
-      "trip_id": "3_17700595",
+      "trip_id": "3_17728771",
       "direction_id": "1",
       "headsign": "Swojczyce (Miłoszycka)",
       "service_id": "3",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "trip_id": "3_17700596",
+      "trip_id": "3_17728772",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -333,7 +333,7 @@
       ]
     },
     {
-      "trip_id": "3_17703241",
+      "trip_id": "3_17731415",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "3",
@@ -710,7 +710,7 @@
       ]
     },
     {
-      "trip_id": "3_17703242",
+      "trip_id": "3_17731416",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -1150,7 +1150,7 @@
       ]
     },
     {
-      "trip_id": "3_17703243",
+      "trip_id": "3_17731417",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "3",
@@ -1527,7 +1527,7 @@
       ]
     },
     {
-      "trip_id": "3_17703244",
+      "trip_id": "3_17731418",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -1967,7 +1967,7 @@
       ]
     },
     {
-      "trip_id": "3_17703245",
+      "trip_id": "3_17731419",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2200,7 +2200,7 @@
       ]
     },
     {
-      "trip_id": "3_17703248",
+      "trip_id": "3_17731422",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "3",
@@ -2577,7 +2577,7 @@
       ]
     },
     {
-      "trip_id": "3_17703249",
+      "trip_id": "3_17731423",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -3017,7 +3017,7 @@
       ]
     },
     {
-      "trip_id": "3_17703250",
+      "trip_id": "3_17731424",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "3",
@@ -3394,7 +3394,7 @@
       ]
     },
     {
-      "trip_id": "3_17703251",
+      "trip_id": "3_17731425",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -3735,7 +3735,7 @@
       ]
     },
     {
-      "trip_id": "3_17703252",
+      "trip_id": "3_17731426",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -3878,7 +3878,7 @@
       ]
     },
     {
-      "trip_id": "3_17703257",
+      "trip_id": "3_17731431",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -3994,7 +3994,7 @@
       ]
     },
     {
-      "trip_id": "3_17703258",
+      "trip_id": "3_17731432",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "3",
@@ -4371,7 +4371,7 @@
       ]
     },
     {
-      "trip_id": "3_17703259",
+      "trip_id": "3_17731433",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -4811,7 +4811,7 @@
       ]
     },
     {
-      "trip_id": "3_17703260",
+      "trip_id": "3_17731434",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -5053,7 +5053,7 @@
       ]
     },
     {
-      "trip_id": "4_17705101",
+      "trip_id": "4_17733281",
       "direction_id": "1",
       "headsign": "Swojczyce (Miłoszycka)",
       "service_id": "4",
@@ -5169,7 +5169,7 @@
       ]
     },
     {
-      "trip_id": "4_17705102",
+      "trip_id": "4_17733282",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -5384,7 +5384,7 @@
       ]
     },
     {
-      "trip_id": "4_17707648",
+      "trip_id": "4_17735826",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "4",
@@ -5761,7 +5761,7 @@
       ]
     },
     {
-      "trip_id": "4_17707649",
+      "trip_id": "4_17735827",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -6201,7 +6201,7 @@
       ]
     },
     {
-      "trip_id": "4_17707650",
+      "trip_id": "4_17735828",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "4",
@@ -6578,7 +6578,7 @@
       ]
     },
     {
-      "trip_id": "4_17707651",
+      "trip_id": "4_17735829",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -7018,7 +7018,7 @@
       ]
     },
     {
-      "trip_id": "4_17707652",
+      "trip_id": "4_17735830",
       "direction_id": "1",
       "headsign": "DWORZEC GŁÓWNY (Dworcowa)",
       "service_id": "4",
@@ -7152,7 +7152,7 @@
       ]
     },
     {
-      "trip_id": "4_17707653",
+      "trip_id": "4_17735831",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -7331,7 +7331,7 @@
       ]
     },
     {
-      "trip_id": "4_17707654",
+      "trip_id": "4_17735832",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -7564,7 +7564,7 @@
       ]
     },
     {
-      "trip_id": "4_17707657",
+      "trip_id": "4_17735835",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "4",
@@ -7941,7 +7941,7 @@
       ]
     },
     {
-      "trip_id": "4_17707658",
+      "trip_id": "4_17735836",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -8381,7 +8381,7 @@
       ]
     },
     {
-      "trip_id": "4_17707659",
+      "trip_id": "4_17735837",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "4",
@@ -8758,7 +8758,7 @@
       ]
     },
     {
-      "trip_id": "4_17707660",
+      "trip_id": "4_17735838",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "4",
@@ -8919,7 +8919,7 @@
       ]
     },
     {
-      "trip_id": "4_17707661",
+      "trip_id": "4_17735839",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -9197,7 +9197,7 @@
       ]
     },
     {
-      "trip_id": "4_17707666",
+      "trip_id": "4_17735844",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -9313,7 +9313,7 @@
       ]
     },
     {
-      "trip_id": "4_17707667",
+      "trip_id": "4_17735845",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "4",
@@ -9690,7 +9690,7 @@
       ]
     },
     {
-      "trip_id": "4_17707668",
+      "trip_id": "4_17735846",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -10130,7 +10130,7 @@
       ]
     },
     {
-      "trip_id": "4_17707669",
+      "trip_id": "4_17735847",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -10372,7 +10372,7 @@
       ]
     },
     {
-      "trip_id": "6_17710109",
+      "trip_id": "6_17738291",
       "direction_id": "1",
       "headsign": "Swojczyce (Miłoszycka)",
       "service_id": "6",
@@ -10488,7 +10488,7 @@
       ]
     },
     {
-      "trip_id": "6_17710110",
+      "trip_id": "6_17738292",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -10703,7 +10703,7 @@
       ]
     },
     {
-      "trip_id": "6_17713831",
+      "trip_id": "6_17742011",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "6",
@@ -11080,7 +11080,7 @@
       ]
     },
     {
-      "trip_id": "6_17713832",
+      "trip_id": "6_17742012",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -11520,7 +11520,7 @@
       ]
     },
     {
-      "trip_id": "6_17713833",
+      "trip_id": "6_17742013",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "6",
@@ -11897,7 +11897,7 @@
       ]
     },
     {
-      "trip_id": "6_17713834",
+      "trip_id": "6_17742014",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -12337,7 +12337,7 @@
       ]
     },
     {
-      "trip_id": "6_17713835",
+      "trip_id": "6_17742015",
       "direction_id": "1",
       "headsign": "DWORZEC GŁÓWNY (Dworcowa)",
       "service_id": "6",
@@ -12471,7 +12471,7 @@
       ]
     },
     {
-      "trip_id": "6_17713836",
+      "trip_id": "6_17742016",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -12650,7 +12650,7 @@
       ]
     },
     {
-      "trip_id": "6_17713837",
+      "trip_id": "6_17742017",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -12883,7 +12883,7 @@
       ]
     },
     {
-      "trip_id": "6_17713840",
+      "trip_id": "6_17742020",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "6",
@@ -13260,7 +13260,7 @@
       ]
     },
     {
-      "trip_id": "6_17713841",
+      "trip_id": "6_17742021",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -13700,7 +13700,7 @@
       ]
     },
     {
-      "trip_id": "6_17713842",
+      "trip_id": "6_17742022",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "6",
@@ -14077,7 +14077,7 @@
       ]
     },
     {
-      "trip_id": "6_17713843",
+      "trip_id": "6_17742023",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -14238,7 +14238,7 @@
       ]
     },
     {
-      "trip_id": "6_17713844",
+      "trip_id": "6_17742024",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -14516,7 +14516,7 @@
       ]
     },
     {
-      "trip_id": "6_17713849",
+      "trip_id": "6_17742029",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -14632,7 +14632,7 @@
       ]
     },
     {
-      "trip_id": "6_17713850",
+      "trip_id": "6_17742030",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "6",
@@ -15009,7 +15009,7 @@
       ]
     },
     {
-      "trip_id": "6_17713851",
+      "trip_id": "6_17742031",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -15449,7 +15449,7 @@
       ]
     },
     {
-      "trip_id": "6_17713852",
+      "trip_id": "6_17742032",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -15691,7 +15691,7 @@
       ]
     },
     {
-      "trip_id": "8_17716935",
+      "trip_id": "8_17745120",
       "direction_id": "1",
       "headsign": "Swojczyce (Miłoszycka)",
       "service_id": "8",
@@ -15807,7 +15807,7 @@
       ]
     },
     {
-      "trip_id": "8_17716936",
+      "trip_id": "8_17745121",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -16022,7 +16022,7 @@
       ]
     },
     {
-      "trip_id": "8_17720662",
+      "trip_id": "8_17748845",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "8",
@@ -16399,7 +16399,7 @@
       ]
     },
     {
-      "trip_id": "8_17720663",
+      "trip_id": "8_17748846",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -16839,7 +16839,7 @@
       ]
     },
     {
-      "trip_id": "8_17720664",
+      "trip_id": "8_17748847",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "8",
@@ -17216,7 +17216,7 @@
       ]
     },
     {
-      "trip_id": "8_17720665",
+      "trip_id": "8_17748848",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -17656,7 +17656,7 @@
       ]
     },
     {
-      "trip_id": "8_17720666",
+      "trip_id": "8_17748849",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -17889,7 +17889,7 @@
       ]
     },
     {
-      "trip_id": "8_17720669",
+      "trip_id": "8_17748852",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "8",
@@ -18266,7 +18266,7 @@
       ]
     },
     {
-      "trip_id": "8_17720670",
+      "trip_id": "8_17748853",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -18706,7 +18706,7 @@
       ]
     },
     {
-      "trip_id": "8_17720671",
+      "trip_id": "8_17748854",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "8",
@@ -19083,7 +19083,7 @@
       ]
     },
     {
-      "trip_id": "8_17720672",
+      "trip_id": "8_17748855",
       "direction_id": "0",
       "headsign": "Pułtuska",
       "service_id": "8",
@@ -19496,7 +19496,7 @@
       ]
     },
     {
-      "trip_id": "8_17720673",
+      "trip_id": "8_17748856",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -19693,7 +19693,7 @@
       ]
     },
     {
-      "trip_id": "8_17720678",
+      "trip_id": "8_17748861",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -19809,7 +19809,7 @@
       ]
     },
     {
-      "trip_id": "8_17720679",
+      "trip_id": "8_17748862",
       "direction_id": "1",
       "headsign": "WOJNÓW (Pętla)",
       "service_id": "8",
@@ -20186,7 +20186,7 @@
       ]
     },
     {
-      "trip_id": "8_17720680",
+      "trip_id": "8_17748863",
       "direction_id": "0",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -20626,7 +20626,7 @@
       ]
     },
     {
-      "trip_id": "8_17720681",
+      "trip_id": "8_17748864",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",

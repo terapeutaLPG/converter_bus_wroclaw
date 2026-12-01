@@ -2,7 +2,7 @@
   "line": "251",
   "trips": [
     {
-      "trip_id": "3_17703154",
+      "trip_id": "3_17731328",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "trip_id": "3_17703155",
+      "trip_id": "3_17731329",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -639,7 +639,7 @@
       ]
     },
     {
-      "trip_id": "3_17703156",
+      "trip_id": "3_17731330",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -1151,7 +1151,7 @@
       ]
     },
     {
-      "trip_id": "3_17703157",
+      "trip_id": "3_17731331",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1654,7 +1654,7 @@
       ]
     },
     {
-      "trip_id": "3_17703158",
+      "trip_id": "3_17731332",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -1905,7 +1905,7 @@
       ]
     },
     {
-      "trip_id": "3_17703163",
+      "trip_id": "3_17731337",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -2075,7 +2075,7 @@
       ]
     },
     {
-      "trip_id": "3_17703164",
+      "trip_id": "3_17731338",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -2578,7 +2578,7 @@
       ]
     },
     {
-      "trip_id": "3_17703165",
+      "trip_id": "3_17731339",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -3090,7 +3090,7 @@
       ]
     },
     {
-      "trip_id": "3_17703166",
+      "trip_id": "3_17731340",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -3350,7 +3350,7 @@
       ]
     },
     {
-      "trip_id": "3_17703172",
+      "trip_id": "3_17731346",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -3493,7 +3493,7 @@
       ]
     },
     {
-      "trip_id": "3_17703173",
+      "trip_id": "3_17731347",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -4005,7 +4005,7 @@
       ]
     },
     {
-      "trip_id": "3_17703174",
+      "trip_id": "3_17731348",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -4508,7 +4508,7 @@
       ]
     },
     {
-      "trip_id": "3_17703175",
+      "trip_id": "3_17731349",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5020,7 +5020,7 @@
       ]
     },
     {
-      "trip_id": "3_17703176",
+      "trip_id": "3_17731350",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -5280,7 +5280,7 @@
       ]
     },
     {
-      "trip_id": "3_17703400",
+      "trip_id": "3_17731577",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5792,7 +5792,7 @@
       ]
     },
     {
-      "trip_id": "3_17703401",
+      "trip_id": "3_17731578",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5998,7 +5998,7 @@
       ]
     },
     {
-      "trip_id": "4_17707562",
+      "trip_id": "4_17735740",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -6132,7 +6132,7 @@
       ]
     },
     {
-      "trip_id": "4_17707563",
+      "trip_id": "4_17735741",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -6635,7 +6635,7 @@
       ]
     },
     {
-      "trip_id": "4_17707564",
+      "trip_id": "4_17735742",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -7147,7 +7147,7 @@
       ]
     },
     {
-      "trip_id": "4_17707565",
+      "trip_id": "4_17735743",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -7650,7 +7650,7 @@
       ]
     },
     {
-      "trip_id": "4_17707566",
+      "trip_id": "4_17735744",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -7901,7 +7901,7 @@
       ]
     },
     {
-      "trip_id": "4_17707571",
+      "trip_id": "4_17735749",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -8071,7 +8071,7 @@
       ]
     },
     {
-      "trip_id": "4_17707572",
+      "trip_id": "4_17735750",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -8574,7 +8574,7 @@
       ]
     },
     {
-      "trip_id": "4_17707573",
+      "trip_id": "4_17735751",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -9086,7 +9086,7 @@
       ]
     },
     {
-      "trip_id": "4_17707574",
+      "trip_id": "4_17735752",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -9346,7 +9346,7 @@
       ]
     },
     {
-      "trip_id": "4_17707580",
+      "trip_id": "4_17735758",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -9489,7 +9489,7 @@
       ]
     },
     {
-      "trip_id": "4_17707581",
+      "trip_id": "4_17735759",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -10001,7 +10001,7 @@
       ]
     },
     {
-      "trip_id": "4_17707582",
+      "trip_id": "4_17735760",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -10504,7 +10504,7 @@
       ]
     },
     {
-      "trip_id": "4_17707583",
+      "trip_id": "4_17735761",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -11016,7 +11016,7 @@
       ]
     },
     {
-      "trip_id": "4_17707584",
+      "trip_id": "4_17735762",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -11222,7 +11222,7 @@
       ]
     },
     {
-      "trip_id": "4_17707809",
+      "trip_id": "4_17735990",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -11734,7 +11734,7 @@
       ]
     },
     {
-      "trip_id": "4_17707810",
+      "trip_id": "4_17735991",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -11940,7 +11940,7 @@
       ]
     },
     {
-      "trip_id": "6_17713752",
+      "trip_id": "6_17741932",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -12074,7 +12074,7 @@
       ]
     },
     {
-      "trip_id": "6_17713753",
+      "trip_id": "6_17741933",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -12577,7 +12577,7 @@
       ]
     },
     {
-      "trip_id": "6_17713754",
+      "trip_id": "6_17741934",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -13089,7 +13089,7 @@
       ]
     },
     {
-      "trip_id": "6_17713755",
+      "trip_id": "6_17741935",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -13592,7 +13592,7 @@
       ]
     },
     {
-      "trip_id": "6_17713756",
+      "trip_id": "6_17741936",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -13843,7 +13843,7 @@
       ]
     },
     {
-      "trip_id": "6_17713761",
+      "trip_id": "6_17741941",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -14013,7 +14013,7 @@
       ]
     },
     {
-      "trip_id": "6_17713762",
+      "trip_id": "6_17741942",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -14516,7 +14516,7 @@
       ]
     },
     {
-      "trip_id": "6_17713763",
+      "trip_id": "6_17741943",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15028,7 +15028,7 @@
       ]
     },
     {
-      "trip_id": "6_17713764",
+      "trip_id": "6_17741944",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -15288,7 +15288,7 @@
       ]
     },
     {
-      "trip_id": "6_17713770",
+      "trip_id": "6_17741950",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -15431,7 +15431,7 @@
       ]
     },
     {
-      "trip_id": "6_17713771",
+      "trip_id": "6_17741951",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15943,7 +15943,7 @@
       ]
     },
     {
-      "trip_id": "6_17713772",
+      "trip_id": "6_17741952",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -16446,7 +16446,7 @@
       ]
     },
     {
-      "trip_id": "6_17713773",
+      "trip_id": "6_17741953",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -16958,7 +16958,7 @@
       ]
     },
     {
-      "trip_id": "6_17713774",
+      "trip_id": "6_17741954",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -17164,7 +17164,7 @@
       ]
     },
     {
-      "trip_id": "6_17714502",
+      "trip_id": "6_17742687",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -17676,7 +17676,7 @@
       ]
     },
     {
-      "trip_id": "6_17714503",
+      "trip_id": "6_17742688",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -17882,7 +17882,7 @@
       ]
     },
     {
-      "trip_id": "8_17720582",
+      "trip_id": "8_17748765",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -18016,7 +18016,7 @@
       ]
     },
     {
-      "trip_id": "8_17720583",
+      "trip_id": "8_17748766",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -18519,7 +18519,7 @@
       ]
     },
     {
-      "trip_id": "8_17720584",
+      "trip_id": "8_17748767",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -19031,7 +19031,7 @@
       ]
     },
     {
-      "trip_id": "8_17720585",
+      "trip_id": "8_17748768",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -19534,7 +19534,7 @@
       ]
     },
     {
-      "trip_id": "8_17720586",
+      "trip_id": "8_17748769",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -19785,7 +19785,7 @@
       ]
     },
     {
-      "trip_id": "8_17720591",
+      "trip_id": "8_17748774",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -19955,7 +19955,7 @@
       ]
     },
     {
-      "trip_id": "8_17720592",
+      "trip_id": "8_17748775",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -20458,7 +20458,7 @@
       ]
     },
     {
-      "trip_id": "8_17720593",
+      "trip_id": "8_17748776",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -20970,7 +20970,7 @@
       ]
     },
     {
-      "trip_id": "8_17720594",
+      "trip_id": "8_17748777",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -21230,7 +21230,7 @@
       ]
     },
     {
-      "trip_id": "8_17720600",
+      "trip_id": "8_17748783",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -21373,7 +21373,7 @@
       ]
     },
     {
-      "trip_id": "8_17720601",
+      "trip_id": "8_17748784",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -21885,7 +21885,7 @@
       ]
     },
     {
-      "trip_id": "8_17720602",
+      "trip_id": "8_17748785",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -22388,7 +22388,7 @@
       ]
     },
     {
-      "trip_id": "8_17720603",
+      "trip_id": "8_17748786",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -22900,7 +22900,7 @@
       ]
     },
     {
-      "trip_id": "8_17720604",
+      "trip_id": "8_17748787",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -23160,7 +23160,7 @@
       ]
     },
     {
-      "trip_id": "8_17721331",
+      "trip_id": "8_17749519",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -23672,7 +23672,7 @@
       ]
     },
     {
-      "trip_id": "8_17721332",
+      "trip_id": "8_17749520",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

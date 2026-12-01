@@ -2,7 +2,7 @@
   "line": "257",
   "trips": [
     {
-      "trip_id": "3_17703061",
+      "trip_id": "3_17731236",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "3",
@@ -370,7 +370,7 @@
       ]
     },
     {
-      "trip_id": "3_17703062",
+      "trip_id": "3_17731237",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -612,7 +612,7 @@
       ]
     },
     {
-      "trip_id": "3_17703219",
+      "trip_id": "3_17731393",
       "direction_id": "1",
       "headsign": "ŚLAZOWA",
       "service_id": "3",
@@ -674,7 +674,7 @@
       ]
     },
     {
-      "trip_id": "3_17703220",
+      "trip_id": "3_17731394",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1051,7 +1051,7 @@
       ]
     },
     {
-      "trip_id": "3_17703221",
+      "trip_id": "3_17731395",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "3",
@@ -1410,7 +1410,7 @@
       ]
     },
     {
-      "trip_id": "3_17703222",
+      "trip_id": "3_17731396",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "3",
@@ -1823,7 +1823,7 @@
       ]
     },
     {
-      "trip_id": "3_17703223",
+      "trip_id": "3_17731397",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2020,7 +2020,7 @@
       ]
     },
     {
-      "trip_id": "3_17703227",
+      "trip_id": "3_17731401",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "3",
@@ -2379,7 +2379,7 @@
       ]
     },
     {
-      "trip_id": "3_17703228",
+      "trip_id": "3_17731402",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -2747,7 +2747,7 @@
       ]
     },
     {
-      "trip_id": "3_17703229",
+      "trip_id": "3_17731403",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "3",
@@ -3106,7 +3106,7 @@
       ]
     },
     {
-      "trip_id": "3_17703230",
+      "trip_id": "3_17731404",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -3474,7 +3474,7 @@
       ]
     },
     {
-      "trip_id": "3_17703231",
+      "trip_id": "3_17731405",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -3626,7 +3626,7 @@
       ]
     },
     {
-      "trip_id": "3_17703235",
+      "trip_id": "3_17731409",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "3",
@@ -3994,7 +3994,7 @@
       ]
     },
     {
-      "trip_id": "3_17703236",
+      "trip_id": "3_17731410",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -4371,7 +4371,7 @@
       ]
     },
     {
-      "trip_id": "3_17703237",
+      "trip_id": "3_17731411",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "3",
@@ -4739,7 +4739,7 @@
       ]
     },
     {
-      "trip_id": "3_17703238",
+      "trip_id": "3_17731412",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -4864,7 +4864,7 @@
       ]
     },
     {
-      "trip_id": "4_17707473",
+      "trip_id": "4_17735652",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "4",
@@ -5232,7 +5232,7 @@
       ]
     },
     {
-      "trip_id": "4_17707474",
+      "trip_id": "4_17735653",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -5474,7 +5474,7 @@
       ]
     },
     {
-      "trip_id": "4_17707626",
+      "trip_id": "4_17735804",
       "direction_id": "1",
       "headsign": "ŚLAZOWA",
       "service_id": "4",
@@ -5536,7 +5536,7 @@
       ]
     },
     {
-      "trip_id": "4_17707627",
+      "trip_id": "4_17735805",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -5913,7 +5913,7 @@
       ]
     },
     {
-      "trip_id": "4_17707628",
+      "trip_id": "4_17735806",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "4",
@@ -6272,7 +6272,7 @@
       ]
     },
     {
-      "trip_id": "4_17707629",
+      "trip_id": "4_17735807",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "4",
@@ -6685,7 +6685,7 @@
       ]
     },
     {
-      "trip_id": "4_17707630",
+      "trip_id": "4_17735808",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -6882,7 +6882,7 @@
       ]
     },
     {
-      "trip_id": "4_17707634",
+      "trip_id": "4_17735812",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "4",
@@ -7241,7 +7241,7 @@
       ]
     },
     {
-      "trip_id": "4_17707635",
+      "trip_id": "4_17735813",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -7609,7 +7609,7 @@
       ]
     },
     {
-      "trip_id": "4_17707636",
+      "trip_id": "4_17735814",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "4",
@@ -7968,7 +7968,7 @@
       ]
     },
     {
-      "trip_id": "4_17707637",
+      "trip_id": "4_17735815",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -8336,7 +8336,7 @@
       ]
     },
     {
-      "trip_id": "4_17707638",
+      "trip_id": "4_17735816",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -8488,7 +8488,7 @@
       ]
     },
     {
-      "trip_id": "4_17707642",
+      "trip_id": "4_17735820",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "4",
@@ -8856,7 +8856,7 @@
       ]
     },
     {
-      "trip_id": "4_17707643",
+      "trip_id": "4_17735821",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -9233,7 +9233,7 @@
       ]
     },
     {
-      "trip_id": "4_17707644",
+      "trip_id": "4_17735822",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "4",
@@ -9601,7 +9601,7 @@
       ]
     },
     {
-      "trip_id": "4_17707645",
+      "trip_id": "4_17735823",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -9726,7 +9726,7 @@
       ]
     },
     {
-      "trip_id": "6_17711568",
+      "trip_id": "6_17739750",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "6",
@@ -10094,7 +10094,7 @@
       ]
     },
     {
-      "trip_id": "6_17711569",
+      "trip_id": "6_17739751",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -10471,7 +10471,7 @@
       ]
     },
     {
-      "trip_id": "6_17711570",
+      "trip_id": "6_17739752",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "6",
@@ -10839,7 +10839,7 @@
       ]
     },
     {
-      "trip_id": "6_17711571",
+      "trip_id": "6_17739753",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -10964,7 +10964,7 @@
       ]
     },
     {
-      "trip_id": "6_17713665",
+      "trip_id": "6_17741846",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "6",
@@ -11332,7 +11332,7 @@
       ]
     },
     {
-      "trip_id": "6_17713666",
+      "trip_id": "6_17741847",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -11574,7 +11574,7 @@
       ]
     },
     {
-      "trip_id": "6_17713816",
+      "trip_id": "6_17741996",
       "direction_id": "1",
       "headsign": "ŚLAZOWA",
       "service_id": "6",
@@ -11636,7 +11636,7 @@
       ]
     },
     {
-      "trip_id": "6_17713817",
+      "trip_id": "6_17741997",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -12013,7 +12013,7 @@
       ]
     },
     {
-      "trip_id": "6_17713818",
+      "trip_id": "6_17741998",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "6",
@@ -12372,7 +12372,7 @@
       ]
     },
     {
-      "trip_id": "6_17713819",
+      "trip_id": "6_17741999",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "6",
@@ -12785,7 +12785,7 @@
       ]
     },
     {
-      "trip_id": "6_17713820",
+      "trip_id": "6_17742000",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -12982,7 +12982,7 @@
       ]
     },
     {
-      "trip_id": "6_17713824",
+      "trip_id": "6_17742004",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "6",
@@ -13341,7 +13341,7 @@
       ]
     },
     {
-      "trip_id": "6_17713825",
+      "trip_id": "6_17742005",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -13709,7 +13709,7 @@
       ]
     },
     {
-      "trip_id": "6_17713826",
+      "trip_id": "6_17742006",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "6",
@@ -14068,7 +14068,7 @@
       ]
     },
     {
-      "trip_id": "6_17713827",
+      "trip_id": "6_17742007",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -14436,7 +14436,7 @@
       ]
     },
     {
-      "trip_id": "6_17713828",
+      "trip_id": "6_17742008",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -14588,7 +14588,7 @@
       ]
     },
     {
-      "trip_id": "8_17718394",
+      "trip_id": "8_17746579",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "8",
@@ -14956,7 +14956,7 @@
       ]
     },
     {
-      "trip_id": "8_17718395",
+      "trip_id": "8_17746580",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -15333,7 +15333,7 @@
       ]
     },
     {
-      "trip_id": "8_17718396",
+      "trip_id": "8_17746581",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "8",
@@ -15701,7 +15701,7 @@
       ]
     },
     {
-      "trip_id": "8_17718397",
+      "trip_id": "8_17746582",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -15826,7 +15826,7 @@
       ]
     },
     {
-      "trip_id": "8_17720491",
+      "trip_id": "8_17748675",
       "direction_id": "0",
       "headsign": "ŚLAZOWA",
       "service_id": "8",
@@ -16194,7 +16194,7 @@
       ]
     },
     {
-      "trip_id": "8_17720492",
+      "trip_id": "8_17748676",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -16436,7 +16436,7 @@
       ]
     },
     {
-      "trip_id": "8_17720647",
+      "trip_id": "8_17748830",
       "direction_id": "1",
       "headsign": "ŚLAZOWA",
       "service_id": "8",
@@ -16498,7 +16498,7 @@
       ]
     },
     {
-      "trip_id": "8_17720648",
+      "trip_id": "8_17748831",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -16875,7 +16875,7 @@
       ]
     },
     {
-      "trip_id": "8_17720649",
+      "trip_id": "8_17748832",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "8",
@@ -17234,7 +17234,7 @@
       ]
     },
     {
-      "trip_id": "8_17720650",
+      "trip_id": "8_17748833",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "8",
@@ -17647,7 +17647,7 @@
       ]
     },
     {
-      "trip_id": "8_17720651",
+      "trip_id": "8_17748834",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -17844,7 +17844,7 @@
       ]
     },
     {
-      "trip_id": "8_17720655",
+      "trip_id": "8_17748838",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "8",
@@ -18203,7 +18203,7 @@
       ]
     },
     {
-      "trip_id": "8_17720656",
+      "trip_id": "8_17748839",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -18571,7 +18571,7 @@
       ]
     },
     {
-      "trip_id": "8_17720657",
+      "trip_id": "8_17748840",
       "direction_id": "0",
       "headsign": "RĘDZIN",
       "service_id": "8",
@@ -18930,7 +18930,7 @@
       ]
     },
     {
-      "trip_id": "8_17720658",
+      "trip_id": "8_17748841",
       "direction_id": "1",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -19298,7 +19298,7 @@
       ]
     },
     {
-      "trip_id": "8_17720659",
+      "trip_id": "8_17748842",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

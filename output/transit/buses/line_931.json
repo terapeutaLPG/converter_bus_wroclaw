@@ -2,7 +2,7 @@
   "line": "931",
   "trips": [
     {
-      "trip_id": "3_17637014",
+      "trip_id": "3_17750540",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -316,7 +316,7 @@
       ]
     },
     {
-      "trip_id": "3_17637015",
+      "trip_id": "3_17750541",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "trip_id": "3_17637016",
+      "trip_id": "3_17750542",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -944,7 +944,7 @@
       ]
     },
     {
-      "trip_id": "3_17637017",
+      "trip_id": "3_17750543",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -1258,7 +1258,7 @@
       ]
     },
     {
-      "trip_id": "3_17637018",
+      "trip_id": "3_17750544",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -1572,7 +1572,7 @@
       ]
     },
     {
-      "trip_id": "3_17637019",
+      "trip_id": "3_17750545",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -1886,7 +1886,7 @@
       ]
     },
     {
-      "trip_id": "3_17637020",
+      "trip_id": "3_17750546",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -2200,7 +2200,7 @@
       ]
     },
     {
-      "trip_id": "3_17637021",
+      "trip_id": "3_17750547",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -2514,7 +2514,7 @@
       ]
     },
     {
-      "trip_id": "3_17637022",
+      "trip_id": "3_17750548",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -2828,7 +2828,7 @@
       ]
     },
     {
-      "trip_id": "3_17637023",
+      "trip_id": "3_17750549",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -3142,7 +3142,7 @@
       ]
     },
     {
-      "trip_id": "3_17637024",
+      "trip_id": "3_17750550",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -3456,7 +3456,7 @@
       ]
     },
     {
-      "trip_id": "3_17637025",
+      "trip_id": "3_17750551",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -3770,7 +3770,7 @@
       ]
     },
     {
-      "trip_id": "3_17637026",
+      "trip_id": "3_17750552",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -4084,7 +4084,7 @@
       ]
     },
     {
-      "trip_id": "3_17637027",
+      "trip_id": "3_17750553",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -4245,7 +4245,7 @@
       ]
     },
     {
-      "trip_id": "3_17637028",
+      "trip_id": "3_17750554",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -4397,7 +4397,7 @@
       ]
     },
     {
-      "trip_id": "3_17637029",
+      "trip_id": "3_17750555",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -4558,7 +4558,7 @@
       ]
     },
     {
-      "trip_id": "3_17637030",
+      "trip_id": "3_17750556",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -4710,7 +4710,7 @@
       ]
     },
     {
-      "trip_id": "3_17637031",
+      "trip_id": "3_17750557",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -4871,7 +4871,7 @@
       ]
     },
     {
-      "trip_id": "3_17637032",
+      "trip_id": "3_17750558",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -5023,7 +5023,7 @@
       ]
     },
     {
-      "trip_id": "3_17637035",
+      "trip_id": "3_17750561",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -5175,7 +5175,7 @@
       ]
     },
     {
-      "trip_id": "3_17637036",
+      "trip_id": "3_17750562",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -5336,7 +5336,7 @@
       ]
     },
     {
-      "trip_id": "3_17637037",
+      "trip_id": "3_17750563",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -5488,7 +5488,7 @@
       ]
     },
     {
-      "trip_id": "3_17637038",
+      "trip_id": "3_17750564",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -5802,7 +5802,7 @@
       ]
     },
     {
-      "trip_id": "3_17637039",
+      "trip_id": "3_17750565",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -6116,7 +6116,7 @@
       ]
     },
     {
-      "trip_id": "3_17637040",
+      "trip_id": "3_17750566",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -6430,7 +6430,7 @@
       ]
     },
     {
-      "trip_id": "3_17637041",
+      "trip_id": "3_17750567",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -6744,7 +6744,7 @@
       ]
     },
     {
-      "trip_id": "3_17637042",
+      "trip_id": "3_17750568",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -7058,7 +7058,7 @@
       ]
     },
     {
-      "trip_id": "3_17637043",
+      "trip_id": "3_17750569",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -7372,7 +7372,7 @@
       ]
     },
     {
-      "trip_id": "3_17637044",
+      "trip_id": "3_17750570",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -7686,7 +7686,7 @@
       ]
     },
     {
-      "trip_id": "3_17637045",
+      "trip_id": "3_17750571",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -8000,7 +8000,7 @@
       ]
     },
     {
-      "trip_id": "3_17637046",
+      "trip_id": "3_17750572",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -8314,7 +8314,7 @@
       ]
     },
     {
-      "trip_id": "3_17637047",
+      "trip_id": "3_17750573",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -8628,7 +8628,7 @@
       ]
     },
     {
-      "trip_id": "3_17637048",
+      "trip_id": "3_17750574",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -8942,7 +8942,7 @@
       ]
     },
     {
-      "trip_id": "3_17637049",
+      "trip_id": "3_17750575",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -9256,7 +9256,7 @@
       ]
     },
     {
-      "trip_id": "3_17637050",
+      "trip_id": "3_17750576",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -9570,7 +9570,7 @@
       ]
     },
     {
-      "trip_id": "3_17637051",
+      "trip_id": "3_17750577",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "3",
@@ -9884,7 +9884,7 @@
       ]
     },
     {
-      "trip_id": "3_17637052",
+      "trip_id": "3_17750578",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "3",
@@ -10198,7 +10198,7 @@
       ]
     },
     {
-      "trip_id": "4_17637498",
+      "trip_id": "4_17751024",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -10350,7 +10350,7 @@
       ]
     },
     {
-      "trip_id": "4_17637499",
+      "trip_id": "4_17751025",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -10511,7 +10511,7 @@
       ]
     },
     {
-      "trip_id": "4_17637629",
+      "trip_id": "4_17751155",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -10663,7 +10663,7 @@
       ]
     },
     {
-      "trip_id": "4_17637630",
+      "trip_id": "4_17751156",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -10824,7 +10824,7 @@
       ]
     },
     {
-      "trip_id": "4_17637631",
+      "trip_id": "4_17751157",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -10976,7 +10976,7 @@
       ]
     },
     {
-      "trip_id": "4_17637632",
+      "trip_id": "4_17751158",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -11290,7 +11290,7 @@
       ]
     },
     {
-      "trip_id": "4_17637633",
+      "trip_id": "4_17751159",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -11604,7 +11604,7 @@
       ]
     },
     {
-      "trip_id": "4_17637634",
+      "trip_id": "4_17751160",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -11918,7 +11918,7 @@
       ]
     },
     {
-      "trip_id": "4_17637635",
+      "trip_id": "4_17751161",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -12232,7 +12232,7 @@
       ]
     },
     {
-      "trip_id": "4_17637636",
+      "trip_id": "4_17751162",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -12546,7 +12546,7 @@
       ]
     },
     {
-      "trip_id": "4_17637637",
+      "trip_id": "4_17751163",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -12860,7 +12860,7 @@
       ]
     },
     {
-      "trip_id": "4_17637638",
+      "trip_id": "4_17751164",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -13174,7 +13174,7 @@
       ]
     },
     {
-      "trip_id": "4_17637639",
+      "trip_id": "4_17751165",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -13488,7 +13488,7 @@
       ]
     },
     {
-      "trip_id": "4_17637640",
+      "trip_id": "4_17751166",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -13802,7 +13802,7 @@
       ]
     },
     {
-      "trip_id": "4_17637641",
+      "trip_id": "4_17751167",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -14116,7 +14116,7 @@
       ]
     },
     {
-      "trip_id": "4_17637642",
+      "trip_id": "4_17751168",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -14430,7 +14430,7 @@
       ]
     },
     {
-      "trip_id": "4_17637643",
+      "trip_id": "4_17751169",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -14744,7 +14744,7 @@
       ]
     },
     {
-      "trip_id": "4_17637644",
+      "trip_id": "4_17751170",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -15058,7 +15058,7 @@
       ]
     },
     {
-      "trip_id": "4_17637645",
+      "trip_id": "4_17751171",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -15372,7 +15372,7 @@
       ]
     },
     {
-      "trip_id": "4_17637646",
+      "trip_id": "4_17751172",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -15686,7 +15686,7 @@
       ]
     },
     {
-      "trip_id": "4_17637748",
+      "trip_id": "4_17751274",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -15838,7 +15838,7 @@
       ]
     },
     {
-      "trip_id": "4_17637749",
+      "trip_id": "4_17751275",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -16152,7 +16152,7 @@
       ]
     },
     {
-      "trip_id": "4_17637750",
+      "trip_id": "4_17751276",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -16466,7 +16466,7 @@
       ]
     },
     {
-      "trip_id": "4_17637751",
+      "trip_id": "4_17751277",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -16627,7 +16627,7 @@
       ]
     },
     {
-      "trip_id": "4_17637752",
+      "trip_id": "4_17751278",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -16779,7 +16779,7 @@
       ]
     },
     {
-      "trip_id": "4_17637753",
+      "trip_id": "4_17751279",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -16940,7 +16940,7 @@
       ]
     },
     {
-      "trip_id": "4_17637754",
+      "trip_id": "4_17751280",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -17092,7 +17092,7 @@
       ]
     },
     {
-      "trip_id": "4_17637755",
+      "trip_id": "4_17751281",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -17253,7 +17253,7 @@
       ]
     },
     {
-      "trip_id": "4_17637756",
+      "trip_id": "4_17751282",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -17405,7 +17405,7 @@
       ]
     },
     {
-      "trip_id": "4_17637757",
+      "trip_id": "4_17751283",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -17719,7 +17719,7 @@
       ]
     },
     {
-      "trip_id": "4_17637758",
+      "trip_id": "4_17751284",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -18033,7 +18033,7 @@
       ]
     },
     {
-      "trip_id": "4_17637759",
+      "trip_id": "4_17751285",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -18347,7 +18347,7 @@
       ]
     },
     {
-      "trip_id": "4_17637760",
+      "trip_id": "4_17751286",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -18661,7 +18661,7 @@
       ]
     },
     {
-      "trip_id": "4_17637761",
+      "trip_id": "4_17751287",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "4",
@@ -18975,7 +18975,7 @@
       ]
     },
     {
-      "trip_id": "4_17637762",
+      "trip_id": "4_17751288",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -19289,7 +19289,7 @@
       ]
     },
     {
-      "trip_id": "4_17637763",
+      "trip_id": "4_17751289",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -19450,7 +19450,7 @@
       ]
     },
     {
-      "trip_id": "4_17637764",
+      "trip_id": "4_17751290",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "4",
@@ -19602,7 +19602,7 @@
       ]
     },
     {
-      "trip_id": "4_17637765",
+      "trip_id": "4_17751291",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -19763,7 +19763,7 @@
       ]
     },
     {
-      "trip_id": "6_17638248",
+      "trip_id": "6_17751775",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -20077,7 +20077,7 @@
       ]
     },
     {
-      "trip_id": "6_17638249",
+      "trip_id": "6_17751776",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -20391,7 +20391,7 @@
       ]
     },
     {
-      "trip_id": "6_17638250",
+      "trip_id": "6_17751777",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -20705,7 +20705,7 @@
       ]
     },
     {
-      "trip_id": "6_17638251",
+      "trip_id": "6_17751778",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -21019,7 +21019,7 @@
       ]
     },
     {
-      "trip_id": "6_17638252",
+      "trip_id": "6_17751779",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -21333,7 +21333,7 @@
       ]
     },
     {
-      "trip_id": "6_17638253",
+      "trip_id": "6_17751780",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -21647,7 +21647,7 @@
       ]
     },
     {
-      "trip_id": "6_17638254",
+      "trip_id": "6_17751781",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -21961,7 +21961,7 @@
       ]
     },
     {
-      "trip_id": "6_17638255",
+      "trip_id": "6_17751782",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -22275,7 +22275,7 @@
       ]
     },
     {
-      "trip_id": "6_17638256",
+      "trip_id": "6_17751783",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -22589,7 +22589,7 @@
       ]
     },
     {
-      "trip_id": "6_17638257",
+      "trip_id": "6_17751784",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -22903,7 +22903,7 @@
       ]
     },
     {
-      "trip_id": "6_17638354",
+      "trip_id": "6_17751875",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -23217,7 +23217,7 @@
       ]
     },
     {
-      "trip_id": "6_17638355",
+      "trip_id": "6_17751876",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -23531,7 +23531,7 @@
       ]
     },
     {
-      "trip_id": "6_17638356",
+      "trip_id": "6_17751877",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -23845,7 +23845,7 @@
       ]
     },
     {
-      "trip_id": "6_17638357",
+      "trip_id": "6_17751878",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -24159,7 +24159,7 @@
       ]
     },
     {
-      "trip_id": "6_17638358",
+      "trip_id": "6_17751879",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -24320,7 +24320,7 @@
       ]
     },
     {
-      "trip_id": "6_17638359",
+      "trip_id": "6_17751880",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -24472,7 +24472,7 @@
       ]
     },
     {
-      "trip_id": "6_17638360",
+      "trip_id": "6_17751881",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -24633,7 +24633,7 @@
       ]
     },
     {
-      "trip_id": "6_17638361",
+      "trip_id": "6_17751882",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -24785,7 +24785,7 @@
       ]
     },
     {
-      "trip_id": "6_17638362",
+      "trip_id": "6_17751883",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -24946,7 +24946,7 @@
       ]
     },
     {
-      "trip_id": "6_17638363",
+      "trip_id": "6_17751884",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -25098,7 +25098,7 @@
       ]
     },
     {
-      "trip_id": "6_17638364",
+      "trip_id": "6_17751885",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -25412,7 +25412,7 @@
       ]
     },
     {
-      "trip_id": "6_17638365",
+      "trip_id": "6_17751886",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -25726,7 +25726,7 @@
       ]
     },
     {
-      "trip_id": "6_17638366",
+      "trip_id": "6_17751887",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -26040,7 +26040,7 @@
       ]
     },
     {
-      "trip_id": "6_17638367",
+      "trip_id": "6_17751888",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -26354,7 +26354,7 @@
       ]
     },
     {
-      "trip_id": "6_17638368",
+      "trip_id": "6_17751889",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -26668,7 +26668,7 @@
       ]
     },
     {
-      "trip_id": "6_17638369",
+      "trip_id": "6_17751890",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -26982,7 +26982,7 @@
       ]
     },
     {
-      "trip_id": "6_17638370",
+      "trip_id": "6_17751891",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -27296,7 +27296,7 @@
       ]
     },
     {
-      "trip_id": "6_17638371",
+      "trip_id": "6_17751892",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -27610,7 +27610,7 @@
       ]
     },
     {
-      "trip_id": "6_17638372",
+      "trip_id": "6_17751893",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -27924,7 +27924,7 @@
       ]
     },
     {
-      "trip_id": "6_17638374",
+      "trip_id": "6_17751895",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -28238,7 +28238,7 @@
       ]
     },
     {
-      "trip_id": "6_17638375",
+      "trip_id": "6_17751896",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -28552,7 +28552,7 @@
       ]
     },
     {
-      "trip_id": "6_17638376",
+      "trip_id": "6_17751897",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -28866,7 +28866,7 @@
       ]
     },
     {
-      "trip_id": "6_17638377",
+      "trip_id": "6_17751898",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -29180,7 +29180,7 @@
       ]
     },
     {
-      "trip_id": "6_17638378",
+      "trip_id": "6_17751899",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -29494,7 +29494,7 @@
       ]
     },
     {
-      "trip_id": "6_17638379",
+      "trip_id": "6_17751900",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -29808,7 +29808,7 @@
       ]
     },
     {
-      "trip_id": "6_17638380",
+      "trip_id": "6_17751901",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -30122,7 +30122,7 @@
       ]
     },
     {
-      "trip_id": "6_17638634",
+      "trip_id": "6_17752167",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -30436,7 +30436,7 @@
       ]
     },
     {
-      "trip_id": "6_17638635",
+      "trip_id": "6_17752168",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -30750,7 +30750,7 @@
       ]
     },
     {
-      "trip_id": "6_17638636",
+      "trip_id": "6_17752169",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -31064,7 +31064,7 @@
       ]
     },
     {
-      "trip_id": "6_17638637",
+      "trip_id": "6_17752170",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -31225,7 +31225,7 @@
       ]
     },
     {
-      "trip_id": "6_17638638",
+      "trip_id": "6_17752171",
       "direction_id": "1",
       "headsign": "Kiełczów - pętla (Plac Jana Gdaka)",
       "service_id": "6",
@@ -31332,7 +31332,7 @@
       ]
     },
     {
-      "trip_id": "6_17638729",
+      "trip_id": "6_17752263",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -31646,7 +31646,7 @@
       ]
     },
     {
-      "trip_id": "6_17638730",
+      "trip_id": "6_17752264",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -31960,7 +31960,7 @@
       ]
     },
     {
-      "trip_id": "6_17638731",
+      "trip_id": "6_17752265",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -32274,7 +32274,7 @@
       ]
     },
     {
-      "trip_id": "6_17638732",
+      "trip_id": "6_17752266",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -32588,7 +32588,7 @@
       ]
     },
     {
-      "trip_id": "6_17638733",
+      "trip_id": "6_17752267",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -32902,7 +32902,7 @@
       ]
     },
     {
-      "trip_id": "6_17638734",
+      "trip_id": "6_17752268",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -33063,7 +33063,7 @@
       ]
     },
     {
-      "trip_id": "6_17638735",
+      "trip_id": "6_17752269",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -33215,7 +33215,7 @@
       ]
     },
     {
-      "trip_id": "6_17638736",
+      "trip_id": "6_17752270",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -33376,7 +33376,7 @@
       ]
     },
     {
-      "trip_id": "6_17638737",
+      "trip_id": "6_17752271",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -33528,7 +33528,7 @@
       ]
     },
     {
-      "trip_id": "6_17638738",
+      "trip_id": "6_17752272",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -33689,7 +33689,7 @@
       ]
     },
     {
-      "trip_id": "6_17638739",
+      "trip_id": "6_17752273",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -33841,7 +33841,7 @@
       ]
     },
     {
-      "trip_id": "6_17638740",
+      "trip_id": "6_17752274",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -34002,7 +34002,7 @@
       ]
     },
     {
-      "trip_id": "6_17638741",
+      "trip_id": "6_17752275",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -34154,7 +34154,7 @@
       ]
     },
     {
-      "trip_id": "6_17638742",
+      "trip_id": "6_17752276",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -34315,7 +34315,7 @@
       ]
     },
     {
-      "trip_id": "6_17638743",
+      "trip_id": "6_17752277",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -34467,7 +34467,7 @@
       ]
     },
     {
-      "trip_id": "6_17638744",
+      "trip_id": "6_17752278",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -34628,7 +34628,7 @@
       ]
     },
     {
-      "trip_id": "6_17638745",
+      "trip_id": "6_17752279",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -34780,7 +34780,7 @@
       ]
     },
     {
-      "trip_id": "6_17638746",
+      "trip_id": "6_17752280",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -34941,7 +34941,7 @@
       ]
     },
     {
-      "trip_id": "6_17638747",
+      "trip_id": "6_17752281",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -35093,7 +35093,7 @@
       ]
     },
     {
-      "trip_id": "6_17638748",
+      "trip_id": "6_17752282",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -35254,7 +35254,7 @@
       ]
     },
     {
-      "trip_id": "6_17638749",
+      "trip_id": "6_17752283",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -35406,7 +35406,7 @@
       ]
     },
     {
-      "trip_id": "6_17638750",
+      "trip_id": "6_17752284",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "6",
@@ -35720,7 +35720,7 @@
       ]
     },
     {
-      "trip_id": "6_17638751",
+      "trip_id": "6_17752285",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "6",
@@ -36034,7 +36034,7 @@
       ]
     },
     {
-      "trip_id": "8_17639294",
+      "trip_id": "8_17752831",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -36348,7 +36348,7 @@
       ]
     },
     {
-      "trip_id": "8_17639295",
+      "trip_id": "8_17752832",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -36662,7 +36662,7 @@
       ]
     },
     {
-      "trip_id": "8_17639296",
+      "trip_id": "8_17752833",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -36976,7 +36976,7 @@
       ]
     },
     {
-      "trip_id": "8_17639297",
+      "trip_id": "8_17752834",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -37290,7 +37290,7 @@
       ]
     },
     {
-      "trip_id": "8_17639298",
+      "trip_id": "8_17752835",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -37604,7 +37604,7 @@
       ]
     },
     {
-      "trip_id": "8_17639299",
+      "trip_id": "8_17752836",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -37918,7 +37918,7 @@
       ]
     },
     {
-      "trip_id": "8_17639300",
+      "trip_id": "8_17752837",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -38232,7 +38232,7 @@
       ]
     },
     {
-      "trip_id": "8_17639301",
+      "trip_id": "8_17752838",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -38546,7 +38546,7 @@
       ]
     },
     {
-      "trip_id": "8_17639302",
+      "trip_id": "8_17752839",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -38860,7 +38860,7 @@
       ]
     },
     {
-      "trip_id": "8_17639303",
+      "trip_id": "8_17752840",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -39174,7 +39174,7 @@
       ]
     },
     {
-      "trip_id": "8_17639400",
+      "trip_id": "8_17752931",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -39488,7 +39488,7 @@
       ]
     },
     {
-      "trip_id": "8_17639401",
+      "trip_id": "8_17752932",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -39802,7 +39802,7 @@
       ]
     },
     {
-      "trip_id": "8_17639402",
+      "trip_id": "8_17752933",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -40116,7 +40116,7 @@
       ]
     },
     {
-      "trip_id": "8_17639403",
+      "trip_id": "8_17752934",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -40430,7 +40430,7 @@
       ]
     },
     {
-      "trip_id": "8_17639404",
+      "trip_id": "8_17752935",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -40591,7 +40591,7 @@
       ]
     },
     {
-      "trip_id": "8_17639405",
+      "trip_id": "8_17752936",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -40743,7 +40743,7 @@
       ]
     },
     {
-      "trip_id": "8_17639406",
+      "trip_id": "8_17752937",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -40904,7 +40904,7 @@
       ]
     },
     {
-      "trip_id": "8_17639407",
+      "trip_id": "8_17752938",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -41056,7 +41056,7 @@
       ]
     },
     {
-      "trip_id": "8_17639408",
+      "trip_id": "8_17752939",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -41217,7 +41217,7 @@
       ]
     },
     {
-      "trip_id": "8_17639409",
+      "trip_id": "8_17752940",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -41369,7 +41369,7 @@
       ]
     },
     {
-      "trip_id": "8_17639410",
+      "trip_id": "8_17752941",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -41683,7 +41683,7 @@
       ]
     },
     {
-      "trip_id": "8_17639411",
+      "trip_id": "8_17752942",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -41997,7 +41997,7 @@
       ]
     },
     {
-      "trip_id": "8_17639412",
+      "trip_id": "8_17752943",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -42311,7 +42311,7 @@
       ]
     },
     {
-      "trip_id": "8_17639413",
+      "trip_id": "8_17752944",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -42625,7 +42625,7 @@
       ]
     },
     {
-      "trip_id": "8_17639414",
+      "trip_id": "8_17752945",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -42939,7 +42939,7 @@
       ]
     },
     {
-      "trip_id": "8_17639415",
+      "trip_id": "8_17752946",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -43253,7 +43253,7 @@
       ]
     },
     {
-      "trip_id": "8_17639416",
+      "trip_id": "8_17752947",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -43567,7 +43567,7 @@
       ]
     },
     {
-      "trip_id": "8_17639417",
+      "trip_id": "8_17752948",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -43881,7 +43881,7 @@
       ]
     },
     {
-      "trip_id": "8_17639418",
+      "trip_id": "8_17752949",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -44195,7 +44195,7 @@
       ]
     },
     {
-      "trip_id": "8_17639420",
+      "trip_id": "8_17752951",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -44509,7 +44509,7 @@
       ]
     },
     {
-      "trip_id": "8_17639421",
+      "trip_id": "8_17752952",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -44823,7 +44823,7 @@
       ]
     },
     {
-      "trip_id": "8_17639422",
+      "trip_id": "8_17752953",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -45137,7 +45137,7 @@
       ]
     },
     {
-      "trip_id": "8_17639423",
+      "trip_id": "8_17752954",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -45451,7 +45451,7 @@
       ]
     },
     {
-      "trip_id": "8_17639424",
+      "trip_id": "8_17752955",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -45765,7 +45765,7 @@
       ]
     },
     {
-      "trip_id": "8_17639425",
+      "trip_id": "8_17752956",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -46079,7 +46079,7 @@
       ]
     },
     {
-      "trip_id": "8_17639426",
+      "trip_id": "8_17752957",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -46393,7 +46393,7 @@
       ]
     },
     {
-      "trip_id": "8_17639680",
+      "trip_id": "8_17753223",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -46707,7 +46707,7 @@
       ]
     },
     {
-      "trip_id": "8_17639681",
+      "trip_id": "8_17753224",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -47021,7 +47021,7 @@
       ]
     },
     {
-      "trip_id": "8_17639682",
+      "trip_id": "8_17753225",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -47335,7 +47335,7 @@
       ]
     },
     {
-      "trip_id": "8_17639683",
+      "trip_id": "8_17753226",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -47496,7 +47496,7 @@
       ]
     },
     {
-      "trip_id": "8_17639684",
+      "trip_id": "8_17753227",
       "direction_id": "1",
       "headsign": "Kiełczów - pętla (Plac Jana Gdaka)",
       "service_id": "8",
@@ -47603,7 +47603,7 @@
       ]
     },
     {
-      "trip_id": "8_17639775",
+      "trip_id": "8_17753319",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -47917,7 +47917,7 @@
       ]
     },
     {
-      "trip_id": "8_17639776",
+      "trip_id": "8_17753320",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -48231,7 +48231,7 @@
       ]
     },
     {
-      "trip_id": "8_17639777",
+      "trip_id": "8_17753321",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -48545,7 +48545,7 @@
       ]
     },
     {
-      "trip_id": "8_17639778",
+      "trip_id": "8_17753322",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",
@@ -48859,7 +48859,7 @@
       ]
     },
     {
-      "trip_id": "8_17639779",
+      "trip_id": "8_17753323",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -49173,7 +49173,7 @@
       ]
     },
     {
-      "trip_id": "8_17639780",
+      "trip_id": "8_17753324",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -49334,7 +49334,7 @@
       ]
     },
     {
-      "trip_id": "8_17639781",
+      "trip_id": "8_17753325",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -49486,7 +49486,7 @@
       ]
     },
     {
-      "trip_id": "8_17639782",
+      "trip_id": "8_17753326",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -49647,7 +49647,7 @@
       ]
     },
     {
-      "trip_id": "8_17639783",
+      "trip_id": "8_17753327",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -49799,7 +49799,7 @@
       ]
     },
     {
-      "trip_id": "8_17639784",
+      "trip_id": "8_17753328",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -49960,7 +49960,7 @@
       ]
     },
     {
-      "trip_id": "8_17639785",
+      "trip_id": "8_17753329",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -50112,7 +50112,7 @@
       ]
     },
     {
-      "trip_id": "8_17639786",
+      "trip_id": "8_17753330",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -50273,7 +50273,7 @@
       ]
     },
     {
-      "trip_id": "8_17639787",
+      "trip_id": "8_17753331",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -50425,7 +50425,7 @@
       ]
     },
     {
-      "trip_id": "8_17639788",
+      "trip_id": "8_17753332",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -50586,7 +50586,7 @@
       ]
     },
     {
-      "trip_id": "8_17639789",
+      "trip_id": "8_17753333",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -50738,7 +50738,7 @@
       ]
     },
     {
-      "trip_id": "8_17639790",
+      "trip_id": "8_17753334",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -50899,7 +50899,7 @@
       ]
     },
     {
-      "trip_id": "8_17639791",
+      "trip_id": "8_17753335",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -51051,7 +51051,7 @@
       ]
     },
     {
-      "trip_id": "8_17639792",
+      "trip_id": "8_17753336",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -51212,7 +51212,7 @@
       ]
     },
     {
-      "trip_id": "8_17639793",
+      "trip_id": "8_17753337",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -51364,7 +51364,7 @@
       ]
     },
     {
-      "trip_id": "8_17639794",
+      "trip_id": "8_17753338",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -51525,7 +51525,7 @@
       ]
     },
     {
-      "trip_id": "8_17639795",
+      "trip_id": "8_17753339",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -51677,7 +51677,7 @@
       ]
     },
     {
-      "trip_id": "8_17639796",
+      "trip_id": "8_17753340",
       "direction_id": "1",
       "headsign": "Kiełczówek - pętla",
       "service_id": "8",
@@ -51991,7 +51991,7 @@
       ]
     },
     {
-      "trip_id": "8_17639797",
+      "trip_id": "8_17753341",
       "direction_id": "0",
       "headsign": "Godzieszowa - transformator",
       "service_id": "8",

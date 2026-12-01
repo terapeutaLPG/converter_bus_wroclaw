@@ -2,7 +2,7 @@
   "line": "921",
   "trips": [
     {
-      "trip_id": "3_17636910",
+      "trip_id": "3_17750436",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "trip_id": "3_17636911",
+      "trip_id": "3_17750437",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "trip_id": "3_17636916",
+      "trip_id": "3_17750442",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "trip_id": "3_17636917",
+      "trip_id": "3_17750443",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -304,7 +304,7 @@
       ]
     },
     {
-      "trip_id": "3_17636920",
+      "trip_id": "3_17750446",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -384,7 +384,7 @@
       ]
     },
     {
-      "trip_id": "3_17636921",
+      "trip_id": "3_17750447",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -455,7 +455,7 @@
       ]
     },
     {
-      "trip_id": "3_17636924",
+      "trip_id": "3_17750450",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -535,7 +535,7 @@
       ]
     },
     {
-      "trip_id": "3_17636925",
+      "trip_id": "3_17750451",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -606,7 +606,7 @@
       ]
     },
     {
-      "trip_id": "3_17636928",
+      "trip_id": "3_17750454",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -686,7 +686,7 @@
       ]
     },
     {
-      "trip_id": "3_17636929",
+      "trip_id": "3_17750455",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -757,7 +757,7 @@
       ]
     },
     {
-      "trip_id": "3_17636932",
+      "trip_id": "3_17750458",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -837,7 +837,7 @@
       ]
     },
     {
-      "trip_id": "3_17636933",
+      "trip_id": "3_17750459",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -908,7 +908,7 @@
       ]
     },
     {
-      "trip_id": "3_17636936",
+      "trip_id": "3_17750462",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -988,7 +988,7 @@
       ]
     },
     {
-      "trip_id": "3_17636937",
+      "trip_id": "3_17750463",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -1059,7 +1059,7 @@
       ]
     },
     {
-      "trip_id": "3_17636940",
+      "trip_id": "3_17750466",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -1139,7 +1139,7 @@
       ]
     },
     {
-      "trip_id": "3_17636941",
+      "trip_id": "3_17750467",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -1210,7 +1210,7 @@
       ]
     },
     {
-      "trip_id": "3_17636944",
+      "trip_id": "3_17750470",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -1290,7 +1290,7 @@
       ]
     },
     {
-      "trip_id": "3_17636946",
+      "trip_id": "3_17750472",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -1370,7 +1370,7 @@
       ]
     },
     {
-      "trip_id": "3_17636947",
+      "trip_id": "3_17750473",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -1441,7 +1441,7 @@
       ]
     },
     {
-      "trip_id": "3_17636950",
+      "trip_id": "3_17750476",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -1521,7 +1521,7 @@
       ]
     },
     {
-      "trip_id": "3_17636951",
+      "trip_id": "3_17750477",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -1592,7 +1592,7 @@
       ]
     },
     {
-      "trip_id": "3_17636954",
+      "trip_id": "3_17750480",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -1672,7 +1672,7 @@
       ]
     },
     {
-      "trip_id": "3_17636955",
+      "trip_id": "3_17750481",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -1743,7 +1743,7 @@
       ]
     },
     {
-      "trip_id": "3_17636958",
+      "trip_id": "3_17750484",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -1823,7 +1823,7 @@
       ]
     },
     {
-      "trip_id": "3_17636959",
+      "trip_id": "3_17750485",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -1894,7 +1894,7 @@
       ]
     },
     {
-      "trip_id": "3_17636962",
+      "trip_id": "3_17750488",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -1974,7 +1974,7 @@
       ]
     },
     {
-      "trip_id": "3_17636963",
+      "trip_id": "3_17750489",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -2045,7 +2045,7 @@
       ]
     },
     {
-      "trip_id": "3_17636966",
+      "trip_id": "3_17750492",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -2125,7 +2125,7 @@
       ]
     },
     {
-      "trip_id": "3_17636967",
+      "trip_id": "3_17750493",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -2196,7 +2196,7 @@
       ]
     },
     {
-      "trip_id": "3_17636970",
+      "trip_id": "3_17750496",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -2276,7 +2276,7 @@
       ]
     },
     {
-      "trip_id": "3_17636971",
+      "trip_id": "3_17750497",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -2347,7 +2347,7 @@
       ]
     },
     {
-      "trip_id": "3_17636976",
+      "trip_id": "3_17750502",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -2427,7 +2427,7 @@
       ]
     },
     {
-      "trip_id": "3_17636977",
+      "trip_id": "3_17750503",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -2498,7 +2498,7 @@
       ]
     },
     {
-      "trip_id": "3_17636980",
+      "trip_id": "3_17750506",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -2578,7 +2578,7 @@
       ]
     },
     {
-      "trip_id": "3_17636981",
+      "trip_id": "3_17750507",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -2649,7 +2649,7 @@
       ]
     },
     {
-      "trip_id": "3_17637033",
+      "trip_id": "3_17750559",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -2720,7 +2720,7 @@
       ]
     },
     {
-      "trip_id": "3_17637109",
+      "trip_id": "3_17750635",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -2800,7 +2800,7 @@
       ]
     },
     {
-      "trip_id": "3_17637110",
+      "trip_id": "3_17750636",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -2871,7 +2871,7 @@
       ]
     },
     {
-      "trip_id": "3_17637113",
+      "trip_id": "3_17750639",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -2951,7 +2951,7 @@
       ]
     },
     {
-      "trip_id": "3_17637114",
+      "trip_id": "3_17750640",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3022,7 +3022,7 @@
       ]
     },
     {
-      "trip_id": "3_17637117",
+      "trip_id": "3_17750643",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -3102,7 +3102,7 @@
       ]
     },
     {
-      "trip_id": "3_17637118",
+      "trip_id": "3_17750644",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3173,7 +3173,7 @@
       ]
     },
     {
-      "trip_id": "3_17637121",
+      "trip_id": "3_17750647",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -3253,7 +3253,7 @@
       ]
     },
     {
-      "trip_id": "3_17637122",
+      "trip_id": "3_17750648",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3324,7 +3324,7 @@
       ]
     },
     {
-      "trip_id": "3_17637125",
+      "trip_id": "3_17750651",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -3404,7 +3404,7 @@
       ]
     },
     {
-      "trip_id": "3_17637126",
+      "trip_id": "3_17750652",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3475,7 +3475,7 @@
       ]
     },
     {
-      "trip_id": "3_17637129",
+      "trip_id": "3_17750655",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -3555,7 +3555,7 @@
       ]
     },
     {
-      "trip_id": "3_17637130",
+      "trip_id": "3_17750656",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3626,7 +3626,7 @@
       ]
     },
     {
-      "trip_id": "3_17637155",
+      "trip_id": "3_17750681",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3697,7 +3697,7 @@
       ]
     },
     {
-      "trip_id": "3_17637158",
+      "trip_id": "3_17750684",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -3777,7 +3777,7 @@
       ]
     },
     {
-      "trip_id": "3_17637159",
+      "trip_id": "3_17750685",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3848,7 +3848,7 @@
       ]
     },
     {
-      "trip_id": "3_17637162",
+      "trip_id": "3_17750688",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -3928,7 +3928,7 @@
       ]
     },
     {
-      "trip_id": "3_17637163",
+      "trip_id": "3_17750689",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -3999,7 +3999,7 @@
       ]
     },
     {
-      "trip_id": "3_17637166",
+      "trip_id": "3_17750692",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -4079,7 +4079,7 @@
       ]
     },
     {
-      "trip_id": "3_17637167",
+      "trip_id": "3_17750693",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -4150,7 +4150,7 @@
       ]
     },
     {
-      "trip_id": "3_17637170",
+      "trip_id": "3_17750696",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -4230,7 +4230,7 @@
       ]
     },
     {
-      "trip_id": "3_17637171",
+      "trip_id": "3_17750697",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "3",
@@ -4301,7 +4301,7 @@
       ]
     },
     {
-      "trip_id": "3_17637174",
+      "trip_id": "3_17750700",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "3",
@@ -4381,7 +4381,7 @@
       ]
     },
     {
-      "trip_id": "4_17637214",
+      "trip_id": "4_17750740",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -4461,7 +4461,7 @@
       ]
     },
     {
-      "trip_id": "4_17637215",
+      "trip_id": "4_17750741",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -4532,7 +4532,7 @@
       ]
     },
     {
-      "trip_id": "4_17637218",
+      "trip_id": "4_17750744",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -4612,7 +4612,7 @@
       ]
     },
     {
-      "trip_id": "4_17637219",
+      "trip_id": "4_17750745",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -4683,7 +4683,7 @@
       ]
     },
     {
-      "trip_id": "4_17637224",
+      "trip_id": "4_17750750",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -4763,7 +4763,7 @@
       ]
     },
     {
-      "trip_id": "4_17637225",
+      "trip_id": "4_17750751",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -4834,7 +4834,7 @@
       ]
     },
     {
-      "trip_id": "4_17637230",
+      "trip_id": "4_17750756",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -4914,7 +4914,7 @@
       ]
     },
     {
-      "trip_id": "4_17637231",
+      "trip_id": "4_17750757",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -4985,7 +4985,7 @@
       ]
     },
     {
-      "trip_id": "4_17637236",
+      "trip_id": "4_17750762",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -5065,7 +5065,7 @@
       ]
     },
     {
-      "trip_id": "4_17637237",
+      "trip_id": "4_17750763",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -5136,7 +5136,7 @@
       ]
     },
     {
-      "trip_id": "4_17637242",
+      "trip_id": "4_17750768",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -5216,7 +5216,7 @@
       ]
     },
     {
-      "trip_id": "4_17637243",
+      "trip_id": "4_17750769",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -5287,7 +5287,7 @@
       ]
     },
     {
-      "trip_id": "4_17637246",
+      "trip_id": "4_17750772",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -5367,7 +5367,7 @@
       ]
     },
     {
-      "trip_id": "4_17637247",
+      "trip_id": "4_17750773",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -5438,7 +5438,7 @@
       ]
     },
     {
-      "trip_id": "4_17637413",
+      "trip_id": "4_17750939",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -5518,7 +5518,7 @@
       ]
     },
     {
-      "trip_id": "4_17637414",
+      "trip_id": "4_17750940",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -5589,7 +5589,7 @@
       ]
     },
     {
-      "trip_id": "4_17637419",
+      "trip_id": "4_17750945",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -5669,7 +5669,7 @@
       ]
     },
     {
-      "trip_id": "4_17637420",
+      "trip_id": "4_17750946",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -5740,7 +5740,7 @@
       ]
     },
     {
-      "trip_id": "4_17637425",
+      "trip_id": "4_17750951",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -5820,7 +5820,7 @@
       ]
     },
     {
-      "trip_id": "4_17637426",
+      "trip_id": "4_17750952",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -5891,7 +5891,7 @@
       ]
     },
     {
-      "trip_id": "4_17637431",
+      "trip_id": "4_17750957",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -5971,7 +5971,7 @@
       ]
     },
     {
-      "trip_id": "4_17637432",
+      "trip_id": "4_17750958",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -6042,7 +6042,7 @@
       ]
     },
     {
-      "trip_id": "4_17637521",
+      "trip_id": "4_17751047",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -6122,7 +6122,7 @@
       ]
     },
     {
-      "trip_id": "4_17637522",
+      "trip_id": "4_17751048",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -6193,7 +6193,7 @@
       ]
     },
     {
-      "trip_id": "4_17637527",
+      "trip_id": "4_17751053",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -6273,7 +6273,7 @@
       ]
     },
     {
-      "trip_id": "4_17637528",
+      "trip_id": "4_17751054",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -6344,7 +6344,7 @@
       ]
     },
     {
-      "trip_id": "4_17637533",
+      "trip_id": "4_17751059",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -6424,7 +6424,7 @@
       ]
     },
     {
-      "trip_id": "4_17637534",
+      "trip_id": "4_17751060",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -6495,7 +6495,7 @@
       ]
     },
     {
-      "trip_id": "4_17637539",
+      "trip_id": "4_17751065",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -6575,7 +6575,7 @@
       ]
     },
     {
-      "trip_id": "4_17637540",
+      "trip_id": "4_17751066",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -6646,7 +6646,7 @@
       ]
     },
     {
-      "trip_id": "4_17637545",
+      "trip_id": "4_17751071",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -6726,7 +6726,7 @@
       ]
     },
     {
-      "trip_id": "4_17637546",
+      "trip_id": "4_17751072",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -6797,7 +6797,7 @@
       ]
     },
     {
-      "trip_id": "4_17637549",
+      "trip_id": "4_17751075",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "4",
@@ -6877,7 +6877,7 @@
       ]
     },
     {
-      "trip_id": "4_17637550",
+      "trip_id": "4_17751076",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "4",
@@ -6948,7 +6948,7 @@
       ]
     },
     {
-      "trip_id": "6_17637890",
+      "trip_id": "6_17751416",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -7028,7 +7028,7 @@
       ]
     },
     {
-      "trip_id": "6_17637891",
+      "trip_id": "6_17751417",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -7099,7 +7099,7 @@
       ]
     },
     {
-      "trip_id": "6_17637896",
+      "trip_id": "6_17751422",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -7179,7 +7179,7 @@
       ]
     },
     {
-      "trip_id": "6_17637897",
+      "trip_id": "6_17751423",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -7250,7 +7250,7 @@
       ]
     },
     {
-      "trip_id": "6_17637900",
+      "trip_id": "6_17751426",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -7330,7 +7330,7 @@
       ]
     },
     {
-      "trip_id": "6_17637901",
+      "trip_id": "6_17751427",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -7401,7 +7401,7 @@
       ]
     },
     {
-      "trip_id": "6_17637904",
+      "trip_id": "6_17751430",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -7481,7 +7481,7 @@
       ]
     },
     {
-      "trip_id": "6_17637905",
+      "trip_id": "6_17751431",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -7552,7 +7552,7 @@
       ]
     },
     {
-      "trip_id": "6_17637908",
+      "trip_id": "6_17751434",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -7632,7 +7632,7 @@
       ]
     },
     {
-      "trip_id": "6_17637909",
+      "trip_id": "6_17751435",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -7703,7 +7703,7 @@
       ]
     },
     {
-      "trip_id": "6_17637914",
+      "trip_id": "6_17751440",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -7783,7 +7783,7 @@
       ]
     },
     {
-      "trip_id": "6_17637915",
+      "trip_id": "6_17751441",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -7854,7 +7854,7 @@
       ]
     },
     {
-      "trip_id": "6_17637919",
+      "trip_id": "6_17751446",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -7934,7 +7934,7 @@
       ]
     },
     {
-      "trip_id": "6_17637920",
+      "trip_id": "6_17751447",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -8005,7 +8005,7 @@
       ]
     },
     {
-      "trip_id": "6_17637927",
+      "trip_id": "6_17751456",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -8085,7 +8085,7 @@
       ]
     },
     {
-      "trip_id": "6_17637928",
+      "trip_id": "6_17751457",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -8156,7 +8156,7 @@
       ]
     },
     {
-      "trip_id": "6_17637934",
+      "trip_id": "6_17751464",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -8236,7 +8236,7 @@
       ]
     },
     {
-      "trip_id": "6_17637935",
+      "trip_id": "6_17751465",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -8307,7 +8307,7 @@
       ]
     },
     {
-      "trip_id": "6_17637938",
+      "trip_id": "6_17751468",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -8387,7 +8387,7 @@
       ]
     },
     {
-      "trip_id": "6_17637939",
+      "trip_id": "6_17751469",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -8458,7 +8458,7 @@
       ]
     },
     {
-      "trip_id": "6_17637942",
+      "trip_id": "6_17751472",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -8538,7 +8538,7 @@
       ]
     },
     {
-      "trip_id": "6_17637943",
+      "trip_id": "6_17751473",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -8609,7 +8609,7 @@
       ]
     },
     {
-      "trip_id": "6_17637946",
+      "trip_id": "6_17751476",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -8689,7 +8689,7 @@
       ]
     },
     {
-      "trip_id": "6_17637947",
+      "trip_id": "6_17751477",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -8760,7 +8760,7 @@
       ]
     },
     {
-      "trip_id": "6_17637950",
+      "trip_id": "6_17751480",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -8840,7 +8840,7 @@
       ]
     },
     {
-      "trip_id": "6_17637951",
+      "trip_id": "6_17751481",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -8911,7 +8911,7 @@
       ]
     },
     {
-      "trip_id": "6_17637956",
+      "trip_id": "6_17751486",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -8991,7 +8991,7 @@
       ]
     },
     {
-      "trip_id": "6_17637957",
+      "trip_id": "6_17751487",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -9062,7 +9062,7 @@
       ]
     },
     {
-      "trip_id": "6_17637962",
+      "trip_id": "6_17751492",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -9142,7 +9142,7 @@
       ]
     },
     {
-      "trip_id": "6_17637963",
+      "trip_id": "6_17751493",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -9213,7 +9213,7 @@
       ]
     },
     {
-      "trip_id": "6_17637968",
+      "trip_id": "6_17751498",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -9293,7 +9293,7 @@
       ]
     },
     {
-      "trip_id": "6_17637969",
+      "trip_id": "6_17751499",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -9364,7 +9364,7 @@
       ]
     },
     {
-      "trip_id": "6_17637974",
+      "trip_id": "6_17751504",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -9444,7 +9444,7 @@
       ]
     },
     {
-      "trip_id": "6_17637975",
+      "trip_id": "6_17751505",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -9515,7 +9515,7 @@
       ]
     },
     {
-      "trip_id": "6_17637984",
+      "trip_id": "6_17751514",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -9595,7 +9595,7 @@
       ]
     },
     {
-      "trip_id": "6_17637985",
+      "trip_id": "6_17751515",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -9666,7 +9666,7 @@
       ]
     },
     {
-      "trip_id": "6_17637990",
+      "trip_id": "6_17751520",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -9746,7 +9746,7 @@
       ]
     },
     {
-      "trip_id": "6_17637991",
+      "trip_id": "6_17751521",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -9817,7 +9817,7 @@
       ]
     },
     {
-      "trip_id": "6_17637996",
+      "trip_id": "6_17751526",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -9897,7 +9897,7 @@
       ]
     },
     {
-      "trip_id": "6_17637997",
+      "trip_id": "6_17751527",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -9968,7 +9968,7 @@
       ]
     },
     {
-      "trip_id": "6_17638017",
+      "trip_id": "6_17751539",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -10048,7 +10048,7 @@
       ]
     },
     {
-      "trip_id": "6_17638018",
+      "trip_id": "6_17751540",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -10119,7 +10119,7 @@
       ]
     },
     {
-      "trip_id": "6_17638027",
+      "trip_id": "6_17751549",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -10199,7 +10199,7 @@
       ]
     },
     {
-      "trip_id": "6_17638028",
+      "trip_id": "6_17751550",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -10270,7 +10270,7 @@
       ]
     },
     {
-      "trip_id": "6_17638033",
+      "trip_id": "6_17751555",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -10350,7 +10350,7 @@
       ]
     },
     {
-      "trip_id": "6_17638034",
+      "trip_id": "6_17751556",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -10421,7 +10421,7 @@
       ]
     },
     {
-      "trip_id": "6_17638037",
+      "trip_id": "6_17751559",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -10501,7 +10501,7 @@
       ]
     },
     {
-      "trip_id": "6_17638038",
+      "trip_id": "6_17751560",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -10572,7 +10572,7 @@
       ]
     },
     {
-      "trip_id": "6_17638043",
+      "trip_id": "6_17751565",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -10652,7 +10652,7 @@
       ]
     },
     {
-      "trip_id": "6_17638044",
+      "trip_id": "6_17751566",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -10723,7 +10723,7 @@
       ]
     },
     {
-      "trip_id": "6_17638697",
+      "trip_id": "6_17752234",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -10794,7 +10794,7 @@
       ]
     },
     {
-      "trip_id": "6_17638706",
+      "trip_id": "6_17752241",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "6",
@@ -10874,7 +10874,7 @@
       ]
     },
     {
-      "trip_id": "6_17638707",
+      "trip_id": "6_17752242",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "6",
@@ -10945,7 +10945,7 @@
       ]
     },
     {
-      "trip_id": "8_17638936",
+      "trip_id": "8_17752472",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -11025,7 +11025,7 @@
       ]
     },
     {
-      "trip_id": "8_17638937",
+      "trip_id": "8_17752473",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -11096,7 +11096,7 @@
       ]
     },
     {
-      "trip_id": "8_17638942",
+      "trip_id": "8_17752478",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -11176,7 +11176,7 @@
       ]
     },
     {
-      "trip_id": "8_17638943",
+      "trip_id": "8_17752479",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -11247,7 +11247,7 @@
       ]
     },
     {
-      "trip_id": "8_17638946",
+      "trip_id": "8_17752482",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -11327,7 +11327,7 @@
       ]
     },
     {
-      "trip_id": "8_17638947",
+      "trip_id": "8_17752483",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -11398,7 +11398,7 @@
       ]
     },
     {
-      "trip_id": "8_17638950",
+      "trip_id": "8_17752486",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -11478,7 +11478,7 @@
       ]
     },
     {
-      "trip_id": "8_17638951",
+      "trip_id": "8_17752487",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -11549,7 +11549,7 @@
       ]
     },
     {
-      "trip_id": "8_17638954",
+      "trip_id": "8_17752490",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -11629,7 +11629,7 @@
       ]
     },
     {
-      "trip_id": "8_17638955",
+      "trip_id": "8_17752491",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -11700,7 +11700,7 @@
       ]
     },
     {
-      "trip_id": "8_17638960",
+      "trip_id": "8_17752496",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -11780,7 +11780,7 @@
       ]
     },
     {
-      "trip_id": "8_17638961",
+      "trip_id": "8_17752497",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -11851,7 +11851,7 @@
       ]
     },
     {
-      "trip_id": "8_17638965",
+      "trip_id": "8_17752502",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -11931,7 +11931,7 @@
       ]
     },
     {
-      "trip_id": "8_17638966",
+      "trip_id": "8_17752503",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -12002,7 +12002,7 @@
       ]
     },
     {
-      "trip_id": "8_17638973",
+      "trip_id": "8_17752512",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -12082,7 +12082,7 @@
       ]
     },
     {
-      "trip_id": "8_17638974",
+      "trip_id": "8_17752513",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -12153,7 +12153,7 @@
       ]
     },
     {
-      "trip_id": "8_17638980",
+      "trip_id": "8_17752520",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -12233,7 +12233,7 @@
       ]
     },
     {
-      "trip_id": "8_17638981",
+      "trip_id": "8_17752521",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -12304,7 +12304,7 @@
       ]
     },
     {
-      "trip_id": "8_17638984",
+      "trip_id": "8_17752524",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -12384,7 +12384,7 @@
       ]
     },
     {
-      "trip_id": "8_17638985",
+      "trip_id": "8_17752525",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -12455,7 +12455,7 @@
       ]
     },
     {
-      "trip_id": "8_17638988",
+      "trip_id": "8_17752528",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -12535,7 +12535,7 @@
       ]
     },
     {
-      "trip_id": "8_17638989",
+      "trip_id": "8_17752529",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -12606,7 +12606,7 @@
       ]
     },
     {
-      "trip_id": "8_17638992",
+      "trip_id": "8_17752532",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -12686,7 +12686,7 @@
       ]
     },
     {
-      "trip_id": "8_17638993",
+      "trip_id": "8_17752533",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -12757,7 +12757,7 @@
       ]
     },
     {
-      "trip_id": "8_17638996",
+      "trip_id": "8_17752536",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -12837,7 +12837,7 @@
       ]
     },
     {
-      "trip_id": "8_17638997",
+      "trip_id": "8_17752537",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -12908,7 +12908,7 @@
       ]
     },
     {
-      "trip_id": "8_17639002",
+      "trip_id": "8_17752542",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -12988,7 +12988,7 @@
       ]
     },
     {
-      "trip_id": "8_17639003",
+      "trip_id": "8_17752543",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -13059,7 +13059,7 @@
       ]
     },
     {
-      "trip_id": "8_17639008",
+      "trip_id": "8_17752548",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -13139,7 +13139,7 @@
       ]
     },
     {
-      "trip_id": "8_17639009",
+      "trip_id": "8_17752549",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -13210,7 +13210,7 @@
       ]
     },
     {
-      "trip_id": "8_17639014",
+      "trip_id": "8_17752554",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -13290,7 +13290,7 @@
       ]
     },
     {
-      "trip_id": "8_17639015",
+      "trip_id": "8_17752555",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -13361,7 +13361,7 @@
       ]
     },
     {
-      "trip_id": "8_17639020",
+      "trip_id": "8_17752560",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -13441,7 +13441,7 @@
       ]
     },
     {
-      "trip_id": "8_17639021",
+      "trip_id": "8_17752561",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -13512,7 +13512,7 @@
       ]
     },
     {
-      "trip_id": "8_17639030",
+      "trip_id": "8_17752570",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -13592,7 +13592,7 @@
       ]
     },
     {
-      "trip_id": "8_17639031",
+      "trip_id": "8_17752571",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -13663,7 +13663,7 @@
       ]
     },
     {
-      "trip_id": "8_17639036",
+      "trip_id": "8_17752576",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -13743,7 +13743,7 @@
       ]
     },
     {
-      "trip_id": "8_17639037",
+      "trip_id": "8_17752577",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -13814,7 +13814,7 @@
       ]
     },
     {
-      "trip_id": "8_17639042",
+      "trip_id": "8_17752582",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -13894,7 +13894,7 @@
       ]
     },
     {
-      "trip_id": "8_17639043",
+      "trip_id": "8_17752583",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -13965,7 +13965,7 @@
       ]
     },
     {
-      "trip_id": "8_17639063",
+      "trip_id": "8_17752595",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -14045,7 +14045,7 @@
       ]
     },
     {
-      "trip_id": "8_17639064",
+      "trip_id": "8_17752596",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -14116,7 +14116,7 @@
       ]
     },
     {
-      "trip_id": "8_17639073",
+      "trip_id": "8_17752605",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -14196,7 +14196,7 @@
       ]
     },
     {
-      "trip_id": "8_17639074",
+      "trip_id": "8_17752606",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -14267,7 +14267,7 @@
       ]
     },
     {
-      "trip_id": "8_17639079",
+      "trip_id": "8_17752611",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -14347,7 +14347,7 @@
       ]
     },
     {
-      "trip_id": "8_17639080",
+      "trip_id": "8_17752612",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -14418,7 +14418,7 @@
       ]
     },
     {
-      "trip_id": "8_17639083",
+      "trip_id": "8_17752615",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -14498,7 +14498,7 @@
       ]
     },
     {
-      "trip_id": "8_17639084",
+      "trip_id": "8_17752616",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -14569,7 +14569,7 @@
       ]
     },
     {
-      "trip_id": "8_17639089",
+      "trip_id": "8_17752621",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -14649,7 +14649,7 @@
       ]
     },
     {
-      "trip_id": "8_17639090",
+      "trip_id": "8_17752622",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -14720,7 +14720,7 @@
       ]
     },
     {
-      "trip_id": "8_17639743",
+      "trip_id": "8_17753290",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",
@@ -14791,7 +14791,7 @@
       ]
     },
     {
-      "trip_id": "8_17639752",
+      "trip_id": "8_17753297",
       "direction_id": "1",
       "headsign": "Śliwice",
       "service_id": "8",
@@ -14871,7 +14871,7 @@
       ]
     },
     {
-      "trip_id": "8_17639753",
+      "trip_id": "8_17753298",
       "direction_id": "0",
       "headsign": "KIEŁCZOWSKA (Cmentarz)",
       "service_id": "8",

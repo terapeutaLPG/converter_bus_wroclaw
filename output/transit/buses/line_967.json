@@ -2,7 +2,7 @@
   "line": "967",
   "trips": [
     {
-      "trip_id": "6_17535500",
+      "trip_id": "6_17727025",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "trip_id": "6_17535501",
+      "trip_id": "6_17727026",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -342,7 +342,7 @@
       ]
     },
     {
-      "trip_id": "6_17535502",
+      "trip_id": "6_17727027",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -512,7 +512,7 @@
       ]
     },
     {
-      "trip_id": "6_17535509",
+      "trip_id": "6_17727034",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -682,7 +682,7 @@
       ]
     },
     {
-      "trip_id": "6_17535515",
+      "trip_id": "6_17727040",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -852,7 +852,7 @@
       ]
     },
     {
-      "trip_id": "6_17535516",
+      "trip_id": "6_17727041",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -1022,7 +1022,7 @@
       ]
     },
     {
-      "trip_id": "6_17535534",
+      "trip_id": "6_17727059",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -1192,7 +1192,7 @@
       ]
     },
     {
-      "trip_id": "6_17535541",
+      "trip_id": "6_17727066",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -1362,7 +1362,7 @@
       ]
     },
     {
-      "trip_id": "6_17535542",
+      "trip_id": "6_17727067",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -1532,7 +1532,7 @@
       ]
     },
     {
-      "trip_id": "6_17535553",
+      "trip_id": "6_17727078",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -1702,7 +1702,7 @@
       ]
     },
     {
-      "trip_id": "6_17535554",
+      "trip_id": "6_17727079",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -1872,7 +1872,7 @@
       ]
     },
     {
-      "trip_id": "6_17535555",
+      "trip_id": "6_17727080",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -2042,7 +2042,7 @@
       ]
     },
     {
-      "trip_id": "6_17535557",
+      "trip_id": "6_17727082",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -2212,7 +2212,7 @@
       ]
     },
     {
-      "trip_id": "6_17535558",
+      "trip_id": "6_17727083",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -2382,7 +2382,7 @@
       ]
     },
     {
-      "trip_id": "6_17535559",
+      "trip_id": "6_17727084",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -2552,7 +2552,7 @@
       ]
     },
     {
-      "trip_id": "6_17535560",
+      "trip_id": "6_17727085",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -2722,7 +2722,7 @@
       ]
     },
     {
-      "trip_id": "6_17535565",
+      "trip_id": "6_17727090",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "6",
@@ -2892,7 +2892,7 @@
       ]
     },
     {
-      "trip_id": "6_17535566",
+      "trip_id": "6_17727091",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "6",
@@ -3062,7 +3062,7 @@
       ]
     },
     {
-      "trip_id": "8_17535846",
+      "trip_id": "8_17727371",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -3232,7 +3232,7 @@
       ]
     },
     {
-      "trip_id": "8_17535847",
+      "trip_id": "8_17727372",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -3402,7 +3402,7 @@
       ]
     },
     {
-      "trip_id": "8_17535848",
+      "trip_id": "8_17727373",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -3572,7 +3572,7 @@
       ]
     },
     {
-      "trip_id": "8_17535855",
+      "trip_id": "8_17727380",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -3742,7 +3742,7 @@
       ]
     },
     {
-      "trip_id": "8_17535861",
+      "trip_id": "8_17727386",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -3912,7 +3912,7 @@
       ]
     },
     {
-      "trip_id": "8_17535862",
+      "trip_id": "8_17727387",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -4082,7 +4082,7 @@
       ]
     },
     {
-      "trip_id": "8_17535880",
+      "trip_id": "8_17727405",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -4252,7 +4252,7 @@
       ]
     },
     {
-      "trip_id": "8_17535887",
+      "trip_id": "8_17727412",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -4422,7 +4422,7 @@
       ]
     },
     {
-      "trip_id": "8_17535888",
+      "trip_id": "8_17727413",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -4592,7 +4592,7 @@
       ]
     },
     {
-      "trip_id": "8_17535899",
+      "trip_id": "8_17727424",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -4762,7 +4762,7 @@
       ]
     },
     {
-      "trip_id": "8_17535900",
+      "trip_id": "8_17727425",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -4932,7 +4932,7 @@
       ]
     },
     {
-      "trip_id": "8_17535901",
+      "trip_id": "8_17727426",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -5102,7 +5102,7 @@
       ]
     },
     {
-      "trip_id": "8_17535903",
+      "trip_id": "8_17727428",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -5272,7 +5272,7 @@
       ]
     },
     {
-      "trip_id": "8_17535904",
+      "trip_id": "8_17727429",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -5442,7 +5442,7 @@
       ]
     },
     {
-      "trip_id": "8_17535905",
+      "trip_id": "8_17727430",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -5612,7 +5612,7 @@
       ]
     },
     {
-      "trip_id": "8_17535906",
+      "trip_id": "8_17727431",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",
@@ -5782,7 +5782,7 @@
       ]
     },
     {
-      "trip_id": "8_17535911",
+      "trip_id": "8_17727436",
       "direction_id": "0",
       "headsign": "FAT",
       "service_id": "8",
@@ -5952,7 +5952,7 @@
       ]
     },
     {
-      "trip_id": "8_17535912",
+      "trip_id": "8_17727437",
       "direction_id": "1",
       "headsign": "Smolec - Wiśniowa",
       "service_id": "8",

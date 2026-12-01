@@ -2,7 +2,7 @@
   "line": "134",
   "trips": [
     {
-      "trip_id": "3_17701701",
+      "trip_id": "3_17729877",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -343,7 +343,7 @@
       ]
     },
     {
-      "trip_id": "3_17701702",
+      "trip_id": "3_17729878",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -684,7 +684,7 @@
       ]
     },
     {
-      "trip_id": "3_17701703",
+      "trip_id": "3_17729879",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -1025,7 +1025,7 @@
       ]
     },
     {
-      "trip_id": "3_17701705",
+      "trip_id": "3_17729881",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -1366,7 +1366,7 @@
       ]
     },
     {
-      "trip_id": "3_17701706",
+      "trip_id": "3_17729882",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -1707,7 +1707,7 @@
       ]
     },
     {
-      "trip_id": "3_17701707",
+      "trip_id": "3_17729883",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -2048,7 +2048,7 @@
       ]
     },
     {
-      "trip_id": "3_17701708",
+      "trip_id": "3_17729884",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -2389,7 +2389,7 @@
       ]
     },
     {
-      "trip_id": "3_17701711",
+      "trip_id": "3_17729887",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -2730,7 +2730,7 @@
       ]
     },
     {
-      "trip_id": "3_17701712",
+      "trip_id": "3_17729888",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -3071,7 +3071,7 @@
       ]
     },
     {
-      "trip_id": "3_17701715",
+      "trip_id": "3_17729891",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -3412,7 +3412,7 @@
       ]
     },
     {
-      "trip_id": "3_17701716",
+      "trip_id": "3_17729892",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -3753,7 +3753,7 @@
       ]
     },
     {
-      "trip_id": "3_17701720",
+      "trip_id": "3_17729896",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -4094,7 +4094,7 @@
       ]
     },
     {
-      "trip_id": "3_17701721",
+      "trip_id": "3_17729897",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -4435,7 +4435,7 @@
       ]
     },
     {
-      "trip_id": "3_17701725",
+      "trip_id": "3_17729901",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -4776,7 +4776,7 @@
       ]
     },
     {
-      "trip_id": "3_17701728",
+      "trip_id": "3_17729904",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -5117,7 +5117,7 @@
       ]
     },
     {
-      "trip_id": "3_17701729",
+      "trip_id": "3_17729905",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -5458,7 +5458,7 @@
       ]
     },
     {
-      "trip_id": "3_17701732",
+      "trip_id": "3_17729908",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -5799,7 +5799,7 @@
       ]
     },
     {
-      "trip_id": "3_17701733",
+      "trip_id": "3_17729909",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -6140,7 +6140,7 @@
       ]
     },
     {
-      "trip_id": "3_17701736",
+      "trip_id": "3_17729912",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -6481,7 +6481,7 @@
       ]
     },
     {
-      "trip_id": "3_17701737",
+      "trip_id": "3_17729913",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -6822,7 +6822,7 @@
       ]
     },
     {
-      "trip_id": "3_17701738",
+      "trip_id": "3_17729914",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "3",
@@ -7064,7 +7064,7 @@
       ]
     },
     {
-      "trip_id": "3_17701741",
+      "trip_id": "3_17729917",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -7405,7 +7405,7 @@
       ]
     },
     {
-      "trip_id": "3_17701742",
+      "trip_id": "3_17729918",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -7746,7 +7746,7 @@
       ]
     },
     {
-      "trip_id": "3_17701747",
+      "trip_id": "3_17729923",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -8087,7 +8087,7 @@
       ]
     },
     {
-      "trip_id": "3_17701748",
+      "trip_id": "3_17729924",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -8428,7 +8428,7 @@
       ]
     },
     {
-      "trip_id": "3_17701751",
+      "trip_id": "3_17729927",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -8769,7 +8769,7 @@
       ]
     },
     {
-      "trip_id": "3_17701752",
+      "trip_id": "3_17729928",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -9110,7 +9110,7 @@
       ]
     },
     {
-      "trip_id": "3_17701755",
+      "trip_id": "3_17729931",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -9451,7 +9451,7 @@
       ]
     },
     {
-      "trip_id": "3_17701756",
+      "trip_id": "3_17729932",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -9792,7 +9792,7 @@
       ]
     },
     {
-      "trip_id": "3_17701758",
+      "trip_id": "3_17729934",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -10133,7 +10133,7 @@
       ]
     },
     {
-      "trip_id": "3_17701760",
+      "trip_id": "3_17729936",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -10474,7 +10474,7 @@
       ]
     },
     {
-      "trip_id": "3_17701761",
+      "trip_id": "3_17729937",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -10815,7 +10815,7 @@
       ]
     },
     {
-      "trip_id": "3_17701762",
+      "trip_id": "3_17729938",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -11156,7 +11156,7 @@
       ]
     },
     {
-      "trip_id": "3_17701763",
+      "trip_id": "3_17729939",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -11497,7 +11497,7 @@
       ]
     },
     {
-      "trip_id": "3_17701766",
+      "trip_id": "3_17729942",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -11838,7 +11838,7 @@
       ]
     },
     {
-      "trip_id": "3_17701767",
+      "trip_id": "3_17729943",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -12179,7 +12179,7 @@
       ]
     },
     {
-      "trip_id": "3_17701770",
+      "trip_id": "3_17729946",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -12520,7 +12520,7 @@
       ]
     },
     {
-      "trip_id": "3_17701771",
+      "trip_id": "3_17729947",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -12861,7 +12861,7 @@
       ]
     },
     {
-      "trip_id": "3_17701775",
+      "trip_id": "3_17729951",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -13202,7 +13202,7 @@
       ]
     },
     {
-      "trip_id": "3_17701776",
+      "trip_id": "3_17729952",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -13543,7 +13543,7 @@
       ]
     },
     {
-      "trip_id": "3_17701781",
+      "trip_id": "3_17729957",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -13884,7 +13884,7 @@
       ]
     },
     {
-      "trip_id": "3_17701782",
+      "trip_id": "3_17729958",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -14225,7 +14225,7 @@
       ]
     },
     {
-      "trip_id": "3_17701785",
+      "trip_id": "3_17729961",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -14566,7 +14566,7 @@
       ]
     },
     {
-      "trip_id": "3_17701786",
+      "trip_id": "3_17729962",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -14907,7 +14907,7 @@
       ]
     },
     {
-      "trip_id": "3_17701789",
+      "trip_id": "3_17729965",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -15248,7 +15248,7 @@
       ]
     },
     {
-      "trip_id": "3_17701790",
+      "trip_id": "3_17729966",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -15589,7 +15589,7 @@
       ]
     },
     {
-      "trip_id": "3_17701791",
+      "trip_id": "3_17729967",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -15930,7 +15930,7 @@
       ]
     },
     {
-      "trip_id": "3_17701792",
+      "trip_id": "3_17729968",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -16271,7 +16271,7 @@
       ]
     },
     {
-      "trip_id": "3_17701794",
+      "trip_id": "3_17729970",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -16612,7 +16612,7 @@
       ]
     },
     {
-      "trip_id": "3_17701795",
+      "trip_id": "3_17729971",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -16953,7 +16953,7 @@
       ]
     },
     {
-      "trip_id": "3_17701796",
+      "trip_id": "3_17729972",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -17294,7 +17294,7 @@
       ]
     },
     {
-      "trip_id": "3_17701797",
+      "trip_id": "3_17729973",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -17635,7 +17635,7 @@
       ]
     },
     {
-      "trip_id": "3_17701798",
+      "trip_id": "3_17729974",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -17976,7 +17976,7 @@
       ]
     },
     {
-      "trip_id": "3_17701799",
+      "trip_id": "3_17729975",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -18317,7 +18317,7 @@
       ]
     },
     {
-      "trip_id": "3_17701802",
+      "trip_id": "3_17729978",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -18658,7 +18658,7 @@
       ]
     },
     {
-      "trip_id": "3_17701803",
+      "trip_id": "3_17729979",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -18999,7 +18999,7 @@
       ]
     },
     {
-      "trip_id": "3_17701806",
+      "trip_id": "3_17729982",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -19340,7 +19340,7 @@
       ]
     },
     {
-      "trip_id": "3_17701807",
+      "trip_id": "3_17729983",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -19681,7 +19681,7 @@
       ]
     },
     {
-      "trip_id": "3_17701809",
+      "trip_id": "3_17729985",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -20022,7 +20022,7 @@
       ]
     },
     {
-      "trip_id": "3_17701811",
+      "trip_id": "3_17729987",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -20363,7 +20363,7 @@
       ]
     },
     {
-      "trip_id": "3_17701812",
+      "trip_id": "3_17729988",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -20704,7 +20704,7 @@
       ]
     },
     {
-      "trip_id": "3_17701813",
+      "trip_id": "3_17729989",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -21045,7 +21045,7 @@
       ]
     },
     {
-      "trip_id": "3_17701814",
+      "trip_id": "3_17729990",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -21386,7 +21386,7 @@
       ]
     },
     {
-      "trip_id": "3_17701817",
+      "trip_id": "3_17729993",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -21727,7 +21727,7 @@
       ]
     },
     {
-      "trip_id": "3_17701818",
+      "trip_id": "3_17729994",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -22068,7 +22068,7 @@
       ]
     },
     {
-      "trip_id": "3_17701821",
+      "trip_id": "3_17729997",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -22409,7 +22409,7 @@
       ]
     },
     {
-      "trip_id": "3_17701822",
+      "trip_id": "3_17729998",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -22750,7 +22750,7 @@
       ]
     },
     {
-      "trip_id": "3_17701826",
+      "trip_id": "3_17730002",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -23091,7 +23091,7 @@
       ]
     },
     {
-      "trip_id": "3_17701832",
+      "trip_id": "3_17730008",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -23432,7 +23432,7 @@
       ]
     },
     {
-      "trip_id": "3_17701833",
+      "trip_id": "3_17730009",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -23773,7 +23773,7 @@
       ]
     },
     {
-      "trip_id": "3_17701836",
+      "trip_id": "3_17730012",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -24114,7 +24114,7 @@
       ]
     },
     {
-      "trip_id": "3_17701837",
+      "trip_id": "3_17730013",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -24455,7 +24455,7 @@
       ]
     },
     {
-      "trip_id": "3_17701840",
+      "trip_id": "3_17730016",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -24796,7 +24796,7 @@
       ]
     },
     {
-      "trip_id": "3_17701841",
+      "trip_id": "3_17730017",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -25137,7 +25137,7 @@
       ]
     },
     {
-      "trip_id": "3_17701843",
+      "trip_id": "3_17730019",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -25478,7 +25478,7 @@
       ]
     },
     {
-      "trip_id": "3_17701845",
+      "trip_id": "3_17730021",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -25819,7 +25819,7 @@
       ]
     },
     {
-      "trip_id": "3_17701846",
+      "trip_id": "3_17730022",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -26160,7 +26160,7 @@
       ]
     },
     {
-      "trip_id": "3_17701849",
+      "trip_id": "3_17730025",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -26501,7 +26501,7 @@
       ]
     },
     {
-      "trip_id": "3_17701850",
+      "trip_id": "3_17730026",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -26842,7 +26842,7 @@
       ]
     },
     {
-      "trip_id": "3_17701853",
+      "trip_id": "3_17730029",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -27183,7 +27183,7 @@
       ]
     },
     {
-      "trip_id": "3_17701854",
+      "trip_id": "3_17730030",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -27524,7 +27524,7 @@
       ]
     },
     {
-      "trip_id": "3_17702932",
+      "trip_id": "3_17731107",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -27865,7 +27865,7 @@
       ]
     },
     {
-      "trip_id": "3_17702972",
+      "trip_id": "3_17731147",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -28197,7 +28197,7 @@
       ]
     },
     {
-      "trip_id": "3_17702973",
+      "trip_id": "3_17731148",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -28538,7 +28538,7 @@
       ]
     },
     {
-      "trip_id": "3_17703169",
+      "trip_id": "3_17731343",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -28681,7 +28681,7 @@
       ]
     },
     {
-      "trip_id": "3_17703170",
+      "trip_id": "3_17731344",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -29022,7 +29022,7 @@
       ]
     },
     {
-      "trip_id": "3_17703171",
+      "trip_id": "3_17731345",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "3",
@@ -29264,7 +29264,7 @@
       ]
     },
     {
-      "trip_id": "4_17706153",
+      "trip_id": "4_17734333",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -29605,7 +29605,7 @@
       ]
     },
     {
-      "trip_id": "4_17706154",
+      "trip_id": "4_17734334",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -29946,7 +29946,7 @@
       ]
     },
     {
-      "trip_id": "4_17706155",
+      "trip_id": "4_17734335",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -30287,7 +30287,7 @@
       ]
     },
     {
-      "trip_id": "4_17706156",
+      "trip_id": "4_17734336",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -30628,7 +30628,7 @@
       ]
     },
     {
-      "trip_id": "4_17706157",
+      "trip_id": "4_17734337",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -30969,7 +30969,7 @@
       ]
     },
     {
-      "trip_id": "4_17706158",
+      "trip_id": "4_17734338",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -31310,7 +31310,7 @@
       ]
     },
     {
-      "trip_id": "4_17706161",
+      "trip_id": "4_17734341",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -31651,7 +31651,7 @@
       ]
     },
     {
-      "trip_id": "4_17706162",
+      "trip_id": "4_17734342",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -31992,7 +31992,7 @@
       ]
     },
     {
-      "trip_id": "4_17706165",
+      "trip_id": "4_17734345",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -32333,7 +32333,7 @@
       ]
     },
     {
-      "trip_id": "4_17706166",
+      "trip_id": "4_17734346",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -32674,7 +32674,7 @@
       ]
     },
     {
-      "trip_id": "4_17706169",
+      "trip_id": "4_17734349",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -33015,7 +33015,7 @@
       ]
     },
     {
-      "trip_id": "4_17706170",
+      "trip_id": "4_17734350",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -33356,7 +33356,7 @@
       ]
     },
     {
-      "trip_id": "4_17706171",
+      "trip_id": "4_17734351",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "4",
@@ -33598,7 +33598,7 @@
       ]
     },
     {
-      "trip_id": "4_17706174",
+      "trip_id": "4_17734354",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -33939,7 +33939,7 @@
       ]
     },
     {
-      "trip_id": "4_17706175",
+      "trip_id": "4_17734355",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -34280,7 +34280,7 @@
       ]
     },
     {
-      "trip_id": "4_17706176",
+      "trip_id": "4_17734356",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -34621,7 +34621,7 @@
       ]
     },
     {
-      "trip_id": "4_17706177",
+      "trip_id": "4_17734357",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -34962,7 +34962,7 @@
       ]
     },
     {
-      "trip_id": "4_17706178",
+      "trip_id": "4_17734358",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -35303,7 +35303,7 @@
       ]
     },
     {
-      "trip_id": "4_17706179",
+      "trip_id": "4_17734359",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -35644,7 +35644,7 @@
       ]
     },
     {
-      "trip_id": "4_17706182",
+      "trip_id": "4_17734362",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -35985,7 +35985,7 @@
       ]
     },
     {
-      "trip_id": "4_17706183",
+      "trip_id": "4_17734363",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -36326,7 +36326,7 @@
       ]
     },
     {
-      "trip_id": "4_17706186",
+      "trip_id": "4_17734366",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -36667,7 +36667,7 @@
       ]
     },
     {
-      "trip_id": "4_17706187",
+      "trip_id": "4_17734367",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -37008,7 +37008,7 @@
       ]
     },
     {
-      "trip_id": "4_17706191",
+      "trip_id": "4_17734371",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -37349,7 +37349,7 @@
       ]
     },
     {
-      "trip_id": "4_17706193",
+      "trip_id": "4_17734373",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -37690,7 +37690,7 @@
       ]
     },
     {
-      "trip_id": "4_17706194",
+      "trip_id": "4_17734374",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -38031,7 +38031,7 @@
       ]
     },
     {
-      "trip_id": "4_17706195",
+      "trip_id": "4_17734375",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -38372,7 +38372,7 @@
       ]
     },
     {
-      "trip_id": "4_17706196",
+      "trip_id": "4_17734376",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -38713,7 +38713,7 @@
       ]
     },
     {
-      "trip_id": "4_17706197",
+      "trip_id": "4_17734377",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -39054,7 +39054,7 @@
       ]
     },
     {
-      "trip_id": "4_17706198",
+      "trip_id": "4_17734378",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -39395,7 +39395,7 @@
       ]
     },
     {
-      "trip_id": "4_17706201",
+      "trip_id": "4_17734381",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -39736,7 +39736,7 @@
       ]
     },
     {
-      "trip_id": "4_17706202",
+      "trip_id": "4_17734382",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -40077,7 +40077,7 @@
       ]
     },
     {
-      "trip_id": "4_17706205",
+      "trip_id": "4_17734385",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -40418,7 +40418,7 @@
       ]
     },
     {
-      "trip_id": "4_17706206",
+      "trip_id": "4_17734386",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -40759,7 +40759,7 @@
       ]
     },
     {
-      "trip_id": "4_17706210",
+      "trip_id": "4_17734390",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -41100,7 +41100,7 @@
       ]
     },
     {
-      "trip_id": "4_17706211",
+      "trip_id": "4_17734391",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -41441,7 +41441,7 @@
       ]
     },
     {
-      "trip_id": "4_17706212",
+      "trip_id": "4_17734392",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -41782,7 +41782,7 @@
       ]
     },
     {
-      "trip_id": "4_17706213",
+      "trip_id": "4_17734393",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -42123,7 +42123,7 @@
       ]
     },
     {
-      "trip_id": "4_17706216",
+      "trip_id": "4_17734396",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -42464,7 +42464,7 @@
       ]
     },
     {
-      "trip_id": "4_17706217",
+      "trip_id": "4_17734397",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -42805,7 +42805,7 @@
       ]
     },
     {
-      "trip_id": "4_17706220",
+      "trip_id": "4_17734400",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -43146,7 +43146,7 @@
       ]
     },
     {
-      "trip_id": "4_17706221",
+      "trip_id": "4_17734401",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -43487,7 +43487,7 @@
       ]
     },
     {
-      "trip_id": "4_17706224",
+      "trip_id": "4_17734404",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -43828,7 +43828,7 @@
       ]
     },
     {
-      "trip_id": "4_17706225",
+      "trip_id": "4_17734405",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -44169,7 +44169,7 @@
       ]
     },
     {
-      "trip_id": "4_17706227",
+      "trip_id": "4_17734407",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -44510,7 +44510,7 @@
       ]
     },
     {
-      "trip_id": "4_17706228",
+      "trip_id": "4_17734408",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -44851,7 +44851,7 @@
       ]
     },
     {
-      "trip_id": "4_17706229",
+      "trip_id": "4_17734409",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -45192,7 +45192,7 @@
       ]
     },
     {
-      "trip_id": "4_17706230",
+      "trip_id": "4_17734410",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -45533,7 +45533,7 @@
       ]
     },
     {
-      "trip_id": "4_17706233",
+      "trip_id": "4_17734413",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -45874,7 +45874,7 @@
       ]
     },
     {
-      "trip_id": "4_17706234",
+      "trip_id": "4_17734414",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -46215,7 +46215,7 @@
       ]
     },
     {
-      "trip_id": "4_17706237",
+      "trip_id": "4_17734417",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -46556,7 +46556,7 @@
       ]
     },
     {
-      "trip_id": "4_17706238",
+      "trip_id": "4_17734418",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -46897,7 +46897,7 @@
       ]
     },
     {
-      "trip_id": "4_17706242",
+      "trip_id": "4_17734422",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -47238,7 +47238,7 @@
       ]
     },
     {
-      "trip_id": "4_17706244",
+      "trip_id": "4_17734424",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -47579,7 +47579,7 @@
       ]
     },
     {
-      "trip_id": "4_17706245",
+      "trip_id": "4_17734425",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -47920,7 +47920,7 @@
       ]
     },
     {
-      "trip_id": "4_17706248",
+      "trip_id": "4_17734428",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -48261,7 +48261,7 @@
       ]
     },
     {
-      "trip_id": "4_17706249",
+      "trip_id": "4_17734429",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -48602,7 +48602,7 @@
       ]
     },
     {
-      "trip_id": "4_17706252",
+      "trip_id": "4_17734432",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -48943,7 +48943,7 @@
       ]
     },
     {
-      "trip_id": "4_17706253",
+      "trip_id": "4_17734433",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -49284,7 +49284,7 @@
       ]
     },
     {
-      "trip_id": "4_17706257",
+      "trip_id": "4_17734437",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -49625,7 +49625,7 @@
       ]
     },
     {
-      "trip_id": "4_17706258",
+      "trip_id": "4_17734438",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -49966,7 +49966,7 @@
       ]
     },
     {
-      "trip_id": "4_17706261",
+      "trip_id": "4_17734441",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -50307,7 +50307,7 @@
       ]
     },
     {
-      "trip_id": "4_17706262",
+      "trip_id": "4_17734442",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -50648,7 +50648,7 @@
       ]
     },
     {
-      "trip_id": "4_17706265",
+      "trip_id": "4_17734445",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -50989,7 +50989,7 @@
       ]
     },
     {
-      "trip_id": "4_17706266",
+      "trip_id": "4_17734446",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -51330,7 +51330,7 @@
       ]
     },
     {
-      "trip_id": "4_17706270",
+      "trip_id": "4_17734450",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -51671,7 +51671,7 @@
       ]
     },
     {
-      "trip_id": "4_17706271",
+      "trip_id": "4_17734451",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -52012,7 +52012,7 @@
       ]
     },
     {
-      "trip_id": "4_17706274",
+      "trip_id": "4_17734454",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -52353,7 +52353,7 @@
       ]
     },
     {
-      "trip_id": "4_17706275",
+      "trip_id": "4_17734455",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -52694,7 +52694,7 @@
       ]
     },
     {
-      "trip_id": "4_17706278",
+      "trip_id": "4_17734458",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -53035,7 +53035,7 @@
       ]
     },
     {
-      "trip_id": "4_17706279",
+      "trip_id": "4_17734459",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -53376,7 +53376,7 @@
       ]
     },
     {
-      "trip_id": "4_17706280",
+      "trip_id": "4_17734460",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -53717,7 +53717,7 @@
       ]
     },
     {
-      "trip_id": "4_17706281",
+      "trip_id": "4_17734461",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -54058,7 +54058,7 @@
       ]
     },
     {
-      "trip_id": "4_17706283",
+      "trip_id": "4_17734463",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -54399,7 +54399,7 @@
       ]
     },
     {
-      "trip_id": "4_17706284",
+      "trip_id": "4_17734464",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -54740,7 +54740,7 @@
       ]
     },
     {
-      "trip_id": "4_17706287",
+      "trip_id": "4_17734467",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -55081,7 +55081,7 @@
       ]
     },
     {
-      "trip_id": "4_17706288",
+      "trip_id": "4_17734468",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -55422,7 +55422,7 @@
       ]
     },
     {
-      "trip_id": "4_17706291",
+      "trip_id": "4_17734471",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -55763,7 +55763,7 @@
       ]
     },
     {
-      "trip_id": "4_17706292",
+      "trip_id": "4_17734472",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -56104,7 +56104,7 @@
       ]
     },
     {
-      "trip_id": "4_17706294",
+      "trip_id": "4_17734474",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -56445,7 +56445,7 @@
       ]
     },
     {
-      "trip_id": "4_17707344",
+      "trip_id": "4_17735523",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -56786,7 +56786,7 @@
       ]
     },
     {
-      "trip_id": "4_17707384",
+      "trip_id": "4_17735563",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -57118,7 +57118,7 @@
       ]
     },
     {
-      "trip_id": "4_17707385",
+      "trip_id": "4_17735564",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -57459,7 +57459,7 @@
       ]
     },
     {
-      "trip_id": "4_17707577",
+      "trip_id": "4_17735755",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -57602,7 +57602,7 @@
       ]
     },
     {
-      "trip_id": "4_17707578",
+      "trip_id": "4_17735756",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -57943,7 +57943,7 @@
       ]
     },
     {
-      "trip_id": "4_17707579",
+      "trip_id": "4_17735757",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "4",
@@ -58185,7 +58185,7 @@
       ]
     },
     {
-      "trip_id": "6_17711704",
+      "trip_id": "6_17739886",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -58526,7 +58526,7 @@
       ]
     },
     {
-      "trip_id": "6_17711705",
+      "trip_id": "6_17739887",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -58867,7 +58867,7 @@
       ]
     },
     {
-      "trip_id": "6_17711706",
+      "trip_id": "6_17739888",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -59208,7 +59208,7 @@
       ]
     },
     {
-      "trip_id": "6_17711709",
+      "trip_id": "6_17739891",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -59549,7 +59549,7 @@
       ]
     },
     {
-      "trip_id": "6_17711711",
+      "trip_id": "6_17739893",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -59890,7 +59890,7 @@
       ]
     },
     {
-      "trip_id": "6_17711714",
+      "trip_id": "6_17739896",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -60231,7 +60231,7 @@
       ]
     },
     {
-      "trip_id": "6_17711715",
+      "trip_id": "6_17739897",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -60572,7 +60572,7 @@
       ]
     },
     {
-      "trip_id": "6_17711716",
+      "trip_id": "6_17739898",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -60913,7 +60913,7 @@
       ]
     },
     {
-      "trip_id": "6_17711719",
+      "trip_id": "6_17739901",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -61254,7 +61254,7 @@
       ]
     },
     {
-      "trip_id": "6_17711720",
+      "trip_id": "6_17739902",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -61595,7 +61595,7 @@
       ]
     },
     {
-      "trip_id": "6_17711721",
+      "trip_id": "6_17739903",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -61936,7 +61936,7 @@
       ]
     },
     {
-      "trip_id": "6_17711724",
+      "trip_id": "6_17739906",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -62277,7 +62277,7 @@
       ]
     },
     {
-      "trip_id": "6_17711726",
+      "trip_id": "6_17739908",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -62618,7 +62618,7 @@
       ]
     },
     {
-      "trip_id": "6_17711729",
+      "trip_id": "6_17739911",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -62959,7 +62959,7 @@
       ]
     },
     {
-      "trip_id": "6_17711730",
+      "trip_id": "6_17739912",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -63300,7 +63300,7 @@
       ]
     },
     {
-      "trip_id": "6_17711731",
+      "trip_id": "6_17739913",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -63641,7 +63641,7 @@
       ]
     },
     {
-      "trip_id": "6_17711732",
+      "trip_id": "6_17739914",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -63982,7 +63982,7 @@
       ]
     },
     {
-      "trip_id": "6_17711734",
+      "trip_id": "6_17739916",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -64323,7 +64323,7 @@
       ]
     },
     {
-      "trip_id": "6_17711735",
+      "trip_id": "6_17739917",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -64664,7 +64664,7 @@
       ]
     },
     {
-      "trip_id": "6_17711737",
+      "trip_id": "6_17739919",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -65005,7 +65005,7 @@
       ]
     },
     {
-      "trip_id": "6_17711738",
+      "trip_id": "6_17739920",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -65346,7 +65346,7 @@
       ]
     },
     {
-      "trip_id": "6_17711740",
+      "trip_id": "6_17739922",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -65687,7 +65687,7 @@
       ]
     },
     {
-      "trip_id": "6_17711742",
+      "trip_id": "6_17739924",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -66028,7 +66028,7 @@
       ]
     },
     {
-      "trip_id": "6_17711743",
+      "trip_id": "6_17739925",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -66369,7 +66369,7 @@
       ]
     },
     {
-      "trip_id": "6_17711751",
+      "trip_id": "6_17739933",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -66710,7 +66710,7 @@
       ]
     },
     {
-      "trip_id": "6_17711752",
+      "trip_id": "6_17739934",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -67051,7 +67051,7 @@
       ]
     },
     {
-      "trip_id": "6_17711753",
+      "trip_id": "6_17739935",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -67392,7 +67392,7 @@
       ]
     },
     {
-      "trip_id": "6_17711754",
+      "trip_id": "6_17739936",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -67733,7 +67733,7 @@
       ]
     },
     {
-      "trip_id": "6_17711755",
+      "trip_id": "6_17739937",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -68074,7 +68074,7 @@
       ]
     },
     {
-      "trip_id": "6_17711756",
+      "trip_id": "6_17739938",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -68415,7 +68415,7 @@
       ]
     },
     {
-      "trip_id": "6_17711761",
+      "trip_id": "6_17739943",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -68684,7 +68684,7 @@
       ]
     },
     {
-      "trip_id": "6_17711763",
+      "trip_id": "6_17739945",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -69025,7 +69025,7 @@
       ]
     },
     {
-      "trip_id": "6_17711767",
+      "trip_id": "6_17739949",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -69366,7 +69366,7 @@
       ]
     },
     {
-      "trip_id": "6_17711770",
+      "trip_id": "6_17739952",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -69707,7 +69707,7 @@
       ]
     },
     {
-      "trip_id": "6_17711772",
+      "trip_id": "6_17739954",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -70048,7 +70048,7 @@
       ]
     },
     {
-      "trip_id": "6_17711773",
+      "trip_id": "6_17739955",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -70389,7 +70389,7 @@
       ]
     },
     {
-      "trip_id": "6_17711774",
+      "trip_id": "6_17739956",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -70730,7 +70730,7 @@
       ]
     },
     {
-      "trip_id": "6_17711780",
+      "trip_id": "6_17739962",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -71071,7 +71071,7 @@
       ]
     },
     {
-      "trip_id": "6_17711781",
+      "trip_id": "6_17739963",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -71412,7 +71412,7 @@
       ]
     },
     {
-      "trip_id": "6_17711783",
+      "trip_id": "6_17739965",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -71753,7 +71753,7 @@
       ]
     },
     {
-      "trip_id": "6_17711784",
+      "trip_id": "6_17739966",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -72094,7 +72094,7 @@
       ]
     },
     {
-      "trip_id": "6_17711786",
+      "trip_id": "6_17739968",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -72435,7 +72435,7 @@
       ]
     },
     {
-      "trip_id": "6_17711791",
+      "trip_id": "6_17739973",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -72776,7 +72776,7 @@
       ]
     },
     {
-      "trip_id": "6_17711792",
+      "trip_id": "6_17739974",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -73117,7 +73117,7 @@
       ]
     },
     {
-      "trip_id": "6_17711793",
+      "trip_id": "6_17739975",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -73458,7 +73458,7 @@
       ]
     },
     {
-      "trip_id": "6_17711795",
+      "trip_id": "6_17739977",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -73799,7 +73799,7 @@
       ]
     },
     {
-      "trip_id": "6_17711798",
+      "trip_id": "6_17739980",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -74140,7 +74140,7 @@
       ]
     },
     {
-      "trip_id": "6_17711800",
+      "trip_id": "6_17739982",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -74481,7 +74481,7 @@
       ]
     },
     {
-      "trip_id": "6_17711801",
+      "trip_id": "6_17739983",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -74822,7 +74822,7 @@
       ]
     },
     {
-      "trip_id": "6_17711802",
+      "trip_id": "6_17739984",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -75163,7 +75163,7 @@
       ]
     },
     {
-      "trip_id": "6_17711803",
+      "trip_id": "6_17739985",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -75504,7 +75504,7 @@
       ]
     },
     {
-      "trip_id": "6_17711804",
+      "trip_id": "6_17739986",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -75845,7 +75845,7 @@
       ]
     },
     {
-      "trip_id": "6_17711805",
+      "trip_id": "6_17739987",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -76186,7 +76186,7 @@
       ]
     },
     {
-      "trip_id": "6_17711806",
+      "trip_id": "6_17739988",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -76527,7 +76527,7 @@
       ]
     },
     {
-      "trip_id": "6_17711809",
+      "trip_id": "6_17739991",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -76868,7 +76868,7 @@
       ]
     },
     {
-      "trip_id": "6_17711810",
+      "trip_id": "6_17739992",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -77209,7 +77209,7 @@
       ]
     },
     {
-      "trip_id": "6_17711812",
+      "trip_id": "6_17739994",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -77550,7 +77550,7 @@
       ]
     },
     {
-      "trip_id": "6_17711814",
+      "trip_id": "6_17739996",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -77891,7 +77891,7 @@
       ]
     },
     {
-      "trip_id": "6_17711815",
+      "trip_id": "6_17739997",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -78232,7 +78232,7 @@
       ]
     },
     {
-      "trip_id": "6_17711821",
+      "trip_id": "6_17740003",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -78573,7 +78573,7 @@
       ]
     },
     {
-      "trip_id": "6_17711824",
+      "trip_id": "6_17740006",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -78914,7 +78914,7 @@
       ]
     },
     {
-      "trip_id": "6_17711825",
+      "trip_id": "6_17740007",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -79255,7 +79255,7 @@
       ]
     },
     {
-      "trip_id": "6_17711827",
+      "trip_id": "6_17740009",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -79596,7 +79596,7 @@
       ]
     },
     {
-      "trip_id": "6_17711829",
+      "trip_id": "6_17740011",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -79937,7 +79937,7 @@
       ]
     },
     {
-      "trip_id": "6_17711830",
+      "trip_id": "6_17740012",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -80278,7 +80278,7 @@
       ]
     },
     {
-      "trip_id": "6_17711834",
+      "trip_id": "6_17740016",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -80619,7 +80619,7 @@
       ]
     },
     {
-      "trip_id": "6_17711835",
+      "trip_id": "6_17740017",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -80960,7 +80960,7 @@
       ]
     },
     {
-      "trip_id": "6_17711836",
+      "trip_id": "6_17740018",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -81301,7 +81301,7 @@
       ]
     },
     {
-      "trip_id": "6_17711837",
+      "trip_id": "6_17740019",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "6",
@@ -81543,7 +81543,7 @@
       ]
     },
     {
-      "trip_id": "6_17711841",
+      "trip_id": "6_17740023",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -81884,7 +81884,7 @@
       ]
     },
     {
-      "trip_id": "6_17711842",
+      "trip_id": "6_17740024",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -82225,7 +82225,7 @@
       ]
     },
     {
-      "trip_id": "6_17711844",
+      "trip_id": "6_17740026",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -82566,7 +82566,7 @@
       ]
     },
     {
-      "trip_id": "6_17711846",
+      "trip_id": "6_17740028",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -82907,7 +82907,7 @@
       ]
     },
     {
-      "trip_id": "6_17711847",
+      "trip_id": "6_17740029",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -83248,7 +83248,7 @@
       ]
     },
     {
-      "trip_id": "6_17711853",
+      "trip_id": "6_17740035",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -83589,7 +83589,7 @@
       ]
     },
     {
-      "trip_id": "6_17711855",
+      "trip_id": "6_17740037",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -83930,7 +83930,7 @@
       ]
     },
     {
-      "trip_id": "6_17711858",
+      "trip_id": "6_17740040",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -84271,7 +84271,7 @@
       ]
     },
     {
-      "trip_id": "6_17711860",
+      "trip_id": "6_17740042",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -84612,7 +84612,7 @@
       ]
     },
     {
-      "trip_id": "6_17711863",
+      "trip_id": "6_17740045",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -84953,7 +84953,7 @@
       ]
     },
     {
-      "trip_id": "6_17711864",
+      "trip_id": "6_17740046",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -85294,7 +85294,7 @@
       ]
     },
     {
-      "trip_id": "6_17711865",
+      "trip_id": "6_17740047",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -85635,7 +85635,7 @@
       ]
     },
     {
-      "trip_id": "6_17711866",
+      "trip_id": "6_17740048",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -85976,7 +85976,7 @@
       ]
     },
     {
-      "trip_id": "6_17713543",
+      "trip_id": "6_17741724",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -86317,7 +86317,7 @@
       ]
     },
     {
-      "trip_id": "6_17713583",
+      "trip_id": "6_17741764",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -86649,7 +86649,7 @@
       ]
     },
     {
-      "trip_id": "6_17713584",
+      "trip_id": "6_17741765",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -86990,7 +86990,7 @@
       ]
     },
     {
-      "trip_id": "6_17713767",
+      "trip_id": "6_17741947",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -87133,7 +87133,7 @@
       ]
     },
     {
-      "trip_id": "6_17713768",
+      "trip_id": "6_17741948",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -87474,7 +87474,7 @@
       ]
     },
     {
-      "trip_id": "6_17713769",
+      "trip_id": "6_17741949",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "6",
@@ -87716,7 +87716,7 @@
       ]
     },
     {
-      "trip_id": "8_17718530",
+      "trip_id": "8_17746715",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -88057,7 +88057,7 @@
       ]
     },
     {
-      "trip_id": "8_17718531",
+      "trip_id": "8_17746716",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -88398,7 +88398,7 @@
       ]
     },
     {
-      "trip_id": "8_17718532",
+      "trip_id": "8_17746717",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -88739,7 +88739,7 @@
       ]
     },
     {
-      "trip_id": "8_17718535",
+      "trip_id": "8_17746720",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -89080,7 +89080,7 @@
       ]
     },
     {
-      "trip_id": "8_17718537",
+      "trip_id": "8_17746722",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -89421,7 +89421,7 @@
       ]
     },
     {
-      "trip_id": "8_17718540",
+      "trip_id": "8_17746725",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -89762,7 +89762,7 @@
       ]
     },
     {
-      "trip_id": "8_17718541",
+      "trip_id": "8_17746726",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -90103,7 +90103,7 @@
       ]
     },
     {
-      "trip_id": "8_17718542",
+      "trip_id": "8_17746727",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -90444,7 +90444,7 @@
       ]
     },
     {
-      "trip_id": "8_17718545",
+      "trip_id": "8_17746730",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -90785,7 +90785,7 @@
       ]
     },
     {
-      "trip_id": "8_17718546",
+      "trip_id": "8_17746731",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -91126,7 +91126,7 @@
       ]
     },
     {
-      "trip_id": "8_17718547",
+      "trip_id": "8_17746732",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -91467,7 +91467,7 @@
       ]
     },
     {
-      "trip_id": "8_17718550",
+      "trip_id": "8_17746735",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -91808,7 +91808,7 @@
       ]
     },
     {
-      "trip_id": "8_17718552",
+      "trip_id": "8_17746737",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -92149,7 +92149,7 @@
       ]
     },
     {
-      "trip_id": "8_17718555",
+      "trip_id": "8_17746740",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -92490,7 +92490,7 @@
       ]
     },
     {
-      "trip_id": "8_17718556",
+      "trip_id": "8_17746741",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -92831,7 +92831,7 @@
       ]
     },
     {
-      "trip_id": "8_17718557",
+      "trip_id": "8_17746742",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -93172,7 +93172,7 @@
       ]
     },
     {
-      "trip_id": "8_17718558",
+      "trip_id": "8_17746743",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -93513,7 +93513,7 @@
       ]
     },
     {
-      "trip_id": "8_17718560",
+      "trip_id": "8_17746745",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -93854,7 +93854,7 @@
       ]
     },
     {
-      "trip_id": "8_17718561",
+      "trip_id": "8_17746746",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -94195,7 +94195,7 @@
       ]
     },
     {
-      "trip_id": "8_17718563",
+      "trip_id": "8_17746748",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -94536,7 +94536,7 @@
       ]
     },
     {
-      "trip_id": "8_17718564",
+      "trip_id": "8_17746749",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -94877,7 +94877,7 @@
       ]
     },
     {
-      "trip_id": "8_17718566",
+      "trip_id": "8_17746751",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -95218,7 +95218,7 @@
       ]
     },
     {
-      "trip_id": "8_17718568",
+      "trip_id": "8_17746753",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -95559,7 +95559,7 @@
       ]
     },
     {
-      "trip_id": "8_17718569",
+      "trip_id": "8_17746754",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -95900,7 +95900,7 @@
       ]
     },
     {
-      "trip_id": "8_17718577",
+      "trip_id": "8_17746762",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -96241,7 +96241,7 @@
       ]
     },
     {
-      "trip_id": "8_17718578",
+      "trip_id": "8_17746763",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -96582,7 +96582,7 @@
       ]
     },
     {
-      "trip_id": "8_17718579",
+      "trip_id": "8_17746764",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -96923,7 +96923,7 @@
       ]
     },
     {
-      "trip_id": "8_17718580",
+      "trip_id": "8_17746765",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -97264,7 +97264,7 @@
       ]
     },
     {
-      "trip_id": "8_17718581",
+      "trip_id": "8_17746766",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -97605,7 +97605,7 @@
       ]
     },
     {
-      "trip_id": "8_17718582",
+      "trip_id": "8_17746767",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -97946,7 +97946,7 @@
       ]
     },
     {
-      "trip_id": "8_17718587",
+      "trip_id": "8_17746772",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -98215,7 +98215,7 @@
       ]
     },
     {
-      "trip_id": "8_17718589",
+      "trip_id": "8_17746774",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -98556,7 +98556,7 @@
       ]
     },
     {
-      "trip_id": "8_17718593",
+      "trip_id": "8_17746778",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -98897,7 +98897,7 @@
       ]
     },
     {
-      "trip_id": "8_17718596",
+      "trip_id": "8_17746781",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -99238,7 +99238,7 @@
       ]
     },
     {
-      "trip_id": "8_17718598",
+      "trip_id": "8_17746783",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -99579,7 +99579,7 @@
       ]
     },
     {
-      "trip_id": "8_17718599",
+      "trip_id": "8_17746784",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -99920,7 +99920,7 @@
       ]
     },
     {
-      "trip_id": "8_17718600",
+      "trip_id": "8_17746785",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -100261,7 +100261,7 @@
       ]
     },
     {
-      "trip_id": "8_17718606",
+      "trip_id": "8_17746791",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -100602,7 +100602,7 @@
       ]
     },
     {
-      "trip_id": "8_17718607",
+      "trip_id": "8_17746792",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -100943,7 +100943,7 @@
       ]
     },
     {
-      "trip_id": "8_17718609",
+      "trip_id": "8_17746794",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -101284,7 +101284,7 @@
       ]
     },
     {
-      "trip_id": "8_17718610",
+      "trip_id": "8_17746795",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -101625,7 +101625,7 @@
       ]
     },
     {
-      "trip_id": "8_17718612",
+      "trip_id": "8_17746797",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -101966,7 +101966,7 @@
       ]
     },
     {
-      "trip_id": "8_17718617",
+      "trip_id": "8_17746802",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -102307,7 +102307,7 @@
       ]
     },
     {
-      "trip_id": "8_17718618",
+      "trip_id": "8_17746803",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -102648,7 +102648,7 @@
       ]
     },
     {
-      "trip_id": "8_17718619",
+      "trip_id": "8_17746804",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -102989,7 +102989,7 @@
       ]
     },
     {
-      "trip_id": "8_17718621",
+      "trip_id": "8_17746806",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -103330,7 +103330,7 @@
       ]
     },
     {
-      "trip_id": "8_17718624",
+      "trip_id": "8_17746809",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -103671,7 +103671,7 @@
       ]
     },
     {
-      "trip_id": "8_17718626",
+      "trip_id": "8_17746811",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -104012,7 +104012,7 @@
       ]
     },
     {
-      "trip_id": "8_17718627",
+      "trip_id": "8_17746812",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -104353,7 +104353,7 @@
       ]
     },
     {
-      "trip_id": "8_17718628",
+      "trip_id": "8_17746813",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -104694,7 +104694,7 @@
       ]
     },
     {
-      "trip_id": "8_17718629",
+      "trip_id": "8_17746814",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -105035,7 +105035,7 @@
       ]
     },
     {
-      "trip_id": "8_17718630",
+      "trip_id": "8_17746815",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -105376,7 +105376,7 @@
       ]
     },
     {
-      "trip_id": "8_17718631",
+      "trip_id": "8_17746816",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -105717,7 +105717,7 @@
       ]
     },
     {
-      "trip_id": "8_17718632",
+      "trip_id": "8_17746817",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -106058,7 +106058,7 @@
       ]
     },
     {
-      "trip_id": "8_17718635",
+      "trip_id": "8_17746820",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -106399,7 +106399,7 @@
       ]
     },
     {
-      "trip_id": "8_17718636",
+      "trip_id": "8_17746821",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -106740,7 +106740,7 @@
       ]
     },
     {
-      "trip_id": "8_17718638",
+      "trip_id": "8_17746823",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -107081,7 +107081,7 @@
       ]
     },
     {
-      "trip_id": "8_17718640",
+      "trip_id": "8_17746825",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -107422,7 +107422,7 @@
       ]
     },
     {
-      "trip_id": "8_17718641",
+      "trip_id": "8_17746826",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -107763,7 +107763,7 @@
       ]
     },
     {
-      "trip_id": "8_17718647",
+      "trip_id": "8_17746832",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -108104,7 +108104,7 @@
       ]
     },
     {
-      "trip_id": "8_17718650",
+      "trip_id": "8_17746835",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -108445,7 +108445,7 @@
       ]
     },
     {
-      "trip_id": "8_17718651",
+      "trip_id": "8_17746836",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -108786,7 +108786,7 @@
       ]
     },
     {
-      "trip_id": "8_17718653",
+      "trip_id": "8_17746838",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -109127,7 +109127,7 @@
       ]
     },
     {
-      "trip_id": "8_17718655",
+      "trip_id": "8_17746840",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -109468,7 +109468,7 @@
       ]
     },
     {
-      "trip_id": "8_17718656",
+      "trip_id": "8_17746841",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -109809,7 +109809,7 @@
       ]
     },
     {
-      "trip_id": "8_17718660",
+      "trip_id": "8_17746845",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -110150,7 +110150,7 @@
       ]
     },
     {
-      "trip_id": "8_17718661",
+      "trip_id": "8_17746846",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -110491,7 +110491,7 @@
       ]
     },
     {
-      "trip_id": "8_17718662",
+      "trip_id": "8_17746847",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -110832,7 +110832,7 @@
       ]
     },
     {
-      "trip_id": "8_17718663",
+      "trip_id": "8_17746848",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "8",
@@ -111074,7 +111074,7 @@
       ]
     },
     {
-      "trip_id": "8_17718667",
+      "trip_id": "8_17746852",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -111415,7 +111415,7 @@
       ]
     },
     {
-      "trip_id": "8_17718668",
+      "trip_id": "8_17746853",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -111756,7 +111756,7 @@
       ]
     },
     {
-      "trip_id": "8_17718670",
+      "trip_id": "8_17746855",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -112097,7 +112097,7 @@
       ]
     },
     {
-      "trip_id": "8_17718672",
+      "trip_id": "8_17746857",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -112438,7 +112438,7 @@
       ]
     },
     {
-      "trip_id": "8_17718673",
+      "trip_id": "8_17746858",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -112779,7 +112779,7 @@
       ]
     },
     {
-      "trip_id": "8_17718679",
+      "trip_id": "8_17746864",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -113120,7 +113120,7 @@
       ]
     },
     {
-      "trip_id": "8_17718681",
+      "trip_id": "8_17746866",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -113461,7 +113461,7 @@
       ]
     },
     {
-      "trip_id": "8_17718684",
+      "trip_id": "8_17746869",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -113802,7 +113802,7 @@
       ]
     },
     {
-      "trip_id": "8_17718686",
+      "trip_id": "8_17746871",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -114143,7 +114143,7 @@
       ]
     },
     {
-      "trip_id": "8_17718689",
+      "trip_id": "8_17746874",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -114484,7 +114484,7 @@
       ]
     },
     {
-      "trip_id": "8_17718690",
+      "trip_id": "8_17746875",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -114825,7 +114825,7 @@
       ]
     },
     {
-      "trip_id": "8_17718691",
+      "trip_id": "8_17746876",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -115166,7 +115166,7 @@
       ]
     },
     {
-      "trip_id": "8_17718692",
+      "trip_id": "8_17746877",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -115507,7 +115507,7 @@
       ]
     },
     {
-      "trip_id": "8_17720369",
+      "trip_id": "8_17748553",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -115848,7 +115848,7 @@
       ]
     },
     {
-      "trip_id": "8_17720409",
+      "trip_id": "8_17748593",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -116180,7 +116180,7 @@
       ]
     },
     {
-      "trip_id": "8_17720410",
+      "trip_id": "8_17748594",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -116521,7 +116521,7 @@
       ]
     },
     {
-      "trip_id": "8_17720597",
+      "trip_id": "8_17748780",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -116664,7 +116664,7 @@
       ]
     },
     {
-      "trip_id": "8_17720598",
+      "trip_id": "8_17748781",
       "direction_id": "0",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -117005,7 +117005,7 @@
       ]
     },
     {
-      "trip_id": "8_17720599",
+      "trip_id": "8_17748782",
       "direction_id": "1",
       "headsign": "FAT",
       "service_id": "8",

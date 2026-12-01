@@ -2,7 +2,7 @@
   "line": "122",
   "trips": [
     {
-      "trip_id": "3_17700798",
+      "trip_id": "3_17728974",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "trip_id": "3_17700799",
+      "trip_id": "3_17728975",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -432,7 +432,7 @@
       ]
     },
     {
-      "trip_id": "3_17700800",
+      "trip_id": "3_17728976",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -701,7 +701,7 @@
       ]
     },
     {
-      "trip_id": "3_17700801",
+      "trip_id": "3_17728977",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -952,7 +952,7 @@
       ]
     },
     {
-      "trip_id": "3_17700802",
+      "trip_id": "3_17728978",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -1239,7 +1239,7 @@
       ]
     },
     {
-      "trip_id": "3_17700803",
+      "trip_id": "3_17728979",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -1490,7 +1490,7 @@
       ]
     },
     {
-      "trip_id": "3_17700804",
+      "trip_id": "3_17728980",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -1759,7 +1759,7 @@
       ]
     },
     {
-      "trip_id": "3_17700805",
+      "trip_id": "3_17728981",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -2010,7 +2010,7 @@
       ]
     },
     {
-      "trip_id": "3_17700806",
+      "trip_id": "3_17728982",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -2297,7 +2297,7 @@
       ]
     },
     {
-      "trip_id": "3_17700807",
+      "trip_id": "3_17728983",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -2548,7 +2548,7 @@
       ]
     },
     {
-      "trip_id": "3_17700808",
+      "trip_id": "3_17728984",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2754,7 +2754,7 @@
       ]
     },
     {
-      "trip_id": "3_17700809",
+      "trip_id": "3_17728985",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -2960,7 +2960,7 @@
       ]
     },
     {
-      "trip_id": "3_17700810",
+      "trip_id": "3_17728986",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -3229,7 +3229,7 @@
       ]
     },
     {
-      "trip_id": "3_17700811",
+      "trip_id": "3_17728987",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -3480,7 +3480,7 @@
       ]
     },
     {
-      "trip_id": "3_17700812",
+      "trip_id": "3_17728988",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -3767,7 +3767,7 @@
       ]
     },
     {
-      "trip_id": "3_17700813",
+      "trip_id": "3_17728989",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -4018,7 +4018,7 @@
       ]
     },
     {
-      "trip_id": "3_17700814",
+      "trip_id": "3_17728990",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -4287,7 +4287,7 @@
       ]
     },
     {
-      "trip_id": "3_17700815",
+      "trip_id": "3_17728991",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -4538,7 +4538,7 @@
       ]
     },
     {
-      "trip_id": "3_17700816",
+      "trip_id": "3_17728992",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -4825,7 +4825,7 @@
       ]
     },
     {
-      "trip_id": "3_17700817",
+      "trip_id": "3_17728993",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -5076,7 +5076,7 @@
       ]
     },
     {
-      "trip_id": "3_17700818",
+      "trip_id": "3_17728994",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -5345,7 +5345,7 @@
       ]
     },
     {
-      "trip_id": "3_17700819",
+      "trip_id": "3_17728995",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -5596,7 +5596,7 @@
       ]
     },
     {
-      "trip_id": "3_17700820",
+      "trip_id": "3_17728996",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -5883,7 +5883,7 @@
       ]
     },
     {
-      "trip_id": "3_17700821",
+      "trip_id": "3_17728997",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -6134,7 +6134,7 @@
       ]
     },
     {
-      "trip_id": "3_17700822",
+      "trip_id": "3_17728998",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -6403,7 +6403,7 @@
       ]
     },
     {
-      "trip_id": "3_17700823",
+      "trip_id": "3_17728999",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -6654,7 +6654,7 @@
       ]
     },
     {
-      "trip_id": "3_17700824",
+      "trip_id": "3_17729000",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -6860,7 +6860,7 @@
       ]
     },
     {
-      "trip_id": "3_17700825",
+      "trip_id": "3_17729001",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -7066,7 +7066,7 @@
       ]
     },
     {
-      "trip_id": "3_17700826",
+      "trip_id": "3_17729002",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -7353,7 +7353,7 @@
       ]
     },
     {
-      "trip_id": "3_17700827",
+      "trip_id": "3_17729003",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -7604,7 +7604,7 @@
       ]
     },
     {
-      "trip_id": "3_17700828",
+      "trip_id": "3_17729004",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -7873,7 +7873,7 @@
       ]
     },
     {
-      "trip_id": "3_17700829",
+      "trip_id": "3_17729005",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -8124,7 +8124,7 @@
       ]
     },
     {
-      "trip_id": "3_17700830",
+      "trip_id": "3_17729006",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -8411,7 +8411,7 @@
       ]
     },
     {
-      "trip_id": "3_17700831",
+      "trip_id": "3_17729007",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -8662,7 +8662,7 @@
       ]
     },
     {
-      "trip_id": "3_17700832",
+      "trip_id": "3_17729008",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -8931,7 +8931,7 @@
       ]
     },
     {
-      "trip_id": "3_17700833",
+      "trip_id": "3_17729009",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -9182,7 +9182,7 @@
       ]
     },
     {
-      "trip_id": "3_17700834",
+      "trip_id": "3_17729010",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -9469,7 +9469,7 @@
       ]
     },
     {
-      "trip_id": "3_17700835",
+      "trip_id": "3_17729011",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -9720,7 +9720,7 @@
       ]
     },
     {
-      "trip_id": "3_17700836",
+      "trip_id": "3_17729012",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -9926,7 +9926,7 @@
       ]
     },
     {
-      "trip_id": "3_17700837",
+      "trip_id": "3_17729013",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -10105,7 +10105,7 @@
       ]
     },
     {
-      "trip_id": "3_17700838",
+      "trip_id": "3_17729014",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -10356,7 +10356,7 @@
       ]
     },
     {
-      "trip_id": "3_17700839",
+      "trip_id": "3_17729015",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -10643,7 +10643,7 @@
       ]
     },
     {
-      "trip_id": "3_17700840",
+      "trip_id": "3_17729016",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -10894,7 +10894,7 @@
       ]
     },
     {
-      "trip_id": "3_17700841",
+      "trip_id": "3_17729017",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -11163,7 +11163,7 @@
       ]
     },
     {
-      "trip_id": "3_17700842",
+      "trip_id": "3_17729018",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -11414,7 +11414,7 @@
       ]
     },
     {
-      "trip_id": "3_17700843",
+      "trip_id": "3_17729019",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -11701,7 +11701,7 @@
       ]
     },
     {
-      "trip_id": "3_17700844",
+      "trip_id": "3_17729020",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -11952,7 +11952,7 @@
       ]
     },
     {
-      "trip_id": "3_17700845",
+      "trip_id": "3_17729021",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -12221,7 +12221,7 @@
       ]
     },
     {
-      "trip_id": "3_17700846",
+      "trip_id": "3_17729022",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -12472,7 +12472,7 @@
       ]
     },
     {
-      "trip_id": "3_17700847",
+      "trip_id": "3_17729023",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -12759,7 +12759,7 @@
       ]
     },
     {
-      "trip_id": "3_17700848",
+      "trip_id": "3_17729024",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -13010,7 +13010,7 @@
       ]
     },
     {
-      "trip_id": "3_17700849",
+      "trip_id": "3_17729025",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -13279,7 +13279,7 @@
       ]
     },
     {
-      "trip_id": "3_17700850",
+      "trip_id": "3_17729026",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -13449,7 +13449,7 @@
       ]
     },
     {
-      "trip_id": "3_17700851",
+      "trip_id": "3_17729027",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -13655,7 +13655,7 @@
       ]
     },
     {
-      "trip_id": "3_17700852",
+      "trip_id": "3_17729028",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -13924,7 +13924,7 @@
       ]
     },
     {
-      "trip_id": "3_17700853",
+      "trip_id": "3_17729029",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -14175,7 +14175,7 @@
       ]
     },
     {
-      "trip_id": "3_17700854",
+      "trip_id": "3_17729030",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -14462,7 +14462,7 @@
       ]
     },
     {
-      "trip_id": "3_17700855",
+      "trip_id": "3_17729031",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -14713,7 +14713,7 @@
       ]
     },
     {
-      "trip_id": "3_17700856",
+      "trip_id": "3_17729032",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -15000,7 +15000,7 @@
       ]
     },
     {
-      "trip_id": "3_17700857",
+      "trip_id": "3_17729033",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -15251,7 +15251,7 @@
       ]
     },
     {
-      "trip_id": "3_17700858",
+      "trip_id": "3_17729034",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -15520,7 +15520,7 @@
       ]
     },
     {
-      "trip_id": "3_17700859",
+      "trip_id": "3_17729035",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -15771,7 +15771,7 @@
       ]
     },
     {
-      "trip_id": "3_17700860",
+      "trip_id": "3_17729036",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -16058,7 +16058,7 @@
       ]
     },
     {
-      "trip_id": "3_17700861",
+      "trip_id": "3_17729037",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -16309,7 +16309,7 @@
       ]
     },
     {
-      "trip_id": "3_17700862",
+      "trip_id": "3_17729038",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -16578,7 +16578,7 @@
       ]
     },
     {
-      "trip_id": "3_17700863",
+      "trip_id": "3_17729039",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -16829,7 +16829,7 @@
       ]
     },
     {
-      "trip_id": "3_17700864",
+      "trip_id": "3_17729040",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -17116,7 +17116,7 @@
       ]
     },
     {
-      "trip_id": "3_17700865",
+      "trip_id": "3_17729041",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -17367,7 +17367,7 @@
       ]
     },
     {
-      "trip_id": "3_17700866",
+      "trip_id": "3_17729042",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -17591,7 +17591,7 @@
       ]
     },
     {
-      "trip_id": "3_17700867",
+      "trip_id": "3_17729043",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -17797,7 +17797,7 @@
       ]
     },
     {
-      "trip_id": "3_17700868",
+      "trip_id": "3_17729044",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -18084,7 +18084,7 @@
       ]
     },
     {
-      "trip_id": "3_17700869",
+      "trip_id": "3_17729045",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -18335,7 +18335,7 @@
       ]
     },
     {
-      "trip_id": "3_17700870",
+      "trip_id": "3_17729046",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -18604,7 +18604,7 @@
       ]
     },
     {
-      "trip_id": "3_17700871",
+      "trip_id": "3_17729047",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -18855,7 +18855,7 @@
       ]
     },
     {
-      "trip_id": "3_17700872",
+      "trip_id": "3_17729048",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -19142,7 +19142,7 @@
       ]
     },
     {
-      "trip_id": "3_17700873",
+      "trip_id": "3_17729049",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -19393,7 +19393,7 @@
       ]
     },
     {
-      "trip_id": "3_17700874",
+      "trip_id": "3_17729050",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -19662,7 +19662,7 @@
       ]
     },
     {
-      "trip_id": "3_17700875",
+      "trip_id": "3_17729051",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -19913,7 +19913,7 @@
       ]
     },
     {
-      "trip_id": "3_17700876",
+      "trip_id": "3_17729052",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -20200,7 +20200,7 @@
       ]
     },
     {
-      "trip_id": "3_17700877",
+      "trip_id": "3_17729053",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -20451,7 +20451,7 @@
       ]
     },
     {
-      "trip_id": "3_17700878",
+      "trip_id": "3_17729054",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -20720,7 +20720,7 @@
       ]
     },
     {
-      "trip_id": "3_17700879",
+      "trip_id": "3_17729055",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -20971,7 +20971,7 @@
       ]
     },
     {
-      "trip_id": "3_17700880",
+      "trip_id": "3_17729056",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -21195,7 +21195,7 @@
       ]
     },
     {
-      "trip_id": "3_17700881",
+      "trip_id": "3_17729057",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -21374,7 +21374,7 @@
       ]
     },
     {
-      "trip_id": "3_17700882",
+      "trip_id": "3_17729058",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -21625,7 +21625,7 @@
       ]
     },
     {
-      "trip_id": "3_17700883",
+      "trip_id": "3_17729059",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -21912,7 +21912,7 @@
       ]
     },
     {
-      "trip_id": "3_17700884",
+      "trip_id": "3_17729060",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -22163,7 +22163,7 @@
       ]
     },
     {
-      "trip_id": "3_17700885",
+      "trip_id": "3_17729061",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -22432,7 +22432,7 @@
       ]
     },
     {
-      "trip_id": "3_17700886",
+      "trip_id": "3_17729062",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -22683,7 +22683,7 @@
       ]
     },
     {
-      "trip_id": "3_17700887",
+      "trip_id": "3_17729063",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -22970,7 +22970,7 @@
       ]
     },
     {
-      "trip_id": "3_17700888",
+      "trip_id": "3_17729064",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -23221,7 +23221,7 @@
       ]
     },
     {
-      "trip_id": "3_17700889",
+      "trip_id": "3_17729065",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -23490,7 +23490,7 @@
       ]
     },
     {
-      "trip_id": "3_17700890",
+      "trip_id": "3_17729066",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -23741,7 +23741,7 @@
       ]
     },
     {
-      "trip_id": "3_17700891",
+      "trip_id": "3_17729067",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -24028,7 +24028,7 @@
       ]
     },
     {
-      "trip_id": "3_17700892",
+      "trip_id": "3_17729068",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -24279,7 +24279,7 @@
       ]
     },
     {
-      "trip_id": "3_17700893",
+      "trip_id": "3_17729069",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -24548,7 +24548,7 @@
       ]
     },
     {
-      "trip_id": "3_17700894",
+      "trip_id": "3_17729070",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -24799,7 +24799,7 @@
       ]
     },
     {
-      "trip_id": "3_17700895",
+      "trip_id": "3_17729071",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -25086,7 +25086,7 @@
       ]
     },
     {
-      "trip_id": "3_17700896",
+      "trip_id": "3_17729072",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -25256,7 +25256,7 @@
       ]
     },
     {
-      "trip_id": "3_17700897",
+      "trip_id": "3_17729073",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -25462,7 +25462,7 @@
       ]
     },
     {
-      "trip_id": "3_17700898",
+      "trip_id": "3_17729074",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -25731,7 +25731,7 @@
       ]
     },
     {
-      "trip_id": "3_17700899",
+      "trip_id": "3_17729075",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -25982,7 +25982,7 @@
       ]
     },
     {
-      "trip_id": "3_17700900",
+      "trip_id": "3_17729076",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -26269,7 +26269,7 @@
       ]
     },
     {
-      "trip_id": "3_17700901",
+      "trip_id": "3_17729077",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -26520,7 +26520,7 @@
       ]
     },
     {
-      "trip_id": "3_17700902",
+      "trip_id": "3_17729078",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -26789,7 +26789,7 @@
       ]
     },
     {
-      "trip_id": "3_17700903",
+      "trip_id": "3_17729079",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -27040,7 +27040,7 @@
       ]
     },
     {
-      "trip_id": "3_17700904",
+      "trip_id": "3_17729080",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -27327,7 +27327,7 @@
       ]
     },
     {
-      "trip_id": "3_17700905",
+      "trip_id": "3_17729081",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -27578,7 +27578,7 @@
       ]
     },
     {
-      "trip_id": "3_17700906",
+      "trip_id": "3_17729082",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -27847,7 +27847,7 @@
       ]
     },
     {
-      "trip_id": "3_17700907",
+      "trip_id": "3_17729083",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -28098,7 +28098,7 @@
       ]
     },
     {
-      "trip_id": "3_17700908",
+      "trip_id": "3_17729084",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -28322,7 +28322,7 @@
       ]
     },
     {
-      "trip_id": "3_17700909",
+      "trip_id": "3_17729085",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -28501,7 +28501,7 @@
       ]
     },
     {
-      "trip_id": "3_17700910",
+      "trip_id": "3_17729086",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -28752,7 +28752,7 @@
       ]
     },
     {
-      "trip_id": "3_17700911",
+      "trip_id": "3_17729087",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -29021,7 +29021,7 @@
       ]
     },
     {
-      "trip_id": "3_17700912",
+      "trip_id": "3_17729088",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -29272,7 +29272,7 @@
       ]
     },
     {
-      "trip_id": "3_17700913",
+      "trip_id": "3_17729089",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -29541,7 +29541,7 @@
       ]
     },
     {
-      "trip_id": "3_17700914",
+      "trip_id": "3_17729090",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -29792,7 +29792,7 @@
       ]
     },
     {
-      "trip_id": "3_17700915",
+      "trip_id": "3_17729091",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -30079,7 +30079,7 @@
       ]
     },
     {
-      "trip_id": "3_17700916",
+      "trip_id": "3_17729092",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -30330,7 +30330,7 @@
       ]
     },
     {
-      "trip_id": "3_17700917",
+      "trip_id": "3_17729093",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -30599,7 +30599,7 @@
       ]
     },
     {
-      "trip_id": "3_17700918",
+      "trip_id": "3_17729094",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -30850,7 +30850,7 @@
       ]
     },
     {
-      "trip_id": "3_17700919",
+      "trip_id": "3_17729095",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -31137,7 +31137,7 @@
       ]
     },
     {
-      "trip_id": "3_17700920",
+      "trip_id": "3_17729096",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -31388,7 +31388,7 @@
       ]
     },
     {
-      "trip_id": "3_17700921",
+      "trip_id": "3_17729097",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -31657,7 +31657,7 @@
       ]
     },
     {
-      "trip_id": "3_17700922",
+      "trip_id": "3_17729098",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -31908,7 +31908,7 @@
       ]
     },
     {
-      "trip_id": "3_17700923",
+      "trip_id": "3_17729099",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -32195,7 +32195,7 @@
       ]
     },
     {
-      "trip_id": "3_17700924",
+      "trip_id": "3_17729100",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -32446,7 +32446,7 @@
       ]
     },
     {
-      "trip_id": "3_17700925",
+      "trip_id": "3_17729101",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -32670,7 +32670,7 @@
       ]
     },
     {
-      "trip_id": "3_17702957",
+      "trip_id": "3_17731132",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -32876,7 +32876,7 @@
       ]
     },
     {
-      "trip_id": "3_17702958",
+      "trip_id": "3_17731133",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -33154,7 +33154,7 @@
       ]
     },
     {
-      "trip_id": "3_17702974",
+      "trip_id": "3_17731149",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "3",
@@ -33243,7 +33243,7 @@
       ]
     },
     {
-      "trip_id": "3_17702975",
+      "trip_id": "3_17731150",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -33521,7 +33521,7 @@
       ]
     },
     {
-      "trip_id": "3_17703082",
+      "trip_id": "3_17731257",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -33700,7 +33700,7 @@
       ]
     },
     {
-      "trip_id": "3_17703083",
+      "trip_id": "3_17731258",
       "direction_id": "1",
       "headsign": "Muchobór Wielki",
       "service_id": "3",
@@ -33951,7 +33951,7 @@
       ]
     },
     {
-      "trip_id": "3_17703126",
+      "trip_id": "3_17731301",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "3",
@@ -34130,7 +34130,7 @@
       ]
     },
     {
-      "trip_id": "3_17703127",
+      "trip_id": "3_17731302",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "3",
@@ -34381,7 +34381,7 @@
       ]
     },
     {
-      "trip_id": "3_17703128",
+      "trip_id": "3_17731303",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -34686,7 +34686,7 @@
       ]
     },
     {
-      "trip_id": "4_17705270",
+      "trip_id": "4_17733450",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -34865,7 +34865,7 @@
       ]
     },
     {
-      "trip_id": "4_17705271",
+      "trip_id": "4_17733451",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -35116,7 +35116,7 @@
       ]
     },
     {
-      "trip_id": "4_17705272",
+      "trip_id": "4_17733452",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -35385,7 +35385,7 @@
       ]
     },
     {
-      "trip_id": "4_17705273",
+      "trip_id": "4_17733453",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -35636,7 +35636,7 @@
       ]
     },
     {
-      "trip_id": "4_17705274",
+      "trip_id": "4_17733454",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -35923,7 +35923,7 @@
       ]
     },
     {
-      "trip_id": "4_17705275",
+      "trip_id": "4_17733455",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -36174,7 +36174,7 @@
       ]
     },
     {
-      "trip_id": "4_17705276",
+      "trip_id": "4_17733456",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -36443,7 +36443,7 @@
       ]
     },
     {
-      "trip_id": "4_17705277",
+      "trip_id": "4_17733457",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -36694,7 +36694,7 @@
       ]
     },
     {
-      "trip_id": "4_17705278",
+      "trip_id": "4_17733458",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -36981,7 +36981,7 @@
       ]
     },
     {
-      "trip_id": "4_17705279",
+      "trip_id": "4_17733459",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -37232,7 +37232,7 @@
       ]
     },
     {
-      "trip_id": "4_17705280",
+      "trip_id": "4_17733460",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -37438,7 +37438,7 @@
       ]
     },
     {
-      "trip_id": "4_17705281",
+      "trip_id": "4_17733461",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -37644,7 +37644,7 @@
       ]
     },
     {
-      "trip_id": "4_17705282",
+      "trip_id": "4_17733462",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -37913,7 +37913,7 @@
       ]
     },
     {
-      "trip_id": "4_17705283",
+      "trip_id": "4_17733463",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -38164,7 +38164,7 @@
       ]
     },
     {
-      "trip_id": "4_17705284",
+      "trip_id": "4_17733464",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -38451,7 +38451,7 @@
       ]
     },
     {
-      "trip_id": "4_17705285",
+      "trip_id": "4_17733465",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -38702,7 +38702,7 @@
       ]
     },
     {
-      "trip_id": "4_17705286",
+      "trip_id": "4_17733466",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -38971,7 +38971,7 @@
       ]
     },
     {
-      "trip_id": "4_17705287",
+      "trip_id": "4_17733467",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -39222,7 +39222,7 @@
       ]
     },
     {
-      "trip_id": "4_17705288",
+      "trip_id": "4_17733468",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -39509,7 +39509,7 @@
       ]
     },
     {
-      "trip_id": "4_17705289",
+      "trip_id": "4_17733469",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -39760,7 +39760,7 @@
       ]
     },
     {
-      "trip_id": "4_17705290",
+      "trip_id": "4_17733470",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -40029,7 +40029,7 @@
       ]
     },
     {
-      "trip_id": "4_17705291",
+      "trip_id": "4_17733471",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -40280,7 +40280,7 @@
       ]
     },
     {
-      "trip_id": "4_17705292",
+      "trip_id": "4_17733472",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -40567,7 +40567,7 @@
       ]
     },
     {
-      "trip_id": "4_17705293",
+      "trip_id": "4_17733473",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -40818,7 +40818,7 @@
       ]
     },
     {
-      "trip_id": "4_17705294",
+      "trip_id": "4_17733474",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -41087,7 +41087,7 @@
       ]
     },
     {
-      "trip_id": "4_17705295",
+      "trip_id": "4_17733475",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -41338,7 +41338,7 @@
       ]
     },
     {
-      "trip_id": "4_17705296",
+      "trip_id": "4_17733476",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -41544,7 +41544,7 @@
       ]
     },
     {
-      "trip_id": "4_17705297",
+      "trip_id": "4_17733477",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -41750,7 +41750,7 @@
       ]
     },
     {
-      "trip_id": "4_17705298",
+      "trip_id": "4_17733478",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -42037,7 +42037,7 @@
       ]
     },
     {
-      "trip_id": "4_17705299",
+      "trip_id": "4_17733479",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -42288,7 +42288,7 @@
       ]
     },
     {
-      "trip_id": "4_17705300",
+      "trip_id": "4_17733480",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -42557,7 +42557,7 @@
       ]
     },
     {
-      "trip_id": "4_17705301",
+      "trip_id": "4_17733481",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -42808,7 +42808,7 @@
       ]
     },
     {
-      "trip_id": "4_17705302",
+      "trip_id": "4_17733482",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -43095,7 +43095,7 @@
       ]
     },
     {
-      "trip_id": "4_17705303",
+      "trip_id": "4_17733483",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -43346,7 +43346,7 @@
       ]
     },
     {
-      "trip_id": "4_17705304",
+      "trip_id": "4_17733484",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -43615,7 +43615,7 @@
       ]
     },
     {
-      "trip_id": "4_17705305",
+      "trip_id": "4_17733485",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -43866,7 +43866,7 @@
       ]
     },
     {
-      "trip_id": "4_17705306",
+      "trip_id": "4_17733486",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -44153,7 +44153,7 @@
       ]
     },
     {
-      "trip_id": "4_17705307",
+      "trip_id": "4_17733487",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -44404,7 +44404,7 @@
       ]
     },
     {
-      "trip_id": "4_17705308",
+      "trip_id": "4_17733488",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -44610,7 +44610,7 @@
       ]
     },
     {
-      "trip_id": "4_17705309",
+      "trip_id": "4_17733489",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -44789,7 +44789,7 @@
       ]
     },
     {
-      "trip_id": "4_17705310",
+      "trip_id": "4_17733490",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -45040,7 +45040,7 @@
       ]
     },
     {
-      "trip_id": "4_17705311",
+      "trip_id": "4_17733491",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -45327,7 +45327,7 @@
       ]
     },
     {
-      "trip_id": "4_17705312",
+      "trip_id": "4_17733492",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -45578,7 +45578,7 @@
       ]
     },
     {
-      "trip_id": "4_17705313",
+      "trip_id": "4_17733493",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -45847,7 +45847,7 @@
       ]
     },
     {
-      "trip_id": "4_17705314",
+      "trip_id": "4_17733494",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -46098,7 +46098,7 @@
       ]
     },
     {
-      "trip_id": "4_17705315",
+      "trip_id": "4_17733495",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -46385,7 +46385,7 @@
       ]
     },
     {
-      "trip_id": "4_17705316",
+      "trip_id": "4_17733496",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -46636,7 +46636,7 @@
       ]
     },
     {
-      "trip_id": "4_17705317",
+      "trip_id": "4_17733497",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -46905,7 +46905,7 @@
       ]
     },
     {
-      "trip_id": "4_17705318",
+      "trip_id": "4_17733498",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -47156,7 +47156,7 @@
       ]
     },
     {
-      "trip_id": "4_17705319",
+      "trip_id": "4_17733499",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -47443,7 +47443,7 @@
       ]
     },
     {
-      "trip_id": "4_17705320",
+      "trip_id": "4_17733500",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -47694,7 +47694,7 @@
       ]
     },
     {
-      "trip_id": "4_17705321",
+      "trip_id": "4_17733501",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -47963,7 +47963,7 @@
       ]
     },
     {
-      "trip_id": "4_17705322",
+      "trip_id": "4_17733502",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -48133,7 +48133,7 @@
       ]
     },
     {
-      "trip_id": "4_17705323",
+      "trip_id": "4_17733503",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -48339,7 +48339,7 @@
       ]
     },
     {
-      "trip_id": "4_17705324",
+      "trip_id": "4_17733504",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -48608,7 +48608,7 @@
       ]
     },
     {
-      "trip_id": "4_17705325",
+      "trip_id": "4_17733505",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -48859,7 +48859,7 @@
       ]
     },
     {
-      "trip_id": "4_17705326",
+      "trip_id": "4_17733506",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -49146,7 +49146,7 @@
       ]
     },
     {
-      "trip_id": "4_17705327",
+      "trip_id": "4_17733507",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -49397,7 +49397,7 @@
       ]
     },
     {
-      "trip_id": "4_17705328",
+      "trip_id": "4_17733508",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -49684,7 +49684,7 @@
       ]
     },
     {
-      "trip_id": "4_17705329",
+      "trip_id": "4_17733509",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -49935,7 +49935,7 @@
       ]
     },
     {
-      "trip_id": "4_17705330",
+      "trip_id": "4_17733510",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -50204,7 +50204,7 @@
       ]
     },
     {
-      "trip_id": "4_17705331",
+      "trip_id": "4_17733511",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -50455,7 +50455,7 @@
       ]
     },
     {
-      "trip_id": "4_17705332",
+      "trip_id": "4_17733512",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -50742,7 +50742,7 @@
       ]
     },
     {
-      "trip_id": "4_17705333",
+      "trip_id": "4_17733513",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -50993,7 +50993,7 @@
       ]
     },
     {
-      "trip_id": "4_17705334",
+      "trip_id": "4_17733514",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -51262,7 +51262,7 @@
       ]
     },
     {
-      "trip_id": "4_17705335",
+      "trip_id": "4_17733515",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -51513,7 +51513,7 @@
       ]
     },
     {
-      "trip_id": "4_17705336",
+      "trip_id": "4_17733516",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -51800,7 +51800,7 @@
       ]
     },
     {
-      "trip_id": "4_17705337",
+      "trip_id": "4_17733517",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -52051,7 +52051,7 @@
       ]
     },
     {
-      "trip_id": "4_17705338",
+      "trip_id": "4_17733518",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -52275,7 +52275,7 @@
       ]
     },
     {
-      "trip_id": "4_17705339",
+      "trip_id": "4_17733519",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -52481,7 +52481,7 @@
       ]
     },
     {
-      "trip_id": "4_17705340",
+      "trip_id": "4_17733520",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -52768,7 +52768,7 @@
       ]
     },
     {
-      "trip_id": "4_17705341",
+      "trip_id": "4_17733521",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -53019,7 +53019,7 @@
       ]
     },
     {
-      "trip_id": "4_17705342",
+      "trip_id": "4_17733522",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -53288,7 +53288,7 @@
       ]
     },
     {
-      "trip_id": "4_17705343",
+      "trip_id": "4_17733523",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -53539,7 +53539,7 @@
       ]
     },
     {
-      "trip_id": "4_17705344",
+      "trip_id": "4_17733524",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -53826,7 +53826,7 @@
       ]
     },
     {
-      "trip_id": "4_17705345",
+      "trip_id": "4_17733525",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -54077,7 +54077,7 @@
       ]
     },
     {
-      "trip_id": "4_17705346",
+      "trip_id": "4_17733526",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -54346,7 +54346,7 @@
       ]
     },
     {
-      "trip_id": "4_17705347",
+      "trip_id": "4_17733527",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -54597,7 +54597,7 @@
       ]
     },
     {
-      "trip_id": "4_17705348",
+      "trip_id": "4_17733528",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -54884,7 +54884,7 @@
       ]
     },
     {
-      "trip_id": "4_17705349",
+      "trip_id": "4_17733529",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -55135,7 +55135,7 @@
       ]
     },
     {
-      "trip_id": "4_17705350",
+      "trip_id": "4_17733530",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -55404,7 +55404,7 @@
       ]
     },
     {
-      "trip_id": "4_17705351",
+      "trip_id": "4_17733531",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -55655,7 +55655,7 @@
       ]
     },
     {
-      "trip_id": "4_17705352",
+      "trip_id": "4_17733532",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -55879,7 +55879,7 @@
       ]
     },
     {
-      "trip_id": "4_17705353",
+      "trip_id": "4_17733533",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -56058,7 +56058,7 @@
       ]
     },
     {
-      "trip_id": "4_17705354",
+      "trip_id": "4_17733534",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -56309,7 +56309,7 @@
       ]
     },
     {
-      "trip_id": "4_17705355",
+      "trip_id": "4_17733535",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -56596,7 +56596,7 @@
       ]
     },
     {
-      "trip_id": "4_17705356",
+      "trip_id": "4_17733536",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -56847,7 +56847,7 @@
       ]
     },
     {
-      "trip_id": "4_17705357",
+      "trip_id": "4_17733537",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -57116,7 +57116,7 @@
       ]
     },
     {
-      "trip_id": "4_17705358",
+      "trip_id": "4_17733538",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -57367,7 +57367,7 @@
       ]
     },
     {
-      "trip_id": "4_17705359",
+      "trip_id": "4_17733539",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -57654,7 +57654,7 @@
       ]
     },
     {
-      "trip_id": "4_17705360",
+      "trip_id": "4_17733540",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -57905,7 +57905,7 @@
       ]
     },
     {
-      "trip_id": "4_17705361",
+      "trip_id": "4_17733541",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -58174,7 +58174,7 @@
       ]
     },
     {
-      "trip_id": "4_17705362",
+      "trip_id": "4_17733542",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -58425,7 +58425,7 @@
       ]
     },
     {
-      "trip_id": "4_17705363",
+      "trip_id": "4_17733543",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -58712,7 +58712,7 @@
       ]
     },
     {
-      "trip_id": "4_17705364",
+      "trip_id": "4_17733544",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -58963,7 +58963,7 @@
       ]
     },
     {
-      "trip_id": "4_17705365",
+      "trip_id": "4_17733545",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -59232,7 +59232,7 @@
       ]
     },
     {
-      "trip_id": "4_17705366",
+      "trip_id": "4_17733546",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -59483,7 +59483,7 @@
       ]
     },
     {
-      "trip_id": "4_17705367",
+      "trip_id": "4_17733547",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -59770,7 +59770,7 @@
       ]
     },
     {
-      "trip_id": "4_17705368",
+      "trip_id": "4_17733548",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -59940,7 +59940,7 @@
       ]
     },
     {
-      "trip_id": "4_17705369",
+      "trip_id": "4_17733549",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -60146,7 +60146,7 @@
       ]
     },
     {
-      "trip_id": "4_17705370",
+      "trip_id": "4_17733550",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -60415,7 +60415,7 @@
       ]
     },
     {
-      "trip_id": "4_17705371",
+      "trip_id": "4_17733551",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -60666,7 +60666,7 @@
       ]
     },
     {
-      "trip_id": "4_17705372",
+      "trip_id": "4_17733552",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -60953,7 +60953,7 @@
       ]
     },
     {
-      "trip_id": "4_17705373",
+      "trip_id": "4_17733553",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -61204,7 +61204,7 @@
       ]
     },
     {
-      "trip_id": "4_17705374",
+      "trip_id": "4_17733554",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -61473,7 +61473,7 @@
       ]
     },
     {
-      "trip_id": "4_17705375",
+      "trip_id": "4_17733555",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -61724,7 +61724,7 @@
       ]
     },
     {
-      "trip_id": "4_17705376",
+      "trip_id": "4_17733556",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -62011,7 +62011,7 @@
       ]
     },
     {
-      "trip_id": "4_17705377",
+      "trip_id": "4_17733557",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -62262,7 +62262,7 @@
       ]
     },
     {
-      "trip_id": "4_17705378",
+      "trip_id": "4_17733558",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -62531,7 +62531,7 @@
       ]
     },
     {
-      "trip_id": "4_17705379",
+      "trip_id": "4_17733559",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -62782,7 +62782,7 @@
       ]
     },
     {
-      "trip_id": "4_17705380",
+      "trip_id": "4_17733560",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -63006,7 +63006,7 @@
       ]
     },
     {
-      "trip_id": "4_17705381",
+      "trip_id": "4_17733561",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -63185,7 +63185,7 @@
       ]
     },
     {
-      "trip_id": "4_17705382",
+      "trip_id": "4_17733562",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -63436,7 +63436,7 @@
       ]
     },
     {
-      "trip_id": "4_17705383",
+      "trip_id": "4_17733563",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -63705,7 +63705,7 @@
       ]
     },
     {
-      "trip_id": "4_17705384",
+      "trip_id": "4_17733564",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -63956,7 +63956,7 @@
       ]
     },
     {
-      "trip_id": "4_17705385",
+      "trip_id": "4_17733565",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -64225,7 +64225,7 @@
       ]
     },
     {
-      "trip_id": "4_17705386",
+      "trip_id": "4_17733566",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -64476,7 +64476,7 @@
       ]
     },
     {
-      "trip_id": "4_17705387",
+      "trip_id": "4_17733567",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -64763,7 +64763,7 @@
       ]
     },
     {
-      "trip_id": "4_17705388",
+      "trip_id": "4_17733568",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -65014,7 +65014,7 @@
       ]
     },
     {
-      "trip_id": "4_17705389",
+      "trip_id": "4_17733569",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -65283,7 +65283,7 @@
       ]
     },
     {
-      "trip_id": "4_17705390",
+      "trip_id": "4_17733570",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -65534,7 +65534,7 @@
       ]
     },
     {
-      "trip_id": "4_17705391",
+      "trip_id": "4_17733571",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -65821,7 +65821,7 @@
       ]
     },
     {
-      "trip_id": "4_17705392",
+      "trip_id": "4_17733572",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -66072,7 +66072,7 @@
       ]
     },
     {
-      "trip_id": "4_17705393",
+      "trip_id": "4_17733573",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -66341,7 +66341,7 @@
       ]
     },
     {
-      "trip_id": "4_17705394",
+      "trip_id": "4_17733574",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -66592,7 +66592,7 @@
       ]
     },
     {
-      "trip_id": "4_17705395",
+      "trip_id": "4_17733575",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -66879,7 +66879,7 @@
       ]
     },
     {
-      "trip_id": "4_17705396",
+      "trip_id": "4_17733576",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -67130,7 +67130,7 @@
       ]
     },
     {
-      "trip_id": "4_17705397",
+      "trip_id": "4_17733577",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -67354,7 +67354,7 @@
       ]
     },
     {
-      "trip_id": "4_17707369",
+      "trip_id": "4_17735548",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -67560,7 +67560,7 @@
       ]
     },
     {
-      "trip_id": "4_17707370",
+      "trip_id": "4_17735549",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -67838,7 +67838,7 @@
       ]
     },
     {
-      "trip_id": "4_17707386",
+      "trip_id": "4_17735565",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "4",
@@ -67927,7 +67927,7 @@
       ]
     },
     {
-      "trip_id": "4_17707387",
+      "trip_id": "4_17735566",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -68205,7 +68205,7 @@
       ]
     },
     {
-      "trip_id": "4_17707494",
+      "trip_id": "4_17735673",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -68384,7 +68384,7 @@
       ]
     },
     {
-      "trip_id": "4_17707495",
+      "trip_id": "4_17735674",
       "direction_id": "1",
       "headsign": "Muchobór Wielki",
       "service_id": "4",
@@ -68635,7 +68635,7 @@
       ]
     },
     {
-      "trip_id": "4_17707535",
+      "trip_id": "4_17735714",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "4",
@@ -68814,7 +68814,7 @@
       ]
     },
     {
-      "trip_id": "4_17707536",
+      "trip_id": "4_17735715",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "4",
@@ -69065,7 +69065,7 @@
       ]
     },
     {
-      "trip_id": "4_17707537",
+      "trip_id": "4_17735716",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -69370,7 +69370,7 @@
       ]
     },
     {
-      "trip_id": "6_17710351",
+      "trip_id": "6_17738533",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -69576,7 +69576,7 @@
       ]
     },
     {
-      "trip_id": "6_17710352",
+      "trip_id": "6_17738534",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -69845,7 +69845,7 @@
       ]
     },
     {
-      "trip_id": "6_17710353",
+      "trip_id": "6_17738535",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -70096,7 +70096,7 @@
       ]
     },
     {
-      "trip_id": "6_17710354",
+      "trip_id": "6_17738536",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -70365,7 +70365,7 @@
       ]
     },
     {
-      "trip_id": "6_17710355",
+      "trip_id": "6_17738537",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -70616,7 +70616,7 @@
       ]
     },
     {
-      "trip_id": "6_17710356",
+      "trip_id": "6_17738538",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -70885,7 +70885,7 @@
       ]
     },
     {
-      "trip_id": "6_17710357",
+      "trip_id": "6_17738539",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -71136,7 +71136,7 @@
       ]
     },
     {
-      "trip_id": "6_17710358",
+      "trip_id": "6_17738540",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -71405,7 +71405,7 @@
       ]
     },
     {
-      "trip_id": "6_17710359",
+      "trip_id": "6_17738541",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -71656,7 +71656,7 @@
       ]
     },
     {
-      "trip_id": "6_17710360",
+      "trip_id": "6_17738542",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -71925,7 +71925,7 @@
       ]
     },
     {
-      "trip_id": "6_17710361",
+      "trip_id": "6_17738543",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -72176,7 +72176,7 @@
       ]
     },
     {
-      "trip_id": "6_17710362",
+      "trip_id": "6_17738544",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -72445,7 +72445,7 @@
       ]
     },
     {
-      "trip_id": "6_17710363",
+      "trip_id": "6_17738545",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -72696,7 +72696,7 @@
       ]
     },
     {
-      "trip_id": "6_17710364",
+      "trip_id": "6_17738546",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -72965,7 +72965,7 @@
       ]
     },
     {
-      "trip_id": "6_17710365",
+      "trip_id": "6_17738547",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -73216,7 +73216,7 @@
       ]
     },
     {
-      "trip_id": "6_17710366",
+      "trip_id": "6_17738548",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -73440,7 +73440,7 @@
       ]
     },
     {
-      "trip_id": "6_17710370",
+      "trip_id": "6_17738552",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -73709,7 +73709,7 @@
       ]
     },
     {
-      "trip_id": "6_17710371",
+      "trip_id": "6_17738553",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -73960,7 +73960,7 @@
       ]
     },
     {
-      "trip_id": "6_17710372",
+      "trip_id": "6_17738554",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -74229,7 +74229,7 @@
       ]
     },
     {
-      "trip_id": "6_17710373",
+      "trip_id": "6_17738555",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -74480,7 +74480,7 @@
       ]
     },
     {
-      "trip_id": "6_17710374",
+      "trip_id": "6_17738556",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -74749,7 +74749,7 @@
       ]
     },
     {
-      "trip_id": "6_17710375",
+      "trip_id": "6_17738557",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -75000,7 +75000,7 @@
       ]
     },
     {
-      "trip_id": "6_17710376",
+      "trip_id": "6_17738558",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -75269,7 +75269,7 @@
       ]
     },
     {
-      "trip_id": "6_17710377",
+      "trip_id": "6_17738559",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -75520,7 +75520,7 @@
       ]
     },
     {
-      "trip_id": "6_17710378",
+      "trip_id": "6_17738560",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -75789,7 +75789,7 @@
       ]
     },
     {
-      "trip_id": "6_17710379",
+      "trip_id": "6_17738561",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -76040,7 +76040,7 @@
       ]
     },
     {
-      "trip_id": "6_17710380",
+      "trip_id": "6_17738562",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -76309,7 +76309,7 @@
       ]
     },
     {
-      "trip_id": "6_17710381",
+      "trip_id": "6_17738563",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -76560,7 +76560,7 @@
       ]
     },
     {
-      "trip_id": "6_17710382",
+      "trip_id": "6_17738564",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -76766,7 +76766,7 @@
       ]
     },
     {
-      "trip_id": "6_17710383",
+      "trip_id": "6_17738565",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -76972,7 +76972,7 @@
       ]
     },
     {
-      "trip_id": "6_17710384",
+      "trip_id": "6_17738566",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -77241,7 +77241,7 @@
       ]
     },
     {
-      "trip_id": "6_17710385",
+      "trip_id": "6_17738567",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -77492,7 +77492,7 @@
       ]
     },
     {
-      "trip_id": "6_17710386",
+      "trip_id": "6_17738568",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -77761,7 +77761,7 @@
       ]
     },
     {
-      "trip_id": "6_17710387",
+      "trip_id": "6_17738569",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -78012,7 +78012,7 @@
       ]
     },
     {
-      "trip_id": "6_17710388",
+      "trip_id": "6_17738570",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -78281,7 +78281,7 @@
       ]
     },
     {
-      "trip_id": "6_17710389",
+      "trip_id": "6_17738571",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -78532,7 +78532,7 @@
       ]
     },
     {
-      "trip_id": "6_17710390",
+      "trip_id": "6_17738572",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -78801,7 +78801,7 @@
       ]
     },
     {
-      "trip_id": "6_17710391",
+      "trip_id": "6_17738573",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -79052,7 +79052,7 @@
       ]
     },
     {
-      "trip_id": "6_17710392",
+      "trip_id": "6_17738574",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -79321,7 +79321,7 @@
       ]
     },
     {
-      "trip_id": "6_17710393",
+      "trip_id": "6_17738575",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -79572,7 +79572,7 @@
       ]
     },
     {
-      "trip_id": "6_17710394",
+      "trip_id": "6_17738576",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -79778,7 +79778,7 @@
       ]
     },
     {
-      "trip_id": "6_17710395",
+      "trip_id": "6_17738577",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -79984,7 +79984,7 @@
       ]
     },
     {
-      "trip_id": "6_17710396",
+      "trip_id": "6_17738578",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -80253,7 +80253,7 @@
       ]
     },
     {
-      "trip_id": "6_17710397",
+      "trip_id": "6_17738579",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -80504,7 +80504,7 @@
       ]
     },
     {
-      "trip_id": "6_17710398",
+      "trip_id": "6_17738580",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -80773,7 +80773,7 @@
       ]
     },
     {
-      "trip_id": "6_17710399",
+      "trip_id": "6_17738581",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -81024,7 +81024,7 @@
       ]
     },
     {
-      "trip_id": "6_17710400",
+      "trip_id": "6_17738582",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -81293,7 +81293,7 @@
       ]
     },
     {
-      "trip_id": "6_17710401",
+      "trip_id": "6_17738583",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -81544,7 +81544,7 @@
       ]
     },
     {
-      "trip_id": "6_17710402",
+      "trip_id": "6_17738584",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -81813,7 +81813,7 @@
       ]
     },
     {
-      "trip_id": "6_17710403",
+      "trip_id": "6_17738585",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -82064,7 +82064,7 @@
       ]
     },
     {
-      "trip_id": "6_17710404",
+      "trip_id": "6_17738586",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -82333,7 +82333,7 @@
       ]
     },
     {
-      "trip_id": "6_17710405",
+      "trip_id": "6_17738587",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -82584,7 +82584,7 @@
       ]
     },
     {
-      "trip_id": "6_17710406",
+      "trip_id": "6_17738588",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -82853,7 +82853,7 @@
       ]
     },
     {
-      "trip_id": "6_17710407",
+      "trip_id": "6_17738589",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -83104,7 +83104,7 @@
       ]
     },
     {
-      "trip_id": "6_17710408",
+      "trip_id": "6_17738590",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -83373,7 +83373,7 @@
       ]
     },
     {
-      "trip_id": "6_17710409",
+      "trip_id": "6_17738591",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -83543,7 +83543,7 @@
       ]
     },
     {
-      "trip_id": "6_17710410",
+      "trip_id": "6_17738592",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -83722,7 +83722,7 @@
       ]
     },
     {
-      "trip_id": "6_17710411",
+      "trip_id": "6_17738593",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -83973,7 +83973,7 @@
       ]
     },
     {
-      "trip_id": "6_17710412",
+      "trip_id": "6_17738594",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -84242,7 +84242,7 @@
       ]
     },
     {
-      "trip_id": "6_17710413",
+      "trip_id": "6_17738595",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -84493,7 +84493,7 @@
       ]
     },
     {
-      "trip_id": "6_17710414",
+      "trip_id": "6_17738596",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -84762,7 +84762,7 @@
       ]
     },
     {
-      "trip_id": "6_17710415",
+      "trip_id": "6_17738597",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -85013,7 +85013,7 @@
       ]
     },
     {
-      "trip_id": "6_17710416",
+      "trip_id": "6_17738598",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -85282,7 +85282,7 @@
       ]
     },
     {
-      "trip_id": "6_17710417",
+      "trip_id": "6_17738599",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -85533,7 +85533,7 @@
       ]
     },
     {
-      "trip_id": "6_17710418",
+      "trip_id": "6_17738600",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -85802,7 +85802,7 @@
       ]
     },
     {
-      "trip_id": "6_17710419",
+      "trip_id": "6_17738601",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -86053,7 +86053,7 @@
       ]
     },
     {
-      "trip_id": "6_17710420",
+      "trip_id": "6_17738602",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -86322,7 +86322,7 @@
       ]
     },
     {
-      "trip_id": "6_17710421",
+      "trip_id": "6_17738603",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -86573,7 +86573,7 @@
       ]
     },
     {
-      "trip_id": "6_17710422",
+      "trip_id": "6_17738604",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -86842,7 +86842,7 @@
       ]
     },
     {
-      "trip_id": "6_17710423",
+      "trip_id": "6_17738605",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -87093,7 +87093,7 @@
       ]
     },
     {
-      "trip_id": "6_17710424",
+      "trip_id": "6_17738606",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -87380,7 +87380,7 @@
       ]
     },
     {
-      "trip_id": "6_17710425",
+      "trip_id": "6_17738607",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -87631,7 +87631,7 @@
       ]
     },
     {
-      "trip_id": "6_17710426",
+      "trip_id": "6_17738608",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -87855,7 +87855,7 @@
       ]
     },
     {
-      "trip_id": "6_17710427",
+      "trip_id": "6_17738609",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -88034,7 +88034,7 @@
       ]
     },
     {
-      "trip_id": "6_17710428",
+      "trip_id": "6_17738610",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -88285,7 +88285,7 @@
       ]
     },
     {
-      "trip_id": "6_17710429",
+      "trip_id": "6_17738611",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -88572,7 +88572,7 @@
       ]
     },
     {
-      "trip_id": "6_17710430",
+      "trip_id": "6_17738612",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -88823,7 +88823,7 @@
       ]
     },
     {
-      "trip_id": "6_17710431",
+      "trip_id": "6_17738613",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -89110,7 +89110,7 @@
       ]
     },
     {
-      "trip_id": "6_17710432",
+      "trip_id": "6_17738614",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -89361,7 +89361,7 @@
       ]
     },
     {
-      "trip_id": "6_17710433",
+      "trip_id": "6_17738615",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -89648,7 +89648,7 @@
       ]
     },
     {
-      "trip_id": "6_17710434",
+      "trip_id": "6_17738616",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -89899,7 +89899,7 @@
       ]
     },
     {
-      "trip_id": "6_17710435",
+      "trip_id": "6_17738617",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -90186,7 +90186,7 @@
       ]
     },
     {
-      "trip_id": "6_17710436",
+      "trip_id": "6_17738618",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -90437,7 +90437,7 @@
       ]
     },
     {
-      "trip_id": "6_17710437",
+      "trip_id": "6_17738619",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -90724,7 +90724,7 @@
       ]
     },
     {
-      "trip_id": "6_17710438",
+      "trip_id": "6_17738620",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -90975,7 +90975,7 @@
       ]
     },
     {
-      "trip_id": "6_17710439",
+      "trip_id": "6_17738621",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -91262,7 +91262,7 @@
       ]
     },
     {
-      "trip_id": "6_17710440",
+      "trip_id": "6_17738622",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -91513,7 +91513,7 @@
       ]
     },
     {
-      "trip_id": "6_17710441",
+      "trip_id": "6_17738623",
       "direction_id": "0",
       "headsign": "Szkocka",
       "service_id": "6",
@@ -91611,7 +91611,7 @@
       ]
     },
     {
-      "trip_id": "6_17710446",
+      "trip_id": "6_17738628",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -91790,7 +91790,7 @@
       ]
     },
     {
-      "trip_id": "6_17710447",
+      "trip_id": "6_17738629",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -92041,7 +92041,7 @@
       ]
     },
     {
-      "trip_id": "6_17710448",
+      "trip_id": "6_17738630",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -92328,7 +92328,7 @@
       ]
     },
     {
-      "trip_id": "6_17710449",
+      "trip_id": "6_17738631",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -92579,7 +92579,7 @@
       ]
     },
     {
-      "trip_id": "6_17710450",
+      "trip_id": "6_17738632",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -92866,7 +92866,7 @@
       ]
     },
     {
-      "trip_id": "6_17710451",
+      "trip_id": "6_17738633",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -93117,7 +93117,7 @@
       ]
     },
     {
-      "trip_id": "6_17710452",
+      "trip_id": "6_17738634",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -93404,7 +93404,7 @@
       ]
     },
     {
-      "trip_id": "6_17710453",
+      "trip_id": "6_17738635",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -93655,7 +93655,7 @@
       ]
     },
     {
-      "trip_id": "6_17710454",
+      "trip_id": "6_17738636",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -93942,7 +93942,7 @@
       ]
     },
     {
-      "trip_id": "6_17710455",
+      "trip_id": "6_17738637",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -94193,7 +94193,7 @@
       ]
     },
     {
-      "trip_id": "6_17710456",
+      "trip_id": "6_17738638",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -94480,7 +94480,7 @@
       ]
     },
     {
-      "trip_id": "6_17710457",
+      "trip_id": "6_17738639",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -94731,7 +94731,7 @@
       ]
     },
     {
-      "trip_id": "6_17710458",
+      "trip_id": "6_17738640",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -94955,7 +94955,7 @@
       ]
     },
     {
-      "trip_id": "6_17710459",
+      "trip_id": "6_17738641",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -95161,7 +95161,7 @@
       ]
     },
     {
-      "trip_id": "6_17710460",
+      "trip_id": "6_17738642",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -95430,7 +95430,7 @@
       ]
     },
     {
-      "trip_id": "6_17710461",
+      "trip_id": "6_17738643",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -95681,7 +95681,7 @@
       ]
     },
     {
-      "trip_id": "6_17710462",
+      "trip_id": "6_17738644",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -95968,7 +95968,7 @@
       ]
     },
     {
-      "trip_id": "6_17710463",
+      "trip_id": "6_17738645",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -96219,7 +96219,7 @@
       ]
     },
     {
-      "trip_id": "6_17710464",
+      "trip_id": "6_17738646",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -96506,7 +96506,7 @@
       ]
     },
     {
-      "trip_id": "6_17710465",
+      "trip_id": "6_17738647",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -96757,7 +96757,7 @@
       ]
     },
     {
-      "trip_id": "6_17710466",
+      "trip_id": "6_17738648",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -97044,7 +97044,7 @@
       ]
     },
     {
-      "trip_id": "6_17710467",
+      "trip_id": "6_17738649",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -97295,7 +97295,7 @@
       ]
     },
     {
-      "trip_id": "6_17710468",
+      "trip_id": "6_17738650",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -97582,7 +97582,7 @@
       ]
     },
     {
-      "trip_id": "6_17710469",
+      "trip_id": "6_17738651",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -97833,7 +97833,7 @@
       ]
     },
     {
-      "trip_id": "6_17710470",
+      "trip_id": "6_17738652",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -98120,7 +98120,7 @@
       ]
     },
     {
-      "trip_id": "6_17710471",
+      "trip_id": "6_17738653",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -98371,7 +98371,7 @@
       ]
     },
     {
-      "trip_id": "6_17710472",
+      "trip_id": "6_17738654",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -98658,7 +98658,7 @@
       ]
     },
     {
-      "trip_id": "6_17710473",
+      "trip_id": "6_17738655",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -98828,7 +98828,7 @@
       ]
     },
     {
-      "trip_id": "6_17710474",
+      "trip_id": "6_17738656",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -99034,7 +99034,7 @@
       ]
     },
     {
-      "trip_id": "6_17710475",
+      "trip_id": "6_17738657",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -99321,7 +99321,7 @@
       ]
     },
     {
-      "trip_id": "6_17710476",
+      "trip_id": "6_17738658",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -99572,7 +99572,7 @@
       ]
     },
     {
-      "trip_id": "6_17710477",
+      "trip_id": "6_17738659",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -99859,7 +99859,7 @@
       ]
     },
     {
-      "trip_id": "6_17710478",
+      "trip_id": "6_17738660",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -100110,7 +100110,7 @@
       ]
     },
     {
-      "trip_id": "6_17710479",
+      "trip_id": "6_17738661",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -100397,7 +100397,7 @@
       ]
     },
     {
-      "trip_id": "6_17710480",
+      "trip_id": "6_17738662",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -100648,7 +100648,7 @@
       ]
     },
     {
-      "trip_id": "6_17710481",
+      "trip_id": "6_17738663",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -100935,7 +100935,7 @@
       ]
     },
     {
-      "trip_id": "6_17710482",
+      "trip_id": "6_17738664",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -101186,7 +101186,7 @@
       ]
     },
     {
-      "trip_id": "6_17710483",
+      "trip_id": "6_17738665",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -101473,7 +101473,7 @@
       ]
     },
     {
-      "trip_id": "6_17710484",
+      "trip_id": "6_17738666",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -101724,7 +101724,7 @@
       ]
     },
     {
-      "trip_id": "6_17710485",
+      "trip_id": "6_17738667",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -102011,7 +102011,7 @@
       ]
     },
     {
-      "trip_id": "6_17710486",
+      "trip_id": "6_17738668",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -102262,7 +102262,7 @@
       ]
     },
     {
-      "trip_id": "6_17710487",
+      "trip_id": "6_17738669",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -102549,7 +102549,7 @@
       ]
     },
     {
-      "trip_id": "6_17710488",
+      "trip_id": "6_17738670",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -102719,7 +102719,7 @@
       ]
     },
     {
-      "trip_id": "6_17710489",
+      "trip_id": "6_17738671",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -102925,7 +102925,7 @@
       ]
     },
     {
-      "trip_id": "6_17710490",
+      "trip_id": "6_17738672",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -103212,7 +103212,7 @@
       ]
     },
     {
-      "trip_id": "6_17710491",
+      "trip_id": "6_17738673",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -103463,7 +103463,7 @@
       ]
     },
     {
-      "trip_id": "6_17710492",
+      "trip_id": "6_17738674",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -103750,7 +103750,7 @@
       ]
     },
     {
-      "trip_id": "6_17710493",
+      "trip_id": "6_17738675",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -104001,7 +104001,7 @@
       ]
     },
     {
-      "trip_id": "6_17710494",
+      "trip_id": "6_17738676",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -104288,7 +104288,7 @@
       ]
     },
     {
-      "trip_id": "6_17710495",
+      "trip_id": "6_17738677",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -104539,7 +104539,7 @@
       ]
     },
     {
-      "trip_id": "6_17710496",
+      "trip_id": "6_17738678",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -104826,7 +104826,7 @@
       ]
     },
     {
-      "trip_id": "6_17710497",
+      "trip_id": "6_17738679",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -105077,7 +105077,7 @@
       ]
     },
     {
-      "trip_id": "6_17710498",
+      "trip_id": "6_17738680",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -105364,7 +105364,7 @@
       ]
     },
     {
-      "trip_id": "6_17710499",
+      "trip_id": "6_17738681",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -105615,7 +105615,7 @@
       ]
     },
     {
-      "trip_id": "6_17710500",
+      "trip_id": "6_17738682",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -105902,7 +105902,7 @@
       ]
     },
     {
-      "trip_id": "6_17710501",
+      "trip_id": "6_17738683",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -106153,7 +106153,7 @@
       ]
     },
     {
-      "trip_id": "6_17710502",
+      "trip_id": "6_17738684",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -106440,7 +106440,7 @@
       ]
     },
     {
-      "trip_id": "6_17710503",
+      "trip_id": "6_17738685",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -106610,7 +106610,7 @@
       ]
     },
     {
-      "trip_id": "6_17713568",
+      "trip_id": "6_17741749",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -106816,7 +106816,7 @@
       ]
     },
     {
-      "trip_id": "6_17713569",
+      "trip_id": "6_17741750",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -107094,7 +107094,7 @@
       ]
     },
     {
-      "trip_id": "6_17713585",
+      "trip_id": "6_17741766",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "6",
@@ -107183,7 +107183,7 @@
       ]
     },
     {
-      "trip_id": "6_17713586",
+      "trip_id": "6_17741767",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -107461,7 +107461,7 @@
       ]
     },
     {
-      "trip_id": "6_17713686",
+      "trip_id": "6_17741867",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -107640,7 +107640,7 @@
       ]
     },
     {
-      "trip_id": "6_17713687",
+      "trip_id": "6_17741868",
       "direction_id": "1",
       "headsign": "Muchobór Wielki",
       "service_id": "6",
@@ -107891,7 +107891,7 @@
       ]
     },
     {
-      "trip_id": "6_17713727",
+      "trip_id": "6_17741908",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "6",
@@ -108070,7 +108070,7 @@
       ]
     },
     {
-      "trip_id": "6_17713728",
+      "trip_id": "6_17741909",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "6",
@@ -108321,7 +108321,7 @@
       ]
     },
     {
-      "trip_id": "6_17713729",
+      "trip_id": "6_17741910",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -108626,7 +108626,7 @@
       ]
     },
     {
-      "trip_id": "8_17717177",
+      "trip_id": "8_17745362",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -108832,7 +108832,7 @@
       ]
     },
     {
-      "trip_id": "8_17717178",
+      "trip_id": "8_17745363",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -109101,7 +109101,7 @@
       ]
     },
     {
-      "trip_id": "8_17717179",
+      "trip_id": "8_17745364",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -109352,7 +109352,7 @@
       ]
     },
     {
-      "trip_id": "8_17717180",
+      "trip_id": "8_17745365",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -109621,7 +109621,7 @@
       ]
     },
     {
-      "trip_id": "8_17717181",
+      "trip_id": "8_17745366",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -109872,7 +109872,7 @@
       ]
     },
     {
-      "trip_id": "8_17717182",
+      "trip_id": "8_17745367",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -110141,7 +110141,7 @@
       ]
     },
     {
-      "trip_id": "8_17717183",
+      "trip_id": "8_17745368",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -110392,7 +110392,7 @@
       ]
     },
     {
-      "trip_id": "8_17717184",
+      "trip_id": "8_17745369",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -110661,7 +110661,7 @@
       ]
     },
     {
-      "trip_id": "8_17717185",
+      "trip_id": "8_17745370",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -110912,7 +110912,7 @@
       ]
     },
     {
-      "trip_id": "8_17717186",
+      "trip_id": "8_17745371",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -111181,7 +111181,7 @@
       ]
     },
     {
-      "trip_id": "8_17717187",
+      "trip_id": "8_17745372",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -111432,7 +111432,7 @@
       ]
     },
     {
-      "trip_id": "8_17717188",
+      "trip_id": "8_17745373",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -111701,7 +111701,7 @@
       ]
     },
     {
-      "trip_id": "8_17717189",
+      "trip_id": "8_17745374",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -111952,7 +111952,7 @@
       ]
     },
     {
-      "trip_id": "8_17717190",
+      "trip_id": "8_17745375",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -112221,7 +112221,7 @@
       ]
     },
     {
-      "trip_id": "8_17717191",
+      "trip_id": "8_17745376",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -112472,7 +112472,7 @@
       ]
     },
     {
-      "trip_id": "8_17717192",
+      "trip_id": "8_17745377",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -112696,7 +112696,7 @@
       ]
     },
     {
-      "trip_id": "8_17717196",
+      "trip_id": "8_17745381",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -112965,7 +112965,7 @@
       ]
     },
     {
-      "trip_id": "8_17717197",
+      "trip_id": "8_17745382",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -113216,7 +113216,7 @@
       ]
     },
     {
-      "trip_id": "8_17717198",
+      "trip_id": "8_17745383",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -113485,7 +113485,7 @@
       ]
     },
     {
-      "trip_id": "8_17717199",
+      "trip_id": "8_17745384",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -113736,7 +113736,7 @@
       ]
     },
     {
-      "trip_id": "8_17717200",
+      "trip_id": "8_17745385",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -114005,7 +114005,7 @@
       ]
     },
     {
-      "trip_id": "8_17717201",
+      "trip_id": "8_17745386",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -114256,7 +114256,7 @@
       ]
     },
     {
-      "trip_id": "8_17717202",
+      "trip_id": "8_17745387",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -114525,7 +114525,7 @@
       ]
     },
     {
-      "trip_id": "8_17717203",
+      "trip_id": "8_17745388",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -114776,7 +114776,7 @@
       ]
     },
     {
-      "trip_id": "8_17717204",
+      "trip_id": "8_17745389",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -115045,7 +115045,7 @@
       ]
     },
     {
-      "trip_id": "8_17717205",
+      "trip_id": "8_17745390",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -115296,7 +115296,7 @@
       ]
     },
     {
-      "trip_id": "8_17717206",
+      "trip_id": "8_17745391",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -115565,7 +115565,7 @@
       ]
     },
     {
-      "trip_id": "8_17717207",
+      "trip_id": "8_17745392",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -115816,7 +115816,7 @@
       ]
     },
     {
-      "trip_id": "8_17717208",
+      "trip_id": "8_17745393",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -116022,7 +116022,7 @@
       ]
     },
     {
-      "trip_id": "8_17717209",
+      "trip_id": "8_17745394",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -116228,7 +116228,7 @@
       ]
     },
     {
-      "trip_id": "8_17717210",
+      "trip_id": "8_17745395",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -116497,7 +116497,7 @@
       ]
     },
     {
-      "trip_id": "8_17717211",
+      "trip_id": "8_17745396",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -116748,7 +116748,7 @@
       ]
     },
     {
-      "trip_id": "8_17717212",
+      "trip_id": "8_17745397",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -117017,7 +117017,7 @@
       ]
     },
     {
-      "trip_id": "8_17717213",
+      "trip_id": "8_17745398",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -117268,7 +117268,7 @@
       ]
     },
     {
-      "trip_id": "8_17717214",
+      "trip_id": "8_17745399",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -117537,7 +117537,7 @@
       ]
     },
     {
-      "trip_id": "8_17717215",
+      "trip_id": "8_17745400",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -117788,7 +117788,7 @@
       ]
     },
     {
-      "trip_id": "8_17717216",
+      "trip_id": "8_17745401",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -118057,7 +118057,7 @@
       ]
     },
     {
-      "trip_id": "8_17717217",
+      "trip_id": "8_17745402",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -118308,7 +118308,7 @@
       ]
     },
     {
-      "trip_id": "8_17717218",
+      "trip_id": "8_17745403",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -118577,7 +118577,7 @@
       ]
     },
     {
-      "trip_id": "8_17717219",
+      "trip_id": "8_17745404",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -118828,7 +118828,7 @@
       ]
     },
     {
-      "trip_id": "8_17717220",
+      "trip_id": "8_17745405",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -119034,7 +119034,7 @@
       ]
     },
     {
-      "trip_id": "8_17717221",
+      "trip_id": "8_17745406",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -119240,7 +119240,7 @@
       ]
     },
     {
-      "trip_id": "8_17717222",
+      "trip_id": "8_17745407",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -119509,7 +119509,7 @@
       ]
     },
     {
-      "trip_id": "8_17717223",
+      "trip_id": "8_17745408",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -119760,7 +119760,7 @@
       ]
     },
     {
-      "trip_id": "8_17717224",
+      "trip_id": "8_17745409",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -120029,7 +120029,7 @@
       ]
     },
     {
-      "trip_id": "8_17717225",
+      "trip_id": "8_17745410",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -120280,7 +120280,7 @@
       ]
     },
     {
-      "trip_id": "8_17717226",
+      "trip_id": "8_17745411",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -120549,7 +120549,7 @@
       ]
     },
     {
-      "trip_id": "8_17717227",
+      "trip_id": "8_17745412",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -120800,7 +120800,7 @@
       ]
     },
     {
-      "trip_id": "8_17717228",
+      "trip_id": "8_17745413",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -121069,7 +121069,7 @@
       ]
     },
     {
-      "trip_id": "8_17717229",
+      "trip_id": "8_17745414",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -121320,7 +121320,7 @@
       ]
     },
     {
-      "trip_id": "8_17717230",
+      "trip_id": "8_17745415",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -121589,7 +121589,7 @@
       ]
     },
     {
-      "trip_id": "8_17717231",
+      "trip_id": "8_17745416",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -121840,7 +121840,7 @@
       ]
     },
     {
-      "trip_id": "8_17717232",
+      "trip_id": "8_17745417",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -122109,7 +122109,7 @@
       ]
     },
     {
-      "trip_id": "8_17717233",
+      "trip_id": "8_17745418",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -122360,7 +122360,7 @@
       ]
     },
     {
-      "trip_id": "8_17717234",
+      "trip_id": "8_17745419",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -122629,7 +122629,7 @@
       ]
     },
     {
-      "trip_id": "8_17717235",
+      "trip_id": "8_17745420",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -122799,7 +122799,7 @@
       ]
     },
     {
-      "trip_id": "8_17717236",
+      "trip_id": "8_17745421",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -122978,7 +122978,7 @@
       ]
     },
     {
-      "trip_id": "8_17717237",
+      "trip_id": "8_17745422",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -123229,7 +123229,7 @@
       ]
     },
     {
-      "trip_id": "8_17717238",
+      "trip_id": "8_17745423",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -123498,7 +123498,7 @@
       ]
     },
     {
-      "trip_id": "8_17717239",
+      "trip_id": "8_17745424",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -123749,7 +123749,7 @@
       ]
     },
     {
-      "trip_id": "8_17717240",
+      "trip_id": "8_17745425",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -124018,7 +124018,7 @@
       ]
     },
     {
-      "trip_id": "8_17717241",
+      "trip_id": "8_17745426",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -124269,7 +124269,7 @@
       ]
     },
     {
-      "trip_id": "8_17717242",
+      "trip_id": "8_17745427",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -124538,7 +124538,7 @@
       ]
     },
     {
-      "trip_id": "8_17717243",
+      "trip_id": "8_17745428",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -124789,7 +124789,7 @@
       ]
     },
     {
-      "trip_id": "8_17717244",
+      "trip_id": "8_17745429",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -125058,7 +125058,7 @@
       ]
     },
     {
-      "trip_id": "8_17717245",
+      "trip_id": "8_17745430",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -125309,7 +125309,7 @@
       ]
     },
     {
-      "trip_id": "8_17717246",
+      "trip_id": "8_17745431",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -125578,7 +125578,7 @@
       ]
     },
     {
-      "trip_id": "8_17717247",
+      "trip_id": "8_17745432",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -125829,7 +125829,7 @@
       ]
     },
     {
-      "trip_id": "8_17717248",
+      "trip_id": "8_17745433",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -126098,7 +126098,7 @@
       ]
     },
     {
-      "trip_id": "8_17717249",
+      "trip_id": "8_17745434",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -126349,7 +126349,7 @@
       ]
     },
     {
-      "trip_id": "8_17717250",
+      "trip_id": "8_17745435",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -126636,7 +126636,7 @@
       ]
     },
     {
-      "trip_id": "8_17717251",
+      "trip_id": "8_17745436",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -126887,7 +126887,7 @@
       ]
     },
     {
-      "trip_id": "8_17717252",
+      "trip_id": "8_17745437",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -127111,7 +127111,7 @@
       ]
     },
     {
-      "trip_id": "8_17717253",
+      "trip_id": "8_17745438",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -127290,7 +127290,7 @@
       ]
     },
     {
-      "trip_id": "8_17717254",
+      "trip_id": "8_17745439",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -127541,7 +127541,7 @@
       ]
     },
     {
-      "trip_id": "8_17717255",
+      "trip_id": "8_17745440",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -127828,7 +127828,7 @@
       ]
     },
     {
-      "trip_id": "8_17717256",
+      "trip_id": "8_17745441",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -128079,7 +128079,7 @@
       ]
     },
     {
-      "trip_id": "8_17717257",
+      "trip_id": "8_17745442",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -128366,7 +128366,7 @@
       ]
     },
     {
-      "trip_id": "8_17717258",
+      "trip_id": "8_17745443",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -128617,7 +128617,7 @@
       ]
     },
     {
-      "trip_id": "8_17717259",
+      "trip_id": "8_17745444",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -128904,7 +128904,7 @@
       ]
     },
     {
-      "trip_id": "8_17717260",
+      "trip_id": "8_17745445",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -129155,7 +129155,7 @@
       ]
     },
     {
-      "trip_id": "8_17717261",
+      "trip_id": "8_17745446",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -129442,7 +129442,7 @@
       ]
     },
     {
-      "trip_id": "8_17717262",
+      "trip_id": "8_17745447",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -129693,7 +129693,7 @@
       ]
     },
     {
-      "trip_id": "8_17717263",
+      "trip_id": "8_17745448",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -129980,7 +129980,7 @@
       ]
     },
     {
-      "trip_id": "8_17717264",
+      "trip_id": "8_17745449",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -130231,7 +130231,7 @@
       ]
     },
     {
-      "trip_id": "8_17717265",
+      "trip_id": "8_17745450",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -130518,7 +130518,7 @@
       ]
     },
     {
-      "trip_id": "8_17717266",
+      "trip_id": "8_17745451",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -130769,7 +130769,7 @@
       ]
     },
     {
-      "trip_id": "8_17717267",
+      "trip_id": "8_17745452",
       "direction_id": "0",
       "headsign": "Szkocka",
       "service_id": "8",
@@ -130867,7 +130867,7 @@
       ]
     },
     {
-      "trip_id": "8_17717272",
+      "trip_id": "8_17745457",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -131046,7 +131046,7 @@
       ]
     },
     {
-      "trip_id": "8_17717273",
+      "trip_id": "8_17745458",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -131297,7 +131297,7 @@
       ]
     },
     {
-      "trip_id": "8_17717274",
+      "trip_id": "8_17745459",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -131584,7 +131584,7 @@
       ]
     },
     {
-      "trip_id": "8_17717275",
+      "trip_id": "8_17745460",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -131835,7 +131835,7 @@
       ]
     },
     {
-      "trip_id": "8_17717276",
+      "trip_id": "8_17745461",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -132122,7 +132122,7 @@
       ]
     },
     {
-      "trip_id": "8_17717277",
+      "trip_id": "8_17745462",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -132373,7 +132373,7 @@
       ]
     },
     {
-      "trip_id": "8_17717278",
+      "trip_id": "8_17745463",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -132660,7 +132660,7 @@
       ]
     },
     {
-      "trip_id": "8_17717279",
+      "trip_id": "8_17745464",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -132911,7 +132911,7 @@
       ]
     },
     {
-      "trip_id": "8_17717280",
+      "trip_id": "8_17745465",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -133198,7 +133198,7 @@
       ]
     },
     {
-      "trip_id": "8_17717281",
+      "trip_id": "8_17745466",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -133449,7 +133449,7 @@
       ]
     },
     {
-      "trip_id": "8_17717282",
+      "trip_id": "8_17745467",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -133736,7 +133736,7 @@
       ]
     },
     {
-      "trip_id": "8_17717283",
+      "trip_id": "8_17745468",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -133987,7 +133987,7 @@
       ]
     },
     {
-      "trip_id": "8_17717284",
+      "trip_id": "8_17745469",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -134211,7 +134211,7 @@
       ]
     },
     {
-      "trip_id": "8_17717285",
+      "trip_id": "8_17745470",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -134417,7 +134417,7 @@
       ]
     },
     {
-      "trip_id": "8_17717286",
+      "trip_id": "8_17745471",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -134686,7 +134686,7 @@
       ]
     },
     {
-      "trip_id": "8_17717287",
+      "trip_id": "8_17745472",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -134937,7 +134937,7 @@
       ]
     },
     {
-      "trip_id": "8_17717288",
+      "trip_id": "8_17745473",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -135224,7 +135224,7 @@
       ]
     },
     {
-      "trip_id": "8_17717289",
+      "trip_id": "8_17745474",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -135475,7 +135475,7 @@
       ]
     },
     {
-      "trip_id": "8_17717290",
+      "trip_id": "8_17745475",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -135762,7 +135762,7 @@
       ]
     },
     {
-      "trip_id": "8_17717291",
+      "trip_id": "8_17745476",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -136013,7 +136013,7 @@
       ]
     },
     {
-      "trip_id": "8_17717292",
+      "trip_id": "8_17745477",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -136300,7 +136300,7 @@
       ]
     },
     {
-      "trip_id": "8_17717293",
+      "trip_id": "8_17745478",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -136551,7 +136551,7 @@
       ]
     },
     {
-      "trip_id": "8_17717294",
+      "trip_id": "8_17745479",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -136838,7 +136838,7 @@
       ]
     },
     {
-      "trip_id": "8_17717295",
+      "trip_id": "8_17745480",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -137089,7 +137089,7 @@
       ]
     },
     {
-      "trip_id": "8_17717296",
+      "trip_id": "8_17745481",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -137376,7 +137376,7 @@
       ]
     },
     {
-      "trip_id": "8_17717297",
+      "trip_id": "8_17745482",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -137627,7 +137627,7 @@
       ]
     },
     {
-      "trip_id": "8_17717298",
+      "trip_id": "8_17745483",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -137914,7 +137914,7 @@
       ]
     },
     {
-      "trip_id": "8_17717299",
+      "trip_id": "8_17745484",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -138084,7 +138084,7 @@
       ]
     },
     {
-      "trip_id": "8_17717300",
+      "trip_id": "8_17745485",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -138290,7 +138290,7 @@
       ]
     },
     {
-      "trip_id": "8_17717301",
+      "trip_id": "8_17745486",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -138577,7 +138577,7 @@
       ]
     },
     {
-      "trip_id": "8_17717302",
+      "trip_id": "8_17745487",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -138828,7 +138828,7 @@
       ]
     },
     {
-      "trip_id": "8_17717303",
+      "trip_id": "8_17745488",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -139115,7 +139115,7 @@
       ]
     },
     {
-      "trip_id": "8_17717304",
+      "trip_id": "8_17745489",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -139366,7 +139366,7 @@
       ]
     },
     {
-      "trip_id": "8_17717305",
+      "trip_id": "8_17745490",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -139653,7 +139653,7 @@
       ]
     },
     {
-      "trip_id": "8_17717306",
+      "trip_id": "8_17745491",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -139904,7 +139904,7 @@
       ]
     },
     {
-      "trip_id": "8_17717307",
+      "trip_id": "8_17745492",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -140191,7 +140191,7 @@
       ]
     },
     {
-      "trip_id": "8_17717308",
+      "trip_id": "8_17745493",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -140442,7 +140442,7 @@
       ]
     },
     {
-      "trip_id": "8_17717309",
+      "trip_id": "8_17745494",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -140729,7 +140729,7 @@
       ]
     },
     {
-      "trip_id": "8_17717310",
+      "trip_id": "8_17745495",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -140980,7 +140980,7 @@
       ]
     },
     {
-      "trip_id": "8_17717311",
+      "trip_id": "8_17745496",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -141267,7 +141267,7 @@
       ]
     },
     {
-      "trip_id": "8_17717312",
+      "trip_id": "8_17745497",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -141518,7 +141518,7 @@
       ]
     },
     {
-      "trip_id": "8_17717313",
+      "trip_id": "8_17745498",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -141805,7 +141805,7 @@
       ]
     },
     {
-      "trip_id": "8_17717314",
+      "trip_id": "8_17745499",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -141975,7 +141975,7 @@
       ]
     },
     {
-      "trip_id": "8_17717315",
+      "trip_id": "8_17745500",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -142181,7 +142181,7 @@
       ]
     },
     {
-      "trip_id": "8_17717316",
+      "trip_id": "8_17745501",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -142468,7 +142468,7 @@
       ]
     },
     {
-      "trip_id": "8_17717317",
+      "trip_id": "8_17745502",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -142719,7 +142719,7 @@
       ]
     },
     {
-      "trip_id": "8_17717318",
+      "trip_id": "8_17745503",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -143006,7 +143006,7 @@
       ]
     },
     {
-      "trip_id": "8_17717319",
+      "trip_id": "8_17745504",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -143257,7 +143257,7 @@
       ]
     },
     {
-      "trip_id": "8_17717320",
+      "trip_id": "8_17745505",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -143544,7 +143544,7 @@
       ]
     },
     {
-      "trip_id": "8_17717321",
+      "trip_id": "8_17745506",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -143795,7 +143795,7 @@
       ]
     },
     {
-      "trip_id": "8_17717322",
+      "trip_id": "8_17745507",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -144082,7 +144082,7 @@
       ]
     },
     {
-      "trip_id": "8_17717323",
+      "trip_id": "8_17745508",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -144333,7 +144333,7 @@
       ]
     },
     {
-      "trip_id": "8_17717324",
+      "trip_id": "8_17745509",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -144620,7 +144620,7 @@
       ]
     },
     {
-      "trip_id": "8_17717325",
+      "trip_id": "8_17745510",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -144871,7 +144871,7 @@
       ]
     },
     {
-      "trip_id": "8_17717326",
+      "trip_id": "8_17745511",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -145158,7 +145158,7 @@
       ]
     },
     {
-      "trip_id": "8_17717327",
+      "trip_id": "8_17745512",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -145409,7 +145409,7 @@
       ]
     },
     {
-      "trip_id": "8_17717328",
+      "trip_id": "8_17745513",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -145696,7 +145696,7 @@
       ]
     },
     {
-      "trip_id": "8_17717329",
+      "trip_id": "8_17745514",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -145866,7 +145866,7 @@
       ]
     },
     {
-      "trip_id": "8_17720394",
+      "trip_id": "8_17748578",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -146072,7 +146072,7 @@
       ]
     },
     {
-      "trip_id": "8_17720395",
+      "trip_id": "8_17748579",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -146350,7 +146350,7 @@
       ]
     },
     {
-      "trip_id": "8_17720411",
+      "trip_id": "8_17748595",
       "direction_id": "1",
       "headsign": "MUCHOBÓR WIELKI (Roślinna)",
       "service_id": "8",
@@ -146439,7 +146439,7 @@
       ]
     },
     {
-      "trip_id": "8_17720412",
+      "trip_id": "8_17748596",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -146717,7 +146717,7 @@
       ]
     },
     {
-      "trip_id": "8_17720512",
+      "trip_id": "8_17748696",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -146896,7 +146896,7 @@
       ]
     },
     {
-      "trip_id": "8_17720513",
+      "trip_id": "8_17748697",
       "direction_id": "1",
       "headsign": "Muchobór Wielki",
       "service_id": "8",
@@ -147147,7 +147147,7 @@
       ]
     },
     {
-      "trip_id": "8_17720556",
+      "trip_id": "8_17748740",
       "direction_id": "0",
       "headsign": "DWORZEC AUTOBUSOWY",
       "service_id": "8",
@@ -147326,7 +147326,7 @@
       ]
     },
     {
-      "trip_id": "8_17720557",
+      "trip_id": "8_17748741",
       "direction_id": "1",
       "headsign": "Gagarina",
       "service_id": "8",
@@ -147577,7 +147577,7 @@
       ]
     },
     {
-      "trip_id": "8_17720558",
+      "trip_id": "8_17748742",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "246",
   "trips": [
     {
-      "trip_id": "3_17702889",
+      "trip_id": "3_17731065",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -190,7 +190,7 @@
       ]
     },
     {
-      "trip_id": "3_17702964",
+      "trip_id": "3_17731139",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -315,7 +315,7 @@
       ]
     },
     {
-      "trip_id": "3_17702965",
+      "trip_id": "3_17731140",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -593,7 +593,7 @@
       ]
     },
     {
-      "trip_id": "3_17703041",
+      "trip_id": "3_17731216",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -799,7 +799,7 @@
       ]
     },
     {
-      "trip_id": "3_17703042",
+      "trip_id": "3_17731217",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -1302,7 +1302,7 @@
       ]
     },
     {
-      "trip_id": "3_17703043",
+      "trip_id": "3_17731218",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -1769,7 +1769,7 @@
       ]
     },
     {
-      "trip_id": "3_17703044",
+      "trip_id": "3_17731219",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -2272,7 +2272,7 @@
       ]
     },
     {
-      "trip_id": "3_17703045",
+      "trip_id": "3_17731220",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2361,7 +2361,7 @@
       ]
     },
     {
-      "trip_id": "3_17703049",
+      "trip_id": "3_17731224",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -2828,7 +2828,7 @@
       ]
     },
     {
-      "trip_id": "3_17703050",
+      "trip_id": "3_17731225",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -3331,7 +3331,7 @@
       ]
     },
     {
-      "trip_id": "3_17703051",
+      "trip_id": "3_17731226",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -3798,7 +3798,7 @@
       ]
     },
     {
-      "trip_id": "3_17703052",
+      "trip_id": "3_17731227",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -3959,7 +3959,7 @@
       ]
     },
     {
-      "trip_id": "3_17703056",
+      "trip_id": "3_17731231",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -4462,7 +4462,7 @@
       ]
     },
     {
-      "trip_id": "3_17703057",
+      "trip_id": "3_17731232",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -4929,7 +4929,7 @@
       ]
     },
     {
-      "trip_id": "3_17703058",
+      "trip_id": "3_17731233",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5090,7 +5090,7 @@
       ]
     },
     {
-      "trip_id": "3_17703063",
+      "trip_id": "3_17731238",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -5296,7 +5296,7 @@
       ]
     },
     {
-      "trip_id": "3_17703064",
+      "trip_id": "3_17731239",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -5799,7 +5799,7 @@
       ]
     },
     {
-      "trip_id": "3_17703065",
+      "trip_id": "3_17731240",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -6077,7 +6077,7 @@
       ]
     },
     {
-      "trip_id": "3_17703066",
+      "trip_id": "3_17731241",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -6265,7 +6265,7 @@
       ]
     },
     {
-      "trip_id": "3_17703133",
+      "trip_id": "3_17731308",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -6453,7 +6453,7 @@
       ]
     },
     {
-      "trip_id": "3_17703140",
+      "trip_id": "3_17731315",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -6641,7 +6641,7 @@
       ]
     },
     {
-      "trip_id": "3_17703184",
+      "trip_id": "3_17731358",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -6928,7 +6928,7 @@
       ]
     },
     {
-      "trip_id": "3_17703185",
+      "trip_id": "3_17731359",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -7017,7 +7017,7 @@
       ]
     },
     {
-      "trip_id": "4_17707301",
+      "trip_id": "4_17735481",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -7205,7 +7205,7 @@
       ]
     },
     {
-      "trip_id": "4_17707375",
+      "trip_id": "4_17735554",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -7393,7 +7393,7 @@
       ]
     },
     {
-      "trip_id": "4_17707376",
+      "trip_id": "4_17735555",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -7518,7 +7518,7 @@
       ]
     },
     {
-      "trip_id": "4_17707377",
+      "trip_id": "4_17735556",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -7796,7 +7796,7 @@
       ]
     },
     {
-      "trip_id": "4_17707453",
+      "trip_id": "4_17735632",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -8002,7 +8002,7 @@
       ]
     },
     {
-      "trip_id": "4_17707454",
+      "trip_id": "4_17735633",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -8505,7 +8505,7 @@
       ]
     },
     {
-      "trip_id": "4_17707455",
+      "trip_id": "4_17735634",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -8972,7 +8972,7 @@
       ]
     },
     {
-      "trip_id": "4_17707456",
+      "trip_id": "4_17735635",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -9475,7 +9475,7 @@
       ]
     },
     {
-      "trip_id": "4_17707457",
+      "trip_id": "4_17735636",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -9564,7 +9564,7 @@
       ]
     },
     {
-      "trip_id": "4_17707461",
+      "trip_id": "4_17735640",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -10031,7 +10031,7 @@
       ]
     },
     {
-      "trip_id": "4_17707462",
+      "trip_id": "4_17735641",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -10534,7 +10534,7 @@
       ]
     },
     {
-      "trip_id": "4_17707463",
+      "trip_id": "4_17735642",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -11001,7 +11001,7 @@
       ]
     },
     {
-      "trip_id": "4_17707464",
+      "trip_id": "4_17735643",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -11162,7 +11162,7 @@
       ]
     },
     {
-      "trip_id": "4_17707468",
+      "trip_id": "4_17735647",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -11665,7 +11665,7 @@
       ]
     },
     {
-      "trip_id": "4_17707469",
+      "trip_id": "4_17735648",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -12132,7 +12132,7 @@
       ]
     },
     {
-      "trip_id": "4_17707470",
+      "trip_id": "4_17735649",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -12293,7 +12293,7 @@
       ]
     },
     {
-      "trip_id": "4_17707475",
+      "trip_id": "4_17735654",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -12499,7 +12499,7 @@
       ]
     },
     {
-      "trip_id": "4_17707476",
+      "trip_id": "4_17735655",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -13002,7 +13002,7 @@
       ]
     },
     {
-      "trip_id": "4_17707477",
+      "trip_id": "4_17735656",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -13280,7 +13280,7 @@
       ]
     },
     {
-      "trip_id": "4_17707478",
+      "trip_id": "4_17735657",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -13468,7 +13468,7 @@
       ]
     },
     {
-      "trip_id": "4_17707548",
+      "trip_id": "4_17735727",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -13656,7 +13656,7 @@
       ]
     },
     {
-      "trip_id": "4_17707591",
+      "trip_id": "4_17735769",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -13943,7 +13943,7 @@
       ]
     },
     {
-      "trip_id": "4_17707592",
+      "trip_id": "4_17735770",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -14032,7 +14032,7 @@
       ]
     },
     {
-      "trip_id": "6_17710787",
+      "trip_id": "6_17738969",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -14499,7 +14499,7 @@
       ]
     },
     {
-      "trip_id": "6_17710788",
+      "trip_id": "6_17738970",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -15002,7 +15002,7 @@
       ]
     },
     {
-      "trip_id": "6_17710789",
+      "trip_id": "6_17738971",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -15469,7 +15469,7 @@
       ]
     },
     {
-      "trip_id": "6_17710790",
+      "trip_id": "6_17738972",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -15630,7 +15630,7 @@
       ]
     },
     {
-      "trip_id": "6_17713500",
+      "trip_id": "6_17741682",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -15818,7 +15818,7 @@
       ]
     },
     {
-      "trip_id": "6_17713574",
+      "trip_id": "6_17741755",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -16006,7 +16006,7 @@
       ]
     },
     {
-      "trip_id": "6_17713575",
+      "trip_id": "6_17741756",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -16131,7 +16131,7 @@
       ]
     },
     {
-      "trip_id": "6_17713576",
+      "trip_id": "6_17741757",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -16409,7 +16409,7 @@
       ]
     },
     {
-      "trip_id": "6_17713652",
+      "trip_id": "6_17741833",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -16615,7 +16615,7 @@
       ]
     },
     {
-      "trip_id": "6_17713653",
+      "trip_id": "6_17741834",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -17118,7 +17118,7 @@
       ]
     },
     {
-      "trip_id": "6_17713654",
+      "trip_id": "6_17741835",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -17585,7 +17585,7 @@
       ]
     },
     {
-      "trip_id": "6_17713655",
+      "trip_id": "6_17741836",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -18088,7 +18088,7 @@
       ]
     },
     {
-      "trip_id": "6_17713656",
+      "trip_id": "6_17741837",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -18177,7 +18177,7 @@
       ]
     },
     {
-      "trip_id": "6_17713660",
+      "trip_id": "6_17741841",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -18680,7 +18680,7 @@
       ]
     },
     {
-      "trip_id": "6_17713661",
+      "trip_id": "6_17741842",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -19147,7 +19147,7 @@
       ]
     },
     {
-      "trip_id": "6_17713662",
+      "trip_id": "6_17741843",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -19308,7 +19308,7 @@
       ]
     },
     {
-      "trip_id": "6_17713667",
+      "trip_id": "6_17741848",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -19514,7 +19514,7 @@
       ]
     },
     {
-      "trip_id": "6_17713668",
+      "trip_id": "6_17741849",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -20017,7 +20017,7 @@
       ]
     },
     {
-      "trip_id": "6_17713669",
+      "trip_id": "6_17741850",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -20295,7 +20295,7 @@
       ]
     },
     {
-      "trip_id": "6_17713670",
+      "trip_id": "6_17741851",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -20483,7 +20483,7 @@
       ]
     },
     {
-      "trip_id": "6_17713738",
+      "trip_id": "6_17741919",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -20671,7 +20671,7 @@
       ]
     },
     {
-      "trip_id": "6_17713781",
+      "trip_id": "6_17741961",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -20958,7 +20958,7 @@
       ]
     },
     {
-      "trip_id": "6_17713782",
+      "trip_id": "6_17741962",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -21047,7 +21047,7 @@
       ]
     },
     {
-      "trip_id": "8_17717613",
+      "trip_id": "8_17745798",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -21514,7 +21514,7 @@
       ]
     },
     {
-      "trip_id": "8_17717614",
+      "trip_id": "8_17745799",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -22017,7 +22017,7 @@
       ]
     },
     {
-      "trip_id": "8_17717615",
+      "trip_id": "8_17745800",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -22484,7 +22484,7 @@
       ]
     },
     {
-      "trip_id": "8_17717616",
+      "trip_id": "8_17745801",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -22645,7 +22645,7 @@
       ]
     },
     {
-      "trip_id": "8_17720326",
+      "trip_id": "8_17748511",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -22833,7 +22833,7 @@
       ]
     },
     {
-      "trip_id": "8_17720400",
+      "trip_id": "8_17748584",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -23021,7 +23021,7 @@
       ]
     },
     {
-      "trip_id": "8_17720401",
+      "trip_id": "8_17748585",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -23146,7 +23146,7 @@
       ]
     },
     {
-      "trip_id": "8_17720402",
+      "trip_id": "8_17748586",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -23424,7 +23424,7 @@
       ]
     },
     {
-      "trip_id": "8_17720478",
+      "trip_id": "8_17748662",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -23630,7 +23630,7 @@
       ]
     },
     {
-      "trip_id": "8_17720479",
+      "trip_id": "8_17748663",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -24133,7 +24133,7 @@
       ]
     },
     {
-      "trip_id": "8_17720480",
+      "trip_id": "8_17748664",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -24600,7 +24600,7 @@
       ]
     },
     {
-      "trip_id": "8_17720481",
+      "trip_id": "8_17748665",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -25103,7 +25103,7 @@
       ]
     },
     {
-      "trip_id": "8_17720482",
+      "trip_id": "8_17748666",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -25192,7 +25192,7 @@
       ]
     },
     {
-      "trip_id": "8_17720486",
+      "trip_id": "8_17748670",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -25695,7 +25695,7 @@
       ]
     },
     {
-      "trip_id": "8_17720487",
+      "trip_id": "8_17748671",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -26162,7 +26162,7 @@
       ]
     },
     {
-      "trip_id": "8_17720488",
+      "trip_id": "8_17748672",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -26323,7 +26323,7 @@
       ]
     },
     {
-      "trip_id": "8_17720493",
+      "trip_id": "8_17748677",
       "direction_id": "0",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -26529,7 +26529,7 @@
       ]
     },
     {
-      "trip_id": "8_17720494",
+      "trip_id": "8_17748678",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -27032,7 +27032,7 @@
       ]
     },
     {
-      "trip_id": "8_17720495",
+      "trip_id": "8_17748679",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -27310,7 +27310,7 @@
       ]
     },
     {
-      "trip_id": "8_17720496",
+      "trip_id": "8_17748680",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -27498,7 +27498,7 @@
       ]
     },
     {
-      "trip_id": "8_17720563",
+      "trip_id": "8_17748747",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -27686,7 +27686,7 @@
       ]
     },
     {
-      "trip_id": "8_17720568",
+      "trip_id": "8_17748752",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -27874,7 +27874,7 @@
       ]
     },
     {
-      "trip_id": "8_17720612",
+      "trip_id": "8_17748795",
       "direction_id": "1",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -28161,7 +28161,7 @@
       ]
     },
     {
-      "trip_id": "8_17720613",
+      "trip_id": "8_17748796",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

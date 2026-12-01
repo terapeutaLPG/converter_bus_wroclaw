@@ -2,7 +2,7 @@
   "line": "149",
   "trips": [
     {
-      "trip_id": "3_17702561",
+      "trip_id": "3_17730737",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "trip_id": "3_17702562",
+      "trip_id": "3_17730738",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -360,7 +360,7 @@
       ]
     },
     {
-      "trip_id": "3_17702563",
+      "trip_id": "3_17730739",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -575,7 +575,7 @@
       ]
     },
     {
-      "trip_id": "3_17702564",
+      "trip_id": "3_17730740",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -781,7 +781,7 @@
       ]
     },
     {
-      "trip_id": "3_17702565",
+      "trip_id": "3_17730741",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -996,7 +996,7 @@
       ]
     },
     {
-      "trip_id": "3_17702566",
+      "trip_id": "3_17730742",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -1202,7 +1202,7 @@
       ]
     },
     {
-      "trip_id": "3_17702567",
+      "trip_id": "3_17730743",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -1417,7 +1417,7 @@
       ]
     },
     {
-      "trip_id": "3_17702568",
+      "trip_id": "3_17730744",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -1623,7 +1623,7 @@
       ]
     },
     {
-      "trip_id": "3_17702569",
+      "trip_id": "3_17730745",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -1838,7 +1838,7 @@
       ]
     },
     {
-      "trip_id": "3_17702570",
+      "trip_id": "3_17730746",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -2044,7 +2044,7 @@
       ]
     },
     {
-      "trip_id": "3_17702571",
+      "trip_id": "3_17730747",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -2259,7 +2259,7 @@
       ]
     },
     {
-      "trip_id": "3_17702572",
+      "trip_id": "3_17730748",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -2465,7 +2465,7 @@
       ]
     },
     {
-      "trip_id": "3_17702573",
+      "trip_id": "3_17730749",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -2680,7 +2680,7 @@
       ]
     },
     {
-      "trip_id": "3_17702574",
+      "trip_id": "3_17730750",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -2886,7 +2886,7 @@
       ]
     },
     {
-      "trip_id": "3_17702575",
+      "trip_id": "3_17730751",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -3101,7 +3101,7 @@
       ]
     },
     {
-      "trip_id": "3_17702576",
+      "trip_id": "3_17730752",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -3307,7 +3307,7 @@
       ]
     },
     {
-      "trip_id": "3_17702577",
+      "trip_id": "3_17730753",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -3522,7 +3522,7 @@
       ]
     },
     {
-      "trip_id": "3_17702578",
+      "trip_id": "3_17730754",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -3665,7 +3665,7 @@
       ]
     },
     {
-      "trip_id": "3_17702579",
+      "trip_id": "3_17730755",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -3799,7 +3799,7 @@
       ]
     },
     {
-      "trip_id": "3_17702580",
+      "trip_id": "3_17730756",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -4014,7 +4014,7 @@
       ]
     },
     {
-      "trip_id": "3_17702581",
+      "trip_id": "3_17730757",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -4220,7 +4220,7 @@
       ]
     },
     {
-      "trip_id": "3_17702582",
+      "trip_id": "3_17730758",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -4435,7 +4435,7 @@
       ]
     },
     {
-      "trip_id": "3_17702583",
+      "trip_id": "3_17730759",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -4641,7 +4641,7 @@
       ]
     },
     {
-      "trip_id": "3_17702584",
+      "trip_id": "3_17730760",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -4856,7 +4856,7 @@
       ]
     },
     {
-      "trip_id": "3_17702585",
+      "trip_id": "3_17730761",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -5062,7 +5062,7 @@
       ]
     },
     {
-      "trip_id": "3_17702586",
+      "trip_id": "3_17730762",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -5277,7 +5277,7 @@
       ]
     },
     {
-      "trip_id": "3_17702587",
+      "trip_id": "3_17730763",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -5483,7 +5483,7 @@
       ]
     },
     {
-      "trip_id": "3_17702588",
+      "trip_id": "3_17730764",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -5698,7 +5698,7 @@
       ]
     },
     {
-      "trip_id": "3_17702589",
+      "trip_id": "3_17730765",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -5904,7 +5904,7 @@
       ]
     },
     {
-      "trip_id": "3_17702590",
+      "trip_id": "3_17730766",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -6119,7 +6119,7 @@
       ]
     },
     {
-      "trip_id": "3_17702591",
+      "trip_id": "3_17730767",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -6325,7 +6325,7 @@
       ]
     },
     {
-      "trip_id": "3_17702592",
+      "trip_id": "3_17730768",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -6540,7 +6540,7 @@
       ]
     },
     {
-      "trip_id": "3_17702593",
+      "trip_id": "3_17730769",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -6746,7 +6746,7 @@
       ]
     },
     {
-      "trip_id": "3_17702594",
+      "trip_id": "3_17730770",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -6961,7 +6961,7 @@
       ]
     },
     {
-      "trip_id": "3_17702595",
+      "trip_id": "3_17730771",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -7167,7 +7167,7 @@
       ]
     },
     {
-      "trip_id": "3_17702596",
+      "trip_id": "3_17730772",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -7382,7 +7382,7 @@
       ]
     },
     {
-      "trip_id": "3_17702597",
+      "trip_id": "3_17730773",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -7588,7 +7588,7 @@
       ]
     },
     {
-      "trip_id": "3_17702598",
+      "trip_id": "3_17730774",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -7803,7 +7803,7 @@
       ]
     },
     {
-      "trip_id": "3_17702599",
+      "trip_id": "3_17730775",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -8009,7 +8009,7 @@
       ]
     },
     {
-      "trip_id": "3_17702600",
+      "trip_id": "3_17730776",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -8161,7 +8161,7 @@
       ]
     },
     {
-      "trip_id": "3_17702601",
+      "trip_id": "3_17730777",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -8313,7 +8313,7 @@
       ]
     },
     {
-      "trip_id": "3_17702602",
+      "trip_id": "3_17730778",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -8519,7 +8519,7 @@
       ]
     },
     {
-      "trip_id": "3_17702603",
+      "trip_id": "3_17730779",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -8734,7 +8734,7 @@
       ]
     },
     {
-      "trip_id": "3_17702604",
+      "trip_id": "3_17730780",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -8940,7 +8940,7 @@
       ]
     },
     {
-      "trip_id": "3_17702605",
+      "trip_id": "3_17730781",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -9155,7 +9155,7 @@
       ]
     },
     {
-      "trip_id": "3_17702606",
+      "trip_id": "3_17730782",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -9361,7 +9361,7 @@
       ]
     },
     {
-      "trip_id": "3_17702607",
+      "trip_id": "3_17730783",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -9576,7 +9576,7 @@
       ]
     },
     {
-      "trip_id": "3_17702608",
+      "trip_id": "3_17730784",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -9782,7 +9782,7 @@
       ]
     },
     {
-      "trip_id": "3_17702609",
+      "trip_id": "3_17730785",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -9997,7 +9997,7 @@
       ]
     },
     {
-      "trip_id": "3_17702610",
+      "trip_id": "3_17730786",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -10203,7 +10203,7 @@
       ]
     },
     {
-      "trip_id": "3_17702611",
+      "trip_id": "3_17730787",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -10418,7 +10418,7 @@
       ]
     },
     {
-      "trip_id": "3_17702612",
+      "trip_id": "3_17730788",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -10624,7 +10624,7 @@
       ]
     },
     {
-      "trip_id": "3_17702613",
+      "trip_id": "3_17730789",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -10839,7 +10839,7 @@
       ]
     },
     {
-      "trip_id": "3_17702614",
+      "trip_id": "3_17730790",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -11045,7 +11045,7 @@
       ]
     },
     {
-      "trip_id": "3_17702615",
+      "trip_id": "3_17730791",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -11260,7 +11260,7 @@
       ]
     },
     {
-      "trip_id": "3_17702616",
+      "trip_id": "3_17730792",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -11466,7 +11466,7 @@
       ]
     },
     {
-      "trip_id": "3_17702617",
+      "trip_id": "3_17730793",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -11681,7 +11681,7 @@
       ]
     },
     {
-      "trip_id": "3_17702618",
+      "trip_id": "3_17730794",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -11887,7 +11887,7 @@
       ]
     },
     {
-      "trip_id": "3_17702619",
+      "trip_id": "3_17730795",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -12102,7 +12102,7 @@
       ]
     },
     {
-      "trip_id": "3_17702620",
+      "trip_id": "3_17730796",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -12308,7 +12308,7 @@
       ]
     },
     {
-      "trip_id": "3_17702621",
+      "trip_id": "3_17730797",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -12460,7 +12460,7 @@
       ]
     },
     {
-      "trip_id": "3_17702622",
+      "trip_id": "3_17730798",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -12594,7 +12594,7 @@
       ]
     },
     {
-      "trip_id": "3_17702623",
+      "trip_id": "3_17730799",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -12809,7 +12809,7 @@
       ]
     },
     {
-      "trip_id": "3_17702624",
+      "trip_id": "3_17730800",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -13015,7 +13015,7 @@
       ]
     },
     {
-      "trip_id": "3_17702625",
+      "trip_id": "3_17730801",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -13230,7 +13230,7 @@
       ]
     },
     {
-      "trip_id": "3_17702626",
+      "trip_id": "3_17730802",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -13436,7 +13436,7 @@
       ]
     },
     {
-      "trip_id": "3_17702627",
+      "trip_id": "3_17730803",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -13651,7 +13651,7 @@
       ]
     },
     {
-      "trip_id": "3_17702628",
+      "trip_id": "3_17730804",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -13857,7 +13857,7 @@
       ]
     },
     {
-      "trip_id": "3_17702629",
+      "trip_id": "3_17730805",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -14072,7 +14072,7 @@
       ]
     },
     {
-      "trip_id": "3_17702630",
+      "trip_id": "3_17730806",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -14278,7 +14278,7 @@
       ]
     },
     {
-      "trip_id": "3_17702631",
+      "trip_id": "3_17730807",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -14493,7 +14493,7 @@
       ]
     },
     {
-      "trip_id": "3_17702632",
+      "trip_id": "3_17730808",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -14699,7 +14699,7 @@
       ]
     },
     {
-      "trip_id": "3_17702633",
+      "trip_id": "3_17730809",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -14914,7 +14914,7 @@
       ]
     },
     {
-      "trip_id": "3_17702634",
+      "trip_id": "3_17730810",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -15120,7 +15120,7 @@
       ]
     },
     {
-      "trip_id": "3_17702635",
+      "trip_id": "3_17730811",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -15335,7 +15335,7 @@
       ]
     },
     {
-      "trip_id": "3_17702636",
+      "trip_id": "3_17730812",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -15541,7 +15541,7 @@
       ]
     },
     {
-      "trip_id": "3_17702637",
+      "trip_id": "3_17730813",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -15756,7 +15756,7 @@
       ]
     },
     {
-      "trip_id": "3_17702638",
+      "trip_id": "3_17730814",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -15962,7 +15962,7 @@
       ]
     },
     {
-      "trip_id": "3_17702639",
+      "trip_id": "3_17730815",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -16177,7 +16177,7 @@
       ]
     },
     {
-      "trip_id": "3_17702640",
+      "trip_id": "3_17730816",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "3",
@@ -16383,7 +16383,7 @@
       ]
     },
     {
-      "trip_id": "3_17702641",
+      "trip_id": "3_17730817",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -16598,7 +16598,7 @@
       ]
     },
     {
-      "trip_id": "3_17702642",
+      "trip_id": "3_17730818",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -16741,7 +16741,7 @@
       ]
     },
     {
-      "trip_id": "4_17706993",
+      "trip_id": "4_17735173",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -16893,7 +16893,7 @@
       ]
     },
     {
-      "trip_id": "4_17706994",
+      "trip_id": "4_17735174",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -17099,7 +17099,7 @@
       ]
     },
     {
-      "trip_id": "4_17706995",
+      "trip_id": "4_17735175",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -17314,7 +17314,7 @@
       ]
     },
     {
-      "trip_id": "4_17706996",
+      "trip_id": "4_17735176",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -17520,7 +17520,7 @@
       ]
     },
     {
-      "trip_id": "4_17706997",
+      "trip_id": "4_17735177",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -17735,7 +17735,7 @@
       ]
     },
     {
-      "trip_id": "4_17706998",
+      "trip_id": "4_17735178",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -17941,7 +17941,7 @@
       ]
     },
     {
-      "trip_id": "4_17706999",
+      "trip_id": "4_17735179",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -18156,7 +18156,7 @@
       ]
     },
     {
-      "trip_id": "4_17707000",
+      "trip_id": "4_17735180",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -18362,7 +18362,7 @@
       ]
     },
     {
-      "trip_id": "4_17707001",
+      "trip_id": "4_17735181",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -18577,7 +18577,7 @@
       ]
     },
     {
-      "trip_id": "4_17707002",
+      "trip_id": "4_17735182",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -18783,7 +18783,7 @@
       ]
     },
     {
-      "trip_id": "4_17707003",
+      "trip_id": "4_17735183",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -18998,7 +18998,7 @@
       ]
     },
     {
-      "trip_id": "4_17707004",
+      "trip_id": "4_17735184",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -19204,7 +19204,7 @@
       ]
     },
     {
-      "trip_id": "4_17707005",
+      "trip_id": "4_17735185",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -19419,7 +19419,7 @@
       ]
     },
     {
-      "trip_id": "4_17707006",
+      "trip_id": "4_17735186",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -19562,7 +19562,7 @@
       ]
     },
     {
-      "trip_id": "4_17707007",
+      "trip_id": "4_17735187",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -19696,7 +19696,7 @@
       ]
     },
     {
-      "trip_id": "4_17707008",
+      "trip_id": "4_17735188",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -19911,7 +19911,7 @@
       ]
     },
     {
-      "trip_id": "4_17707009",
+      "trip_id": "4_17735189",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -20117,7 +20117,7 @@
       ]
     },
     {
-      "trip_id": "4_17707010",
+      "trip_id": "4_17735190",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -20332,7 +20332,7 @@
       ]
     },
     {
-      "trip_id": "4_17707011",
+      "trip_id": "4_17735191",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -20538,7 +20538,7 @@
       ]
     },
     {
-      "trip_id": "4_17707012",
+      "trip_id": "4_17735192",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -20753,7 +20753,7 @@
       ]
     },
     {
-      "trip_id": "4_17707013",
+      "trip_id": "4_17735193",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -20959,7 +20959,7 @@
       ]
     },
     {
-      "trip_id": "4_17707014",
+      "trip_id": "4_17735194",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -21174,7 +21174,7 @@
       ]
     },
     {
-      "trip_id": "4_17707015",
+      "trip_id": "4_17735195",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -21380,7 +21380,7 @@
       ]
     },
     {
-      "trip_id": "4_17707016",
+      "trip_id": "4_17735196",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -21595,7 +21595,7 @@
       ]
     },
     {
-      "trip_id": "4_17707017",
+      "trip_id": "4_17735197",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -21801,7 +21801,7 @@
       ]
     },
     {
-      "trip_id": "4_17707018",
+      "trip_id": "4_17735198",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -22016,7 +22016,7 @@
       ]
     },
     {
-      "trip_id": "4_17707019",
+      "trip_id": "4_17735199",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -22222,7 +22222,7 @@
       ]
     },
     {
-      "trip_id": "4_17707020",
+      "trip_id": "4_17735200",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -22437,7 +22437,7 @@
       ]
     },
     {
-      "trip_id": "4_17707021",
+      "trip_id": "4_17735201",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -22643,7 +22643,7 @@
       ]
     },
     {
-      "trip_id": "4_17707022",
+      "trip_id": "4_17735202",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -22858,7 +22858,7 @@
       ]
     },
     {
-      "trip_id": "4_17707023",
+      "trip_id": "4_17735203",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -23064,7 +23064,7 @@
       ]
     },
     {
-      "trip_id": "4_17707024",
+      "trip_id": "4_17735204",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -23216,7 +23216,7 @@
       ]
     },
     {
-      "trip_id": "4_17707025",
+      "trip_id": "4_17735205",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -23368,7 +23368,7 @@
       ]
     },
     {
-      "trip_id": "4_17707026",
+      "trip_id": "4_17735206",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -23574,7 +23574,7 @@
       ]
     },
     {
-      "trip_id": "4_17707027",
+      "trip_id": "4_17735207",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -23789,7 +23789,7 @@
       ]
     },
     {
-      "trip_id": "4_17707028",
+      "trip_id": "4_17735208",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -23995,7 +23995,7 @@
       ]
     },
     {
-      "trip_id": "4_17707029",
+      "trip_id": "4_17735209",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -24210,7 +24210,7 @@
       ]
     },
     {
-      "trip_id": "4_17707030",
+      "trip_id": "4_17735210",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -24416,7 +24416,7 @@
       ]
     },
     {
-      "trip_id": "4_17707031",
+      "trip_id": "4_17735211",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -24631,7 +24631,7 @@
       ]
     },
     {
-      "trip_id": "4_17707032",
+      "trip_id": "4_17735212",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -24837,7 +24837,7 @@
       ]
     },
     {
-      "trip_id": "4_17707033",
+      "trip_id": "4_17735213",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -25052,7 +25052,7 @@
       ]
     },
     {
-      "trip_id": "4_17707034",
+      "trip_id": "4_17735214",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -25258,7 +25258,7 @@
       ]
     },
     {
-      "trip_id": "4_17707035",
+      "trip_id": "4_17735215",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -25473,7 +25473,7 @@
       ]
     },
     {
-      "trip_id": "4_17707036",
+      "trip_id": "4_17735216",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -25679,7 +25679,7 @@
       ]
     },
     {
-      "trip_id": "4_17707037",
+      "trip_id": "4_17735217",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -25894,7 +25894,7 @@
       ]
     },
     {
-      "trip_id": "4_17707038",
+      "trip_id": "4_17735218",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -26100,7 +26100,7 @@
       ]
     },
     {
-      "trip_id": "4_17707039",
+      "trip_id": "4_17735219",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -26315,7 +26315,7 @@
       ]
     },
     {
-      "trip_id": "4_17707040",
+      "trip_id": "4_17735220",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -26521,7 +26521,7 @@
       ]
     },
     {
-      "trip_id": "4_17707041",
+      "trip_id": "4_17735221",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -26673,7 +26673,7 @@
       ]
     },
     {
-      "trip_id": "4_17707042",
+      "trip_id": "4_17735222",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -26807,7 +26807,7 @@
       ]
     },
     {
-      "trip_id": "4_17707043",
+      "trip_id": "4_17735223",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -27022,7 +27022,7 @@
       ]
     },
     {
-      "trip_id": "4_17707044",
+      "trip_id": "4_17735224",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -27228,7 +27228,7 @@
       ]
     },
     {
-      "trip_id": "4_17707045",
+      "trip_id": "4_17735225",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -27443,7 +27443,7 @@
       ]
     },
     {
-      "trip_id": "4_17707046",
+      "trip_id": "4_17735226",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -27649,7 +27649,7 @@
       ]
     },
     {
-      "trip_id": "4_17707047",
+      "trip_id": "4_17735227",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -27864,7 +27864,7 @@
       ]
     },
     {
-      "trip_id": "4_17707048",
+      "trip_id": "4_17735228",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -28070,7 +28070,7 @@
       ]
     },
     {
-      "trip_id": "4_17707049",
+      "trip_id": "4_17735229",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -28285,7 +28285,7 @@
       ]
     },
     {
-      "trip_id": "4_17707050",
+      "trip_id": "4_17735230",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -28491,7 +28491,7 @@
       ]
     },
     {
-      "trip_id": "4_17707051",
+      "trip_id": "4_17735231",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -28706,7 +28706,7 @@
       ]
     },
     {
-      "trip_id": "4_17707052",
+      "trip_id": "4_17735232",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -28912,7 +28912,7 @@
       ]
     },
     {
-      "trip_id": "4_17707053",
+      "trip_id": "4_17735233",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -29127,7 +29127,7 @@
       ]
     },
     {
-      "trip_id": "4_17707054",
+      "trip_id": "4_17735234",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -29333,7 +29333,7 @@
       ]
     },
     {
-      "trip_id": "4_17707055",
+      "trip_id": "4_17735235",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -29548,7 +29548,7 @@
       ]
     },
     {
-      "trip_id": "4_17707056",
+      "trip_id": "4_17735236",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "4",
@@ -29754,7 +29754,7 @@
       ]
     },
     {
-      "trip_id": "4_17707057",
+      "trip_id": "4_17735237",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -29969,7 +29969,7 @@
       ]
     },
     {
-      "trip_id": "4_17707058",
+      "trip_id": "4_17735238",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -30112,7 +30112,7 @@
       ]
     },
     {
-      "trip_id": "6_17712971",
+      "trip_id": "6_17741153",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -30264,7 +30264,7 @@
       ]
     },
     {
-      "trip_id": "6_17712972",
+      "trip_id": "6_17741154",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -30470,7 +30470,7 @@
       ]
     },
     {
-      "trip_id": "6_17712973",
+      "trip_id": "6_17741155",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -30685,7 +30685,7 @@
       ]
     },
     {
-      "trip_id": "6_17712974",
+      "trip_id": "6_17741156",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -30891,7 +30891,7 @@
       ]
     },
     {
-      "trip_id": "6_17712975",
+      "trip_id": "6_17741157",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -31106,7 +31106,7 @@
       ]
     },
     {
-      "trip_id": "6_17712976",
+      "trip_id": "6_17741158",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -31312,7 +31312,7 @@
       ]
     },
     {
-      "trip_id": "6_17712977",
+      "trip_id": "6_17741159",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -31527,7 +31527,7 @@
       ]
     },
     {
-      "trip_id": "6_17712978",
+      "trip_id": "6_17741160",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -31733,7 +31733,7 @@
       ]
     },
     {
-      "trip_id": "6_17712979",
+      "trip_id": "6_17741161",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -31948,7 +31948,7 @@
       ]
     },
     {
-      "trip_id": "6_17712980",
+      "trip_id": "6_17741162",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -32154,7 +32154,7 @@
       ]
     },
     {
-      "trip_id": "6_17712981",
+      "trip_id": "6_17741163",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -32369,7 +32369,7 @@
       ]
     },
     {
-      "trip_id": "6_17712982",
+      "trip_id": "6_17741164",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -32575,7 +32575,7 @@
       ]
     },
     {
-      "trip_id": "6_17712983",
+      "trip_id": "6_17741165",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -32790,7 +32790,7 @@
       ]
     },
     {
-      "trip_id": "6_17712984",
+      "trip_id": "6_17741166",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -32996,7 +32996,7 @@
       ]
     },
     {
-      "trip_id": "6_17712985",
+      "trip_id": "6_17741167",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -33211,7 +33211,7 @@
       ]
     },
     {
-      "trip_id": "6_17712986",
+      "trip_id": "6_17741168",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -33417,7 +33417,7 @@
       ]
     },
     {
-      "trip_id": "6_17712987",
+      "trip_id": "6_17741169",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -33632,7 +33632,7 @@
       ]
     },
     {
-      "trip_id": "6_17712988",
+      "trip_id": "6_17741170",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -33838,7 +33838,7 @@
       ]
     },
     {
-      "trip_id": "6_17712989",
+      "trip_id": "6_17741171",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -34053,7 +34053,7 @@
       ]
     },
     {
-      "trip_id": "6_17712990",
+      "trip_id": "6_17741172",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -34196,7 +34196,7 @@
       ]
     },
     {
-      "trip_id": "6_17712991",
+      "trip_id": "6_17741173",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -34330,7 +34330,7 @@
       ]
     },
     {
-      "trip_id": "6_17712992",
+      "trip_id": "6_17741174",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -34545,7 +34545,7 @@
       ]
     },
     {
-      "trip_id": "6_17712993",
+      "trip_id": "6_17741175",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -34751,7 +34751,7 @@
       ]
     },
     {
-      "trip_id": "6_17712994",
+      "trip_id": "6_17741176",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -34966,7 +34966,7 @@
       ]
     },
     {
-      "trip_id": "6_17712995",
+      "trip_id": "6_17741177",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -35172,7 +35172,7 @@
       ]
     },
     {
-      "trip_id": "6_17712996",
+      "trip_id": "6_17741178",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -35387,7 +35387,7 @@
       ]
     },
     {
-      "trip_id": "6_17712997",
+      "trip_id": "6_17741179",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -35593,7 +35593,7 @@
       ]
     },
     {
-      "trip_id": "6_17712998",
+      "trip_id": "6_17741180",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -35808,7 +35808,7 @@
       ]
     },
     {
-      "trip_id": "6_17712999",
+      "trip_id": "6_17741181",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -36014,7 +36014,7 @@
       ]
     },
     {
-      "trip_id": "6_17713000",
+      "trip_id": "6_17741182",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -36229,7 +36229,7 @@
       ]
     },
     {
-      "trip_id": "6_17713001",
+      "trip_id": "6_17741183",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -36435,7 +36435,7 @@
       ]
     },
     {
-      "trip_id": "6_17713002",
+      "trip_id": "6_17741184",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -36650,7 +36650,7 @@
       ]
     },
     {
-      "trip_id": "6_17713003",
+      "trip_id": "6_17741185",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -36856,7 +36856,7 @@
       ]
     },
     {
-      "trip_id": "6_17713004",
+      "trip_id": "6_17741186",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -37071,7 +37071,7 @@
       ]
     },
     {
-      "trip_id": "6_17713005",
+      "trip_id": "6_17741187",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -37277,7 +37277,7 @@
       ]
     },
     {
-      "trip_id": "6_17713006",
+      "trip_id": "6_17741188",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -37492,7 +37492,7 @@
       ]
     },
     {
-      "trip_id": "6_17713007",
+      "trip_id": "6_17741189",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -37698,7 +37698,7 @@
       ]
     },
     {
-      "trip_id": "6_17713008",
+      "trip_id": "6_17741190",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -37913,7 +37913,7 @@
       ]
     },
     {
-      "trip_id": "6_17713009",
+      "trip_id": "6_17741191",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -38119,7 +38119,7 @@
       ]
     },
     {
-      "trip_id": "6_17713010",
+      "trip_id": "6_17741192",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -38271,7 +38271,7 @@
       ]
     },
     {
-      "trip_id": "6_17713011",
+      "trip_id": "6_17741193",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -38405,7 +38405,7 @@
       ]
     },
     {
-      "trip_id": "6_17713012",
+      "trip_id": "6_17741194",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -38620,7 +38620,7 @@
       ]
     },
     {
-      "trip_id": "6_17713013",
+      "trip_id": "6_17741195",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -38826,7 +38826,7 @@
       ]
     },
     {
-      "trip_id": "6_17713014",
+      "trip_id": "6_17741196",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -39041,7 +39041,7 @@
       ]
     },
     {
-      "trip_id": "6_17713015",
+      "trip_id": "6_17741197",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -39247,7 +39247,7 @@
       ]
     },
     {
-      "trip_id": "6_17713016",
+      "trip_id": "6_17741198",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -39462,7 +39462,7 @@
       ]
     },
     {
-      "trip_id": "6_17713017",
+      "trip_id": "6_17741199",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -39668,7 +39668,7 @@
       ]
     },
     {
-      "trip_id": "6_17713018",
+      "trip_id": "6_17741200",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -39883,7 +39883,7 @@
       ]
     },
     {
-      "trip_id": "6_17713019",
+      "trip_id": "6_17741201",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -40089,7 +40089,7 @@
       ]
     },
     {
-      "trip_id": "6_17713020",
+      "trip_id": "6_17741202",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -40304,7 +40304,7 @@
       ]
     },
     {
-      "trip_id": "6_17713021",
+      "trip_id": "6_17741203",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -40510,7 +40510,7 @@
       ]
     },
     {
-      "trip_id": "6_17713022",
+      "trip_id": "6_17741204",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -40725,7 +40725,7 @@
       ]
     },
     {
-      "trip_id": "6_17713023",
+      "trip_id": "6_17741205",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -40931,7 +40931,7 @@
       ]
     },
     {
-      "trip_id": "6_17713024",
+      "trip_id": "6_17741206",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -41146,7 +41146,7 @@
       ]
     },
     {
-      "trip_id": "6_17713025",
+      "trip_id": "6_17741207",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -41352,7 +41352,7 @@
       ]
     },
     {
-      "trip_id": "6_17713026",
+      "trip_id": "6_17741208",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -41567,7 +41567,7 @@
       ]
     },
     {
-      "trip_id": "6_17713027",
+      "trip_id": "6_17741209",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -41773,7 +41773,7 @@
       ]
     },
     {
-      "trip_id": "6_17713028",
+      "trip_id": "6_17741210",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -41988,7 +41988,7 @@
       ]
     },
     {
-      "trip_id": "6_17713029",
+      "trip_id": "6_17741211",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -42194,7 +42194,7 @@
       ]
     },
     {
-      "trip_id": "6_17713030",
+      "trip_id": "6_17741212",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -42409,7 +42409,7 @@
       ]
     },
     {
-      "trip_id": "6_17713031",
+      "trip_id": "6_17741213",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -42615,7 +42615,7 @@
       ]
     },
     {
-      "trip_id": "6_17713032",
+      "trip_id": "6_17741214",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -42767,7 +42767,7 @@
       ]
     },
     {
-      "trip_id": "6_17713033",
+      "trip_id": "6_17741215",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -42919,7 +42919,7 @@
       ]
     },
     {
-      "trip_id": "6_17713034",
+      "trip_id": "6_17741216",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -43125,7 +43125,7 @@
       ]
     },
     {
-      "trip_id": "6_17713035",
+      "trip_id": "6_17741217",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -43340,7 +43340,7 @@
       ]
     },
     {
-      "trip_id": "6_17713036",
+      "trip_id": "6_17741218",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -43546,7 +43546,7 @@
       ]
     },
     {
-      "trip_id": "6_17713037",
+      "trip_id": "6_17741219",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -43761,7 +43761,7 @@
       ]
     },
     {
-      "trip_id": "6_17713038",
+      "trip_id": "6_17741220",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -43967,7 +43967,7 @@
       ]
     },
     {
-      "trip_id": "6_17713039",
+      "trip_id": "6_17741221",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -44182,7 +44182,7 @@
       ]
     },
     {
-      "trip_id": "6_17713040",
+      "trip_id": "6_17741222",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -44388,7 +44388,7 @@
       ]
     },
     {
-      "trip_id": "6_17713041",
+      "trip_id": "6_17741223",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -44603,7 +44603,7 @@
       ]
     },
     {
-      "trip_id": "6_17713042",
+      "trip_id": "6_17741224",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -44809,7 +44809,7 @@
       ]
     },
     {
-      "trip_id": "6_17713043",
+      "trip_id": "6_17741225",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -45024,7 +45024,7 @@
       ]
     },
     {
-      "trip_id": "6_17713044",
+      "trip_id": "6_17741226",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -45230,7 +45230,7 @@
       ]
     },
     {
-      "trip_id": "6_17713045",
+      "trip_id": "6_17741227",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -45445,7 +45445,7 @@
       ]
     },
     {
-      "trip_id": "6_17713046",
+      "trip_id": "6_17741228",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -45651,7 +45651,7 @@
       ]
     },
     {
-      "trip_id": "6_17713047",
+      "trip_id": "6_17741229",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -45866,7 +45866,7 @@
       ]
     },
     {
-      "trip_id": "6_17713048",
+      "trip_id": "6_17741230",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -46072,7 +46072,7 @@
       ]
     },
     {
-      "trip_id": "6_17713049",
+      "trip_id": "6_17741231",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -46287,7 +46287,7 @@
       ]
     },
     {
-      "trip_id": "6_17713050",
+      "trip_id": "6_17741232",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -46493,7 +46493,7 @@
       ]
     },
     {
-      "trip_id": "6_17713051",
+      "trip_id": "6_17741233",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -46708,7 +46708,7 @@
       ]
     },
     {
-      "trip_id": "6_17713052",
+      "trip_id": "6_17741234",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "6",
@@ -46914,7 +46914,7 @@
       ]
     },
     {
-      "trip_id": "6_17713053",
+      "trip_id": "6_17741235",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -47129,7 +47129,7 @@
       ]
     },
     {
-      "trip_id": "6_17713054",
+      "trip_id": "6_17741236",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -47272,7 +47272,7 @@
       ]
     },
     {
-      "trip_id": "8_17719797",
+      "trip_id": "8_17747982",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -47424,7 +47424,7 @@
       ]
     },
     {
-      "trip_id": "8_17719798",
+      "trip_id": "8_17747983",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -47630,7 +47630,7 @@
       ]
     },
     {
-      "trip_id": "8_17719799",
+      "trip_id": "8_17747984",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -47845,7 +47845,7 @@
       ]
     },
     {
-      "trip_id": "8_17719800",
+      "trip_id": "8_17747985",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -48051,7 +48051,7 @@
       ]
     },
     {
-      "trip_id": "8_17719801",
+      "trip_id": "8_17747986",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -48266,7 +48266,7 @@
       ]
     },
     {
-      "trip_id": "8_17719802",
+      "trip_id": "8_17747987",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -48472,7 +48472,7 @@
       ]
     },
     {
-      "trip_id": "8_17719803",
+      "trip_id": "8_17747988",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -48687,7 +48687,7 @@
       ]
     },
     {
-      "trip_id": "8_17719804",
+      "trip_id": "8_17747989",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -48893,7 +48893,7 @@
       ]
     },
     {
-      "trip_id": "8_17719805",
+      "trip_id": "8_17747990",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -49108,7 +49108,7 @@
       ]
     },
     {
-      "trip_id": "8_17719806",
+      "trip_id": "8_17747991",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -49314,7 +49314,7 @@
       ]
     },
     {
-      "trip_id": "8_17719807",
+      "trip_id": "8_17747992",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -49529,7 +49529,7 @@
       ]
     },
     {
-      "trip_id": "8_17719808",
+      "trip_id": "8_17747993",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -49735,7 +49735,7 @@
       ]
     },
     {
-      "trip_id": "8_17719809",
+      "trip_id": "8_17747994",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -49950,7 +49950,7 @@
       ]
     },
     {
-      "trip_id": "8_17719810",
+      "trip_id": "8_17747995",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -50156,7 +50156,7 @@
       ]
     },
     {
-      "trip_id": "8_17719811",
+      "trip_id": "8_17747996",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -50371,7 +50371,7 @@
       ]
     },
     {
-      "trip_id": "8_17719812",
+      "trip_id": "8_17747997",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -50577,7 +50577,7 @@
       ]
     },
     {
-      "trip_id": "8_17719813",
+      "trip_id": "8_17747998",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -50792,7 +50792,7 @@
       ]
     },
     {
-      "trip_id": "8_17719814",
+      "trip_id": "8_17747999",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -50998,7 +50998,7 @@
       ]
     },
     {
-      "trip_id": "8_17719815",
+      "trip_id": "8_17748000",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -51213,7 +51213,7 @@
       ]
     },
     {
-      "trip_id": "8_17719816",
+      "trip_id": "8_17748001",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -51356,7 +51356,7 @@
       ]
     },
     {
-      "trip_id": "8_17719817",
+      "trip_id": "8_17748002",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -51490,7 +51490,7 @@
       ]
     },
     {
-      "trip_id": "8_17719818",
+      "trip_id": "8_17748003",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -51705,7 +51705,7 @@
       ]
     },
     {
-      "trip_id": "8_17719819",
+      "trip_id": "8_17748004",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -51911,7 +51911,7 @@
       ]
     },
     {
-      "trip_id": "8_17719820",
+      "trip_id": "8_17748005",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -52126,7 +52126,7 @@
       ]
     },
     {
-      "trip_id": "8_17719821",
+      "trip_id": "8_17748006",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -52332,7 +52332,7 @@
       ]
     },
     {
-      "trip_id": "8_17719822",
+      "trip_id": "8_17748007",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -52547,7 +52547,7 @@
       ]
     },
     {
-      "trip_id": "8_17719823",
+      "trip_id": "8_17748008",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -52753,7 +52753,7 @@
       ]
     },
     {
-      "trip_id": "8_17719824",
+      "trip_id": "8_17748009",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -52968,7 +52968,7 @@
       ]
     },
     {
-      "trip_id": "8_17719825",
+      "trip_id": "8_17748010",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -53174,7 +53174,7 @@
       ]
     },
     {
-      "trip_id": "8_17719826",
+      "trip_id": "8_17748011",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -53389,7 +53389,7 @@
       ]
     },
     {
-      "trip_id": "8_17719827",
+      "trip_id": "8_17748012",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -53595,7 +53595,7 @@
       ]
     },
     {
-      "trip_id": "8_17719828",
+      "trip_id": "8_17748013",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -53810,7 +53810,7 @@
       ]
     },
     {
-      "trip_id": "8_17719829",
+      "trip_id": "8_17748014",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -54016,7 +54016,7 @@
       ]
     },
     {
-      "trip_id": "8_17719830",
+      "trip_id": "8_17748015",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -54231,7 +54231,7 @@
       ]
     },
     {
-      "trip_id": "8_17719831",
+      "trip_id": "8_17748016",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -54437,7 +54437,7 @@
       ]
     },
     {
-      "trip_id": "8_17719832",
+      "trip_id": "8_17748017",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -54652,7 +54652,7 @@
       ]
     },
     {
-      "trip_id": "8_17719833",
+      "trip_id": "8_17748018",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -54858,7 +54858,7 @@
       ]
     },
     {
-      "trip_id": "8_17719834",
+      "trip_id": "8_17748019",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -55073,7 +55073,7 @@
       ]
     },
     {
-      "trip_id": "8_17719835",
+      "trip_id": "8_17748020",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -55279,7 +55279,7 @@
       ]
     },
     {
-      "trip_id": "8_17719836",
+      "trip_id": "8_17748021",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -55431,7 +55431,7 @@
       ]
     },
     {
-      "trip_id": "8_17719837",
+      "trip_id": "8_17748022",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -55565,7 +55565,7 @@
       ]
     },
     {
-      "trip_id": "8_17719838",
+      "trip_id": "8_17748023",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -55780,7 +55780,7 @@
       ]
     },
     {
-      "trip_id": "8_17719839",
+      "trip_id": "8_17748024",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -55986,7 +55986,7 @@
       ]
     },
     {
-      "trip_id": "8_17719840",
+      "trip_id": "8_17748025",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -56201,7 +56201,7 @@
       ]
     },
     {
-      "trip_id": "8_17719841",
+      "trip_id": "8_17748026",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -56407,7 +56407,7 @@
       ]
     },
     {
-      "trip_id": "8_17719842",
+      "trip_id": "8_17748027",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -56622,7 +56622,7 @@
       ]
     },
     {
-      "trip_id": "8_17719843",
+      "trip_id": "8_17748028",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -56828,7 +56828,7 @@
       ]
     },
     {
-      "trip_id": "8_17719844",
+      "trip_id": "8_17748029",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -57043,7 +57043,7 @@
       ]
     },
     {
-      "trip_id": "8_17719845",
+      "trip_id": "8_17748030",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -57249,7 +57249,7 @@
       ]
     },
     {
-      "trip_id": "8_17719846",
+      "trip_id": "8_17748031",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -57464,7 +57464,7 @@
       ]
     },
     {
-      "trip_id": "8_17719847",
+      "trip_id": "8_17748032",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -57670,7 +57670,7 @@
       ]
     },
     {
-      "trip_id": "8_17719848",
+      "trip_id": "8_17748033",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -57885,7 +57885,7 @@
       ]
     },
     {
-      "trip_id": "8_17719849",
+      "trip_id": "8_17748034",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -58091,7 +58091,7 @@
       ]
     },
     {
-      "trip_id": "8_17719850",
+      "trip_id": "8_17748035",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -58306,7 +58306,7 @@
       ]
     },
     {
-      "trip_id": "8_17719851",
+      "trip_id": "8_17748036",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -58512,7 +58512,7 @@
       ]
     },
     {
-      "trip_id": "8_17719852",
+      "trip_id": "8_17748037",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -58727,7 +58727,7 @@
       ]
     },
     {
-      "trip_id": "8_17719853",
+      "trip_id": "8_17748038",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -58933,7 +58933,7 @@
       ]
     },
     {
-      "trip_id": "8_17719854",
+      "trip_id": "8_17748039",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -59148,7 +59148,7 @@
       ]
     },
     {
-      "trip_id": "8_17719855",
+      "trip_id": "8_17748040",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -59354,7 +59354,7 @@
       ]
     },
     {
-      "trip_id": "8_17719856",
+      "trip_id": "8_17748041",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -59569,7 +59569,7 @@
       ]
     },
     {
-      "trip_id": "8_17719857",
+      "trip_id": "8_17748042",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -59775,7 +59775,7 @@
       ]
     },
     {
-      "trip_id": "8_17719858",
+      "trip_id": "8_17748043",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -59927,7 +59927,7 @@
       ]
     },
     {
-      "trip_id": "8_17719859",
+      "trip_id": "8_17748044",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -60079,7 +60079,7 @@
       ]
     },
     {
-      "trip_id": "8_17719860",
+      "trip_id": "8_17748045",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -60285,7 +60285,7 @@
       ]
     },
     {
-      "trip_id": "8_17719861",
+      "trip_id": "8_17748046",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -60500,7 +60500,7 @@
       ]
     },
     {
-      "trip_id": "8_17719862",
+      "trip_id": "8_17748047",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -60706,7 +60706,7 @@
       ]
     },
     {
-      "trip_id": "8_17719863",
+      "trip_id": "8_17748048",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -60921,7 +60921,7 @@
       ]
     },
     {
-      "trip_id": "8_17719864",
+      "trip_id": "8_17748049",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -61127,7 +61127,7 @@
       ]
     },
     {
-      "trip_id": "8_17719865",
+      "trip_id": "8_17748050",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -61342,7 +61342,7 @@
       ]
     },
     {
-      "trip_id": "8_17719866",
+      "trip_id": "8_17748051",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -61548,7 +61548,7 @@
       ]
     },
     {
-      "trip_id": "8_17719867",
+      "trip_id": "8_17748052",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -61763,7 +61763,7 @@
       ]
     },
     {
-      "trip_id": "8_17719868",
+      "trip_id": "8_17748053",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -61969,7 +61969,7 @@
       ]
     },
     {
-      "trip_id": "8_17719869",
+      "trip_id": "8_17748054",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -62184,7 +62184,7 @@
       ]
     },
     {
-      "trip_id": "8_17719870",
+      "trip_id": "8_17748055",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -62390,7 +62390,7 @@
       ]
     },
     {
-      "trip_id": "8_17719871",
+      "trip_id": "8_17748056",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -62605,7 +62605,7 @@
       ]
     },
     {
-      "trip_id": "8_17719872",
+      "trip_id": "8_17748057",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -62811,7 +62811,7 @@
       ]
     },
     {
-      "trip_id": "8_17719873",
+      "trip_id": "8_17748058",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -63026,7 +63026,7 @@
       ]
     },
     {
-      "trip_id": "8_17719874",
+      "trip_id": "8_17748059",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -63232,7 +63232,7 @@
       ]
     },
     {
-      "trip_id": "8_17719875",
+      "trip_id": "8_17748060",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -63447,7 +63447,7 @@
       ]
     },
     {
-      "trip_id": "8_17719876",
+      "trip_id": "8_17748061",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -63653,7 +63653,7 @@
       ]
     },
     {
-      "trip_id": "8_17719877",
+      "trip_id": "8_17748062",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -63868,7 +63868,7 @@
       ]
     },
     {
-      "trip_id": "8_17719878",
+      "trip_id": "8_17748063",
       "direction_id": "1",
       "headsign": "KUŹNIKI",
       "service_id": "8",
@@ -64074,7 +64074,7 @@
       ]
     },
     {
-      "trip_id": "8_17719879",
+      "trip_id": "8_17748064",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -64289,7 +64289,7 @@
       ]
     },
     {
-      "trip_id": "8_17719880",
+      "trip_id": "8_17748065",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

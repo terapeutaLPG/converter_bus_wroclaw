@@ -2,7 +2,7 @@
   "line": "253",
   "trips": [
     {
-      "trip_id": "3_17702960",
+      "trip_id": "3_17731135",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "3",
@@ -541,7 +541,7 @@
       ]
     },
     {
-      "trip_id": "3_17702961",
+      "trip_id": "3_17731136",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -1080,7 +1080,7 @@
       ]
     },
     {
-      "trip_id": "3_17702968",
+      "trip_id": "3_17731143",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "3",
@@ -1619,7 +1619,7 @@
       ]
     },
     {
-      "trip_id": "3_17702969",
+      "trip_id": "3_17731144",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -1879,7 +1879,7 @@
       ]
     },
     {
-      "trip_id": "3_17702978",
+      "trip_id": "3_17731153",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "3",
@@ -2418,7 +2418,7 @@
       ]
     },
     {
-      "trip_id": "3_17702979",
+      "trip_id": "3_17731154",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2687,7 +2687,7 @@
       ]
     },
     {
-      "trip_id": "3_17702983",
+      "trip_id": "3_17731158",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "3",
@@ -2767,7 +2767,7 @@
       ]
     },
     {
-      "trip_id": "3_17702984",
+      "trip_id": "3_17731159",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -3306,7 +3306,7 @@
       ]
     },
     {
-      "trip_id": "3_17702994",
+      "trip_id": "3_17731169",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -3737,7 +3737,7 @@
       ]
     },
     {
-      "trip_id": "3_17703180",
+      "trip_id": "3_17731354",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "3",
@@ -3925,7 +3925,7 @@
       ]
     },
     {
-      "trip_id": "3_17703181",
+      "trip_id": "3_17731355",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -4464,7 +4464,7 @@
       ]
     },
     {
-      "trip_id": "3_17703188",
+      "trip_id": "3_17731362",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "3",
@@ -5003,7 +5003,7 @@
       ]
     },
     {
-      "trip_id": "3_17703189",
+      "trip_id": "3_17731363",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -5542,7 +5542,7 @@
       ]
     },
     {
-      "trip_id": "3_17703199",
+      "trip_id": "3_17731373",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5757,7 +5757,7 @@
       ]
     },
     {
-      "trip_id": "4_17707335",
+      "trip_id": "4_17735514",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -5900,7 +5900,7 @@
       ]
     },
     {
-      "trip_id": "4_17707372",
+      "trip_id": "4_17735551",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "4",
@@ -6439,7 +6439,7 @@
       ]
     },
     {
-      "trip_id": "4_17707373",
+      "trip_id": "4_17735552",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -6978,7 +6978,7 @@
       ]
     },
     {
-      "trip_id": "4_17707380",
+      "trip_id": "4_17735559",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "4",
@@ -7517,7 +7517,7 @@
       ]
     },
     {
-      "trip_id": "4_17707381",
+      "trip_id": "4_17735560",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -7777,7 +7777,7 @@
       ]
     },
     {
-      "trip_id": "4_17707390",
+      "trip_id": "4_17735569",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "4",
@@ -8316,7 +8316,7 @@
       ]
     },
     {
-      "trip_id": "4_17707391",
+      "trip_id": "4_17735570",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -8585,7 +8585,7 @@
       ]
     },
     {
-      "trip_id": "4_17707395",
+      "trip_id": "4_17735574",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "4",
@@ -8665,7 +8665,7 @@
       ]
     },
     {
-      "trip_id": "4_17707396",
+      "trip_id": "4_17735575",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -9204,7 +9204,7 @@
       ]
     },
     {
-      "trip_id": "4_17707406",
+      "trip_id": "4_17735585",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -9635,7 +9635,7 @@
       ]
     },
     {
-      "trip_id": "4_17707587",
+      "trip_id": "4_17735765",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "4",
@@ -9823,7 +9823,7 @@
       ]
     },
     {
-      "trip_id": "4_17707588",
+      "trip_id": "4_17735766",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -10362,7 +10362,7 @@
       ]
     },
     {
-      "trip_id": "4_17707595",
+      "trip_id": "4_17735773",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "4",
@@ -10901,7 +10901,7 @@
       ]
     },
     {
-      "trip_id": "4_17707596",
+      "trip_id": "4_17735774",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -11440,7 +11440,7 @@
       ]
     },
     {
-      "trip_id": "4_17707606",
+      "trip_id": "4_17735784",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -11655,7 +11655,7 @@
       ]
     },
     {
-      "trip_id": "6_17713534",
+      "trip_id": "6_17741715",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -11798,7 +11798,7 @@
       ]
     },
     {
-      "trip_id": "6_17713571",
+      "trip_id": "6_17741752",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -12337,7 +12337,7 @@
       ]
     },
     {
-      "trip_id": "6_17713572",
+      "trip_id": "6_17741753",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -12876,7 +12876,7 @@
       ]
     },
     {
-      "trip_id": "6_17713579",
+      "trip_id": "6_17741760",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -13415,7 +13415,7 @@
       ]
     },
     {
-      "trip_id": "6_17713580",
+      "trip_id": "6_17741761",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -13675,7 +13675,7 @@
       ]
     },
     {
-      "trip_id": "6_17713589",
+      "trip_id": "6_17741770",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -14214,7 +14214,7 @@
       ]
     },
     {
-      "trip_id": "6_17713590",
+      "trip_id": "6_17741771",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -14483,7 +14483,7 @@
       ]
     },
     {
-      "trip_id": "6_17713594",
+      "trip_id": "6_17741775",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -14563,7 +14563,7 @@
       ]
     },
     {
-      "trip_id": "6_17713595",
+      "trip_id": "6_17741776",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -15102,7 +15102,7 @@
       ]
     },
     {
-      "trip_id": "6_17713605",
+      "trip_id": "6_17741786",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -15533,7 +15533,7 @@
       ]
     },
     {
-      "trip_id": "6_17713777",
+      "trip_id": "6_17741957",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -15721,7 +15721,7 @@
       ]
     },
     {
-      "trip_id": "6_17713778",
+      "trip_id": "6_17741958",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -16260,7 +16260,7 @@
       ]
     },
     {
-      "trip_id": "6_17713785",
+      "trip_id": "6_17741965",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -16799,7 +16799,7 @@
       ]
     },
     {
-      "trip_id": "6_17713786",
+      "trip_id": "6_17741966",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -17338,7 +17338,7 @@
       ]
     },
     {
-      "trip_id": "6_17713796",
+      "trip_id": "6_17741976",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -17553,7 +17553,7 @@
       ]
     },
     {
-      "trip_id": "8_17720360",
+      "trip_id": "8_17748544",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -17696,7 +17696,7 @@
       ]
     },
     {
-      "trip_id": "8_17720397",
+      "trip_id": "8_17748581",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -18235,7 +18235,7 @@
       ]
     },
     {
-      "trip_id": "8_17720398",
+      "trip_id": "8_17748582",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -18774,7 +18774,7 @@
       ]
     },
     {
-      "trip_id": "8_17720405",
+      "trip_id": "8_17748589",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -19313,7 +19313,7 @@
       ]
     },
     {
-      "trip_id": "8_17720406",
+      "trip_id": "8_17748590",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -19573,7 +19573,7 @@
       ]
     },
     {
-      "trip_id": "8_17720415",
+      "trip_id": "8_17748599",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -20112,7 +20112,7 @@
       ]
     },
     {
-      "trip_id": "8_17720416",
+      "trip_id": "8_17748600",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -20381,7 +20381,7 @@
       ]
     },
     {
-      "trip_id": "8_17720420",
+      "trip_id": "8_17748604",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -20461,7 +20461,7 @@
       ]
     },
     {
-      "trip_id": "8_17720421",
+      "trip_id": "8_17748605",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -21000,7 +21000,7 @@
       ]
     },
     {
-      "trip_id": "8_17720431",
+      "trip_id": "8_17748615",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -21431,7 +21431,7 @@
       ]
     },
     {
-      "trip_id": "8_17720608",
+      "trip_id": "8_17748791",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -21619,7 +21619,7 @@
       ]
     },
     {
-      "trip_id": "8_17720609",
+      "trip_id": "8_17748792",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -22158,7 +22158,7 @@
       ]
     },
     {
-      "trip_id": "8_17720616",
+      "trip_id": "8_17748799",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -22697,7 +22697,7 @@
       ]
     },
     {
-      "trip_id": "8_17720617",
+      "trip_id": "8_17748800",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -23236,7 +23236,7 @@
       ]
     },
     {
-      "trip_id": "8_17720627",
+      "trip_id": "8_17748810",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

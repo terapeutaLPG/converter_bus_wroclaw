@@ -2,7 +2,7 @@
   "line": "243",
   "trips": [
     {
-      "trip_id": "3_17702959",
+      "trip_id": "3_17731134",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -370,7 +370,7 @@
       ]
     },
     {
-      "trip_id": "3_17702962",
+      "trip_id": "3_17731137",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -774,7 +774,7 @@
       ]
     },
     {
-      "trip_id": "3_17702966",
+      "trip_id": "3_17731141",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -944,7 +944,7 @@
       ]
     },
     {
-      "trip_id": "3_17702967",
+      "trip_id": "3_17731142",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -1483,7 +1483,7 @@
       ]
     },
     {
-      "trip_id": "3_17702976",
+      "trip_id": "3_17731151",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -1653,7 +1653,7 @@
       ]
     },
     {
-      "trip_id": "3_17702977",
+      "trip_id": "3_17731152",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -2192,7 +2192,7 @@
       ]
     },
     {
-      "trip_id": "3_17702985",
+      "trip_id": "3_17731160",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -2731,7 +2731,7 @@
       ]
     },
     {
-      "trip_id": "3_17702986",
+      "trip_id": "3_17731161",
       "direction_id": "0",
       "headsign": "PILCZYCE",
       "service_id": "3",
@@ -3135,7 +3135,7 @@
       ]
     },
     {
-      "trip_id": "3_17702987",
+      "trip_id": "3_17731162",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -3377,7 +3377,7 @@
       ]
     },
     {
-      "trip_id": "3_17702992",
+      "trip_id": "3_17731167",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -3916,7 +3916,7 @@
       ]
     },
     {
-      "trip_id": "3_17702993",
+      "trip_id": "3_17731168",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -4455,7 +4455,7 @@
       ]
     },
     {
-      "trip_id": "3_17703182",
+      "trip_id": "3_17731356",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -4994,7 +4994,7 @@
       ]
     },
     {
-      "trip_id": "3_17703183",
+      "trip_id": "3_17731357",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -5182,7 +5182,7 @@
       ]
     },
     {
-      "trip_id": "3_17703190",
+      "trip_id": "3_17731364",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "3",
@@ -5721,7 +5721,7 @@
       ]
     },
     {
-      "trip_id": "4_17707371",
+      "trip_id": "4_17735550",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -6089,7 +6089,7 @@
       ]
     },
     {
-      "trip_id": "4_17707374",
+      "trip_id": "4_17735553",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -6475,7 +6475,7 @@
       ]
     },
     {
-      "trip_id": "4_17707378",
+      "trip_id": "4_17735557",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -6645,7 +6645,7 @@
       ]
     },
     {
-      "trip_id": "4_17707379",
+      "trip_id": "4_17735558",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -7184,7 +7184,7 @@
       ]
     },
     {
-      "trip_id": "4_17707388",
+      "trip_id": "4_17735567",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -7354,7 +7354,7 @@
       ]
     },
     {
-      "trip_id": "4_17707389",
+      "trip_id": "4_17735568",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -7893,7 +7893,7 @@
       ]
     },
     {
-      "trip_id": "4_17707397",
+      "trip_id": "4_17735576",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -8432,7 +8432,7 @@
       ]
     },
     {
-      "trip_id": "4_17707398",
+      "trip_id": "4_17735577",
       "direction_id": "0",
       "headsign": "PILCZYCE",
       "service_id": "4",
@@ -8836,7 +8836,7 @@
       ]
     },
     {
-      "trip_id": "4_17707399",
+      "trip_id": "4_17735578",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -9078,7 +9078,7 @@
       ]
     },
     {
-      "trip_id": "4_17707404",
+      "trip_id": "4_17735583",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -9617,7 +9617,7 @@
       ]
     },
     {
-      "trip_id": "4_17707405",
+      "trip_id": "4_17735584",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -10156,7 +10156,7 @@
       ]
     },
     {
-      "trip_id": "4_17707589",
+      "trip_id": "4_17735767",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -10695,7 +10695,7 @@
       ]
     },
     {
-      "trip_id": "4_17707590",
+      "trip_id": "4_17735768",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -10883,7 +10883,7 @@
       ]
     },
     {
-      "trip_id": "4_17707597",
+      "trip_id": "4_17735775",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "4",
@@ -11422,7 +11422,7 @@
       ]
     },
     {
-      "trip_id": "6_17713570",
+      "trip_id": "6_17741751",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -11790,7 +11790,7 @@
       ]
     },
     {
-      "trip_id": "6_17713573",
+      "trip_id": "6_17741754",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -12176,7 +12176,7 @@
       ]
     },
     {
-      "trip_id": "6_17713577",
+      "trip_id": "6_17741758",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -12346,7 +12346,7 @@
       ]
     },
     {
-      "trip_id": "6_17713578",
+      "trip_id": "6_17741759",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -12885,7 +12885,7 @@
       ]
     },
     {
-      "trip_id": "6_17713587",
+      "trip_id": "6_17741768",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -13055,7 +13055,7 @@
       ]
     },
     {
-      "trip_id": "6_17713588",
+      "trip_id": "6_17741769",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -13594,7 +13594,7 @@
       ]
     },
     {
-      "trip_id": "6_17713596",
+      "trip_id": "6_17741777",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -14133,7 +14133,7 @@
       ]
     },
     {
-      "trip_id": "6_17713597",
+      "trip_id": "6_17741778",
       "direction_id": "0",
       "headsign": "PILCZYCE",
       "service_id": "6",
@@ -14537,7 +14537,7 @@
       ]
     },
     {
-      "trip_id": "6_17713598",
+      "trip_id": "6_17741779",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -14779,7 +14779,7 @@
       ]
     },
     {
-      "trip_id": "6_17713603",
+      "trip_id": "6_17741784",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -15318,7 +15318,7 @@
       ]
     },
     {
-      "trip_id": "6_17713604",
+      "trip_id": "6_17741785",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -15857,7 +15857,7 @@
       ]
     },
     {
-      "trip_id": "6_17713779",
+      "trip_id": "6_17741959",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -16396,7 +16396,7 @@
       ]
     },
     {
-      "trip_id": "6_17713780",
+      "trip_id": "6_17741960",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -16584,7 +16584,7 @@
       ]
     },
     {
-      "trip_id": "6_17713787",
+      "trip_id": "6_17741967",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "6",
@@ -17123,7 +17123,7 @@
       ]
     },
     {
-      "trip_id": "8_17720396",
+      "trip_id": "8_17748580",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -17491,7 +17491,7 @@
       ]
     },
     {
-      "trip_id": "8_17720399",
+      "trip_id": "8_17748583",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -17877,7 +17877,7 @@
       ]
     },
     {
-      "trip_id": "8_17720403",
+      "trip_id": "8_17748587",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -18047,7 +18047,7 @@
       ]
     },
     {
-      "trip_id": "8_17720404",
+      "trip_id": "8_17748588",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -18586,7 +18586,7 @@
       ]
     },
     {
-      "trip_id": "8_17720413",
+      "trip_id": "8_17748597",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -18756,7 +18756,7 @@
       ]
     },
     {
-      "trip_id": "8_17720414",
+      "trip_id": "8_17748598",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -19295,7 +19295,7 @@
       ]
     },
     {
-      "trip_id": "8_17720422",
+      "trip_id": "8_17748606",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -19834,7 +19834,7 @@
       ]
     },
     {
-      "trip_id": "8_17720423",
+      "trip_id": "8_17748607",
       "direction_id": "0",
       "headsign": "PILCZYCE",
       "service_id": "8",
@@ -20238,7 +20238,7 @@
       ]
     },
     {
-      "trip_id": "8_17720424",
+      "trip_id": "8_17748608",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -20480,7 +20480,7 @@
       ]
     },
     {
-      "trip_id": "8_17720429",
+      "trip_id": "8_17748613",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -21019,7 +21019,7 @@
       ]
     },
     {
-      "trip_id": "8_17720430",
+      "trip_id": "8_17748614",
       "direction_id": "0",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -21558,7 +21558,7 @@
       ]
     },
     {
-      "trip_id": "8_17720610",
+      "trip_id": "8_17748793",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",
@@ -22097,7 +22097,7 @@
       ]
     },
     {
-      "trip_id": "8_17720611",
+      "trip_id": "8_17748794",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -22285,7 +22285,7 @@
       ]
     },
     {
-      "trip_id": "8_17720618",
+      "trip_id": "8_17748801",
       "direction_id": "1",
       "headsign": "KSIĘŻE WIELKIE",
       "service_id": "8",

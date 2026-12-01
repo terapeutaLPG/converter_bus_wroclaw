@@ -2,7 +2,7 @@
   "line": "K",
   "trips": [
     {
-      "trip_id": "3_17703610",
+      "trip_id": "3_17731788",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "trip_id": "3_17703611",
+      "trip_id": "3_17731789",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -351,7 +351,7 @@
       ]
     },
     {
-      "trip_id": "3_17703612",
+      "trip_id": "3_17731790",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -593,7 +593,7 @@
       ]
     },
     {
-      "trip_id": "3_17703613",
+      "trip_id": "3_17731791",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -835,7 +835,7 @@
       ]
     },
     {
-      "trip_id": "3_17703614",
+      "trip_id": "3_17731792",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -1077,7 +1077,7 @@
       ]
     },
     {
-      "trip_id": "3_17703615",
+      "trip_id": "3_17731793",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -1319,7 +1319,7 @@
       ]
     },
     {
-      "trip_id": "3_17703616",
+      "trip_id": "3_17731794",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -1561,7 +1561,7 @@
       ]
     },
     {
-      "trip_id": "3_17703617",
+      "trip_id": "3_17731795",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -1803,7 +1803,7 @@
       ]
     },
     {
-      "trip_id": "3_17703618",
+      "trip_id": "3_17731796",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -2045,7 +2045,7 @@
       ]
     },
     {
-      "trip_id": "3_17703619",
+      "trip_id": "3_17731797",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -2287,7 +2287,7 @@
       ]
     },
     {
-      "trip_id": "3_17703620",
+      "trip_id": "3_17731798",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -2529,7 +2529,7 @@
       ]
     },
     {
-      "trip_id": "3_17703621",
+      "trip_id": "3_17731799",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -2771,7 +2771,7 @@
       ]
     },
     {
-      "trip_id": "3_17703622",
+      "trip_id": "3_17731800",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -3013,7 +3013,7 @@
       ]
     },
     {
-      "trip_id": "3_17703623",
+      "trip_id": "3_17731801",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -3255,7 +3255,7 @@
       ]
     },
     {
-      "trip_id": "3_17703624",
+      "trip_id": "3_17731802",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -3497,7 +3497,7 @@
       ]
     },
     {
-      "trip_id": "3_17703625",
+      "trip_id": "3_17731803",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -3739,7 +3739,7 @@
       ]
     },
     {
-      "trip_id": "3_17703626",
+      "trip_id": "3_17731804",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -3981,7 +3981,7 @@
       ]
     },
     {
-      "trip_id": "3_17703627",
+      "trip_id": "3_17731805",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -4079,7 +4079,7 @@
       ]
     },
     {
-      "trip_id": "3_17703628",
+      "trip_id": "3_17731806",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -4285,7 +4285,7 @@
       ]
     },
     {
-      "trip_id": "3_17703629",
+      "trip_id": "3_17731807",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -4527,7 +4527,7 @@
       ]
     },
     {
-      "trip_id": "3_17703630",
+      "trip_id": "3_17731808",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -4769,7 +4769,7 @@
       ]
     },
     {
-      "trip_id": "3_17703631",
+      "trip_id": "3_17731809",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -5011,7 +5011,7 @@
       ]
     },
     {
-      "trip_id": "3_17703632",
+      "trip_id": "3_17731810",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -5253,7 +5253,7 @@
       ]
     },
     {
-      "trip_id": "3_17703633",
+      "trip_id": "3_17731811",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -5495,7 +5495,7 @@
       ]
     },
     {
-      "trip_id": "3_17703634",
+      "trip_id": "3_17731812",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -5737,7 +5737,7 @@
       ]
     },
     {
-      "trip_id": "3_17703635",
+      "trip_id": "3_17731813",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -5979,7 +5979,7 @@
       ]
     },
     {
-      "trip_id": "3_17703636",
+      "trip_id": "3_17731814",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -6221,7 +6221,7 @@
       ]
     },
     {
-      "trip_id": "3_17703637",
+      "trip_id": "3_17731815",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -6463,7 +6463,7 @@
       ]
     },
     {
-      "trip_id": "3_17703638",
+      "trip_id": "3_17731816",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -6705,7 +6705,7 @@
       ]
     },
     {
-      "trip_id": "3_17703639",
+      "trip_id": "3_17731817",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -6947,7 +6947,7 @@
       ]
     },
     {
-      "trip_id": "3_17703640",
+      "trip_id": "3_17731818",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -7189,7 +7189,7 @@
       ]
     },
     {
-      "trip_id": "3_17703641",
+      "trip_id": "3_17731819",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -7431,7 +7431,7 @@
       ]
     },
     {
-      "trip_id": "3_17703642",
+      "trip_id": "3_17731820",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -7673,7 +7673,7 @@
       ]
     },
     {
-      "trip_id": "3_17703643",
+      "trip_id": "3_17731821",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -7915,7 +7915,7 @@
       ]
     },
     {
-      "trip_id": "3_17703644",
+      "trip_id": "3_17731822",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -8157,7 +8157,7 @@
       ]
     },
     {
-      "trip_id": "3_17703645",
+      "trip_id": "3_17731823",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -8354,7 +8354,7 @@
       ]
     },
     {
-      "trip_id": "3_17703646",
+      "trip_id": "3_17731824",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -8560,7 +8560,7 @@
       ]
     },
     {
-      "trip_id": "3_17703647",
+      "trip_id": "3_17731825",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -8802,7 +8802,7 @@
       ]
     },
     {
-      "trip_id": "3_17703648",
+      "trip_id": "3_17731826",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -9044,7 +9044,7 @@
       ]
     },
     {
-      "trip_id": "3_17703649",
+      "trip_id": "3_17731827",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -9286,7 +9286,7 @@
       ]
     },
     {
-      "trip_id": "3_17703650",
+      "trip_id": "3_17731828",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -9528,7 +9528,7 @@
       ]
     },
     {
-      "trip_id": "3_17703651",
+      "trip_id": "3_17731829",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -9770,7 +9770,7 @@
       ]
     },
     {
-      "trip_id": "3_17703652",
+      "trip_id": "3_17731830",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -10012,7 +10012,7 @@
       ]
     },
     {
-      "trip_id": "3_17703653",
+      "trip_id": "3_17731831",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -10254,7 +10254,7 @@
       ]
     },
     {
-      "trip_id": "3_17703654",
+      "trip_id": "3_17731832",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -10496,7 +10496,7 @@
       ]
     },
     {
-      "trip_id": "3_17703655",
+      "trip_id": "3_17731833",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -10738,7 +10738,7 @@
       ]
     },
     {
-      "trip_id": "3_17703656",
+      "trip_id": "3_17731834",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -10980,7 +10980,7 @@
       ]
     },
     {
-      "trip_id": "3_17703657",
+      "trip_id": "3_17731835",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -11222,7 +11222,7 @@
       ]
     },
     {
-      "trip_id": "3_17703658",
+      "trip_id": "3_17731836",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -11464,7 +11464,7 @@
       ]
     },
     {
-      "trip_id": "3_17703659",
+      "trip_id": "3_17731837",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -11706,7 +11706,7 @@
       ]
     },
     {
-      "trip_id": "3_17703660",
+      "trip_id": "3_17731838",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -11948,7 +11948,7 @@
       ]
     },
     {
-      "trip_id": "3_17703661",
+      "trip_id": "3_17731839",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -12190,7 +12190,7 @@
       ]
     },
     {
-      "trip_id": "3_17703662",
+      "trip_id": "3_17731840",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -12288,7 +12288,7 @@
       ]
     },
     {
-      "trip_id": "3_17703663",
+      "trip_id": "3_17731841",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -12395,7 +12395,7 @@
       ]
     },
     {
-      "trip_id": "3_17703664",
+      "trip_id": "3_17731842",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -12637,7 +12637,7 @@
       ]
     },
     {
-      "trip_id": "3_17703665",
+      "trip_id": "3_17731843",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -12879,7 +12879,7 @@
       ]
     },
     {
-      "trip_id": "3_17703666",
+      "trip_id": "3_17731844",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -13121,7 +13121,7 @@
       ]
     },
     {
-      "trip_id": "3_17703667",
+      "trip_id": "3_17731845",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -13363,7 +13363,7 @@
       ]
     },
     {
-      "trip_id": "3_17703668",
+      "trip_id": "3_17731846",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -13605,7 +13605,7 @@
       ]
     },
     {
-      "trip_id": "3_17703669",
+      "trip_id": "3_17731847",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -13847,7 +13847,7 @@
       ]
     },
     {
-      "trip_id": "3_17703670",
+      "trip_id": "3_17731848",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -14089,7 +14089,7 @@
       ]
     },
     {
-      "trip_id": "3_17703671",
+      "trip_id": "3_17731849",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -14331,7 +14331,7 @@
       ]
     },
     {
-      "trip_id": "3_17703672",
+      "trip_id": "3_17731850",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -14573,7 +14573,7 @@
       ]
     },
     {
-      "trip_id": "3_17703673",
+      "trip_id": "3_17731851",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -14815,7 +14815,7 @@
       ]
     },
     {
-      "trip_id": "3_17703674",
+      "trip_id": "3_17731852",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -15057,7 +15057,7 @@
       ]
     },
     {
-      "trip_id": "3_17703675",
+      "trip_id": "3_17731853",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -15299,7 +15299,7 @@
       ]
     },
     {
-      "trip_id": "3_17703676",
+      "trip_id": "3_17731854",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -15541,7 +15541,7 @@
       ]
     },
     {
-      "trip_id": "3_17703677",
+      "trip_id": "3_17731855",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -15783,7 +15783,7 @@
       ]
     },
     {
-      "trip_id": "3_17703678",
+      "trip_id": "3_17731856",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -16025,7 +16025,7 @@
       ]
     },
     {
-      "trip_id": "3_17703679",
+      "trip_id": "3_17731857",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -16267,7 +16267,7 @@
       ]
     },
     {
-      "trip_id": "3_17703680",
+      "trip_id": "3_17731858",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -16365,7 +16365,7 @@
       ]
     },
     {
-      "trip_id": "3_17703684",
+      "trip_id": "3_17731862",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -16445,7 +16445,7 @@
       ]
     },
     {
-      "trip_id": "3_17703685",
+      "trip_id": "3_17731863",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -16687,7 +16687,7 @@
       ]
     },
     {
-      "trip_id": "3_17703686",
+      "trip_id": "3_17731864",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -16929,7 +16929,7 @@
       ]
     },
     {
-      "trip_id": "3_17703687",
+      "trip_id": "3_17731865",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -17171,7 +17171,7 @@
       ]
     },
     {
-      "trip_id": "3_17703688",
+      "trip_id": "3_17731866",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -17413,7 +17413,7 @@
       ]
     },
     {
-      "trip_id": "3_17703689",
+      "trip_id": "3_17731867",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -17655,7 +17655,7 @@
       ]
     },
     {
-      "trip_id": "3_17703690",
+      "trip_id": "3_17731868",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -17897,7 +17897,7 @@
       ]
     },
     {
-      "trip_id": "3_17703691",
+      "trip_id": "3_17731869",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -18139,7 +18139,7 @@
       ]
     },
     {
-      "trip_id": "3_17703692",
+      "trip_id": "3_17731870",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -18381,7 +18381,7 @@
       ]
     },
     {
-      "trip_id": "3_17703693",
+      "trip_id": "3_17731871",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -18623,7 +18623,7 @@
       ]
     },
     {
-      "trip_id": "3_17703694",
+      "trip_id": "3_17731872",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "3",
@@ -18865,7 +18865,7 @@
       ]
     },
     {
-      "trip_id": "3_17703695",
+      "trip_id": "3_17731873",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -18963,7 +18963,7 @@
       ]
     },
     {
-      "trip_id": "4_17708019",
+      "trip_id": "4_17736201",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -19070,7 +19070,7 @@
       ]
     },
     {
-      "trip_id": "4_17708020",
+      "trip_id": "4_17736202",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -19312,7 +19312,7 @@
       ]
     },
     {
-      "trip_id": "4_17708021",
+      "trip_id": "4_17736203",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -19554,7 +19554,7 @@
       ]
     },
     {
-      "trip_id": "4_17708022",
+      "trip_id": "4_17736204",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -19796,7 +19796,7 @@
       ]
     },
     {
-      "trip_id": "4_17708023",
+      "trip_id": "4_17736205",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -20038,7 +20038,7 @@
       ]
     },
     {
-      "trip_id": "4_17708024",
+      "trip_id": "4_17736206",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -20280,7 +20280,7 @@
       ]
     },
     {
-      "trip_id": "4_17708025",
+      "trip_id": "4_17736207",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -20522,7 +20522,7 @@
       ]
     },
     {
-      "trip_id": "4_17708026",
+      "trip_id": "4_17736208",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -20764,7 +20764,7 @@
       ]
     },
     {
-      "trip_id": "4_17708027",
+      "trip_id": "4_17736209",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -21006,7 +21006,7 @@
       ]
     },
     {
-      "trip_id": "4_17708028",
+      "trip_id": "4_17736210",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -21248,7 +21248,7 @@
       ]
     },
     {
-      "trip_id": "4_17708029",
+      "trip_id": "4_17736211",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -21490,7 +21490,7 @@
       ]
     },
     {
-      "trip_id": "4_17708030",
+      "trip_id": "4_17736212",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -21732,7 +21732,7 @@
       ]
     },
     {
-      "trip_id": "4_17708031",
+      "trip_id": "4_17736213",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -21974,7 +21974,7 @@
       ]
     },
     {
-      "trip_id": "4_17708032",
+      "trip_id": "4_17736214",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -22216,7 +22216,7 @@
       ]
     },
     {
-      "trip_id": "4_17708033",
+      "trip_id": "4_17736215",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -22458,7 +22458,7 @@
       ]
     },
     {
-      "trip_id": "4_17708034",
+      "trip_id": "4_17736216",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -22700,7 +22700,7 @@
       ]
     },
     {
-      "trip_id": "4_17708035",
+      "trip_id": "4_17736217",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -22942,7 +22942,7 @@
       ]
     },
     {
-      "trip_id": "4_17708036",
+      "trip_id": "4_17736218",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -23040,7 +23040,7 @@
       ]
     },
     {
-      "trip_id": "4_17708037",
+      "trip_id": "4_17736219",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -23246,7 +23246,7 @@
       ]
     },
     {
-      "trip_id": "4_17708038",
+      "trip_id": "4_17736220",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -23488,7 +23488,7 @@
       ]
     },
     {
-      "trip_id": "4_17708039",
+      "trip_id": "4_17736221",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -23730,7 +23730,7 @@
       ]
     },
     {
-      "trip_id": "4_17708040",
+      "trip_id": "4_17736222",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -23972,7 +23972,7 @@
       ]
     },
     {
-      "trip_id": "4_17708041",
+      "trip_id": "4_17736223",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -24214,7 +24214,7 @@
       ]
     },
     {
-      "trip_id": "4_17708042",
+      "trip_id": "4_17736224",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -24456,7 +24456,7 @@
       ]
     },
     {
-      "trip_id": "4_17708043",
+      "trip_id": "4_17736225",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -24698,7 +24698,7 @@
       ]
     },
     {
-      "trip_id": "4_17708044",
+      "trip_id": "4_17736226",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -24940,7 +24940,7 @@
       ]
     },
     {
-      "trip_id": "4_17708045",
+      "trip_id": "4_17736227",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -25182,7 +25182,7 @@
       ]
     },
     {
-      "trip_id": "4_17708046",
+      "trip_id": "4_17736228",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -25424,7 +25424,7 @@
       ]
     },
     {
-      "trip_id": "4_17708047",
+      "trip_id": "4_17736229",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -25666,7 +25666,7 @@
       ]
     },
     {
-      "trip_id": "4_17708048",
+      "trip_id": "4_17736230",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -25908,7 +25908,7 @@
       ]
     },
     {
-      "trip_id": "4_17708049",
+      "trip_id": "4_17736231",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -26150,7 +26150,7 @@
       ]
     },
     {
-      "trip_id": "4_17708050",
+      "trip_id": "4_17736232",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -26392,7 +26392,7 @@
       ]
     },
     {
-      "trip_id": "4_17708051",
+      "trip_id": "4_17736233",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -26634,7 +26634,7 @@
       ]
     },
     {
-      "trip_id": "4_17708052",
+      "trip_id": "4_17736234",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -26876,7 +26876,7 @@
       ]
     },
     {
-      "trip_id": "4_17708053",
+      "trip_id": "4_17736235",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -27118,7 +27118,7 @@
       ]
     },
     {
-      "trip_id": "4_17708054",
+      "trip_id": "4_17736236",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -27315,7 +27315,7 @@
       ]
     },
     {
-      "trip_id": "4_17708055",
+      "trip_id": "4_17736237",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -27521,7 +27521,7 @@
       ]
     },
     {
-      "trip_id": "4_17708056",
+      "trip_id": "4_17736238",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -27763,7 +27763,7 @@
       ]
     },
     {
-      "trip_id": "4_17708057",
+      "trip_id": "4_17736239",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -28005,7 +28005,7 @@
       ]
     },
     {
-      "trip_id": "4_17708058",
+      "trip_id": "4_17736240",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -28247,7 +28247,7 @@
       ]
     },
     {
-      "trip_id": "4_17708059",
+      "trip_id": "4_17736241",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -28489,7 +28489,7 @@
       ]
     },
     {
-      "trip_id": "4_17708060",
+      "trip_id": "4_17736242",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -28731,7 +28731,7 @@
       ]
     },
     {
-      "trip_id": "4_17708061",
+      "trip_id": "4_17736243",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -28973,7 +28973,7 @@
       ]
     },
     {
-      "trip_id": "4_17708062",
+      "trip_id": "4_17736244",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -29215,7 +29215,7 @@
       ]
     },
     {
-      "trip_id": "4_17708063",
+      "trip_id": "4_17736245",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -29457,7 +29457,7 @@
       ]
     },
     {
-      "trip_id": "4_17708064",
+      "trip_id": "4_17736246",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -29699,7 +29699,7 @@
       ]
     },
     {
-      "trip_id": "4_17708065",
+      "trip_id": "4_17736247",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -29941,7 +29941,7 @@
       ]
     },
     {
-      "trip_id": "4_17708066",
+      "trip_id": "4_17736248",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -30183,7 +30183,7 @@
       ]
     },
     {
-      "trip_id": "4_17708067",
+      "trip_id": "4_17736249",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -30425,7 +30425,7 @@
       ]
     },
     {
-      "trip_id": "4_17708068",
+      "trip_id": "4_17736250",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -30667,7 +30667,7 @@
       ]
     },
     {
-      "trip_id": "4_17708069",
+      "trip_id": "4_17736251",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -30909,7 +30909,7 @@
       ]
     },
     {
-      "trip_id": "4_17708070",
+      "trip_id": "4_17736252",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -31151,7 +31151,7 @@
       ]
     },
     {
-      "trip_id": "4_17708071",
+      "trip_id": "4_17736253",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -31249,7 +31249,7 @@
       ]
     },
     {
-      "trip_id": "4_17708072",
+      "trip_id": "4_17736254",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -31356,7 +31356,7 @@
       ]
     },
     {
-      "trip_id": "4_17708073",
+      "trip_id": "4_17736255",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -31598,7 +31598,7 @@
       ]
     },
     {
-      "trip_id": "4_17708074",
+      "trip_id": "4_17736256",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -31840,7 +31840,7 @@
       ]
     },
     {
-      "trip_id": "4_17708075",
+      "trip_id": "4_17736257",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -32082,7 +32082,7 @@
       ]
     },
     {
-      "trip_id": "4_17708076",
+      "trip_id": "4_17736258",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -32324,7 +32324,7 @@
       ]
     },
     {
-      "trip_id": "4_17708077",
+      "trip_id": "4_17736259",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -32566,7 +32566,7 @@
       ]
     },
     {
-      "trip_id": "4_17708078",
+      "trip_id": "4_17736260",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -32808,7 +32808,7 @@
       ]
     },
     {
-      "trip_id": "4_17708079",
+      "trip_id": "4_17736261",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -33050,7 +33050,7 @@
       ]
     },
     {
-      "trip_id": "4_17708080",
+      "trip_id": "4_17736262",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -33292,7 +33292,7 @@
       ]
     },
     {
-      "trip_id": "4_17708081",
+      "trip_id": "4_17736263",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -33534,7 +33534,7 @@
       ]
     },
     {
-      "trip_id": "4_17708082",
+      "trip_id": "4_17736264",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -33776,7 +33776,7 @@
       ]
     },
     {
-      "trip_id": "4_17708083",
+      "trip_id": "4_17736265",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -34018,7 +34018,7 @@
       ]
     },
     {
-      "trip_id": "4_17708084",
+      "trip_id": "4_17736266",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -34260,7 +34260,7 @@
       ]
     },
     {
-      "trip_id": "4_17708085",
+      "trip_id": "4_17736267",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -34502,7 +34502,7 @@
       ]
     },
     {
-      "trip_id": "4_17708086",
+      "trip_id": "4_17736268",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -34744,7 +34744,7 @@
       ]
     },
     {
-      "trip_id": "4_17708087",
+      "trip_id": "4_17736269",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -34986,7 +34986,7 @@
       ]
     },
     {
-      "trip_id": "4_17708088",
+      "trip_id": "4_17736270",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -35228,7 +35228,7 @@
       ]
     },
     {
-      "trip_id": "4_17708089",
+      "trip_id": "4_17736271",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -35326,7 +35326,7 @@
       ]
     },
     {
-      "trip_id": "4_17708093",
+      "trip_id": "4_17736275",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -35406,7 +35406,7 @@
       ]
     },
     {
-      "trip_id": "4_17708094",
+      "trip_id": "4_17736276",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -35648,7 +35648,7 @@
       ]
     },
     {
-      "trip_id": "4_17708095",
+      "trip_id": "4_17736277",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -35890,7 +35890,7 @@
       ]
     },
     {
-      "trip_id": "4_17708096",
+      "trip_id": "4_17736278",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -36132,7 +36132,7 @@
       ]
     },
     {
-      "trip_id": "4_17708097",
+      "trip_id": "4_17736279",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -36374,7 +36374,7 @@
       ]
     },
     {
-      "trip_id": "4_17708098",
+      "trip_id": "4_17736280",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -36616,7 +36616,7 @@
       ]
     },
     {
-      "trip_id": "4_17708099",
+      "trip_id": "4_17736281",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -36858,7 +36858,7 @@
       ]
     },
     {
-      "trip_id": "4_17708100",
+      "trip_id": "4_17736282",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -37100,7 +37100,7 @@
       ]
     },
     {
-      "trip_id": "4_17708101",
+      "trip_id": "4_17736283",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -37342,7 +37342,7 @@
       ]
     },
     {
-      "trip_id": "4_17708102",
+      "trip_id": "4_17736284",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -37584,7 +37584,7 @@
       ]
     },
     {
-      "trip_id": "4_17708103",
+      "trip_id": "4_17736285",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "4",
@@ -37826,7 +37826,7 @@
       ]
     },
     {
-      "trip_id": "4_17708104",
+      "trip_id": "4_17736286",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -37924,7 +37924,7 @@
       ]
     },
     {
-      "trip_id": "6_17714770",
+      "trip_id": "6_17742955",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -38130,7 +38130,7 @@
       ]
     },
     {
-      "trip_id": "6_17714771",
+      "trip_id": "6_17742956",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -38372,7 +38372,7 @@
       ]
     },
     {
-      "trip_id": "6_17714772",
+      "trip_id": "6_17742957",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -38614,7 +38614,7 @@
       ]
     },
     {
-      "trip_id": "6_17714773",
+      "trip_id": "6_17742958",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -38856,7 +38856,7 @@
       ]
     },
     {
-      "trip_id": "6_17714774",
+      "trip_id": "6_17742959",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -38954,7 +38954,7 @@
       ]
     },
     {
-      "trip_id": "6_17714775",
+      "trip_id": "6_17742960",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -39061,7 +39061,7 @@
       ]
     },
     {
-      "trip_id": "6_17714776",
+      "trip_id": "6_17742961",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -39303,7 +39303,7 @@
       ]
     },
     {
-      "trip_id": "6_17714777",
+      "trip_id": "6_17742962",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -39545,7 +39545,7 @@
       ]
     },
     {
-      "trip_id": "6_17714778",
+      "trip_id": "6_17742963",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -39787,7 +39787,7 @@
       ]
     },
     {
-      "trip_id": "6_17714779",
+      "trip_id": "6_17742964",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -40029,7 +40029,7 @@
       ]
     },
     {
-      "trip_id": "6_17714780",
+      "trip_id": "6_17742965",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -40271,7 +40271,7 @@
       ]
     },
     {
-      "trip_id": "6_17714781",
+      "trip_id": "6_17742966",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -40513,7 +40513,7 @@
       ]
     },
     {
-      "trip_id": "6_17714782",
+      "trip_id": "6_17742967",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -40755,7 +40755,7 @@
       ]
     },
     {
-      "trip_id": "6_17714783",
+      "trip_id": "6_17742968",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -40997,7 +40997,7 @@
       ]
     },
     {
-      "trip_id": "6_17714784",
+      "trip_id": "6_17742969",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -41239,7 +41239,7 @@
       ]
     },
     {
-      "trip_id": "6_17714785",
+      "trip_id": "6_17742970",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -41481,7 +41481,7 @@
       ]
     },
     {
-      "trip_id": "6_17714786",
+      "trip_id": "6_17742971",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -41723,7 +41723,7 @@
       ]
     },
     {
-      "trip_id": "6_17714787",
+      "trip_id": "6_17742972",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -41965,7 +41965,7 @@
       ]
     },
     {
-      "trip_id": "6_17714788",
+      "trip_id": "6_17742973",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -42207,7 +42207,7 @@
       ]
     },
     {
-      "trip_id": "6_17714789",
+      "trip_id": "6_17742974",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -42449,7 +42449,7 @@
       ]
     },
     {
-      "trip_id": "6_17714790",
+      "trip_id": "6_17742975",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -42691,7 +42691,7 @@
       ]
     },
     {
-      "trip_id": "6_17714791",
+      "trip_id": "6_17742976",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -42933,7 +42933,7 @@
       ]
     },
     {
-      "trip_id": "6_17714792",
+      "trip_id": "6_17742977",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -43031,7 +43031,7 @@
       ]
     },
     {
-      "trip_id": "6_17714793",
+      "trip_id": "6_17742978",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -43138,7 +43138,7 @@
       ]
     },
     {
-      "trip_id": "6_17714794",
+      "trip_id": "6_17742979",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -43380,7 +43380,7 @@
       ]
     },
     {
-      "trip_id": "6_17714795",
+      "trip_id": "6_17742980",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -43622,7 +43622,7 @@
       ]
     },
     {
-      "trip_id": "6_17714796",
+      "trip_id": "6_17742981",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -43864,7 +43864,7 @@
       ]
     },
     {
-      "trip_id": "6_17714797",
+      "trip_id": "6_17742982",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -44106,7 +44106,7 @@
       ]
     },
     {
-      "trip_id": "6_17714798",
+      "trip_id": "6_17742983",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -44348,7 +44348,7 @@
       ]
     },
     {
-      "trip_id": "6_17714799",
+      "trip_id": "6_17742984",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -44590,7 +44590,7 @@
       ]
     },
     {
-      "trip_id": "6_17714800",
+      "trip_id": "6_17742985",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -44832,7 +44832,7 @@
       ]
     },
     {
-      "trip_id": "6_17714801",
+      "trip_id": "6_17742986",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -45074,7 +45074,7 @@
       ]
     },
     {
-      "trip_id": "6_17714802",
+      "trip_id": "6_17742987",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -45316,7 +45316,7 @@
       ]
     },
     {
-      "trip_id": "6_17714803",
+      "trip_id": "6_17742988",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -45558,7 +45558,7 @@
       ]
     },
     {
-      "trip_id": "6_17714804",
+      "trip_id": "6_17742989",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -45800,7 +45800,7 @@
       ]
     },
     {
-      "trip_id": "6_17714805",
+      "trip_id": "6_17742990",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -46042,7 +46042,7 @@
       ]
     },
     {
-      "trip_id": "6_17714806",
+      "trip_id": "6_17742991",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -46140,7 +46140,7 @@
       ]
     },
     {
-      "trip_id": "6_17714807",
+      "trip_id": "6_17742992",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -46346,7 +46346,7 @@
       ]
     },
     {
-      "trip_id": "6_17714808",
+      "trip_id": "6_17742993",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -46588,7 +46588,7 @@
       ]
     },
     {
-      "trip_id": "6_17714809",
+      "trip_id": "6_17742994",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -46830,7 +46830,7 @@
       ]
     },
     {
-      "trip_id": "6_17714810",
+      "trip_id": "6_17742995",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -47072,7 +47072,7 @@
       ]
     },
     {
-      "trip_id": "6_17714811",
+      "trip_id": "6_17742996",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -47170,7 +47170,7 @@
       ]
     },
     {
-      "trip_id": "6_17714812",
+      "trip_id": "6_17742997",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -47376,7 +47376,7 @@
       ]
     },
     {
-      "trip_id": "6_17714813",
+      "trip_id": "6_17742998",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -47618,7 +47618,7 @@
       ]
     },
     {
-      "trip_id": "6_17714814",
+      "trip_id": "6_17742999",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -47860,7 +47860,7 @@
       ]
     },
     {
-      "trip_id": "6_17714815",
+      "trip_id": "6_17743000",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -48102,7 +48102,7 @@
       ]
     },
     {
-      "trip_id": "6_17714816",
+      "trip_id": "6_17743001",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -48344,7 +48344,7 @@
       ]
     },
     {
-      "trip_id": "6_17714817",
+      "trip_id": "6_17743002",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -48541,7 +48541,7 @@
       ]
     },
     {
-      "trip_id": "6_17714818",
+      "trip_id": "6_17743003",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -48648,7 +48648,7 @@
       ]
     },
     {
-      "trip_id": "6_17714819",
+      "trip_id": "6_17743004",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -48890,7 +48890,7 @@
       ]
     },
     {
-      "trip_id": "6_17714820",
+      "trip_id": "6_17743005",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -49132,7 +49132,7 @@
       ]
     },
     {
-      "trip_id": "6_17714821",
+      "trip_id": "6_17743006",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -49374,7 +49374,7 @@
       ]
     },
     {
-      "trip_id": "6_17714822",
+      "trip_id": "6_17743007",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -49616,7 +49616,7 @@
       ]
     },
     {
-      "trip_id": "6_17714823",
+      "trip_id": "6_17743008",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -49858,7 +49858,7 @@
       ]
     },
     {
-      "trip_id": "6_17714824",
+      "trip_id": "6_17743009",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -50100,7 +50100,7 @@
       ]
     },
     {
-      "trip_id": "6_17714825",
+      "trip_id": "6_17743010",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -50342,7 +50342,7 @@
       ]
     },
     {
-      "trip_id": "6_17714826",
+      "trip_id": "6_17743011",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -50584,7 +50584,7 @@
       ]
     },
     {
-      "trip_id": "6_17714827",
+      "trip_id": "6_17743012",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -50826,7 +50826,7 @@
       ]
     },
     {
-      "trip_id": "6_17714828",
+      "trip_id": "6_17743013",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -51068,7 +51068,7 @@
       ]
     },
     {
-      "trip_id": "6_17714829",
+      "trip_id": "6_17743014",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -51310,7 +51310,7 @@
       ]
     },
     {
-      "trip_id": "6_17714830",
+      "trip_id": "6_17743015",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -51552,7 +51552,7 @@
       ]
     },
     {
-      "trip_id": "6_17714831",
+      "trip_id": "6_17743016",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -51794,7 +51794,7 @@
       ]
     },
     {
-      "trip_id": "6_17714832",
+      "trip_id": "6_17743017",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -52036,7 +52036,7 @@
       ]
     },
     {
-      "trip_id": "6_17714833",
+      "trip_id": "6_17743018",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -52278,7 +52278,7 @@
       ]
     },
     {
-      "trip_id": "6_17714834",
+      "trip_id": "6_17743019",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -52520,7 +52520,7 @@
       ]
     },
     {
-      "trip_id": "6_17714835",
+      "trip_id": "6_17743020",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -52618,7 +52618,7 @@
       ]
     },
     {
-      "trip_id": "6_17714836",
+      "trip_id": "6_17743021",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -52824,7 +52824,7 @@
       ]
     },
     {
-      "trip_id": "6_17714837",
+      "trip_id": "6_17743022",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -53066,7 +53066,7 @@
       ]
     },
     {
-      "trip_id": "6_17714838",
+      "trip_id": "6_17743023",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -53308,7 +53308,7 @@
       ]
     },
     {
-      "trip_id": "6_17714839",
+      "trip_id": "6_17743024",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -53550,7 +53550,7 @@
       ]
     },
     {
-      "trip_id": "6_17714840",
+      "trip_id": "6_17743025",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -53792,7 +53792,7 @@
       ]
     },
     {
-      "trip_id": "6_17714841",
+      "trip_id": "6_17743026",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -54034,7 +54034,7 @@
       ]
     },
     {
-      "trip_id": "6_17714842",
+      "trip_id": "6_17743027",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -54276,7 +54276,7 @@
       ]
     },
     {
-      "trip_id": "6_17714843",
+      "trip_id": "6_17743028",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -54518,7 +54518,7 @@
       ]
     },
     {
-      "trip_id": "6_17714844",
+      "trip_id": "6_17743029",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -54760,7 +54760,7 @@
       ]
     },
     {
-      "trip_id": "6_17714845",
+      "trip_id": "6_17743030",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -55002,7 +55002,7 @@
       ]
     },
     {
-      "trip_id": "6_17714846",
+      "trip_id": "6_17743031",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -55244,7 +55244,7 @@
       ]
     },
     {
-      "trip_id": "6_17714847",
+      "trip_id": "6_17743032",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -55486,7 +55486,7 @@
       ]
     },
     {
-      "trip_id": "6_17714848",
+      "trip_id": "6_17743033",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -55728,7 +55728,7 @@
       ]
     },
     {
-      "trip_id": "6_17714849",
+      "trip_id": "6_17743034",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -55970,7 +55970,7 @@
       ]
     },
     {
-      "trip_id": "6_17714850",
+      "trip_id": "6_17743035",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -56212,7 +56212,7 @@
       ]
     },
     {
-      "trip_id": "6_17714851",
+      "trip_id": "6_17743036",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -56454,7 +56454,7 @@
       ]
     },
     {
-      "trip_id": "6_17714852",
+      "trip_id": "6_17743037",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -56696,7 +56696,7 @@
       ]
     },
     {
-      "trip_id": "6_17714853",
+      "trip_id": "6_17743038",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -56893,7 +56893,7 @@
       ]
     },
     {
-      "trip_id": "6_17714854",
+      "trip_id": "6_17743039",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -57000,7 +57000,7 @@
       ]
     },
     {
-      "trip_id": "6_17714855",
+      "trip_id": "6_17743040",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -57242,7 +57242,7 @@
       ]
     },
     {
-      "trip_id": "6_17714856",
+      "trip_id": "6_17743041",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -57484,7 +57484,7 @@
       ]
     },
     {
-      "trip_id": "6_17714857",
+      "trip_id": "6_17743042",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -57726,7 +57726,7 @@
       ]
     },
     {
-      "trip_id": "6_17714858",
+      "trip_id": "6_17743043",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -57968,7 +57968,7 @@
       ]
     },
     {
-      "trip_id": "6_17714859",
+      "trip_id": "6_17743044",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -58210,7 +58210,7 @@
       ]
     },
     {
-      "trip_id": "6_17714860",
+      "trip_id": "6_17743045",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -58452,7 +58452,7 @@
       ]
     },
     {
-      "trip_id": "6_17714861",
+      "trip_id": "6_17743046",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -58694,7 +58694,7 @@
       ]
     },
     {
-      "trip_id": "6_17714862",
+      "trip_id": "6_17743047",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -58936,7 +58936,7 @@
       ]
     },
     {
-      "trip_id": "6_17714863",
+      "trip_id": "6_17743048",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -59178,7 +59178,7 @@
       ]
     },
     {
-      "trip_id": "6_17714864",
+      "trip_id": "6_17743049",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -59420,7 +59420,7 @@
       ]
     },
     {
-      "trip_id": "6_17714865",
+      "trip_id": "6_17743050",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -59662,7 +59662,7 @@
       ]
     },
     {
-      "trip_id": "6_17714866",
+      "trip_id": "6_17743051",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -59859,7 +59859,7 @@
       ]
     },
     {
-      "trip_id": "6_17714867",
+      "trip_id": "6_17743052",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -60065,7 +60065,7 @@
       ]
     },
     {
-      "trip_id": "6_17714868",
+      "trip_id": "6_17743053",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -60307,7 +60307,7 @@
       ]
     },
     {
-      "trip_id": "6_17714869",
+      "trip_id": "6_17743054",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -60549,7 +60549,7 @@
       ]
     },
     {
-      "trip_id": "6_17714870",
+      "trip_id": "6_17743055",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -60791,7 +60791,7 @@
       ]
     },
     {
-      "trip_id": "6_17714871",
+      "trip_id": "6_17743056",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -61033,7 +61033,7 @@
       ]
     },
     {
-      "trip_id": "6_17714872",
+      "trip_id": "6_17743057",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -61230,7 +61230,7 @@
       ]
     },
     {
-      "trip_id": "6_17714873",
+      "trip_id": "6_17743058",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -61436,7 +61436,7 @@
       ]
     },
     {
-      "trip_id": "6_17714874",
+      "trip_id": "6_17743059",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -61678,7 +61678,7 @@
       ]
     },
     {
-      "trip_id": "6_17714875",
+      "trip_id": "6_17743060",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -61920,7 +61920,7 @@
       ]
     },
     {
-      "trip_id": "6_17714876",
+      "trip_id": "6_17743061",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -62162,7 +62162,7 @@
       ]
     },
     {
-      "trip_id": "6_17714877",
+      "trip_id": "6_17743062",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -62260,7 +62260,7 @@
       ]
     },
     {
-      "trip_id": "6_17714878",
+      "trip_id": "6_17743063",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -62367,7 +62367,7 @@
       ]
     },
     {
-      "trip_id": "6_17714879",
+      "trip_id": "6_17743064",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -62609,7 +62609,7 @@
       ]
     },
     {
-      "trip_id": "6_17714880",
+      "trip_id": "6_17743065",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -62851,7 +62851,7 @@
       ]
     },
     {
-      "trip_id": "6_17714881",
+      "trip_id": "6_17743066",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -63093,7 +63093,7 @@
       ]
     },
     {
-      "trip_id": "6_17714882",
+      "trip_id": "6_17743067",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -63335,7 +63335,7 @@
       ]
     },
     {
-      "trip_id": "6_17714883",
+      "trip_id": "6_17743068",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -63577,7 +63577,7 @@
       ]
     },
     {
-      "trip_id": "6_17714884",
+      "trip_id": "6_17743069",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -63819,7 +63819,7 @@
       ]
     },
     {
-      "trip_id": "6_17714885",
+      "trip_id": "6_17743070",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -64061,7 +64061,7 @@
       ]
     },
     {
-      "trip_id": "6_17714886",
+      "trip_id": "6_17743071",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -64303,7 +64303,7 @@
       ]
     },
     {
-      "trip_id": "6_17714887",
+      "trip_id": "6_17743072",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -64401,7 +64401,7 @@
       ]
     },
     {
-      "trip_id": "6_17714888",
+      "trip_id": "6_17743073",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -64508,7 +64508,7 @@
       ]
     },
     {
-      "trip_id": "6_17714889",
+      "trip_id": "6_17743074",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -64750,7 +64750,7 @@
       ]
     },
     {
-      "trip_id": "6_17714890",
+      "trip_id": "6_17743075",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -64992,7 +64992,7 @@
       ]
     },
     {
-      "trip_id": "6_17714891",
+      "trip_id": "6_17743076",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -65234,7 +65234,7 @@
       ]
     },
     {
-      "trip_id": "6_17714892",
+      "trip_id": "6_17743077",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -65476,7 +65476,7 @@
       ]
     },
     {
-      "trip_id": "6_17714893",
+      "trip_id": "6_17743078",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -65718,7 +65718,7 @@
       ]
     },
     {
-      "trip_id": "6_17714894",
+      "trip_id": "6_17743079",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "6",
@@ -65960,7 +65960,7 @@
       ]
     },
     {
-      "trip_id": "6_17714895",
+      "trip_id": "6_17743080",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -66058,7 +66058,7 @@
       ]
     },
     {
-      "trip_id": "8_17721599",
+      "trip_id": "8_17749787",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -66264,7 +66264,7 @@
       ]
     },
     {
-      "trip_id": "8_17721600",
+      "trip_id": "8_17749788",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -66506,7 +66506,7 @@
       ]
     },
     {
-      "trip_id": "8_17721601",
+      "trip_id": "8_17749789",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -66748,7 +66748,7 @@
       ]
     },
     {
-      "trip_id": "8_17721602",
+      "trip_id": "8_17749790",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -66990,7 +66990,7 @@
       ]
     },
     {
-      "trip_id": "8_17721603",
+      "trip_id": "8_17749791",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -67088,7 +67088,7 @@
       ]
     },
     {
-      "trip_id": "8_17721604",
+      "trip_id": "8_17749792",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -67195,7 +67195,7 @@
       ]
     },
     {
-      "trip_id": "8_17721605",
+      "trip_id": "8_17749793",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -67437,7 +67437,7 @@
       ]
     },
     {
-      "trip_id": "8_17721606",
+      "trip_id": "8_17749794",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -67679,7 +67679,7 @@
       ]
     },
     {
-      "trip_id": "8_17721607",
+      "trip_id": "8_17749795",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -67921,7 +67921,7 @@
       ]
     },
     {
-      "trip_id": "8_17721608",
+      "trip_id": "8_17749796",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -68163,7 +68163,7 @@
       ]
     },
     {
-      "trip_id": "8_17721609",
+      "trip_id": "8_17749797",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -68405,7 +68405,7 @@
       ]
     },
     {
-      "trip_id": "8_17721610",
+      "trip_id": "8_17749798",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -68647,7 +68647,7 @@
       ]
     },
     {
-      "trip_id": "8_17721611",
+      "trip_id": "8_17749799",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -68889,7 +68889,7 @@
       ]
     },
     {
-      "trip_id": "8_17721612",
+      "trip_id": "8_17749800",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -69131,7 +69131,7 @@
       ]
     },
     {
-      "trip_id": "8_17721613",
+      "trip_id": "8_17749801",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -69373,7 +69373,7 @@
       ]
     },
     {
-      "trip_id": "8_17721614",
+      "trip_id": "8_17749802",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -69615,7 +69615,7 @@
       ]
     },
     {
-      "trip_id": "8_17721615",
+      "trip_id": "8_17749803",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -69857,7 +69857,7 @@
       ]
     },
     {
-      "trip_id": "8_17721616",
+      "trip_id": "8_17749804",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -70099,7 +70099,7 @@
       ]
     },
     {
-      "trip_id": "8_17721617",
+      "trip_id": "8_17749805",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -70341,7 +70341,7 @@
       ]
     },
     {
-      "trip_id": "8_17721618",
+      "trip_id": "8_17749806",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -70583,7 +70583,7 @@
       ]
     },
     {
-      "trip_id": "8_17721619",
+      "trip_id": "8_17749807",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -70825,7 +70825,7 @@
       ]
     },
     {
-      "trip_id": "8_17721620",
+      "trip_id": "8_17749808",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -71067,7 +71067,7 @@
       ]
     },
     {
-      "trip_id": "8_17721621",
+      "trip_id": "8_17749809",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -71165,7 +71165,7 @@
       ]
     },
     {
-      "trip_id": "8_17721622",
+      "trip_id": "8_17749810",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -71272,7 +71272,7 @@
       ]
     },
     {
-      "trip_id": "8_17721623",
+      "trip_id": "8_17749811",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -71514,7 +71514,7 @@
       ]
     },
     {
-      "trip_id": "8_17721624",
+      "trip_id": "8_17749812",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -71756,7 +71756,7 @@
       ]
     },
     {
-      "trip_id": "8_17721625",
+      "trip_id": "8_17749813",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -71998,7 +71998,7 @@
       ]
     },
     {
-      "trip_id": "8_17721626",
+      "trip_id": "8_17749814",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -72240,7 +72240,7 @@
       ]
     },
     {
-      "trip_id": "8_17721627",
+      "trip_id": "8_17749815",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -72482,7 +72482,7 @@
       ]
     },
     {
-      "trip_id": "8_17721628",
+      "trip_id": "8_17749816",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -72724,7 +72724,7 @@
       ]
     },
     {
-      "trip_id": "8_17721629",
+      "trip_id": "8_17749817",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -72966,7 +72966,7 @@
       ]
     },
     {
-      "trip_id": "8_17721630",
+      "trip_id": "8_17749818",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -73208,7 +73208,7 @@
       ]
     },
     {
-      "trip_id": "8_17721631",
+      "trip_id": "8_17749819",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -73450,7 +73450,7 @@
       ]
     },
     {
-      "trip_id": "8_17721632",
+      "trip_id": "8_17749820",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -73692,7 +73692,7 @@
       ]
     },
     {
-      "trip_id": "8_17721633",
+      "trip_id": "8_17749821",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -73934,7 +73934,7 @@
       ]
     },
     {
-      "trip_id": "8_17721634",
+      "trip_id": "8_17749822",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -74176,7 +74176,7 @@
       ]
     },
     {
-      "trip_id": "8_17721635",
+      "trip_id": "8_17749823",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -74274,7 +74274,7 @@
       ]
     },
     {
-      "trip_id": "8_17721636",
+      "trip_id": "8_17749824",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -74480,7 +74480,7 @@
       ]
     },
     {
-      "trip_id": "8_17721637",
+      "trip_id": "8_17749825",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -74722,7 +74722,7 @@
       ]
     },
     {
-      "trip_id": "8_17721638",
+      "trip_id": "8_17749826",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -74964,7 +74964,7 @@
       ]
     },
     {
-      "trip_id": "8_17721639",
+      "trip_id": "8_17749827",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -75206,7 +75206,7 @@
       ]
     },
     {
-      "trip_id": "8_17721640",
+      "trip_id": "8_17749828",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -75304,7 +75304,7 @@
       ]
     },
     {
-      "trip_id": "8_17721641",
+      "trip_id": "8_17749829",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -75510,7 +75510,7 @@
       ]
     },
     {
-      "trip_id": "8_17721642",
+      "trip_id": "8_17749830",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -75752,7 +75752,7 @@
       ]
     },
     {
-      "trip_id": "8_17721643",
+      "trip_id": "8_17749831",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -75994,7 +75994,7 @@
       ]
     },
     {
-      "trip_id": "8_17721644",
+      "trip_id": "8_17749832",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -76236,7 +76236,7 @@
       ]
     },
     {
-      "trip_id": "8_17721645",
+      "trip_id": "8_17749833",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -76478,7 +76478,7 @@
       ]
     },
     {
-      "trip_id": "8_17721646",
+      "trip_id": "8_17749834",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -76675,7 +76675,7 @@
       ]
     },
     {
-      "trip_id": "8_17721647",
+      "trip_id": "8_17749835",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -76782,7 +76782,7 @@
       ]
     },
     {
-      "trip_id": "8_17721648",
+      "trip_id": "8_17749836",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -77024,7 +77024,7 @@
       ]
     },
     {
-      "trip_id": "8_17721649",
+      "trip_id": "8_17749837",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -77266,7 +77266,7 @@
       ]
     },
     {
-      "trip_id": "8_17721650",
+      "trip_id": "8_17749838",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -77508,7 +77508,7 @@
       ]
     },
     {
-      "trip_id": "8_17721651",
+      "trip_id": "8_17749839",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -77750,7 +77750,7 @@
       ]
     },
     {
-      "trip_id": "8_17721652",
+      "trip_id": "8_17749840",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -77992,7 +77992,7 @@
       ]
     },
     {
-      "trip_id": "8_17721653",
+      "trip_id": "8_17749841",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -78234,7 +78234,7 @@
       ]
     },
     {
-      "trip_id": "8_17721654",
+      "trip_id": "8_17749842",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -78476,7 +78476,7 @@
       ]
     },
     {
-      "trip_id": "8_17721655",
+      "trip_id": "8_17749843",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -78718,7 +78718,7 @@
       ]
     },
     {
-      "trip_id": "8_17721656",
+      "trip_id": "8_17749844",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -78960,7 +78960,7 @@
       ]
     },
     {
-      "trip_id": "8_17721657",
+      "trip_id": "8_17749845",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -79202,7 +79202,7 @@
       ]
     },
     {
-      "trip_id": "8_17721658",
+      "trip_id": "8_17749846",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -79444,7 +79444,7 @@
       ]
     },
     {
-      "trip_id": "8_17721659",
+      "trip_id": "8_17749847",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -79686,7 +79686,7 @@
       ]
     },
     {
-      "trip_id": "8_17721660",
+      "trip_id": "8_17749848",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -79928,7 +79928,7 @@
       ]
     },
     {
-      "trip_id": "8_17721661",
+      "trip_id": "8_17749849",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -80170,7 +80170,7 @@
       ]
     },
     {
-      "trip_id": "8_17721662",
+      "trip_id": "8_17749850",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -80412,7 +80412,7 @@
       ]
     },
     {
-      "trip_id": "8_17721663",
+      "trip_id": "8_17749851",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -80654,7 +80654,7 @@
       ]
     },
     {
-      "trip_id": "8_17721664",
+      "trip_id": "8_17749852",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -80752,7 +80752,7 @@
       ]
     },
     {
-      "trip_id": "8_17721665",
+      "trip_id": "8_17749853",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -80958,7 +80958,7 @@
       ]
     },
     {
-      "trip_id": "8_17721666",
+      "trip_id": "8_17749854",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -81200,7 +81200,7 @@
       ]
     },
     {
-      "trip_id": "8_17721667",
+      "trip_id": "8_17749855",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -81442,7 +81442,7 @@
       ]
     },
     {
-      "trip_id": "8_17721668",
+      "trip_id": "8_17749856",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -81684,7 +81684,7 @@
       ]
     },
     {
-      "trip_id": "8_17721669",
+      "trip_id": "8_17749857",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -81926,7 +81926,7 @@
       ]
     },
     {
-      "trip_id": "8_17721670",
+      "trip_id": "8_17749858",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -82168,7 +82168,7 @@
       ]
     },
     {
-      "trip_id": "8_17721671",
+      "trip_id": "8_17749859",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -82410,7 +82410,7 @@
       ]
     },
     {
-      "trip_id": "8_17721672",
+      "trip_id": "8_17749860",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -82652,7 +82652,7 @@
       ]
     },
     {
-      "trip_id": "8_17721673",
+      "trip_id": "8_17749861",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -82894,7 +82894,7 @@
       ]
     },
     {
-      "trip_id": "8_17721674",
+      "trip_id": "8_17749862",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -83136,7 +83136,7 @@
       ]
     },
     {
-      "trip_id": "8_17721675",
+      "trip_id": "8_17749863",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -83378,7 +83378,7 @@
       ]
     },
     {
-      "trip_id": "8_17721676",
+      "trip_id": "8_17749864",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -83620,7 +83620,7 @@
       ]
     },
     {
-      "trip_id": "8_17721677",
+      "trip_id": "8_17749865",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -83862,7 +83862,7 @@
       ]
     },
     {
-      "trip_id": "8_17721678",
+      "trip_id": "8_17749866",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -84104,7 +84104,7 @@
       ]
     },
     {
-      "trip_id": "8_17721679",
+      "trip_id": "8_17749867",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -84346,7 +84346,7 @@
       ]
     },
     {
-      "trip_id": "8_17721680",
+      "trip_id": "8_17749868",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -84588,7 +84588,7 @@
       ]
     },
     {
-      "trip_id": "8_17721681",
+      "trip_id": "8_17749869",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -84830,7 +84830,7 @@
       ]
     },
     {
-      "trip_id": "8_17721682",
+      "trip_id": "8_17749870",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -85027,7 +85027,7 @@
       ]
     },
     {
-      "trip_id": "8_17721683",
+      "trip_id": "8_17749871",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -85134,7 +85134,7 @@
       ]
     },
     {
-      "trip_id": "8_17721684",
+      "trip_id": "8_17749872",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -85376,7 +85376,7 @@
       ]
     },
     {
-      "trip_id": "8_17721685",
+      "trip_id": "8_17749873",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -85618,7 +85618,7 @@
       ]
     },
     {
-      "trip_id": "8_17721686",
+      "trip_id": "8_17749874",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -85860,7 +85860,7 @@
       ]
     },
     {
-      "trip_id": "8_17721687",
+      "trip_id": "8_17749875",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -86102,7 +86102,7 @@
       ]
     },
     {
-      "trip_id": "8_17721688",
+      "trip_id": "8_17749876",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -86344,7 +86344,7 @@
       ]
     },
     {
-      "trip_id": "8_17721689",
+      "trip_id": "8_17749877",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -86586,7 +86586,7 @@
       ]
     },
     {
-      "trip_id": "8_17721690",
+      "trip_id": "8_17749878",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -86828,7 +86828,7 @@
       ]
     },
     {
-      "trip_id": "8_17721691",
+      "trip_id": "8_17749879",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -87070,7 +87070,7 @@
       ]
     },
     {
-      "trip_id": "8_17721692",
+      "trip_id": "8_17749880",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -87312,7 +87312,7 @@
       ]
     },
     {
-      "trip_id": "8_17721693",
+      "trip_id": "8_17749881",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -87554,7 +87554,7 @@
       ]
     },
     {
-      "trip_id": "8_17721694",
+      "trip_id": "8_17749882",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -87796,7 +87796,7 @@
       ]
     },
     {
-      "trip_id": "8_17721695",
+      "trip_id": "8_17749883",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -87993,7 +87993,7 @@
       ]
     },
     {
-      "trip_id": "8_17721696",
+      "trip_id": "8_17749884",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -88199,7 +88199,7 @@
       ]
     },
     {
-      "trip_id": "8_17721697",
+      "trip_id": "8_17749885",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -88441,7 +88441,7 @@
       ]
     },
     {
-      "trip_id": "8_17721698",
+      "trip_id": "8_17749886",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -88683,7 +88683,7 @@
       ]
     },
     {
-      "trip_id": "8_17721699",
+      "trip_id": "8_17749887",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -88925,7 +88925,7 @@
       ]
     },
     {
-      "trip_id": "8_17721700",
+      "trip_id": "8_17749888",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -89167,7 +89167,7 @@
       ]
     },
     {
-      "trip_id": "8_17721701",
+      "trip_id": "8_17749889",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -89364,7 +89364,7 @@
       ]
     },
     {
-      "trip_id": "8_17721702",
+      "trip_id": "8_17749890",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -89570,7 +89570,7 @@
       ]
     },
     {
-      "trip_id": "8_17721703",
+      "trip_id": "8_17749891",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -89812,7 +89812,7 @@
       ]
     },
     {
-      "trip_id": "8_17721704",
+      "trip_id": "8_17749892",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -90054,7 +90054,7 @@
       ]
     },
     {
-      "trip_id": "8_17721705",
+      "trip_id": "8_17749893",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -90296,7 +90296,7 @@
       ]
     },
     {
-      "trip_id": "8_17721706",
+      "trip_id": "8_17749894",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -90394,7 +90394,7 @@
       ]
     },
     {
-      "trip_id": "8_17721707",
+      "trip_id": "8_17749895",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -90501,7 +90501,7 @@
       ]
     },
     {
-      "trip_id": "8_17721708",
+      "trip_id": "8_17749896",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -90743,7 +90743,7 @@
       ]
     },
     {
-      "trip_id": "8_17721709",
+      "trip_id": "8_17749897",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -90985,7 +90985,7 @@
       ]
     },
     {
-      "trip_id": "8_17721710",
+      "trip_id": "8_17749898",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -91227,7 +91227,7 @@
       ]
     },
     {
-      "trip_id": "8_17721711",
+      "trip_id": "8_17749899",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -91469,7 +91469,7 @@
       ]
     },
     {
-      "trip_id": "8_17721712",
+      "trip_id": "8_17749900",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -91711,7 +91711,7 @@
       ]
     },
     {
-      "trip_id": "8_17721713",
+      "trip_id": "8_17749901",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -91953,7 +91953,7 @@
       ]
     },
     {
-      "trip_id": "8_17721714",
+      "trip_id": "8_17749902",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -92195,7 +92195,7 @@
       ]
     },
     {
-      "trip_id": "8_17721715",
+      "trip_id": "8_17749903",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -92437,7 +92437,7 @@
       ]
     },
     {
-      "trip_id": "8_17721716",
+      "trip_id": "8_17749904",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -92535,7 +92535,7 @@
       ]
     },
     {
-      "trip_id": "8_17721717",
+      "trip_id": "8_17749905",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -92642,7 +92642,7 @@
       ]
     },
     {
-      "trip_id": "8_17721718",
+      "trip_id": "8_17749906",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -92884,7 +92884,7 @@
       ]
     },
     {
-      "trip_id": "8_17721719",
+      "trip_id": "8_17749907",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -93126,7 +93126,7 @@
       ]
     },
     {
-      "trip_id": "8_17721720",
+      "trip_id": "8_17749908",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -93368,7 +93368,7 @@
       ]
     },
     {
-      "trip_id": "8_17721721",
+      "trip_id": "8_17749909",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -93610,7 +93610,7 @@
       ]
     },
     {
-      "trip_id": "8_17721722",
+      "trip_id": "8_17749910",
       "direction_id": "1",
       "headsign": "GAJ pętla",
       "service_id": "8",
@@ -93852,7 +93852,7 @@
       ]
     },
     {
-      "trip_id": "8_17721723",
+      "trip_id": "8_17749911",
       "direction_id": "0",
       "headsign": "KAMIEŃSKIEGO (Pętla)",
       "service_id": "8",
@@ -94094,7 +94094,7 @@
       ]
     },
     {
-      "trip_id": "8_17721724",
+      "trip_id": "8_17749912",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

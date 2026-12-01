@@ -2,7 +2,7 @@
   "line": "242",
   "trips": [
     {
-      "trip_id": "3_17702813",
+      "trip_id": "3_17730989",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "3",
@@ -217,7 +217,7 @@
       ]
     },
     {
-      "trip_id": "3_17702814",
+      "trip_id": "3_17730990",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -405,7 +405,7 @@
       ]
     },
     {
-      "trip_id": "3_17702950",
+      "trip_id": "3_17731125",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "3",
@@ -512,7 +512,7 @@
       ]
     },
     {
-      "trip_id": "3_17702951",
+      "trip_id": "3_17731126",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -754,7 +754,7 @@
       ]
     },
     {
-      "trip_id": "3_17702952",
+      "trip_id": "3_17731127",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "3",
@@ -969,7 +969,7 @@
       ]
     },
     {
-      "trip_id": "3_17702953",
+      "trip_id": "3_17731128",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -1211,7 +1211,7 @@
       ]
     },
     {
-      "trip_id": "3_17703013",
+      "trip_id": "3_17731188",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "3",
@@ -1426,7 +1426,7 @@
       ]
     },
     {
-      "trip_id": "3_17703014",
+      "trip_id": "3_17731189",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -1614,7 +1614,7 @@
       ]
     },
     {
-      "trip_id": "4_17707225",
+      "trip_id": "4_17735405",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "4",
@@ -1829,7 +1829,7 @@
       ]
     },
     {
-      "trip_id": "4_17707226",
+      "trip_id": "4_17735406",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -2017,7 +2017,7 @@
       ]
     },
     {
-      "trip_id": "4_17707362",
+      "trip_id": "4_17735541",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "4",
@@ -2124,7 +2124,7 @@
       ]
     },
     {
-      "trip_id": "4_17707363",
+      "trip_id": "4_17735542",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -2366,7 +2366,7 @@
       ]
     },
     {
-      "trip_id": "4_17707364",
+      "trip_id": "4_17735543",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "4",
@@ -2581,7 +2581,7 @@
       ]
     },
     {
-      "trip_id": "4_17707365",
+      "trip_id": "4_17735544",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -2823,7 +2823,7 @@
       ]
     },
     {
-      "trip_id": "4_17707425",
+      "trip_id": "4_17735604",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "4",
@@ -3038,7 +3038,7 @@
       ]
     },
     {
-      "trip_id": "4_17707426",
+      "trip_id": "4_17735605",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -3226,7 +3226,7 @@
       ]
     },
     {
-      "trip_id": "6_17709411",
+      "trip_id": "6_17737593",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "6",
@@ -3441,7 +3441,7 @@
       ]
     },
     {
-      "trip_id": "6_17709412",
+      "trip_id": "6_17737594",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -3629,7 +3629,7 @@
       ]
     },
     {
-      "trip_id": "6_17713561",
+      "trip_id": "6_17741742",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "6",
@@ -3736,7 +3736,7 @@
       ]
     },
     {
-      "trip_id": "6_17713562",
+      "trip_id": "6_17741743",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -3978,7 +3978,7 @@
       ]
     },
     {
-      "trip_id": "6_17713563",
+      "trip_id": "6_17741744",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "6",
@@ -4193,7 +4193,7 @@
       ]
     },
     {
-      "trip_id": "6_17713564",
+      "trip_id": "6_17741745",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -4435,7 +4435,7 @@
       ]
     },
     {
-      "trip_id": "6_17713624",
+      "trip_id": "6_17741805",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "6",
@@ -4650,7 +4650,7 @@
       ]
     },
     {
-      "trip_id": "6_17713625",
+      "trip_id": "6_17741806",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -4838,7 +4838,7 @@
       ]
     },
     {
-      "trip_id": "8_17716237",
+      "trip_id": "8_17744422",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "8",
@@ -5053,7 +5053,7 @@
       ]
     },
     {
-      "trip_id": "8_17716238",
+      "trip_id": "8_17744423",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -5241,7 +5241,7 @@
       ]
     },
     {
-      "trip_id": "8_17720387",
+      "trip_id": "8_17748571",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "8",
@@ -5348,7 +5348,7 @@
       ]
     },
     {
-      "trip_id": "8_17720388",
+      "trip_id": "8_17748572",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -5590,7 +5590,7 @@
       ]
     },
     {
-      "trip_id": "8_17720389",
+      "trip_id": "8_17748573",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "8",
@@ -5805,7 +5805,7 @@
       ]
     },
     {
-      "trip_id": "8_17720390",
+      "trip_id": "8_17748574",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -6047,7 +6047,7 @@
       ]
     },
     {
-      "trip_id": "8_17720450",
+      "trip_id": "8_17748634",
       "direction_id": "1",
       "headsign": "KOWALE",
       "service_id": "8",
@@ -6262,7 +6262,7 @@
       ]
     },
     {
-      "trip_id": "8_17720451",
+      "trip_id": "8_17748635",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

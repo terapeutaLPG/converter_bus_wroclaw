@@ -2,7 +2,7 @@
   "line": "944",
   "trips": [
     {
-      "trip_id": "6_17638548",
+      "trip_id": "6_17752081",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "trip_id": "6_17638549",
+      "trip_id": "6_17752082",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -225,7 +225,7 @@
       ]
     },
     {
-      "trip_id": "6_17638550",
+      "trip_id": "6_17752083",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -332,7 +332,7 @@
       ]
     },
     {
-      "trip_id": "6_17638551",
+      "trip_id": "6_17752084",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -448,7 +448,7 @@
       ]
     },
     {
-      "trip_id": "6_17638552",
+      "trip_id": "6_17752085",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -555,7 +555,7 @@
       ]
     },
     {
-      "trip_id": "6_17638553",
+      "trip_id": "6_17752086",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -671,7 +671,7 @@
       ]
     },
     {
-      "trip_id": "6_17638554",
+      "trip_id": "6_17752087",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -778,7 +778,7 @@
       ]
     },
     {
-      "trip_id": "6_17638555",
+      "trip_id": "6_17752088",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -894,7 +894,7 @@
       ]
     },
     {
-      "trip_id": "6_17638556",
+      "trip_id": "6_17752089",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -1001,7 +1001,7 @@
       ]
     },
     {
-      "trip_id": "6_17638557",
+      "trip_id": "6_17752090",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -1117,7 +1117,7 @@
       ]
     },
     {
-      "trip_id": "6_17638558",
+      "trip_id": "6_17752091",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -1224,7 +1224,7 @@
       ]
     },
     {
-      "trip_id": "6_17638559",
+      "trip_id": "6_17752092",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -1340,7 +1340,7 @@
       ]
     },
     {
-      "trip_id": "6_17638560",
+      "trip_id": "6_17752093",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -1447,7 +1447,7 @@
       ]
     },
     {
-      "trip_id": "6_17638561",
+      "trip_id": "6_17752094",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -1563,7 +1563,7 @@
       ]
     },
     {
-      "trip_id": "6_17638562",
+      "trip_id": "6_17752095",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -1670,7 +1670,7 @@
       ]
     },
     {
-      "trip_id": "6_17638563",
+      "trip_id": "6_17752096",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -1786,7 +1786,7 @@
       ]
     },
     {
-      "trip_id": "6_17638564",
+      "trip_id": "6_17752097",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -1893,7 +1893,7 @@
       ]
     },
     {
-      "trip_id": "6_17638565",
+      "trip_id": "6_17752098",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -2009,7 +2009,7 @@
       ]
     },
     {
-      "trip_id": "6_17638566",
+      "trip_id": "6_17752099",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -2116,7 +2116,7 @@
       ]
     },
     {
-      "trip_id": "6_17638567",
+      "trip_id": "6_17752100",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -2232,7 +2232,7 @@
       ]
     },
     {
-      "trip_id": "6_17638568",
+      "trip_id": "6_17752101",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -2339,7 +2339,7 @@
       ]
     },
     {
-      "trip_id": "6_17638569",
+      "trip_id": "6_17752102",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -2455,7 +2455,7 @@
       ]
     },
     {
-      "trip_id": "6_17638570",
+      "trip_id": "6_17752103",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -2562,7 +2562,7 @@
       ]
     },
     {
-      "trip_id": "6_17638571",
+      "trip_id": "6_17752104",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -2678,7 +2678,7 @@
       ]
     },
     {
-      "trip_id": "6_17638572",
+      "trip_id": "6_17752105",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -2785,7 +2785,7 @@
       ]
     },
     {
-      "trip_id": "6_17638573",
+      "trip_id": "6_17752106",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -2901,7 +2901,7 @@
       ]
     },
     {
-      "trip_id": "6_17638574",
+      "trip_id": "6_17752107",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -3008,7 +3008,7 @@
       ]
     },
     {
-      "trip_id": "6_17638575",
+      "trip_id": "6_17752108",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -3124,7 +3124,7 @@
       ]
     },
     {
-      "trip_id": "6_17638576",
+      "trip_id": "6_17752109",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -3231,7 +3231,7 @@
       ]
     },
     {
-      "trip_id": "6_17638577",
+      "trip_id": "6_17752110",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -3347,7 +3347,7 @@
       ]
     },
     {
-      "trip_id": "6_17638578",
+      "trip_id": "6_17752111",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -3454,7 +3454,7 @@
       ]
     },
     {
-      "trip_id": "6_17638579",
+      "trip_id": "6_17752112",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -3570,7 +3570,7 @@
       ]
     },
     {
-      "trip_id": "6_17638580",
+      "trip_id": "6_17752113",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -3677,7 +3677,7 @@
       ]
     },
     {
-      "trip_id": "6_17638581",
+      "trip_id": "6_17752114",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -3793,7 +3793,7 @@
       ]
     },
     {
-      "trip_id": "6_17638582",
+      "trip_id": "6_17752115",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -3900,7 +3900,7 @@
       ]
     },
     {
-      "trip_id": "6_17638583",
+      "trip_id": "6_17752116",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -4016,7 +4016,7 @@
       ]
     },
     {
-      "trip_id": "6_17638584",
+      "trip_id": "6_17752117",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "6",
@@ -4123,7 +4123,7 @@
       ]
     },
     {
-      "trip_id": "6_17638585",
+      "trip_id": "6_17752118",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "6",
@@ -4239,7 +4239,7 @@
       ]
     },
     {
-      "trip_id": "8_17639594",
+      "trip_id": "8_17753137",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -4346,7 +4346,7 @@
       ]
     },
     {
-      "trip_id": "8_17639595",
+      "trip_id": "8_17753138",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -4462,7 +4462,7 @@
       ]
     },
     {
-      "trip_id": "8_17639596",
+      "trip_id": "8_17753139",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -4569,7 +4569,7 @@
       ]
     },
     {
-      "trip_id": "8_17639597",
+      "trip_id": "8_17753140",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -4685,7 +4685,7 @@
       ]
     },
     {
-      "trip_id": "8_17639598",
+      "trip_id": "8_17753141",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -4792,7 +4792,7 @@
       ]
     },
     {
-      "trip_id": "8_17639599",
+      "trip_id": "8_17753142",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -4908,7 +4908,7 @@
       ]
     },
     {
-      "trip_id": "8_17639600",
+      "trip_id": "8_17753143",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -5015,7 +5015,7 @@
       ]
     },
     {
-      "trip_id": "8_17639601",
+      "trip_id": "8_17753144",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -5131,7 +5131,7 @@
       ]
     },
     {
-      "trip_id": "8_17639602",
+      "trip_id": "8_17753145",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -5238,7 +5238,7 @@
       ]
     },
     {
-      "trip_id": "8_17639603",
+      "trip_id": "8_17753146",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -5354,7 +5354,7 @@
       ]
     },
     {
-      "trip_id": "8_17639604",
+      "trip_id": "8_17753147",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -5461,7 +5461,7 @@
       ]
     },
     {
-      "trip_id": "8_17639605",
+      "trip_id": "8_17753148",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -5577,7 +5577,7 @@
       ]
     },
     {
-      "trip_id": "8_17639606",
+      "trip_id": "8_17753149",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -5684,7 +5684,7 @@
       ]
     },
     {
-      "trip_id": "8_17639607",
+      "trip_id": "8_17753150",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -5800,7 +5800,7 @@
       ]
     },
     {
-      "trip_id": "8_17639608",
+      "trip_id": "8_17753151",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -5907,7 +5907,7 @@
       ]
     },
     {
-      "trip_id": "8_17639609",
+      "trip_id": "8_17753152",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -6023,7 +6023,7 @@
       ]
     },
     {
-      "trip_id": "8_17639610",
+      "trip_id": "8_17753153",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -6130,7 +6130,7 @@
       ]
     },
     {
-      "trip_id": "8_17639611",
+      "trip_id": "8_17753154",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -6246,7 +6246,7 @@
       ]
     },
     {
-      "trip_id": "8_17639612",
+      "trip_id": "8_17753155",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -6353,7 +6353,7 @@
       ]
     },
     {
-      "trip_id": "8_17639613",
+      "trip_id": "8_17753156",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -6469,7 +6469,7 @@
       ]
     },
     {
-      "trip_id": "8_17639614",
+      "trip_id": "8_17753157",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -6576,7 +6576,7 @@
       ]
     },
     {
-      "trip_id": "8_17639615",
+      "trip_id": "8_17753158",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -6692,7 +6692,7 @@
       ]
     },
     {
-      "trip_id": "8_17639616",
+      "trip_id": "8_17753159",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -6799,7 +6799,7 @@
       ]
     },
     {
-      "trip_id": "8_17639617",
+      "trip_id": "8_17753160",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -6915,7 +6915,7 @@
       ]
     },
     {
-      "trip_id": "8_17639618",
+      "trip_id": "8_17753161",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -7022,7 +7022,7 @@
       ]
     },
     {
-      "trip_id": "8_17639619",
+      "trip_id": "8_17753162",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -7138,7 +7138,7 @@
       ]
     },
     {
-      "trip_id": "8_17639620",
+      "trip_id": "8_17753163",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -7245,7 +7245,7 @@
       ]
     },
     {
-      "trip_id": "8_17639621",
+      "trip_id": "8_17753164",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -7361,7 +7361,7 @@
       ]
     },
     {
-      "trip_id": "8_17639622",
+      "trip_id": "8_17753165",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -7468,7 +7468,7 @@
       ]
     },
     {
-      "trip_id": "8_17639623",
+      "trip_id": "8_17753166",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -7584,7 +7584,7 @@
       ]
     },
     {
-      "trip_id": "8_17639624",
+      "trip_id": "8_17753167",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -7691,7 +7691,7 @@
       ]
     },
     {
-      "trip_id": "8_17639625",
+      "trip_id": "8_17753168",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -7807,7 +7807,7 @@
       ]
     },
     {
-      "trip_id": "8_17639626",
+      "trip_id": "8_17753169",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -7914,7 +7914,7 @@
       ]
     },
     {
-      "trip_id": "8_17639627",
+      "trip_id": "8_17753170",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -8030,7 +8030,7 @@
       ]
     },
     {
-      "trip_id": "8_17639628",
+      "trip_id": "8_17753171",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -8137,7 +8137,7 @@
       ]
     },
     {
-      "trip_id": "8_17639629",
+      "trip_id": "8_17753172",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",
@@ -8253,7 +8253,7 @@
       ]
     },
     {
-      "trip_id": "8_17639630",
+      "trip_id": "8_17753173",
       "direction_id": "0",
       "headsign": "Mirków - skrzy. Polna",
       "service_id": "8",
@@ -8360,7 +8360,7 @@
       ]
     },
     {
-      "trip_id": "8_17639631",
+      "trip_id": "8_17753174",
       "direction_id": "1",
       "headsign": "MULICKA",
       "service_id": "8",

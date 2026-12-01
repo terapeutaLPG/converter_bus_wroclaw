@@ -2,7 +2,7 @@
   "line": "249",
   "trips": [
     {
-      "trip_id": "3_17703114",
+      "trip_id": "3_17731289",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "3",
@@ -514,7 +514,7 @@
       ]
     },
     {
-      "trip_id": "3_17703115",
+      "trip_id": "3_17731290",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1062,7 +1062,7 @@
       ]
     },
     {
-      "trip_id": "3_17703116",
+      "trip_id": "3_17731291",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "3",
@@ -1574,7 +1574,7 @@
       ]
     },
     {
-      "trip_id": "3_17703117",
+      "trip_id": "3_17731292",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -1888,7 +1888,7 @@
       ]
     },
     {
-      "trip_id": "3_17703121",
+      "trip_id": "3_17731296",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "3",
@@ -2400,7 +2400,7 @@
       ]
     },
     {
-      "trip_id": "3_17703122",
+      "trip_id": "3_17731297",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -2948,7 +2948,7 @@
       ]
     },
     {
-      "trip_id": "3_17703123",
+      "trip_id": "3_17731298",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -3145,7 +3145,7 @@
       ]
     },
     {
-      "trip_id": "3_17703129",
+      "trip_id": "3_17731304",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -3342,7 +3342,7 @@
       ]
     },
     {
-      "trip_id": "3_17703130",
+      "trip_id": "3_17731305",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "3",
@@ -3854,7 +3854,7 @@
       ]
     },
     {
-      "trip_id": "3_17703131",
+      "trip_id": "3_17731306",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -4402,7 +4402,7 @@
       ]
     },
     {
-      "trip_id": "3_17703132",
+      "trip_id": "3_17731307",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -4599,7 +4599,7 @@
       ]
     },
     {
-      "trip_id": "3_17703137",
+      "trip_id": "3_17731312",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -5147,7 +5147,7 @@
       ]
     },
     {
-      "trip_id": "3_17703138",
+      "trip_id": "3_17731313",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "3",
@@ -5659,7 +5659,7 @@
       ]
     },
     {
-      "trip_id": "3_17703139",
+      "trip_id": "3_17731314",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -6009,7 +6009,7 @@
       ]
     },
     {
-      "trip_id": "3_17703194",
+      "trip_id": "3_17731368",
       "direction_id": "0",
       "headsign": "GAJ pętla",
       "service_id": "3",
@@ -6206,7 +6206,7 @@
       ]
     },
     {
-      "trip_id": "4_17707523",
+      "trip_id": "4_17735702",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "4",
@@ -6718,7 +6718,7 @@
       ]
     },
     {
-      "trip_id": "4_17707524",
+      "trip_id": "4_17735703",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -7266,7 +7266,7 @@
       ]
     },
     {
-      "trip_id": "4_17707525",
+      "trip_id": "4_17735704",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "4",
@@ -7778,7 +7778,7 @@
       ]
     },
     {
-      "trip_id": "4_17707526",
+      "trip_id": "4_17735705",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -8092,7 +8092,7 @@
       ]
     },
     {
-      "trip_id": "4_17707530",
+      "trip_id": "4_17735709",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "4",
@@ -8604,7 +8604,7 @@
       ]
     },
     {
-      "trip_id": "4_17707531",
+      "trip_id": "4_17735710",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -9152,7 +9152,7 @@
       ]
     },
     {
-      "trip_id": "4_17707532",
+      "trip_id": "4_17735711",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -9349,7 +9349,7 @@
       ]
     },
     {
-      "trip_id": "4_17707538",
+      "trip_id": "4_17735717",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -9546,7 +9546,7 @@
       ]
     },
     {
-      "trip_id": "4_17707539",
+      "trip_id": "4_17735718",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "4",
@@ -10058,7 +10058,7 @@
       ]
     },
     {
-      "trip_id": "4_17707540",
+      "trip_id": "4_17735719",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -10606,7 +10606,7 @@
       ]
     },
     {
-      "trip_id": "4_17707541",
+      "trip_id": "4_17735720",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -10830,7 +10830,7 @@
       ]
     },
     {
-      "trip_id": "4_17707545",
+      "trip_id": "4_17735724",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -11378,7 +11378,7 @@
       ]
     },
     {
-      "trip_id": "4_17707546",
+      "trip_id": "4_17735725",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "4",
@@ -11890,7 +11890,7 @@
       ]
     },
     {
-      "trip_id": "4_17707547",
+      "trip_id": "4_17735726",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -12240,7 +12240,7 @@
       ]
     },
     {
-      "trip_id": "4_17707601",
+      "trip_id": "4_17735779",
       "direction_id": "0",
       "headsign": "GAJ pętla",
       "service_id": "4",
@@ -12437,7 +12437,7 @@
       ]
     },
     {
-      "trip_id": "6_17713715",
+      "trip_id": "6_17741896",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "6",
@@ -12949,7 +12949,7 @@
       ]
     },
     {
-      "trip_id": "6_17713716",
+      "trip_id": "6_17741897",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -13497,7 +13497,7 @@
       ]
     },
     {
-      "trip_id": "6_17713717",
+      "trip_id": "6_17741898",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "6",
@@ -14009,7 +14009,7 @@
       ]
     },
     {
-      "trip_id": "6_17713718",
+      "trip_id": "6_17741899",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -14323,7 +14323,7 @@
       ]
     },
     {
-      "trip_id": "6_17713722",
+      "trip_id": "6_17741903",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "6",
@@ -14835,7 +14835,7 @@
       ]
     },
     {
-      "trip_id": "6_17713723",
+      "trip_id": "6_17741904",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -15383,7 +15383,7 @@
       ]
     },
     {
-      "trip_id": "6_17713724",
+      "trip_id": "6_17741905",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -15580,7 +15580,7 @@
       ]
     },
     {
-      "trip_id": "6_17713730",
+      "trip_id": "6_17741911",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -15777,7 +15777,7 @@
       ]
     },
     {
-      "trip_id": "6_17713731",
+      "trip_id": "6_17741912",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "6",
@@ -16289,7 +16289,7 @@
       ]
     },
     {
-      "trip_id": "6_17713732",
+      "trip_id": "6_17741913",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -16837,7 +16837,7 @@
       ]
     },
     {
-      "trip_id": "6_17713733",
+      "trip_id": "6_17741914",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -17061,7 +17061,7 @@
       ]
     },
     {
-      "trip_id": "6_17713735",
+      "trip_id": "6_17741916",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -17609,7 +17609,7 @@
       ]
     },
     {
-      "trip_id": "6_17713736",
+      "trip_id": "6_17741917",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "6",
@@ -18121,7 +18121,7 @@
       ]
     },
     {
-      "trip_id": "6_17713737",
+      "trip_id": "6_17741918",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -18471,7 +18471,7 @@
       ]
     },
     {
-      "trip_id": "6_17713791",
+      "trip_id": "6_17741971",
       "direction_id": "0",
       "headsign": "GAJ pętla",
       "service_id": "6",
@@ -18668,7 +18668,7 @@
       ]
     },
     {
-      "trip_id": "8_17720544",
+      "trip_id": "8_17748728",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "8",
@@ -19180,7 +19180,7 @@
       ]
     },
     {
-      "trip_id": "8_17720545",
+      "trip_id": "8_17748729",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -19728,7 +19728,7 @@
       ]
     },
     {
-      "trip_id": "8_17720546",
+      "trip_id": "8_17748730",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "8",
@@ -20240,7 +20240,7 @@
       ]
     },
     {
-      "trip_id": "8_17720547",
+      "trip_id": "8_17748731",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -20554,7 +20554,7 @@
       ]
     },
     {
-      "trip_id": "8_17720548",
+      "trip_id": "8_17748732",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "8",
@@ -21066,7 +21066,7 @@
       ]
     },
     {
-      "trip_id": "8_17720549",
+      "trip_id": "8_17748733",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -21614,7 +21614,7 @@
       ]
     },
     {
-      "trip_id": "8_17720550",
+      "trip_id": "8_17748734",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -21811,7 +21811,7 @@
       ]
     },
     {
-      "trip_id": "8_17720559",
+      "trip_id": "8_17748743",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -22008,7 +22008,7 @@
       ]
     },
     {
-      "trip_id": "8_17720560",
+      "trip_id": "8_17748744",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "8",
@@ -22520,7 +22520,7 @@
       ]
     },
     {
-      "trip_id": "8_17720561",
+      "trip_id": "8_17748745",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -23068,7 +23068,7 @@
       ]
     },
     {
-      "trip_id": "8_17720562",
+      "trip_id": "8_17748746",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -23265,7 +23265,7 @@
       ]
     },
     {
-      "trip_id": "8_17720565",
+      "trip_id": "8_17748749",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -23813,7 +23813,7 @@
       ]
     },
     {
-      "trip_id": "8_17720566",
+      "trip_id": "8_17748750",
       "direction_id": "1",
       "headsign": "JARNOŁTÓW",
       "service_id": "8",
@@ -24325,7 +24325,7 @@
       ]
     },
     {
-      "trip_id": "8_17720567",
+      "trip_id": "8_17748751",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -24675,7 +24675,7 @@
       ]
     },
     {
-      "trip_id": "8_17720622",
+      "trip_id": "8_17748805",
       "direction_id": "0",
       "headsign": "GAJ pętla",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "908",
   "trips": [
     {
-      "trip_id": "3_17636583",
+      "trip_id": "3_17750109",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -199,7 +199,7 @@
       ]
     },
     {
-      "trip_id": "3_17636584",
+      "trip_id": "3_17750110",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -369,7 +369,7 @@
       ]
     },
     {
-      "trip_id": "3_17636593",
+      "trip_id": "3_17750119",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -566,7 +566,7 @@
       ]
     },
     {
-      "trip_id": "3_17636594",
+      "trip_id": "3_17750120",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -736,7 +736,7 @@
       ]
     },
     {
-      "trip_id": "3_17636597",
+      "trip_id": "3_17750123",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -906,7 +906,7 @@
       ]
     },
     {
-      "trip_id": "3_17636598",
+      "trip_id": "3_17750124",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -1049,7 +1049,7 @@
       ]
     },
     {
-      "trip_id": "3_17636600",
+      "trip_id": "3_17750126",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -1219,7 +1219,7 @@
       ]
     },
     {
-      "trip_id": "3_17636601",
+      "trip_id": "3_17750127",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -1362,7 +1362,7 @@
       ]
     },
     {
-      "trip_id": "3_17636602",
+      "trip_id": "3_17750128",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -1559,7 +1559,7 @@
       ]
     },
     {
-      "trip_id": "3_17636603",
+      "trip_id": "3_17750129",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -1729,7 +1729,7 @@
       ]
     },
     {
-      "trip_id": "3_17636604",
+      "trip_id": "3_17750130",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -1926,7 +1926,7 @@
       ]
     },
     {
-      "trip_id": "3_17636605",
+      "trip_id": "3_17750131",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -2096,7 +2096,7 @@
       ]
     },
     {
-      "trip_id": "3_17636608",
+      "trip_id": "3_17750134",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -2266,7 +2266,7 @@
       ]
     },
     {
-      "trip_id": "3_17636609",
+      "trip_id": "3_17750135",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -2409,7 +2409,7 @@
       ]
     },
     {
-      "trip_id": "3_17636686",
+      "trip_id": "3_17750212",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -2579,7 +2579,7 @@
       ]
     },
     {
-      "trip_id": "3_17636695",
+      "trip_id": "3_17750221",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -2776,7 +2776,7 @@
       ]
     },
     {
-      "trip_id": "3_17636696",
+      "trip_id": "3_17750222",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -2946,7 +2946,7 @@
       ]
     },
     {
-      "trip_id": "3_17636699",
+      "trip_id": "3_17750225",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -3116,7 +3116,7 @@
       ]
     },
     {
-      "trip_id": "3_17636700",
+      "trip_id": "3_17750226",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -3259,7 +3259,7 @@
       ]
     },
     {
-      "trip_id": "3_17636703",
+      "trip_id": "3_17750229",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -3456,7 +3456,7 @@
       ]
     },
     {
-      "trip_id": "3_17636704",
+      "trip_id": "3_17750230",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -3626,7 +3626,7 @@
       ]
     },
     {
-      "trip_id": "3_17636707",
+      "trip_id": "3_17750233",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -3796,7 +3796,7 @@
       ]
     },
     {
-      "trip_id": "3_17636708",
+      "trip_id": "3_17750234",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -3939,7 +3939,7 @@
       ]
     },
     {
-      "trip_id": "3_17636709",
+      "trip_id": "3_17750235",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -4136,7 +4136,7 @@
       ]
     },
     {
-      "trip_id": "3_17636710",
+      "trip_id": "3_17750236",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -4306,7 +4306,7 @@
       ]
     },
     {
-      "trip_id": "3_17636713",
+      "trip_id": "3_17750239",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -4503,7 +4503,7 @@
       ]
     },
     {
-      "trip_id": "3_17636714",
+      "trip_id": "3_17750240",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -4673,7 +4673,7 @@
       ]
     },
     {
-      "trip_id": "3_17636715",
+      "trip_id": "3_17750241",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -4843,7 +4843,7 @@
       ]
     },
     {
-      "trip_id": "3_17636716",
+      "trip_id": "3_17750242",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -4986,7 +4986,7 @@
       ]
     },
     {
-      "trip_id": "3_17636721",
+      "trip_id": "3_17750247",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -5156,7 +5156,7 @@
       ]
     },
     {
-      "trip_id": "3_17636722",
+      "trip_id": "3_17750248",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -5299,7 +5299,7 @@
       ]
     },
     {
-      "trip_id": "3_17636725",
+      "trip_id": "3_17750251",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -5496,7 +5496,7 @@
       ]
     },
     {
-      "trip_id": "3_17636726",
+      "trip_id": "3_17750252",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -5666,7 +5666,7 @@
       ]
     },
     {
-      "trip_id": "3_17636729",
+      "trip_id": "3_17750255",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -5836,7 +5836,7 @@
       ]
     },
     {
-      "trip_id": "3_17636730",
+      "trip_id": "3_17750256",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -5979,7 +5979,7 @@
       ]
     },
     {
-      "trip_id": "3_17636733",
+      "trip_id": "3_17750259",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -6176,7 +6176,7 @@
       ]
     },
     {
-      "trip_id": "3_17636734",
+      "trip_id": "3_17750260",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -6346,7 +6346,7 @@
       ]
     },
     {
-      "trip_id": "3_17636752",
+      "trip_id": "3_17750278",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "3",
@@ -6516,7 +6516,7 @@
       ]
     },
     {
-      "trip_id": "3_17636753",
+      "trip_id": "3_17750279",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -6659,7 +6659,7 @@
       ]
     },
     {
-      "trip_id": "3_17636754",
+      "trip_id": "3_17750280",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -6856,7 +6856,7 @@
       ]
     },
     {
-      "trip_id": "3_17636755",
+      "trip_id": "3_17750281",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "3",
@@ -7026,7 +7026,7 @@
       ]
     },
     {
-      "trip_id": "3_17636756",
+      "trip_id": "3_17750282",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "3",
@@ -7223,7 +7223,7 @@
       ]
     },
     {
-      "trip_id": "4_17637251",
+      "trip_id": "4_17750777",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -7420,7 +7420,7 @@
       ]
     },
     {
-      "trip_id": "4_17637252",
+      "trip_id": "4_17750778",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -7590,7 +7590,7 @@
       ]
     },
     {
-      "trip_id": "4_17637259",
+      "trip_id": "4_17750785",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -7760,7 +7760,7 @@
       ]
     },
     {
-      "trip_id": "4_17637260",
+      "trip_id": "4_17750786",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -7903,7 +7903,7 @@
       ]
     },
     {
-      "trip_id": "4_17637263",
+      "trip_id": "4_17750789",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -8100,7 +8100,7 @@
       ]
     },
     {
-      "trip_id": "4_17637264",
+      "trip_id": "4_17750790",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -8270,7 +8270,7 @@
       ]
     },
     {
-      "trip_id": "4_17637265",
+      "trip_id": "4_17750791",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -8440,7 +8440,7 @@
       ]
     },
     {
-      "trip_id": "4_17637266",
+      "trip_id": "4_17750792",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -8583,7 +8583,7 @@
       ]
     },
     {
-      "trip_id": "4_17637284",
+      "trip_id": "4_17750810",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -8753,7 +8753,7 @@
       ]
     },
     {
-      "trip_id": "4_17637285",
+      "trip_id": "4_17750811",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -8896,7 +8896,7 @@
       ]
     },
     {
-      "trip_id": "4_17637286",
+      "trip_id": "4_17750812",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -9093,7 +9093,7 @@
       ]
     },
     {
-      "trip_id": "4_17637287",
+      "trip_id": "4_17750813",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -9263,7 +9263,7 @@
       ]
     },
     {
-      "trip_id": "4_17637288",
+      "trip_id": "4_17750814",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -9460,7 +9460,7 @@
       ]
     },
     {
-      "trip_id": "4_17637315",
+      "trip_id": "4_17750841",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -9630,7 +9630,7 @@
       ]
     },
     {
-      "trip_id": "4_17637318",
+      "trip_id": "4_17750844",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -9827,7 +9827,7 @@
       ]
     },
     {
-      "trip_id": "4_17637319",
+      "trip_id": "4_17750845",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -9997,7 +9997,7 @@
       ]
     },
     {
-      "trip_id": "4_17637322",
+      "trip_id": "4_17750848",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -10194,7 +10194,7 @@
       ]
     },
     {
-      "trip_id": "4_17637323",
+      "trip_id": "4_17750849",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -10364,7 +10364,7 @@
       ]
     },
     {
-      "trip_id": "4_17637326",
+      "trip_id": "4_17750852",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -10534,7 +10534,7 @@
       ]
     },
     {
-      "trip_id": "4_17637327",
+      "trip_id": "4_17750853",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -10677,7 +10677,7 @@
       ]
     },
     {
-      "trip_id": "4_17637330",
+      "trip_id": "4_17750856",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -10874,7 +10874,7 @@
       ]
     },
     {
-      "trip_id": "4_17637331",
+      "trip_id": "4_17750857",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -11044,7 +11044,7 @@
       ]
     },
     {
-      "trip_id": "4_17637336",
+      "trip_id": "4_17750862",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -11214,7 +11214,7 @@
       ]
     },
     {
-      "trip_id": "4_17637337",
+      "trip_id": "4_17750863",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -11357,7 +11357,7 @@
       ]
     },
     {
-      "trip_id": "4_17637338",
+      "trip_id": "4_17750864",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -11554,7 +11554,7 @@
       ]
     },
     {
-      "trip_id": "4_17637339",
+      "trip_id": "4_17750865",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -11724,7 +11724,7 @@
       ]
     },
     {
-      "trip_id": "4_17637341",
+      "trip_id": "4_17750867",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -11921,7 +11921,7 @@
       ]
     },
     {
-      "trip_id": "4_17637342",
+      "trip_id": "4_17750868",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -12091,7 +12091,7 @@
       ]
     },
     {
-      "trip_id": "4_17637343",
+      "trip_id": "4_17750869",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -12261,7 +12261,7 @@
       ]
     },
     {
-      "trip_id": "4_17637344",
+      "trip_id": "4_17750870",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -12404,7 +12404,7 @@
       ]
     },
     {
-      "trip_id": "4_17637345",
+      "trip_id": "4_17750871",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -12574,7 +12574,7 @@
       ]
     },
     {
-      "trip_id": "4_17637346",
+      "trip_id": "4_17750872",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -12717,7 +12717,7 @@
       ]
     },
     {
-      "trip_id": "4_17637349",
+      "trip_id": "4_17750875",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -12887,7 +12887,7 @@
       ]
     },
     {
-      "trip_id": "4_17637350",
+      "trip_id": "4_17750876",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -13030,7 +13030,7 @@
       ]
     },
     {
-      "trip_id": "4_17637353",
+      "trip_id": "4_17750879",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -13227,7 +13227,7 @@
       ]
     },
     {
-      "trip_id": "4_17637354",
+      "trip_id": "4_17750880",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -13397,7 +13397,7 @@
       ]
     },
     {
-      "trip_id": "4_17637357",
+      "trip_id": "4_17750883",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "4",
@@ -13567,7 +13567,7 @@
       ]
     },
     {
-      "trip_id": "4_17637358",
+      "trip_id": "4_17750884",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -13710,7 +13710,7 @@
       ]
     },
     {
-      "trip_id": "4_17637361",
+      "trip_id": "4_17750887",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -13907,7 +13907,7 @@
       ]
     },
     {
-      "trip_id": "4_17637362",
+      "trip_id": "4_17750888",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -14077,7 +14077,7 @@
       ]
     },
     {
-      "trip_id": "4_17637369",
+      "trip_id": "4_17750895",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "4",
@@ -14274,7 +14274,7 @@
       ]
     },
     {
-      "trip_id": "4_17637370",
+      "trip_id": "4_17750896",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "4",
@@ -14444,7 +14444,7 @@
       ]
     },
     {
-      "trip_id": "6_17637802",
+      "trip_id": "6_17751327",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -14641,7 +14641,7 @@
       ]
     },
     {
-      "trip_id": "6_17637803",
+      "trip_id": "6_17751328",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -14811,7 +14811,7 @@
       ]
     },
     {
-      "trip_id": "6_17637804",
+      "trip_id": "6_17751329",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -14981,7 +14981,7 @@
       ]
     },
     {
-      "trip_id": "6_17637805",
+      "trip_id": "6_17751330",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -15124,7 +15124,7 @@
       ]
     },
     {
-      "trip_id": "6_17637806",
+      "trip_id": "6_17751331",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -15321,7 +15321,7 @@
       ]
     },
     {
-      "trip_id": "6_17637807",
+      "trip_id": "6_17751332",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -15491,7 +15491,7 @@
       ]
     },
     {
-      "trip_id": "6_17637810",
+      "trip_id": "6_17751335",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -15661,7 +15661,7 @@
       ]
     },
     {
-      "trip_id": "6_17637811",
+      "trip_id": "6_17751336",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -15804,7 +15804,7 @@
       ]
     },
     {
-      "trip_id": "6_17637824",
+      "trip_id": "6_17751349",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "6",
@@ -15947,7 +15947,7 @@
       ]
     },
     {
-      "trip_id": "6_17637825",
+      "trip_id": "6_17751350",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -16072,7 +16072,7 @@
       ]
     },
     {
-      "trip_id": "6_17637836",
+      "trip_id": "6_17751359",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -16242,7 +16242,7 @@
       ]
     },
     {
-      "trip_id": "6_17637837",
+      "trip_id": "6_17751360",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -16385,7 +16385,7 @@
       ]
     },
     {
-      "trip_id": "6_17637840",
+      "trip_id": "6_17751363",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "6",
@@ -16528,7 +16528,7 @@
       ]
     },
     {
-      "trip_id": "6_17637841",
+      "trip_id": "6_17751364",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -16653,7 +16653,7 @@
       ]
     },
     {
-      "trip_id": "6_17637842",
+      "trip_id": "6_17751365",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "6",
@@ -16796,7 +16796,7 @@
       ]
     },
     {
-      "trip_id": "6_17637843",
+      "trip_id": "6_17751366",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -16921,7 +16921,7 @@
       ]
     },
     {
-      "trip_id": "6_17637844",
+      "trip_id": "6_17751367",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "6",
@@ -17064,7 +17064,490 @@
       ]
     },
     {
-      "trip_id": "6_17637852",
+      "trip_id": "6_17751368",
+      "direction_id": "0",
+      "headsign": "DWORZEC NADODRZE",
+      "service_id": "6",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "5945",
+          "stop_name": "SZYMANÓW - pętla",
+          "arrival_time": "05:00:00",
+          "departure_time": "05:00:00",
+          "lat": 51.197,
+          "lon": 17.009
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "5353",
+          "stop_name": "Szymanów - Letnia",
+          "arrival_time": "05:01:00",
+          "departure_time": "05:01:00",
+          "lat": 51.19523338,
+          "lon": 17.01449816
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "4728",
+          "stop_name": "Szymanów",
+          "arrival_time": "05:02:00",
+          "departure_time": "05:02:00",
+          "lat": 51.19371803,
+          "lon": 17.01936217
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "5350",
+          "stop_name": "Szymanów - Widawska",
+          "arrival_time": "05:03:00",
+          "departure_time": "05:03:00",
+          "lat": 51.190942,
+          "lon": 17.027837
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "696",
+          "stop_name": "Szymanów - skrzyż.",
+          "arrival_time": "05:04:00",
+          "departure_time": "05:04:00",
+          "lat": 51.18840684,
+          "lon": 17.03050353
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "4521",
+          "stop_name": "Psary - Szkoła",
+          "arrival_time": "05:05:00",
+          "departure_time": "05:05:00",
+          "lat": 51.18589542,
+          "lon": 17.02955698
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "690",
+          "stop_name": "Widawa",
+          "arrival_time": "05:08:00",
+          "departure_time": "05:08:00",
+          "lat": 51.17530737,
+          "lon": 17.02277559
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "4669",
+          "stop_name": "Konopackiej",
+          "arrival_time": "05:09:00",
+          "departure_time": "05:09:00",
+          "lat": 51.16985854,
+          "lon": 17.02377658
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3440",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "05:10:00",
+          "departure_time": "05:10:00",
+          "lat": 51.16475786,
+          "lon": 17.02767914
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "686",
+          "stop_name": "Lekarska",
+          "arrival_time": "05:11:00",
+          "departure_time": "05:11:00",
+          "lat": 51.16043099,
+          "lon": 17.02736557
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "688",
+          "stop_name": "Żmigrodzka (Obwodnica)",
+          "arrival_time": "05:12:00",
+          "departure_time": "05:12:00",
+          "lat": 51.15433667,
+          "lon": 17.02810627
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "3123",
+          "stop_name": "POŚWIĘTNE",
+          "arrival_time": "05:13:00",
+          "departure_time": "05:13:00",
+          "lat": 51.15066735,
+          "lon": 17.02895604
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "3209",
+          "stop_name": "Wołowska",
+          "arrival_time": "05:14:00",
+          "departure_time": "05:14:00",
+          "lat": 51.14730367,
+          "lon": 17.02986739
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "684",
+          "stop_name": "Kępińska",
+          "arrival_time": "05:15:00",
+          "departure_time": "05:15:00",
+          "lat": 51.14420557,
+          "lon": 17.03082098
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "647",
+          "stop_name": "Kamieńskiego",
+          "arrival_time": "05:16:00",
+          "departure_time": "05:16:00",
+          "lat": 51.13956094,
+          "lon": 17.03271467
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "636",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "05:18:00",
+          "departure_time": "05:18:00",
+          "lat": 51.13509934,
+          "lon": 17.03649765
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "640",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "05:20:00",
+          "departure_time": "05:20:00",
+          "lat": 51.12864987,
+          "lon": 17.03653188
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "818",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "05:21:00",
+          "departure_time": "05:21:00",
+          "lat": 51.12484091,
+          "lon": 17.03481634
+        }
+      ]
+    },
+    {
+      "trip_id": "6_17751369",
+      "direction_id": "1",
+      "headsign": "Kryniczno - Kościół",
+      "service_id": "6",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "3793",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "05:25:00",
+          "departure_time": "05:25:00",
+          "lat": 51.12473897,
+          "lon": 17.03383415
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "1782",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "05:26:00",
+          "departure_time": "05:26:00",
+          "lat": 51.12474918,
+          "lon": 17.03497559
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "641",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "05:27:00",
+          "departure_time": "05:27:00",
+          "lat": 51.12813406,
+          "lon": 17.03666443
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "638",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "05:29:00",
+          "departure_time": "05:29:00",
+          "lat": 51.13634345,
+          "lon": 17.03668679
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "646",
+          "stop_name": "Kamieńskiego",
+          "arrival_time": "05:30:00",
+          "departure_time": "05:30:00",
+          "lat": 51.13934628,
+          "lon": 17.03314725
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "685",
+          "stop_name": "Kępińska",
+          "arrival_time": "05:32:00",
+          "departure_time": "05:32:00",
+          "lat": 51.1444099,
+          "lon": 17.03143114
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "3216",
+          "stop_name": "Wołowska",
+          "arrival_time": "05:33:00",
+          "departure_time": "05:33:00",
+          "lat": 51.14842308,
+          "lon": 17.03022762
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "3124",
+          "stop_name": "POŚWIĘTNE",
+          "arrival_time": "05:34:00",
+          "departure_time": "05:34:00",
+          "lat": 51.15132017,
+          "lon": 17.02933929
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "689",
+          "stop_name": "Żmigrodzka (Obwodnica)",
+          "arrival_time": "05:35:00",
+          "departure_time": "05:35:00",
+          "lat": 51.15413749,
+          "lon": 17.02867193
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "687",
+          "stop_name": "Lekarska",
+          "arrival_time": "05:36:00",
+          "departure_time": "05:36:00",
+          "lat": 51.16126922,
+          "lon": 17.02771307
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "3441",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "05:37:00",
+          "departure_time": "05:37:00",
+          "lat": 51.16483962,
+          "lon": 17.02810344
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "3443",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "05:37:00",
+          "departure_time": "05:37:00",
+          "lat": 51.16652363,
+          "lon": 17.02736426
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "4670",
+          "stop_name": "Konopackiej",
+          "arrival_time": "05:38:00",
+          "departure_time": "05:38:00",
+          "lat": 51.16963737,
+          "lon": 17.02417517
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "691",
+          "stop_name": "Widawa",
+          "arrival_time": "05:39:00",
+          "departure_time": "05:39:00",
+          "lat": 51.17576131,
+          "lon": 17.02321911
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "5599",
+          "stop_name": "PSARY - Wolności",
+          "arrival_time": "05:41:00",
+          "departure_time": "05:41:00",
+          "lat": 51.184186,
+          "lon": 17.028673
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "4445",
+          "stop_name": "Psary - Szkoła",
+          "arrival_time": "05:42:00",
+          "departure_time": "05:42:00",
+          "lat": 51.18714616,
+          "lon": 17.03075974
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "5811",
+          "stop_name": "Psary - Trzebnicka/Pogodna",
+          "arrival_time": "05:43:00",
+          "departure_time": "05:43:00",
+          "lat": 51.19657812,
+          "lon": 17.03232046
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "4908",
+          "stop_name": "Kryniczno - Kościół",
+          "arrival_time": "05:45:00",
+          "departure_time": "05:45:00",
+          "lat": 51.208187,
+          "lon": 17.039669
+        }
+      ]
+    },
+    {
+      "trip_id": "6_17751370",
+      "direction_id": "0",
+      "headsign": "DWORZEC NADODRZE",
+      "service_id": "6",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "4907",
+          "stop_name": "Kryniczno - Kościół",
+          "arrival_time": "06:00:00",
+          "departure_time": "06:00:00",
+          "lat": 51.207134,
+          "lon": 17.038852
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "5812",
+          "stop_name": "Psary - Trzebnicka/Pogodna",
+          "arrival_time": "06:02:00",
+          "departure_time": "06:02:00",
+          "lat": 51.196237,
+          "lon": 17.03219589
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "4521",
+          "stop_name": "Psary - Szkoła",
+          "arrival_time": "06:05:00",
+          "departure_time": "06:05:00",
+          "lat": 51.18589542,
+          "lon": 17.02955698
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "690",
+          "stop_name": "Widawa",
+          "arrival_time": "06:08:00",
+          "departure_time": "06:08:00",
+          "lat": 51.17530737,
+          "lon": 17.02277559
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "4669",
+          "stop_name": "Konopackiej",
+          "arrival_time": "06:09:00",
+          "departure_time": "06:09:00",
+          "lat": 51.16985854,
+          "lon": 17.02377658
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "3440",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "06:11:00",
+          "departure_time": "06:11:00",
+          "lat": 51.16475786,
+          "lon": 17.02767914
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "686",
+          "stop_name": "Lekarska",
+          "arrival_time": "06:12:00",
+          "departure_time": "06:12:00",
+          "lat": 51.16043099,
+          "lon": 17.02736557
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "688",
+          "stop_name": "Żmigrodzka (Obwodnica)",
+          "arrival_time": "06:14:00",
+          "departure_time": "06:14:00",
+          "lat": 51.15433667,
+          "lon": 17.02810627
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3123",
+          "stop_name": "POŚWIĘTNE",
+          "arrival_time": "06:15:00",
+          "departure_time": "06:15:00",
+          "lat": 51.15066735,
+          "lon": 17.02895604
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "3209",
+          "stop_name": "Wołowska",
+          "arrival_time": "06:16:00",
+          "departure_time": "06:16:00",
+          "lat": 51.14730367,
+          "lon": 17.02986739
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "684",
+          "stop_name": "Kępińska",
+          "arrival_time": "06:17:00",
+          "departure_time": "06:17:00",
+          "lat": 51.14420557,
+          "lon": 17.03082098
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "647",
+          "stop_name": "Kamieńskiego",
+          "arrival_time": "06:18:00",
+          "departure_time": "06:18:00",
+          "lat": 51.13956094,
+          "lon": 17.03271467
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "636",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "06:20:00",
+          "departure_time": "06:20:00",
+          "lat": 51.13509934,
+          "lon": 17.03649765
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "640",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "06:22:00",
+          "departure_time": "06:22:00",
+          "lat": 51.12864987,
+          "lon": 17.03653188
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "818",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "06:24:00",
+          "departure_time": "06:24:00",
+          "lat": 51.12484091,
+          "lon": 17.03481634
+        }
+      ]
+    },
+    {
+      "trip_id": "6_17751377",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -17234,7 +17717,7 @@
       ]
     },
     {
-      "trip_id": "6_17637865",
+      "trip_id": "6_17751390",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -17431,7 +17914,7 @@
       ]
     },
     {
-      "trip_id": "6_17637866",
+      "trip_id": "6_17751391",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -17601,7 +18084,7 @@
       ]
     },
     {
-      "trip_id": "6_17637883",
+      "trip_id": "6_17751409",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -17798,7 +18281,7 @@
       ]
     },
     {
-      "trip_id": "6_17637884",
+      "trip_id": "6_17751410",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -17968,7 +18451,7 @@
       ]
     },
     {
-      "trip_id": "6_17637885",
+      "trip_id": "6_17751411",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -18165,7 +18648,7 @@
       ]
     },
     {
-      "trip_id": "6_17637886",
+      "trip_id": "6_17751412",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -18335,7 +18818,7 @@
       ]
     },
     {
-      "trip_id": "6_17637887",
+      "trip_id": "6_17751413",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -18532,7 +19015,7 @@
       ]
     },
     {
-      "trip_id": "6_17637888",
+      "trip_id": "6_17751414",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -18702,7 +19185,7 @@
       ]
     },
     {
-      "trip_id": "6_17638086",
+      "trip_id": "6_17751608",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -18899,7 +19382,7 @@
       ]
     },
     {
-      "trip_id": "6_17638087",
+      "trip_id": "6_17751609",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -19069,7 +19552,7 @@
       ]
     },
     {
-      "trip_id": "6_17638088",
+      "trip_id": "6_17751610",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -19266,7 +19749,7 @@
       ]
     },
     {
-      "trip_id": "6_17638089",
+      "trip_id": "6_17751611",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -19436,7 +19919,7 @@
       ]
     },
     {
-      "trip_id": "6_17638092",
+      "trip_id": "6_17751614",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -19606,7 +20089,7 @@
       ]
     },
     {
-      "trip_id": "6_17638093",
+      "trip_id": "6_17751615",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -19749,7 +20232,7 @@
       ]
     },
     {
-      "trip_id": "6_17638112",
+      "trip_id": "6_17751634",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -19892,7 +20375,7 @@
       ]
     },
     {
-      "trip_id": "6_17638113",
+      "trip_id": "6_17751635",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -20089,7 +20572,7 @@
       ]
     },
     {
-      "trip_id": "6_17638114",
+      "trip_id": "6_17751636",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -20259,7 +20742,7 @@
       ]
     },
     {
-      "trip_id": "6_17638115",
+      "trip_id": "6_17751637",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -20456,7 +20939,7 @@
       ]
     },
     {
-      "trip_id": "6_17638116",
+      "trip_id": "6_17751638",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -20626,7 +21109,7 @@
       ]
     },
     {
-      "trip_id": "6_17638117",
+      "trip_id": "6_17751639",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -20823,7 +21306,7 @@
       ]
     },
     {
-      "trip_id": "6_17638118",
+      "trip_id": "6_17751640",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -20993,7 +21476,7 @@
       ]
     },
     {
-      "trip_id": "6_17638119",
+      "trip_id": "6_17751641",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -21163,7 +21646,7 @@
       ]
     },
     {
-      "trip_id": "6_17638120",
+      "trip_id": "6_17751642",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -21306,7 +21789,7 @@
       ]
     },
     {
-      "trip_id": "6_17638121",
+      "trip_id": "6_17751643",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -21503,7 +21986,7 @@
       ]
     },
     {
-      "trip_id": "6_17638122",
+      "trip_id": "6_17751644",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -21673,7 +22156,7 @@
       ]
     },
     {
-      "trip_id": "6_17638125",
+      "trip_id": "6_17751647",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -21870,7 +22353,7 @@
       ]
     },
     {
-      "trip_id": "6_17638126",
+      "trip_id": "6_17751648",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -22040,7 +22523,7 @@
       ]
     },
     {
-      "trip_id": "6_17638127",
+      "trip_id": "6_17751649",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "6",
@@ -22183,7 +22666,7 @@
       ]
     },
     {
-      "trip_id": "6_17638128",
+      "trip_id": "6_17751650",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -22308,7 +22791,7 @@
       ]
     },
     {
-      "trip_id": "6_17638129",
+      "trip_id": "6_17751651",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -22505,7 +22988,7 @@
       ]
     },
     {
-      "trip_id": "6_17638130",
+      "trip_id": "6_17751652",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -22675,7 +23158,7 @@
       ]
     },
     {
-      "trip_id": "6_17638131",
+      "trip_id": "6_17751653",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -22872,7 +23355,7 @@
       ]
     },
     {
-      "trip_id": "6_17638132",
+      "trip_id": "6_17751654",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -23042,7 +23525,7 @@
       ]
     },
     {
-      "trip_id": "6_17638133",
+      "trip_id": "6_17751655",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -23239,7 +23722,7 @@
       ]
     },
     {
-      "trip_id": "6_17638134",
+      "trip_id": "6_17751656",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -23409,7 +23892,7 @@
       ]
     },
     {
-      "trip_id": "6_17638135",
+      "trip_id": "6_17751657",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -23579,7 +24062,7 @@
       ]
     },
     {
-      "trip_id": "6_17638136",
+      "trip_id": "6_17751658",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -23722,7 +24205,7 @@
       ]
     },
     {
-      "trip_id": "6_17638139",
+      "trip_id": "6_17751661",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -23919,7 +24402,7 @@
       ]
     },
     {
-      "trip_id": "6_17638140",
+      "trip_id": "6_17751662",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -24089,7 +24572,7 @@
       ]
     },
     {
-      "trip_id": "6_17638141",
+      "trip_id": "6_17751663",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -24286,7 +24769,7 @@
       ]
     },
     {
-      "trip_id": "6_17638142",
+      "trip_id": "6_17751664",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -24456,7 +24939,7 @@
       ]
     },
     {
-      "trip_id": "6_17638143",
+      "trip_id": "6_17751665",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -24653,177 +25136,7 @@
       ]
     },
     {
-      "trip_id": "6_17638391",
-      "direction_id": "0",
-      "headsign": "DWORZEC NADODRZE",
-      "service_id": "6",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "5945",
-          "stop_name": "SZYMANÓW - pętla",
-          "arrival_time": "05:00:00",
-          "departure_time": "05:00:00",
-          "lat": 51.197,
-          "lon": 17.009
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "5353",
-          "stop_name": "Szymanów - Letnia",
-          "arrival_time": "05:01:00",
-          "departure_time": "05:01:00",
-          "lat": 51.19523338,
-          "lon": 17.01449816
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "4728",
-          "stop_name": "Szymanów",
-          "arrival_time": "05:02:00",
-          "departure_time": "05:02:00",
-          "lat": 51.19371803,
-          "lon": 17.01936217
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "5350",
-          "stop_name": "Szymanów - Widawska",
-          "arrival_time": "05:03:00",
-          "departure_time": "05:03:00",
-          "lat": 51.190942,
-          "lon": 17.027837
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "696",
-          "stop_name": "Szymanów - skrzyż.",
-          "arrival_time": "05:04:00",
-          "departure_time": "05:04:00",
-          "lat": 51.18840684,
-          "lon": 17.03050353
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "4521",
-          "stop_name": "Psary - Szkoła",
-          "arrival_time": "05:05:00",
-          "departure_time": "05:05:00",
-          "lat": 51.18589542,
-          "lon": 17.02955698
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "690",
-          "stop_name": "Widawa",
-          "arrival_time": "05:08:00",
-          "departure_time": "05:08:00",
-          "lat": 51.17530737,
-          "lon": 17.02277559
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "4669",
-          "stop_name": "Konopackiej",
-          "arrival_time": "05:09:00",
-          "departure_time": "05:09:00",
-          "lat": 51.16985854,
-          "lon": 17.02377658
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3440",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "05:10:00",
-          "departure_time": "05:10:00",
-          "lat": 51.16475786,
-          "lon": 17.02767914
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "686",
-          "stop_name": "Lekarska",
-          "arrival_time": "05:11:00",
-          "departure_time": "05:11:00",
-          "lat": 51.16043099,
-          "lon": 17.02736557
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "688",
-          "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "05:12:00",
-          "departure_time": "05:12:00",
-          "lat": 51.15433667,
-          "lon": 17.02810627
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "3123",
-          "stop_name": "POŚWIĘTNE",
-          "arrival_time": "05:13:00",
-          "departure_time": "05:13:00",
-          "lat": 51.15066735,
-          "lon": 17.02895604
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "3209",
-          "stop_name": "Wołowska",
-          "arrival_time": "05:14:00",
-          "departure_time": "05:14:00",
-          "lat": 51.14730367,
-          "lon": 17.02986739
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "684",
-          "stop_name": "Kępińska",
-          "arrival_time": "05:15:00",
-          "departure_time": "05:15:00",
-          "lat": 51.14420557,
-          "lon": 17.03082098
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "647",
-          "stop_name": "Kamieńskiego",
-          "arrival_time": "05:16:00",
-          "departure_time": "05:16:00",
-          "lat": 51.13956094,
-          "lon": 17.03271467
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "636",
-          "stop_name": "Broniewskiego",
-          "arrival_time": "05:18:00",
-          "departure_time": "05:18:00",
-          "lat": 51.13509934,
-          "lon": 17.03649765
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "640",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "05:20:00",
-          "departure_time": "05:20:00",
-          "lat": 51.12864987,
-          "lon": 17.03653188
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "818",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "05:21:00",
-          "departure_time": "05:21:00",
-          "lat": 51.12484091,
-          "lon": 17.03481634
-        }
-      ]
-    },
-    {
-      "trip_id": "6_17638392",
+      "trip_id": "6_17751913",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -24832,348 +25145,35 @@
           "stop_sequence": 0,
           "stop_id": "3793",
           "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "05:25:00",
-          "departure_time": "05:25:00",
-          "lat": 51.12473897,
-          "lon": 17.03383415
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "1782",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "05:26:00",
-          "departure_time": "05:26:00",
-          "lat": 51.12474918,
-          "lon": 17.03497559
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "641",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "05:27:00",
-          "departure_time": "05:27:00",
-          "lat": 51.12813406,
-          "lon": 17.03666443
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "638",
-          "stop_name": "Broniewskiego",
-          "arrival_time": "05:29:00",
-          "departure_time": "05:29:00",
-          "lat": 51.13634345,
-          "lon": 17.03668679
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "646",
-          "stop_name": "Kamieńskiego",
-          "arrival_time": "05:30:00",
-          "departure_time": "05:30:00",
-          "lat": 51.13934628,
-          "lon": 17.03314725
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "685",
-          "stop_name": "Kępińska",
-          "arrival_time": "05:32:00",
-          "departure_time": "05:32:00",
-          "lat": 51.1444099,
-          "lon": 17.03143114
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "3216",
-          "stop_name": "Wołowska",
-          "arrival_time": "05:33:00",
-          "departure_time": "05:33:00",
-          "lat": 51.14842308,
-          "lon": 17.03022762
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "3124",
-          "stop_name": "POŚWIĘTNE",
-          "arrival_time": "05:34:00",
-          "departure_time": "05:34:00",
-          "lat": 51.15132017,
-          "lon": 17.02933929
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "689",
-          "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "05:35:00",
-          "departure_time": "05:35:00",
-          "lat": 51.15413749,
-          "lon": 17.02867193
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "687",
-          "stop_name": "Lekarska",
-          "arrival_time": "05:36:00",
-          "departure_time": "05:36:00",
-          "lat": 51.16126922,
-          "lon": 17.02771307
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "3441",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "05:37:00",
-          "departure_time": "05:37:00",
-          "lat": 51.16483962,
-          "lon": 17.02810344
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "3443",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "05:37:00",
-          "departure_time": "05:37:00",
-          "lat": 51.16652363,
-          "lon": 17.02736426
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "4670",
-          "stop_name": "Konopackiej",
-          "arrival_time": "05:38:00",
-          "departure_time": "05:38:00",
-          "lat": 51.16963737,
-          "lon": 17.02417517
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "691",
-          "stop_name": "Widawa",
-          "arrival_time": "05:39:00",
-          "departure_time": "05:39:00",
-          "lat": 51.17576131,
-          "lon": 17.02321911
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "5599",
-          "stop_name": "PSARY - Wolności",
-          "arrival_time": "05:41:00",
-          "departure_time": "05:41:00",
-          "lat": 51.184186,
-          "lon": 17.028673
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "4445",
-          "stop_name": "Psary - Szkoła",
-          "arrival_time": "05:42:00",
-          "departure_time": "05:42:00",
-          "lat": 51.18714616,
-          "lon": 17.03075974
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "5811",
-          "stop_name": "Psary - Trzebnicka/Pogodna",
-          "arrival_time": "05:43:00",
-          "departure_time": "05:43:00",
-          "lat": 51.19657812,
-          "lon": 17.03232046
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "4908",
-          "stop_name": "Kryniczno - Kościół",
-          "arrival_time": "05:45:00",
-          "departure_time": "05:45:00",
-          "lat": 51.208187,
-          "lon": 17.039669
-        }
-      ]
-    },
-    {
-      "trip_id": "6_17638393",
-      "direction_id": "0",
-      "headsign": "DWORZEC NADODRZE",
-      "service_id": "6",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "4907",
-          "stop_name": "Kryniczno - Kościół",
-          "arrival_time": "06:00:00",
-          "departure_time": "06:00:00",
-          "lat": 51.207134,
-          "lon": 17.038852
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "5812",
-          "stop_name": "Psary - Trzebnicka/Pogodna",
-          "arrival_time": "06:02:00",
-          "departure_time": "06:02:00",
-          "lat": 51.196237,
-          "lon": 17.03219589
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "4521",
-          "stop_name": "Psary - Szkoła",
-          "arrival_time": "06:05:00",
-          "departure_time": "06:05:00",
-          "lat": 51.18589542,
-          "lon": 17.02955698
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "690",
-          "stop_name": "Widawa",
-          "arrival_time": "06:08:00",
-          "departure_time": "06:08:00",
-          "lat": 51.17530737,
-          "lon": 17.02277559
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "4669",
-          "stop_name": "Konopackiej",
-          "arrival_time": "06:09:00",
-          "departure_time": "06:09:00",
-          "lat": 51.16985854,
-          "lon": 17.02377658
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "3440",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "06:11:00",
-          "departure_time": "06:11:00",
-          "lat": 51.16475786,
-          "lon": 17.02767914
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "686",
-          "stop_name": "Lekarska",
-          "arrival_time": "06:12:00",
-          "departure_time": "06:12:00",
-          "lat": 51.16043099,
-          "lon": 17.02736557
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "688",
-          "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "06:14:00",
-          "departure_time": "06:14:00",
-          "lat": 51.15433667,
-          "lon": 17.02810627
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3123",
-          "stop_name": "POŚWIĘTNE",
-          "arrival_time": "06:15:00",
-          "departure_time": "06:15:00",
-          "lat": 51.15066735,
-          "lon": 17.02895604
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "3209",
-          "stop_name": "Wołowska",
-          "arrival_time": "06:16:00",
-          "departure_time": "06:16:00",
-          "lat": 51.14730367,
-          "lon": 17.02986739
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "684",
-          "stop_name": "Kępińska",
-          "arrival_time": "06:17:00",
-          "departure_time": "06:17:00",
-          "lat": 51.14420557,
-          "lon": 17.03082098
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "647",
-          "stop_name": "Kamieńskiego",
-          "arrival_time": "06:18:00",
-          "departure_time": "06:18:00",
-          "lat": 51.13956094,
-          "lon": 17.03271467
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "636",
-          "stop_name": "Broniewskiego",
-          "arrival_time": "06:20:00",
-          "departure_time": "06:20:00",
-          "lat": 51.13509934,
-          "lon": 17.03649765
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "640",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "06:22:00",
-          "departure_time": "06:22:00",
-          "lat": 51.12864987,
-          "lon": 17.03653188
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "818",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "06:24:00",
-          "departure_time": "06:24:00",
-          "lat": 51.12484091,
-          "lon": 17.03481634
-        }
-      ]
-    },
-    {
-      "trip_id": "6_17638394",
-      "direction_id": "1",
-      "headsign": "Kryniczno - Kościół",
-      "service_id": "6",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "3793",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "06:32:00",
-          "departure_time": "06:32:00",
-          "lat": 51.12473897,
-          "lon": 17.03383415
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "1782",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "06:33:00",
-          "departure_time": "06:33:00",
-          "lat": 51.12474918,
-          "lon": 17.03497559
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "641",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "06:35:00",
-          "departure_time": "06:35:00",
-          "lat": 51.12813406,
-          "lon": 17.03666443
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "638",
-          "stop_name": "Broniewskiego",
           "arrival_time": "06:38:00",
           "departure_time": "06:38:00",
+          "lat": 51.12473897,
+          "lon": 17.03383415
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "1782",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "06:39:00",
+          "departure_time": "06:39:00",
+          "lat": 51.12474918,
+          "lon": 17.03497559
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "641",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "06:41:00",
+          "departure_time": "06:41:00",
+          "lat": 51.12813406,
+          "lon": 17.03666443
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "638",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "06:44:00",
+          "departure_time": "06:44:00",
           "lat": 51.13634345,
           "lon": 17.03668679
         },
@@ -25181,8 +25181,8 @@
           "stop_sequence": 4,
           "stop_id": "646",
           "stop_name": "Kamieńskiego",
-          "arrival_time": "06:39:00",
-          "departure_time": "06:39:00",
+          "arrival_time": "06:45:00",
+          "departure_time": "06:45:00",
           "lat": 51.13934628,
           "lon": 17.03314725
         },
@@ -25190,8 +25190,8 @@
           "stop_sequence": 5,
           "stop_id": "685",
           "stop_name": "Kępińska",
-          "arrival_time": "06:41:00",
-          "departure_time": "06:41:00",
+          "arrival_time": "06:47:00",
+          "departure_time": "06:47:00",
           "lat": 51.1444099,
           "lon": 17.03143114
         },
@@ -25199,8 +25199,8 @@
           "stop_sequence": 6,
           "stop_id": "3216",
           "stop_name": "Wołowska",
-          "arrival_time": "06:42:00",
-          "departure_time": "06:42:00",
+          "arrival_time": "06:48:00",
+          "departure_time": "06:48:00",
           "lat": 51.14842308,
           "lon": 17.03022762
         },
@@ -25208,8 +25208,8 @@
           "stop_sequence": 7,
           "stop_id": "3124",
           "stop_name": "POŚWIĘTNE",
-          "arrival_time": "06:43:00",
-          "departure_time": "06:43:00",
+          "arrival_time": "06:49:00",
+          "departure_time": "06:49:00",
           "lat": 51.15132017,
           "lon": 17.02933929
         },
@@ -25217,8 +25217,8 @@
           "stop_sequence": 8,
           "stop_id": "689",
           "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "06:44:00",
-          "departure_time": "06:44:00",
+          "arrival_time": "06:50:00",
+          "departure_time": "06:50:00",
           "lat": 51.15413749,
           "lon": 17.02867193
         },
@@ -25226,8 +25226,8 @@
           "stop_sequence": 9,
           "stop_id": "687",
           "stop_name": "Lekarska",
-          "arrival_time": "06:45:00",
-          "departure_time": "06:45:00",
+          "arrival_time": "06:51:00",
+          "departure_time": "06:51:00",
           "lat": 51.16126922,
           "lon": 17.02771307
         },
@@ -25235,8 +25235,8 @@
           "stop_sequence": 10,
           "stop_id": "3441",
           "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "06:46:00",
-          "departure_time": "06:46:00",
+          "arrival_time": "06:52:00",
+          "departure_time": "06:52:00",
           "lat": 51.16483962,
           "lon": 17.02810344
         },
@@ -25244,8 +25244,8 @@
           "stop_sequence": 11,
           "stop_id": "3443",
           "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "06:47:00",
-          "departure_time": "06:47:00",
+          "arrival_time": "06:53:00",
+          "departure_time": "06:53:00",
           "lat": 51.16652363,
           "lon": 17.02736426
         },
@@ -25253,8 +25253,8 @@
           "stop_sequence": 12,
           "stop_id": "4670",
           "stop_name": "Konopackiej",
-          "arrival_time": "06:48:00",
-          "departure_time": "06:48:00",
+          "arrival_time": "06:54:00",
+          "departure_time": "06:54:00",
           "lat": 51.16963737,
           "lon": 17.02417517
         },
@@ -25262,8 +25262,8 @@
           "stop_sequence": 13,
           "stop_id": "691",
           "stop_name": "Widawa",
-          "arrival_time": "06:49:00",
-          "departure_time": "06:49:00",
+          "arrival_time": "06:55:00",
+          "departure_time": "06:55:00",
           "lat": 51.17576131,
           "lon": 17.02321911
         },
@@ -25271,8 +25271,8 @@
           "stop_sequence": 14,
           "stop_id": "5599",
           "stop_name": "PSARY - Wolności",
-          "arrival_time": "06:51:00",
-          "departure_time": "06:51:00",
+          "arrival_time": "06:57:00",
+          "departure_time": "06:57:00",
           "lat": 51.184186,
           "lon": 17.028673
         },
@@ -25280,8 +25280,8 @@
           "stop_sequence": 15,
           "stop_id": "4445",
           "stop_name": "Psary - Szkoła",
-          "arrival_time": "06:52:00",
-          "departure_time": "06:52:00",
+          "arrival_time": "06:58:00",
+          "departure_time": "06:58:00",
           "lat": 51.18714616,
           "lon": 17.03075974
         },
@@ -25289,8 +25289,8 @@
           "stop_sequence": 16,
           "stop_id": "5811",
           "stop_name": "Psary - Trzebnicka/Pogodna",
-          "arrival_time": "06:54:00",
-          "departure_time": "06:54:00",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
           "lat": 51.19657812,
           "lon": 17.03232046
         },
@@ -25298,15 +25298,15 @@
           "stop_sequence": 17,
           "stop_id": "4908",
           "stop_name": "Kryniczno - Kościół",
-          "arrival_time": "06:56:00",
-          "departure_time": "06:56:00",
+          "arrival_time": "07:02:00",
+          "departure_time": "07:02:00",
           "lat": 51.208187,
           "lon": 17.039669
         }
       ]
     },
     {
-      "trip_id": "6_17638395",
+      "trip_id": "6_17751914",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -25449,7 +25449,7 @@
       ]
     },
     {
-      "trip_id": "6_17638396",
+      "trip_id": "6_17751915",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -25646,7 +25646,7 @@
       ]
     },
     {
-      "trip_id": "6_17638397",
+      "trip_id": "6_17751916",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -25816,7 +25816,7 @@
       ]
     },
     {
-      "trip_id": "6_17638398",
+      "trip_id": "6_17751917",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -25986,7 +25986,7 @@
       ]
     },
     {
-      "trip_id": "6_17638399",
+      "trip_id": "6_17751918",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -26129,7 +26129,7 @@
       ]
     },
     {
-      "trip_id": "6_17638400",
+      "trip_id": "6_17751919",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -26326,7 +26326,7 @@
       ]
     },
     {
-      "trip_id": "6_17638401",
+      "trip_id": "6_17751920",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -26496,7 +26496,7 @@
       ]
     },
     {
-      "trip_id": "6_17638402",
+      "trip_id": "6_17751921",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -26693,7 +26693,7 @@
       ]
     },
     {
-      "trip_id": "6_17638516",
+      "trip_id": "6_17752048",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -26863,7 +26863,7 @@
       ]
     },
     {
-      "trip_id": "6_17638517",
+      "trip_id": "6_17752049",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -27006,7 +27006,7 @@
       ]
     },
     {
-      "trip_id": "6_17638526",
+      "trip_id": "6_17752059",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "6",
@@ -27203,7 +27203,7 @@
       ]
     },
     {
-      "trip_id": "6_17638527",
+      "trip_id": "6_17752060",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -27373,7 +27373,7 @@
       ]
     },
     {
-      "trip_id": "6_17638528",
+      "trip_id": "6_17752061",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -27543,7 +27543,7 @@
       ]
     },
     {
-      "trip_id": "6_17638529",
+      "trip_id": "6_17752062",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -27686,7 +27686,7 @@
       ]
     },
     {
-      "trip_id": "6_17638530",
+      "trip_id": "6_17752063",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -27856,7 +27856,7 @@
       ]
     },
     {
-      "trip_id": "6_17638531",
+      "trip_id": "6_17752064",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -27999,7 +27999,7 @@
       ]
     },
     {
-      "trip_id": "6_17638532",
+      "trip_id": "6_17752065",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "6",
@@ -28169,7 +28169,7 @@
       ]
     },
     {
-      "trip_id": "6_17638533",
+      "trip_id": "6_17752066",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "6",
@@ -28312,7 +28312,7 @@
       ]
     },
     {
-      "trip_id": "8_17638848",
+      "trip_id": "8_17752383",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -28509,7 +28509,7 @@
       ]
     },
     {
-      "trip_id": "8_17638849",
+      "trip_id": "8_17752384",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -28679,7 +28679,7 @@
       ]
     },
     {
-      "trip_id": "8_17638850",
+      "trip_id": "8_17752385",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -28849,7 +28849,7 @@
       ]
     },
     {
-      "trip_id": "8_17638851",
+      "trip_id": "8_17752386",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -28992,7 +28992,7 @@
       ]
     },
     {
-      "trip_id": "8_17638852",
+      "trip_id": "8_17752387",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -29189,7 +29189,7 @@
       ]
     },
     {
-      "trip_id": "8_17638853",
+      "trip_id": "8_17752388",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -29359,7 +29359,7 @@
       ]
     },
     {
-      "trip_id": "8_17638856",
+      "trip_id": "8_17752391",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -29529,7 +29529,7 @@
       ]
     },
     {
-      "trip_id": "8_17638857",
+      "trip_id": "8_17752392",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -29672,7 +29672,7 @@
       ]
     },
     {
-      "trip_id": "8_17638870",
+      "trip_id": "8_17752405",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "8",
@@ -29815,7 +29815,7 @@
       ]
     },
     {
-      "trip_id": "8_17638871",
+      "trip_id": "8_17752406",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -29940,7 +29940,7 @@
       ]
     },
     {
-      "trip_id": "8_17638882",
+      "trip_id": "8_17752415",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -30110,7 +30110,7 @@
       ]
     },
     {
-      "trip_id": "8_17638883",
+      "trip_id": "8_17752416",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -30253,7 +30253,7 @@
       ]
     },
     {
-      "trip_id": "8_17638886",
+      "trip_id": "8_17752419",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "8",
@@ -30396,7 +30396,7 @@
       ]
     },
     {
-      "trip_id": "8_17638887",
+      "trip_id": "8_17752420",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -30521,7 +30521,7 @@
       ]
     },
     {
-      "trip_id": "8_17638888",
+      "trip_id": "8_17752421",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "8",
@@ -30664,7 +30664,7 @@
       ]
     },
     {
-      "trip_id": "8_17638889",
+      "trip_id": "8_17752422",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -30789,7 +30789,7 @@
       ]
     },
     {
-      "trip_id": "8_17638890",
+      "trip_id": "8_17752423",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "8",
@@ -30932,7 +30932,490 @@
       ]
     },
     {
-      "trip_id": "8_17638898",
+      "trip_id": "8_17752424",
+      "direction_id": "0",
+      "headsign": "DWORZEC NADODRZE",
+      "service_id": "8",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "5945",
+          "stop_name": "SZYMANÓW - pętla",
+          "arrival_time": "05:00:00",
+          "departure_time": "05:00:00",
+          "lat": 51.197,
+          "lon": 17.009
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "5353",
+          "stop_name": "Szymanów - Letnia",
+          "arrival_time": "05:01:00",
+          "departure_time": "05:01:00",
+          "lat": 51.19523338,
+          "lon": 17.01449816
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "4728",
+          "stop_name": "Szymanów",
+          "arrival_time": "05:02:00",
+          "departure_time": "05:02:00",
+          "lat": 51.19371803,
+          "lon": 17.01936217
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "5350",
+          "stop_name": "Szymanów - Widawska",
+          "arrival_time": "05:03:00",
+          "departure_time": "05:03:00",
+          "lat": 51.190942,
+          "lon": 17.027837
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "696",
+          "stop_name": "Szymanów - skrzyż.",
+          "arrival_time": "05:04:00",
+          "departure_time": "05:04:00",
+          "lat": 51.18840684,
+          "lon": 17.03050353
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "4521",
+          "stop_name": "Psary - Szkoła",
+          "arrival_time": "05:05:00",
+          "departure_time": "05:05:00",
+          "lat": 51.18589542,
+          "lon": 17.02955698
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "690",
+          "stop_name": "Widawa",
+          "arrival_time": "05:08:00",
+          "departure_time": "05:08:00",
+          "lat": 51.17530737,
+          "lon": 17.02277559
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "4669",
+          "stop_name": "Konopackiej",
+          "arrival_time": "05:09:00",
+          "departure_time": "05:09:00",
+          "lat": 51.16985854,
+          "lon": 17.02377658
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3440",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "05:10:00",
+          "departure_time": "05:10:00",
+          "lat": 51.16475786,
+          "lon": 17.02767914
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "686",
+          "stop_name": "Lekarska",
+          "arrival_time": "05:11:00",
+          "departure_time": "05:11:00",
+          "lat": 51.16043099,
+          "lon": 17.02736557
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "688",
+          "stop_name": "Żmigrodzka (Obwodnica)",
+          "arrival_time": "05:12:00",
+          "departure_time": "05:12:00",
+          "lat": 51.15433667,
+          "lon": 17.02810627
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "3123",
+          "stop_name": "POŚWIĘTNE",
+          "arrival_time": "05:13:00",
+          "departure_time": "05:13:00",
+          "lat": 51.15066735,
+          "lon": 17.02895604
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "3209",
+          "stop_name": "Wołowska",
+          "arrival_time": "05:14:00",
+          "departure_time": "05:14:00",
+          "lat": 51.14730367,
+          "lon": 17.02986739
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "684",
+          "stop_name": "Kępińska",
+          "arrival_time": "05:15:00",
+          "departure_time": "05:15:00",
+          "lat": 51.14420557,
+          "lon": 17.03082098
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "647",
+          "stop_name": "Kamieńskiego",
+          "arrival_time": "05:16:00",
+          "departure_time": "05:16:00",
+          "lat": 51.13956094,
+          "lon": 17.03271467
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "636",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "05:18:00",
+          "departure_time": "05:18:00",
+          "lat": 51.13509934,
+          "lon": 17.03649765
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "640",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "05:20:00",
+          "departure_time": "05:20:00",
+          "lat": 51.12864987,
+          "lon": 17.03653188
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "818",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "05:21:00",
+          "departure_time": "05:21:00",
+          "lat": 51.12484091,
+          "lon": 17.03481634
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17752425",
+      "direction_id": "1",
+      "headsign": "Kryniczno - Kościół",
+      "service_id": "8",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "3793",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "05:25:00",
+          "departure_time": "05:25:00",
+          "lat": 51.12473897,
+          "lon": 17.03383415
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "1782",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "05:26:00",
+          "departure_time": "05:26:00",
+          "lat": 51.12474918,
+          "lon": 17.03497559
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "641",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "05:27:00",
+          "departure_time": "05:27:00",
+          "lat": 51.12813406,
+          "lon": 17.03666443
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "638",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "05:29:00",
+          "departure_time": "05:29:00",
+          "lat": 51.13634345,
+          "lon": 17.03668679
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "646",
+          "stop_name": "Kamieńskiego",
+          "arrival_time": "05:30:00",
+          "departure_time": "05:30:00",
+          "lat": 51.13934628,
+          "lon": 17.03314725
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "685",
+          "stop_name": "Kępińska",
+          "arrival_time": "05:32:00",
+          "departure_time": "05:32:00",
+          "lat": 51.1444099,
+          "lon": 17.03143114
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "3216",
+          "stop_name": "Wołowska",
+          "arrival_time": "05:33:00",
+          "departure_time": "05:33:00",
+          "lat": 51.14842308,
+          "lon": 17.03022762
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "3124",
+          "stop_name": "POŚWIĘTNE",
+          "arrival_time": "05:34:00",
+          "departure_time": "05:34:00",
+          "lat": 51.15132017,
+          "lon": 17.02933929
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "689",
+          "stop_name": "Żmigrodzka (Obwodnica)",
+          "arrival_time": "05:35:00",
+          "departure_time": "05:35:00",
+          "lat": 51.15413749,
+          "lon": 17.02867193
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "687",
+          "stop_name": "Lekarska",
+          "arrival_time": "05:36:00",
+          "departure_time": "05:36:00",
+          "lat": 51.16126922,
+          "lon": 17.02771307
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "3441",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "05:37:00",
+          "departure_time": "05:37:00",
+          "lat": 51.16483962,
+          "lon": 17.02810344
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "3443",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "05:37:00",
+          "departure_time": "05:37:00",
+          "lat": 51.16652363,
+          "lon": 17.02736426
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "4670",
+          "stop_name": "Konopackiej",
+          "arrival_time": "05:38:00",
+          "departure_time": "05:38:00",
+          "lat": 51.16963737,
+          "lon": 17.02417517
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "691",
+          "stop_name": "Widawa",
+          "arrival_time": "05:39:00",
+          "departure_time": "05:39:00",
+          "lat": 51.17576131,
+          "lon": 17.02321911
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "5599",
+          "stop_name": "PSARY - Wolności",
+          "arrival_time": "05:41:00",
+          "departure_time": "05:41:00",
+          "lat": 51.184186,
+          "lon": 17.028673
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "4445",
+          "stop_name": "Psary - Szkoła",
+          "arrival_time": "05:42:00",
+          "departure_time": "05:42:00",
+          "lat": 51.18714616,
+          "lon": 17.03075974
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "5811",
+          "stop_name": "Psary - Trzebnicka/Pogodna",
+          "arrival_time": "05:43:00",
+          "departure_time": "05:43:00",
+          "lat": 51.19657812,
+          "lon": 17.03232046
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "4908",
+          "stop_name": "Kryniczno - Kościół",
+          "arrival_time": "05:45:00",
+          "departure_time": "05:45:00",
+          "lat": 51.208187,
+          "lon": 17.039669
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17752426",
+      "direction_id": "0",
+      "headsign": "DWORZEC NADODRZE",
+      "service_id": "8",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "4907",
+          "stop_name": "Kryniczno - Kościół",
+          "arrival_time": "06:00:00",
+          "departure_time": "06:00:00",
+          "lat": 51.207134,
+          "lon": 17.038852
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "5812",
+          "stop_name": "Psary - Trzebnicka/Pogodna",
+          "arrival_time": "06:02:00",
+          "departure_time": "06:02:00",
+          "lat": 51.196237,
+          "lon": 17.03219589
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "4521",
+          "stop_name": "Psary - Szkoła",
+          "arrival_time": "06:05:00",
+          "departure_time": "06:05:00",
+          "lat": 51.18589542,
+          "lon": 17.02955698
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "690",
+          "stop_name": "Widawa",
+          "arrival_time": "06:08:00",
+          "departure_time": "06:08:00",
+          "lat": 51.17530737,
+          "lon": 17.02277559
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "4669",
+          "stop_name": "Konopackiej",
+          "arrival_time": "06:09:00",
+          "departure_time": "06:09:00",
+          "lat": 51.16985854,
+          "lon": 17.02377658
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "3440",
+          "stop_name": "Rondo Obrońców Grodna",
+          "arrival_time": "06:11:00",
+          "departure_time": "06:11:00",
+          "lat": 51.16475786,
+          "lon": 17.02767914
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "686",
+          "stop_name": "Lekarska",
+          "arrival_time": "06:12:00",
+          "departure_time": "06:12:00",
+          "lat": 51.16043099,
+          "lon": 17.02736557
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "688",
+          "stop_name": "Żmigrodzka (Obwodnica)",
+          "arrival_time": "06:14:00",
+          "departure_time": "06:14:00",
+          "lat": 51.15433667,
+          "lon": 17.02810627
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3123",
+          "stop_name": "POŚWIĘTNE",
+          "arrival_time": "06:15:00",
+          "departure_time": "06:15:00",
+          "lat": 51.15066735,
+          "lon": 17.02895604
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "3209",
+          "stop_name": "Wołowska",
+          "arrival_time": "06:16:00",
+          "departure_time": "06:16:00",
+          "lat": 51.14730367,
+          "lon": 17.02986739
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "684",
+          "stop_name": "Kępińska",
+          "arrival_time": "06:17:00",
+          "departure_time": "06:17:00",
+          "lat": 51.14420557,
+          "lon": 17.03082098
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "647",
+          "stop_name": "Kamieńskiego",
+          "arrival_time": "06:18:00",
+          "departure_time": "06:18:00",
+          "lat": 51.13956094,
+          "lon": 17.03271467
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "636",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "06:20:00",
+          "departure_time": "06:20:00",
+          "lat": 51.13509934,
+          "lon": 17.03649765
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "640",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "06:22:00",
+          "departure_time": "06:22:00",
+          "lat": 51.12864987,
+          "lon": 17.03653188
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "818",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "06:24:00",
+          "departure_time": "06:24:00",
+          "lat": 51.12484091,
+          "lon": 17.03481634
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17752433",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -31102,7 +31585,7 @@
       ]
     },
     {
-      "trip_id": "8_17638911",
+      "trip_id": "8_17752446",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -31299,7 +31782,7 @@
       ]
     },
     {
-      "trip_id": "8_17638912",
+      "trip_id": "8_17752447",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -31469,7 +31952,7 @@
       ]
     },
     {
-      "trip_id": "8_17638929",
+      "trip_id": "8_17752465",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -31666,7 +32149,7 @@
       ]
     },
     {
-      "trip_id": "8_17638930",
+      "trip_id": "8_17752466",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -31836,7 +32319,7 @@
       ]
     },
     {
-      "trip_id": "8_17638931",
+      "trip_id": "8_17752467",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -32033,7 +32516,7 @@
       ]
     },
     {
-      "trip_id": "8_17638932",
+      "trip_id": "8_17752468",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -32203,7 +32686,7 @@
       ]
     },
     {
-      "trip_id": "8_17638933",
+      "trip_id": "8_17752469",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -32400,7 +32883,7 @@
       ]
     },
     {
-      "trip_id": "8_17638934",
+      "trip_id": "8_17752470",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -32570,7 +33053,7 @@
       ]
     },
     {
-      "trip_id": "8_17639132",
+      "trip_id": "8_17752664",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -32767,7 +33250,7 @@
       ]
     },
     {
-      "trip_id": "8_17639133",
+      "trip_id": "8_17752665",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -32937,7 +33420,7 @@
       ]
     },
     {
-      "trip_id": "8_17639134",
+      "trip_id": "8_17752666",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -33134,7 +33617,7 @@
       ]
     },
     {
-      "trip_id": "8_17639135",
+      "trip_id": "8_17752667",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -33304,7 +33787,7 @@
       ]
     },
     {
-      "trip_id": "8_17639138",
+      "trip_id": "8_17752670",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -33474,7 +33957,7 @@
       ]
     },
     {
-      "trip_id": "8_17639139",
+      "trip_id": "8_17752671",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -33617,7 +34100,7 @@
       ]
     },
     {
-      "trip_id": "8_17639158",
+      "trip_id": "8_17752690",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -33760,7 +34243,7 @@
       ]
     },
     {
-      "trip_id": "8_17639159",
+      "trip_id": "8_17752691",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -33957,7 +34440,7 @@
       ]
     },
     {
-      "trip_id": "8_17639160",
+      "trip_id": "8_17752692",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -34127,7 +34610,7 @@
       ]
     },
     {
-      "trip_id": "8_17639161",
+      "trip_id": "8_17752693",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -34324,7 +34807,7 @@
       ]
     },
     {
-      "trip_id": "8_17639162",
+      "trip_id": "8_17752694",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -34494,7 +34977,7 @@
       ]
     },
     {
-      "trip_id": "8_17639163",
+      "trip_id": "8_17752695",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -34691,7 +35174,7 @@
       ]
     },
     {
-      "trip_id": "8_17639164",
+      "trip_id": "8_17752696",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -34861,7 +35344,7 @@
       ]
     },
     {
-      "trip_id": "8_17639165",
+      "trip_id": "8_17752697",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -35031,7 +35514,7 @@
       ]
     },
     {
-      "trip_id": "8_17639166",
+      "trip_id": "8_17752698",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -35174,7 +35657,7 @@
       ]
     },
     {
-      "trip_id": "8_17639167",
+      "trip_id": "8_17752699",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -35371,7 +35854,7 @@
       ]
     },
     {
-      "trip_id": "8_17639168",
+      "trip_id": "8_17752700",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -35541,7 +36024,7 @@
       ]
     },
     {
-      "trip_id": "8_17639171",
+      "trip_id": "8_17752703",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -35738,7 +36221,7 @@
       ]
     },
     {
-      "trip_id": "8_17639172",
+      "trip_id": "8_17752704",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -35908,7 +36391,7 @@
       ]
     },
     {
-      "trip_id": "8_17639173",
+      "trip_id": "8_17752705",
       "direction_id": "1",
       "headsign": "PSARY - Wolności",
       "service_id": "8",
@@ -36051,7 +36534,7 @@
       ]
     },
     {
-      "trip_id": "8_17639174",
+      "trip_id": "8_17752706",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -36176,7 +36659,7 @@
       ]
     },
     {
-      "trip_id": "8_17639175",
+      "trip_id": "8_17752707",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -36373,7 +36856,7 @@
       ]
     },
     {
-      "trip_id": "8_17639176",
+      "trip_id": "8_17752708",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -36543,7 +37026,7 @@
       ]
     },
     {
-      "trip_id": "8_17639177",
+      "trip_id": "8_17752709",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -36740,7 +37223,7 @@
       ]
     },
     {
-      "trip_id": "8_17639178",
+      "trip_id": "8_17752710",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -36910,7 +37393,7 @@
       ]
     },
     {
-      "trip_id": "8_17639179",
+      "trip_id": "8_17752711",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -37107,7 +37590,7 @@
       ]
     },
     {
-      "trip_id": "8_17639180",
+      "trip_id": "8_17752712",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -37277,7 +37760,7 @@
       ]
     },
     {
-      "trip_id": "8_17639181",
+      "trip_id": "8_17752713",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -37447,7 +37930,7 @@
       ]
     },
     {
-      "trip_id": "8_17639182",
+      "trip_id": "8_17752714",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -37590,7 +38073,7 @@
       ]
     },
     {
-      "trip_id": "8_17639185",
+      "trip_id": "8_17752717",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -37787,7 +38270,7 @@
       ]
     },
     {
-      "trip_id": "8_17639186",
+      "trip_id": "8_17752718",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -37957,7 +38440,7 @@
       ]
     },
     {
-      "trip_id": "8_17639187",
+      "trip_id": "8_17752719",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -38154,7 +38637,7 @@
       ]
     },
     {
-      "trip_id": "8_17639188",
+      "trip_id": "8_17752720",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -38324,7 +38807,7 @@
       ]
     },
     {
-      "trip_id": "8_17639189",
+      "trip_id": "8_17752721",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -38521,177 +39004,7 @@
       ]
     },
     {
-      "trip_id": "8_17639437",
-      "direction_id": "0",
-      "headsign": "DWORZEC NADODRZE",
-      "service_id": "8",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "5945",
-          "stop_name": "SZYMANÓW - pętla",
-          "arrival_time": "05:00:00",
-          "departure_time": "05:00:00",
-          "lat": 51.197,
-          "lon": 17.009
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "5353",
-          "stop_name": "Szymanów - Letnia",
-          "arrival_time": "05:01:00",
-          "departure_time": "05:01:00",
-          "lat": 51.19523338,
-          "lon": 17.01449816
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "4728",
-          "stop_name": "Szymanów",
-          "arrival_time": "05:02:00",
-          "departure_time": "05:02:00",
-          "lat": 51.19371803,
-          "lon": 17.01936217
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "5350",
-          "stop_name": "Szymanów - Widawska",
-          "arrival_time": "05:03:00",
-          "departure_time": "05:03:00",
-          "lat": 51.190942,
-          "lon": 17.027837
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "696",
-          "stop_name": "Szymanów - skrzyż.",
-          "arrival_time": "05:04:00",
-          "departure_time": "05:04:00",
-          "lat": 51.18840684,
-          "lon": 17.03050353
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "4521",
-          "stop_name": "Psary - Szkoła",
-          "arrival_time": "05:05:00",
-          "departure_time": "05:05:00",
-          "lat": 51.18589542,
-          "lon": 17.02955698
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "690",
-          "stop_name": "Widawa",
-          "arrival_time": "05:08:00",
-          "departure_time": "05:08:00",
-          "lat": 51.17530737,
-          "lon": 17.02277559
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "4669",
-          "stop_name": "Konopackiej",
-          "arrival_time": "05:09:00",
-          "departure_time": "05:09:00",
-          "lat": 51.16985854,
-          "lon": 17.02377658
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3440",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "05:10:00",
-          "departure_time": "05:10:00",
-          "lat": 51.16475786,
-          "lon": 17.02767914
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "686",
-          "stop_name": "Lekarska",
-          "arrival_time": "05:11:00",
-          "departure_time": "05:11:00",
-          "lat": 51.16043099,
-          "lon": 17.02736557
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "688",
-          "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "05:12:00",
-          "departure_time": "05:12:00",
-          "lat": 51.15433667,
-          "lon": 17.02810627
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "3123",
-          "stop_name": "POŚWIĘTNE",
-          "arrival_time": "05:13:00",
-          "departure_time": "05:13:00",
-          "lat": 51.15066735,
-          "lon": 17.02895604
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "3209",
-          "stop_name": "Wołowska",
-          "arrival_time": "05:14:00",
-          "departure_time": "05:14:00",
-          "lat": 51.14730367,
-          "lon": 17.02986739
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "684",
-          "stop_name": "Kępińska",
-          "arrival_time": "05:15:00",
-          "departure_time": "05:15:00",
-          "lat": 51.14420557,
-          "lon": 17.03082098
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "647",
-          "stop_name": "Kamieńskiego",
-          "arrival_time": "05:16:00",
-          "departure_time": "05:16:00",
-          "lat": 51.13956094,
-          "lon": 17.03271467
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "636",
-          "stop_name": "Broniewskiego",
-          "arrival_time": "05:18:00",
-          "departure_time": "05:18:00",
-          "lat": 51.13509934,
-          "lon": 17.03649765
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "640",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "05:20:00",
-          "departure_time": "05:20:00",
-          "lat": 51.12864987,
-          "lon": 17.03653188
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "818",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "05:21:00",
-          "departure_time": "05:21:00",
-          "lat": 51.12484091,
-          "lon": 17.03481634
-        }
-      ]
-    },
-    {
-      "trip_id": "8_17639438",
+      "trip_id": "8_17752969",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -38700,348 +39013,35 @@
           "stop_sequence": 0,
           "stop_id": "3793",
           "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "05:25:00",
-          "departure_time": "05:25:00",
-          "lat": 51.12473897,
-          "lon": 17.03383415
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "1782",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "05:26:00",
-          "departure_time": "05:26:00",
-          "lat": 51.12474918,
-          "lon": 17.03497559
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "641",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "05:27:00",
-          "departure_time": "05:27:00",
-          "lat": 51.12813406,
-          "lon": 17.03666443
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "638",
-          "stop_name": "Broniewskiego",
-          "arrival_time": "05:29:00",
-          "departure_time": "05:29:00",
-          "lat": 51.13634345,
-          "lon": 17.03668679
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "646",
-          "stop_name": "Kamieńskiego",
-          "arrival_time": "05:30:00",
-          "departure_time": "05:30:00",
-          "lat": 51.13934628,
-          "lon": 17.03314725
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "685",
-          "stop_name": "Kępińska",
-          "arrival_time": "05:32:00",
-          "departure_time": "05:32:00",
-          "lat": 51.1444099,
-          "lon": 17.03143114
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "3216",
-          "stop_name": "Wołowska",
-          "arrival_time": "05:33:00",
-          "departure_time": "05:33:00",
-          "lat": 51.14842308,
-          "lon": 17.03022762
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "3124",
-          "stop_name": "POŚWIĘTNE",
-          "arrival_time": "05:34:00",
-          "departure_time": "05:34:00",
-          "lat": 51.15132017,
-          "lon": 17.02933929
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "689",
-          "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "05:35:00",
-          "departure_time": "05:35:00",
-          "lat": 51.15413749,
-          "lon": 17.02867193
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "687",
-          "stop_name": "Lekarska",
-          "arrival_time": "05:36:00",
-          "departure_time": "05:36:00",
-          "lat": 51.16126922,
-          "lon": 17.02771307
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "3441",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "05:37:00",
-          "departure_time": "05:37:00",
-          "lat": 51.16483962,
-          "lon": 17.02810344
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "3443",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "05:37:00",
-          "departure_time": "05:37:00",
-          "lat": 51.16652363,
-          "lon": 17.02736426
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "4670",
-          "stop_name": "Konopackiej",
-          "arrival_time": "05:38:00",
-          "departure_time": "05:38:00",
-          "lat": 51.16963737,
-          "lon": 17.02417517
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "691",
-          "stop_name": "Widawa",
-          "arrival_time": "05:39:00",
-          "departure_time": "05:39:00",
-          "lat": 51.17576131,
-          "lon": 17.02321911
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "5599",
-          "stop_name": "PSARY - Wolności",
-          "arrival_time": "05:41:00",
-          "departure_time": "05:41:00",
-          "lat": 51.184186,
-          "lon": 17.028673
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "4445",
-          "stop_name": "Psary - Szkoła",
-          "arrival_time": "05:42:00",
-          "departure_time": "05:42:00",
-          "lat": 51.18714616,
-          "lon": 17.03075974
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "5811",
-          "stop_name": "Psary - Trzebnicka/Pogodna",
-          "arrival_time": "05:43:00",
-          "departure_time": "05:43:00",
-          "lat": 51.19657812,
-          "lon": 17.03232046
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "4908",
-          "stop_name": "Kryniczno - Kościół",
-          "arrival_time": "05:45:00",
-          "departure_time": "05:45:00",
-          "lat": 51.208187,
-          "lon": 17.039669
-        }
-      ]
-    },
-    {
-      "trip_id": "8_17639439",
-      "direction_id": "0",
-      "headsign": "DWORZEC NADODRZE",
-      "service_id": "8",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "4907",
-          "stop_name": "Kryniczno - Kościół",
-          "arrival_time": "06:00:00",
-          "departure_time": "06:00:00",
-          "lat": 51.207134,
-          "lon": 17.038852
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "5812",
-          "stop_name": "Psary - Trzebnicka/Pogodna",
-          "arrival_time": "06:02:00",
-          "departure_time": "06:02:00",
-          "lat": 51.196237,
-          "lon": 17.03219589
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "4521",
-          "stop_name": "Psary - Szkoła",
-          "arrival_time": "06:05:00",
-          "departure_time": "06:05:00",
-          "lat": 51.18589542,
-          "lon": 17.02955698
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "690",
-          "stop_name": "Widawa",
-          "arrival_time": "06:08:00",
-          "departure_time": "06:08:00",
-          "lat": 51.17530737,
-          "lon": 17.02277559
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "4669",
-          "stop_name": "Konopackiej",
-          "arrival_time": "06:09:00",
-          "departure_time": "06:09:00",
-          "lat": 51.16985854,
-          "lon": 17.02377658
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "3440",
-          "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "06:11:00",
-          "departure_time": "06:11:00",
-          "lat": 51.16475786,
-          "lon": 17.02767914
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "686",
-          "stop_name": "Lekarska",
-          "arrival_time": "06:12:00",
-          "departure_time": "06:12:00",
-          "lat": 51.16043099,
-          "lon": 17.02736557
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "688",
-          "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "06:14:00",
-          "departure_time": "06:14:00",
-          "lat": 51.15433667,
-          "lon": 17.02810627
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3123",
-          "stop_name": "POŚWIĘTNE",
-          "arrival_time": "06:15:00",
-          "departure_time": "06:15:00",
-          "lat": 51.15066735,
-          "lon": 17.02895604
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "3209",
-          "stop_name": "Wołowska",
-          "arrival_time": "06:16:00",
-          "departure_time": "06:16:00",
-          "lat": 51.14730367,
-          "lon": 17.02986739
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "684",
-          "stop_name": "Kępińska",
-          "arrival_time": "06:17:00",
-          "departure_time": "06:17:00",
-          "lat": 51.14420557,
-          "lon": 17.03082098
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "647",
-          "stop_name": "Kamieńskiego",
-          "arrival_time": "06:18:00",
-          "departure_time": "06:18:00",
-          "lat": 51.13956094,
-          "lon": 17.03271467
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "636",
-          "stop_name": "Broniewskiego",
-          "arrival_time": "06:20:00",
-          "departure_time": "06:20:00",
-          "lat": 51.13509934,
-          "lon": 17.03649765
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "640",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "06:22:00",
-          "departure_time": "06:22:00",
-          "lat": 51.12864987,
-          "lon": 17.03653188
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "818",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "06:24:00",
-          "departure_time": "06:24:00",
-          "lat": 51.12484091,
-          "lon": 17.03481634
-        }
-      ]
-    },
-    {
-      "trip_id": "8_17639440",
-      "direction_id": "1",
-      "headsign": "Kryniczno - Kościół",
-      "service_id": "8",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "3793",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "06:32:00",
-          "departure_time": "06:32:00",
-          "lat": 51.12473897,
-          "lon": 17.03383415
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "1782",
-          "stop_name": "DWORZEC NADODRZE",
-          "arrival_time": "06:33:00",
-          "departure_time": "06:33:00",
-          "lat": 51.12474918,
-          "lon": 17.03497559
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "641",
-          "stop_name": "Trzebnicka",
-          "arrival_time": "06:35:00",
-          "departure_time": "06:35:00",
-          "lat": 51.12813406,
-          "lon": 17.03666443
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "638",
-          "stop_name": "Broniewskiego",
           "arrival_time": "06:38:00",
           "departure_time": "06:38:00",
+          "lat": 51.12473897,
+          "lon": 17.03383415
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "1782",
+          "stop_name": "DWORZEC NADODRZE",
+          "arrival_time": "06:39:00",
+          "departure_time": "06:39:00",
+          "lat": 51.12474918,
+          "lon": 17.03497559
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "641",
+          "stop_name": "Trzebnicka",
+          "arrival_time": "06:41:00",
+          "departure_time": "06:41:00",
+          "lat": 51.12813406,
+          "lon": 17.03666443
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "638",
+          "stop_name": "Broniewskiego",
+          "arrival_time": "06:44:00",
+          "departure_time": "06:44:00",
           "lat": 51.13634345,
           "lon": 17.03668679
         },
@@ -39049,8 +39049,8 @@
           "stop_sequence": 4,
           "stop_id": "646",
           "stop_name": "Kamieńskiego",
-          "arrival_time": "06:39:00",
-          "departure_time": "06:39:00",
+          "arrival_time": "06:45:00",
+          "departure_time": "06:45:00",
           "lat": 51.13934628,
           "lon": 17.03314725
         },
@@ -39058,8 +39058,8 @@
           "stop_sequence": 5,
           "stop_id": "685",
           "stop_name": "Kępińska",
-          "arrival_time": "06:41:00",
-          "departure_time": "06:41:00",
+          "arrival_time": "06:47:00",
+          "departure_time": "06:47:00",
           "lat": 51.1444099,
           "lon": 17.03143114
         },
@@ -39067,8 +39067,8 @@
           "stop_sequence": 6,
           "stop_id": "3216",
           "stop_name": "Wołowska",
-          "arrival_time": "06:42:00",
-          "departure_time": "06:42:00",
+          "arrival_time": "06:48:00",
+          "departure_time": "06:48:00",
           "lat": 51.14842308,
           "lon": 17.03022762
         },
@@ -39076,8 +39076,8 @@
           "stop_sequence": 7,
           "stop_id": "3124",
           "stop_name": "POŚWIĘTNE",
-          "arrival_time": "06:43:00",
-          "departure_time": "06:43:00",
+          "arrival_time": "06:49:00",
+          "departure_time": "06:49:00",
           "lat": 51.15132017,
           "lon": 17.02933929
         },
@@ -39085,8 +39085,8 @@
           "stop_sequence": 8,
           "stop_id": "689",
           "stop_name": "Żmigrodzka (Obwodnica)",
-          "arrival_time": "06:44:00",
-          "departure_time": "06:44:00",
+          "arrival_time": "06:50:00",
+          "departure_time": "06:50:00",
           "lat": 51.15413749,
           "lon": 17.02867193
         },
@@ -39094,8 +39094,8 @@
           "stop_sequence": 9,
           "stop_id": "687",
           "stop_name": "Lekarska",
-          "arrival_time": "06:45:00",
-          "departure_time": "06:45:00",
+          "arrival_time": "06:51:00",
+          "departure_time": "06:51:00",
           "lat": 51.16126922,
           "lon": 17.02771307
         },
@@ -39103,8 +39103,8 @@
           "stop_sequence": 10,
           "stop_id": "3441",
           "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "06:46:00",
-          "departure_time": "06:46:00",
+          "arrival_time": "06:52:00",
+          "departure_time": "06:52:00",
           "lat": 51.16483962,
           "lon": 17.02810344
         },
@@ -39112,8 +39112,8 @@
           "stop_sequence": 11,
           "stop_id": "3443",
           "stop_name": "Rondo Obrońców Grodna",
-          "arrival_time": "06:47:00",
-          "departure_time": "06:47:00",
+          "arrival_time": "06:53:00",
+          "departure_time": "06:53:00",
           "lat": 51.16652363,
           "lon": 17.02736426
         },
@@ -39121,8 +39121,8 @@
           "stop_sequence": 12,
           "stop_id": "4670",
           "stop_name": "Konopackiej",
-          "arrival_time": "06:48:00",
-          "departure_time": "06:48:00",
+          "arrival_time": "06:54:00",
+          "departure_time": "06:54:00",
           "lat": 51.16963737,
           "lon": 17.02417517
         },
@@ -39130,8 +39130,8 @@
           "stop_sequence": 13,
           "stop_id": "691",
           "stop_name": "Widawa",
-          "arrival_time": "06:49:00",
-          "departure_time": "06:49:00",
+          "arrival_time": "06:55:00",
+          "departure_time": "06:55:00",
           "lat": 51.17576131,
           "lon": 17.02321911
         },
@@ -39139,8 +39139,8 @@
           "stop_sequence": 14,
           "stop_id": "5599",
           "stop_name": "PSARY - Wolności",
-          "arrival_time": "06:51:00",
-          "departure_time": "06:51:00",
+          "arrival_time": "06:57:00",
+          "departure_time": "06:57:00",
           "lat": 51.184186,
           "lon": 17.028673
         },
@@ -39148,8 +39148,8 @@
           "stop_sequence": 15,
           "stop_id": "4445",
           "stop_name": "Psary - Szkoła",
-          "arrival_time": "06:52:00",
-          "departure_time": "06:52:00",
+          "arrival_time": "06:58:00",
+          "departure_time": "06:58:00",
           "lat": 51.18714616,
           "lon": 17.03075974
         },
@@ -39157,8 +39157,8 @@
           "stop_sequence": 16,
           "stop_id": "5811",
           "stop_name": "Psary - Trzebnicka/Pogodna",
-          "arrival_time": "06:54:00",
-          "departure_time": "06:54:00",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
           "lat": 51.19657812,
           "lon": 17.03232046
         },
@@ -39166,15 +39166,15 @@
           "stop_sequence": 17,
           "stop_id": "4908",
           "stop_name": "Kryniczno - Kościół",
-          "arrival_time": "06:56:00",
-          "departure_time": "06:56:00",
+          "arrival_time": "07:02:00",
+          "departure_time": "07:02:00",
           "lat": 51.208187,
           "lon": 17.039669
         }
       ]
     },
     {
-      "trip_id": "8_17639441",
+      "trip_id": "8_17752970",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -39317,7 +39317,7 @@
       ]
     },
     {
-      "trip_id": "8_17639442",
+      "trip_id": "8_17752971",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -39514,7 +39514,7 @@
       ]
     },
     {
-      "trip_id": "8_17639443",
+      "trip_id": "8_17752972",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -39684,7 +39684,7 @@
       ]
     },
     {
-      "trip_id": "8_17639444",
+      "trip_id": "8_17752973",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -39854,7 +39854,7 @@
       ]
     },
     {
-      "trip_id": "8_17639445",
+      "trip_id": "8_17752974",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -39997,7 +39997,7 @@
       ]
     },
     {
-      "trip_id": "8_17639446",
+      "trip_id": "8_17752975",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -40194,7 +40194,7 @@
       ]
     },
     {
-      "trip_id": "8_17639447",
+      "trip_id": "8_17752976",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -40364,7 +40364,7 @@
       ]
     },
     {
-      "trip_id": "8_17639448",
+      "trip_id": "8_17752977",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -40561,7 +40561,7 @@
       ]
     },
     {
-      "trip_id": "8_17639562",
+      "trip_id": "8_17753104",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -40731,7 +40731,7 @@
       ]
     },
     {
-      "trip_id": "8_17639563",
+      "trip_id": "8_17753105",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -40874,7 +40874,7 @@
       ]
     },
     {
-      "trip_id": "8_17639572",
+      "trip_id": "8_17753115",
       "direction_id": "1",
       "headsign": "SZYMANÓW - pętla",
       "service_id": "8",
@@ -41071,7 +41071,7 @@
       ]
     },
     {
-      "trip_id": "8_17639573",
+      "trip_id": "8_17753116",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -41241,7 +41241,7 @@
       ]
     },
     {
-      "trip_id": "8_17639574",
+      "trip_id": "8_17753117",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -41411,7 +41411,7 @@
       ]
     },
     {
-      "trip_id": "8_17639575",
+      "trip_id": "8_17753118",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -41554,7 +41554,7 @@
       ]
     },
     {
-      "trip_id": "8_17639576",
+      "trip_id": "8_17753119",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -41724,7 +41724,7 @@
       ]
     },
     {
-      "trip_id": "8_17639577",
+      "trip_id": "8_17753120",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",
@@ -41867,7 +41867,7 @@
       ]
     },
     {
-      "trip_id": "8_17639578",
+      "trip_id": "8_17753121",
       "direction_id": "1",
       "headsign": "Kryniczno - Kościół",
       "service_id": "8",
@@ -42037,7 +42037,7 @@
       ]
     },
     {
-      "trip_id": "8_17639579",
+      "trip_id": "8_17753122",
       "direction_id": "0",
       "headsign": "DWORZEC NADODRZE",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "241",
   "trips": [
     {
-      "trip_id": "3_17701739",
+      "trip_id": "3_17729915",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "trip_id": "3_17701740",
+      "trip_id": "3_17729916",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -414,7 +414,7 @@
       ]
     },
     {
-      "trip_id": "3_17702920",
+      "trip_id": "3_17731095",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -971,7 +971,7 @@
       ]
     },
     {
-      "trip_id": "3_17702921",
+      "trip_id": "3_17731096",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "3",
@@ -1492,7 +1492,7 @@
       ]
     },
     {
-      "trip_id": "3_17702922",
+      "trip_id": "3_17731097",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -2049,7 +2049,7 @@
       ]
     },
     {
-      "trip_id": "3_17702923",
+      "trip_id": "3_17731098",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2264,7 +2264,7 @@
       ]
     },
     {
-      "trip_id": "3_17702928",
+      "trip_id": "3_17731103",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -2821,7 +2821,7 @@
       ]
     },
     {
-      "trip_id": "3_17702929",
+      "trip_id": "3_17731104",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "3",
@@ -3342,7 +3342,7 @@
       ]
     },
     {
-      "trip_id": "3_17702930",
+      "trip_id": "3_17731105",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -3899,7 +3899,7 @@
       ]
     },
     {
-      "trip_id": "3_17702931",
+      "trip_id": "3_17731106",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -4096,7 +4096,7 @@
       ]
     },
     {
-      "trip_id": "3_17702933",
+      "trip_id": "3_17731108",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "3",
@@ -4617,7 +4617,7 @@
       ]
     },
     {
-      "trip_id": "3_17702934",
+      "trip_id": "3_17731109",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -5174,7 +5174,7 @@
       ]
     },
     {
-      "trip_id": "3_17702935",
+      "trip_id": "3_17731110",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -5416,7 +5416,7 @@
       ]
     },
     {
-      "trip_id": "3_17702936",
+      "trip_id": "3_17731111",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -5577,7 +5577,7 @@
       ]
     },
     {
-      "trip_id": "3_17702942",
+      "trip_id": "3_17731117",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "3",
@@ -5810,7 +5810,7 @@
       ]
     },
     {
-      "trip_id": "3_17702943",
+      "trip_id": "3_17731118",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -6367,7 +6367,7 @@
       ]
     },
     {
-      "trip_id": "3_17702944",
+      "trip_id": "3_17731119",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "3",
@@ -6888,7 +6888,7 @@
       ]
     },
     {
-      "trip_id": "3_17702945",
+      "trip_id": "3_17731120",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -7220,7 +7220,7 @@
       ]
     },
     {
-      "trip_id": "3_17702946",
+      "trip_id": "3_17731121",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -7381,7 +7381,7 @@
       ]
     },
     {
-      "trip_id": "3_17702948",
+      "trip_id": "3_17731123",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "3",
@@ -7902,7 +7902,7 @@
       ]
     },
     {
-      "trip_id": "3_17702949",
+      "trip_id": "3_17731124",
       "direction_id": "1",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -8126,7 +8126,7 @@
       ]
     },
     {
-      "trip_id": "3_17702956",
+      "trip_id": "3_17731131",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -8368,7 +8368,7 @@
       ]
     },
     {
-      "trip_id": "3_17702963",
+      "trip_id": "3_17731138",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -8601,7 +8601,7 @@
       ]
     },
     {
-      "trip_id": "3_17703167",
+      "trip_id": "3_17731341",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -8843,7 +8843,7 @@
       ]
     },
     {
-      "trip_id": "3_17703168",
+      "trip_id": "3_17731342",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -9049,7 +9049,7 @@
       ]
     },
     {
-      "trip_id": "4_17706172",
+      "trip_id": "4_17734352",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -9192,7 +9192,7 @@
       ]
     },
     {
-      "trip_id": "4_17706173",
+      "trip_id": "4_17734353",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -9461,7 +9461,7 @@
       ]
     },
     {
-      "trip_id": "4_17707332",
+      "trip_id": "4_17735511",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -10018,7 +10018,7 @@
       ]
     },
     {
-      "trip_id": "4_17707333",
+      "trip_id": "4_17735512",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "4",
@@ -10539,7 +10539,7 @@
       ]
     },
     {
-      "trip_id": "4_17707334",
+      "trip_id": "4_17735513",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -10889,7 +10889,7 @@
       ]
     },
     {
-      "trip_id": "4_17707340",
+      "trip_id": "4_17735519",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -11446,7 +11446,7 @@
       ]
     },
     {
-      "trip_id": "4_17707341",
+      "trip_id": "4_17735520",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "4",
@@ -11967,7 +11967,7 @@
       ]
     },
     {
-      "trip_id": "4_17707342",
+      "trip_id": "4_17735521",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -12524,7 +12524,7 @@
       ]
     },
     {
-      "trip_id": "4_17707343",
+      "trip_id": "4_17735522",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -12721,7 +12721,7 @@
       ]
     },
     {
-      "trip_id": "4_17707345",
+      "trip_id": "4_17735524",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "4",
@@ -13242,7 +13242,7 @@
       ]
     },
     {
-      "trip_id": "4_17707346",
+      "trip_id": "4_17735525",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -13799,7 +13799,7 @@
       ]
     },
     {
-      "trip_id": "4_17707347",
+      "trip_id": "4_17735526",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -14041,7 +14041,7 @@
       ]
     },
     {
-      "trip_id": "4_17707348",
+      "trip_id": "4_17735527",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -14202,7 +14202,7 @@
       ]
     },
     {
-      "trip_id": "4_17707354",
+      "trip_id": "4_17735533",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "4",
@@ -14435,7 +14435,7 @@
       ]
     },
     {
-      "trip_id": "4_17707355",
+      "trip_id": "4_17735534",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -14992,7 +14992,7 @@
       ]
     },
     {
-      "trip_id": "4_17707356",
+      "trip_id": "4_17735535",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "4",
@@ -15513,7 +15513,7 @@
       ]
     },
     {
-      "trip_id": "4_17707357",
+      "trip_id": "4_17735536",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -15845,7 +15845,7 @@
       ]
     },
     {
-      "trip_id": "4_17707358",
+      "trip_id": "4_17735537",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -16006,7 +16006,7 @@
       ]
     },
     {
-      "trip_id": "4_17707360",
+      "trip_id": "4_17735539",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "4",
@@ -16527,7 +16527,7 @@
       ]
     },
     {
-      "trip_id": "4_17707361",
+      "trip_id": "4_17735540",
       "direction_id": "1",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -16751,7 +16751,7 @@
       ]
     },
     {
-      "trip_id": "4_17707368",
+      "trip_id": "4_17735547",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -16993,7 +16993,7 @@
       ]
     },
     {
-      "trip_id": "4_17707575",
+      "trip_id": "4_17735753",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -17271,7 +17271,7 @@
       ]
     },
     {
-      "trip_id": "4_17707576",
+      "trip_id": "4_17735754",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -17477,7 +17477,7 @@
       ]
     },
     {
-      "trip_id": "6_17711838",
+      "trip_id": "6_17740020",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -17620,7 +17620,7 @@
       ]
     },
     {
-      "trip_id": "6_17711839",
+      "trip_id": "6_17740021",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -17889,7 +17889,7 @@
       ]
     },
     {
-      "trip_id": "6_17713531",
+      "trip_id": "6_17741712",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -18446,7 +18446,7 @@
       ]
     },
     {
-      "trip_id": "6_17713532",
+      "trip_id": "6_17741713",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "6",
@@ -18967,7 +18967,7 @@
       ]
     },
     {
-      "trip_id": "6_17713533",
+      "trip_id": "6_17741714",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -19317,7 +19317,7 @@
       ]
     },
     {
-      "trip_id": "6_17713539",
+      "trip_id": "6_17741720",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -19874,7 +19874,7 @@
       ]
     },
     {
-      "trip_id": "6_17713540",
+      "trip_id": "6_17741721",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "6",
@@ -20395,7 +20395,7 @@
       ]
     },
     {
-      "trip_id": "6_17713541",
+      "trip_id": "6_17741722",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -20952,7 +20952,7 @@
       ]
     },
     {
-      "trip_id": "6_17713542",
+      "trip_id": "6_17741723",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -21149,7 +21149,7 @@
       ]
     },
     {
-      "trip_id": "6_17713544",
+      "trip_id": "6_17741725",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "6",
@@ -21670,7 +21670,7 @@
       ]
     },
     {
-      "trip_id": "6_17713545",
+      "trip_id": "6_17741726",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -22227,7 +22227,7 @@
       ]
     },
     {
-      "trip_id": "6_17713546",
+      "trip_id": "6_17741727",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -22469,7 +22469,7 @@
       ]
     },
     {
-      "trip_id": "6_17713547",
+      "trip_id": "6_17741728",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -22630,7 +22630,7 @@
       ]
     },
     {
-      "trip_id": "6_17713553",
+      "trip_id": "6_17741734",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "6",
@@ -22863,7 +22863,7 @@
       ]
     },
     {
-      "trip_id": "6_17713554",
+      "trip_id": "6_17741735",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -23420,7 +23420,7 @@
       ]
     },
     {
-      "trip_id": "6_17713555",
+      "trip_id": "6_17741736",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "6",
@@ -23941,7 +23941,7 @@
       ]
     },
     {
-      "trip_id": "6_17713556",
+      "trip_id": "6_17741737",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -24273,7 +24273,7 @@
       ]
     },
     {
-      "trip_id": "6_17713557",
+      "trip_id": "6_17741738",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -24434,7 +24434,7 @@
       ]
     },
     {
-      "trip_id": "6_17713559",
+      "trip_id": "6_17741740",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "6",
@@ -24955,7 +24955,7 @@
       ]
     },
     {
-      "trip_id": "6_17713560",
+      "trip_id": "6_17741741",
       "direction_id": "1",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -25179,7 +25179,7 @@
       ]
     },
     {
-      "trip_id": "6_17713567",
+      "trip_id": "6_17741748",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -25421,7 +25421,7 @@
       ]
     },
     {
-      "trip_id": "6_17713765",
+      "trip_id": "6_17741945",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -25699,7 +25699,7 @@
       ]
     },
     {
-      "trip_id": "6_17713766",
+      "trip_id": "6_17741946",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -25905,7 +25905,7 @@
       ]
     },
     {
-      "trip_id": "8_17718664",
+      "trip_id": "8_17746849",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -26048,7 +26048,7 @@
       ]
     },
     {
-      "trip_id": "8_17718665",
+      "trip_id": "8_17746850",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -26317,7 +26317,7 @@
       ]
     },
     {
-      "trip_id": "8_17720357",
+      "trip_id": "8_17748541",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -26874,7 +26874,7 @@
       ]
     },
     {
-      "trip_id": "8_17720358",
+      "trip_id": "8_17748542",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "8",
@@ -27395,7 +27395,7 @@
       ]
     },
     {
-      "trip_id": "8_17720359",
+      "trip_id": "8_17748543",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -27745,7 +27745,7 @@
       ]
     },
     {
-      "trip_id": "8_17720365",
+      "trip_id": "8_17748549",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -28302,7 +28302,7 @@
       ]
     },
     {
-      "trip_id": "8_17720366",
+      "trip_id": "8_17748550",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "8",
@@ -28823,7 +28823,7 @@
       ]
     },
     {
-      "trip_id": "8_17720367",
+      "trip_id": "8_17748551",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -29380,7 +29380,7 @@
       ]
     },
     {
-      "trip_id": "8_17720368",
+      "trip_id": "8_17748552",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -29577,7 +29577,7 @@
       ]
     },
     {
-      "trip_id": "8_17720370",
+      "trip_id": "8_17748554",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "8",
@@ -30098,7 +30098,7 @@
       ]
     },
     {
-      "trip_id": "8_17720371",
+      "trip_id": "8_17748555",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -30655,7 +30655,7 @@
       ]
     },
     {
-      "trip_id": "8_17720372",
+      "trip_id": "8_17748556",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -30897,7 +30897,7 @@
       ]
     },
     {
-      "trip_id": "8_17720373",
+      "trip_id": "8_17748557",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -31058,7 +31058,7 @@
       ]
     },
     {
-      "trip_id": "8_17720379",
+      "trip_id": "8_17748563",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "8",
@@ -31291,7 +31291,7 @@
       ]
     },
     {
-      "trip_id": "8_17720380",
+      "trip_id": "8_17748564",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -31848,7 +31848,7 @@
       ]
     },
     {
-      "trip_id": "8_17720381",
+      "trip_id": "8_17748565",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "8",
@@ -32369,7 +32369,7 @@
       ]
     },
     {
-      "trip_id": "8_17720382",
+      "trip_id": "8_17748566",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -32701,7 +32701,7 @@
       ]
     },
     {
-      "trip_id": "8_17720383",
+      "trip_id": "8_17748567",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -32862,7 +32862,7 @@
       ]
     },
     {
-      "trip_id": "8_17720385",
+      "trip_id": "8_17748569",
       "direction_id": "0",
       "headsign": "PAWŁOWICE (Widawska)",
       "service_id": "8",
@@ -33383,7 +33383,7 @@
       ]
     },
     {
-      "trip_id": "8_17720386",
+      "trip_id": "8_17748570",
       "direction_id": "1",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -33607,7 +33607,7 @@
       ]
     },
     {
-      "trip_id": "8_17720393",
+      "trip_id": "8_17748577",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -33849,7 +33849,7 @@
       ]
     },
     {
-      "trip_id": "8_17720595",
+      "trip_id": "8_17748778",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -34127,7 +34127,7 @@
       ]
     },
     {
-      "trip_id": "8_17720596",
+      "trip_id": "8_17748779",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

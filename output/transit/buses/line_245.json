@@ -2,7 +2,7 @@
   "line": "245",
   "trips": [
     {
-      "trip_id": "3_17702901",
+      "trip_id": "3_17731077",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "3",
@@ -451,7 +451,7 @@
       ]
     },
     {
-      "trip_id": "3_17703017",
+      "trip_id": "3_17731192",
       "direction_id": "0",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -639,7 +639,7 @@
       ]
     },
     {
-      "trip_id": "3_17703018",
+      "trip_id": "3_17731193",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "3",
@@ -1142,7 +1142,7 @@
       ]
     },
     {
-      "trip_id": "3_17703019",
+      "trip_id": "3_17731194",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -1708,7 +1708,7 @@
       ]
     },
     {
-      "trip_id": "3_17703020",
+      "trip_id": "3_17731195",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "3",
@@ -2238,7 +2238,7 @@
       ]
     },
     {
-      "trip_id": "3_17703021",
+      "trip_id": "3_17731196",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -2642,7 +2642,7 @@
       ]
     },
     {
-      "trip_id": "3_17703022",
+      "trip_id": "3_17731197",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -2812,7 +2812,7 @@
       ]
     },
     {
-      "trip_id": "3_17703026",
+      "trip_id": "3_17731201",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -3378,7 +3378,7 @@
       ]
     },
     {
-      "trip_id": "3_17703027",
+      "trip_id": "3_17731202",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "3",
@@ -3908,7 +3908,7 @@
       ]
     },
     {
-      "trip_id": "3_17703028",
+      "trip_id": "3_17731203",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -4474,7 +4474,7 @@
       ]
     },
     {
-      "trip_id": "3_17703029",
+      "trip_id": "3_17731204",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -4644,7 +4644,7 @@
       ]
     },
     {
-      "trip_id": "3_17703030",
+      "trip_id": "3_17731205",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -4823,7 +4823,7 @@
       ]
     },
     {
-      "trip_id": "3_17703034",
+      "trip_id": "3_17731209",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -5002,7 +5002,7 @@
       ]
     },
     {
-      "trip_id": "3_17703035",
+      "trip_id": "3_17731210",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "3",
@@ -5532,7 +5532,7 @@
       ]
     },
     {
-      "trip_id": "3_17703036",
+      "trip_id": "3_17731211",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -6098,7 +6098,7 @@
       ]
     },
     {
-      "trip_id": "3_17703037",
+      "trip_id": "3_17731212",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -6268,7 +6268,7 @@
       ]
     },
     {
-      "trip_id": "3_17703038",
+      "trip_id": "3_17731213",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -6447,7 +6447,7 @@
       ]
     },
     {
-      "trip_id": "3_17703179",
+      "trip_id": "3_17731353",
       "direction_id": "0",
       "headsign": "Świdnicka",
       "service_id": "3",
@@ -6770,7 +6770,7 @@
       ]
     },
     {
-      "trip_id": "4_17707313",
+      "trip_id": "4_17735493",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "4",
@@ -7219,7 +7219,7 @@
       ]
     },
     {
-      "trip_id": "4_17707429",
+      "trip_id": "4_17735608",
       "direction_id": "0",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -7407,7 +7407,7 @@
       ]
     },
     {
-      "trip_id": "4_17707430",
+      "trip_id": "4_17735609",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "4",
@@ -7910,7 +7910,7 @@
       ]
     },
     {
-      "trip_id": "4_17707431",
+      "trip_id": "4_17735610",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -8476,7 +8476,7 @@
       ]
     },
     {
-      "trip_id": "4_17707432",
+      "trip_id": "4_17735611",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "4",
@@ -9006,7 +9006,7 @@
       ]
     },
     {
-      "trip_id": "4_17707433",
+      "trip_id": "4_17735612",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -9410,7 +9410,7 @@
       ]
     },
     {
-      "trip_id": "4_17707434",
+      "trip_id": "4_17735613",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -9580,7 +9580,7 @@
       ]
     },
     {
-      "trip_id": "4_17707438",
+      "trip_id": "4_17735617",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -10146,7 +10146,7 @@
       ]
     },
     {
-      "trip_id": "4_17707439",
+      "trip_id": "4_17735618",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "4",
@@ -10676,7 +10676,7 @@
       ]
     },
     {
-      "trip_id": "4_17707440",
+      "trip_id": "4_17735619",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -11242,7 +11242,7 @@
       ]
     },
     {
-      "trip_id": "4_17707441",
+      "trip_id": "4_17735620",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -11412,7 +11412,7 @@
       ]
     },
     {
-      "trip_id": "4_17707442",
+      "trip_id": "4_17735621",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -11591,7 +11591,7 @@
       ]
     },
     {
-      "trip_id": "4_17707446",
+      "trip_id": "4_17735625",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -11770,7 +11770,7 @@
       ]
     },
     {
-      "trip_id": "4_17707447",
+      "trip_id": "4_17735626",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "4",
@@ -12300,7 +12300,7 @@
       ]
     },
     {
-      "trip_id": "4_17707448",
+      "trip_id": "4_17735627",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -12866,7 +12866,7 @@
       ]
     },
     {
-      "trip_id": "4_17707449",
+      "trip_id": "4_17735628",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -13036,7 +13036,7 @@
       ]
     },
     {
-      "trip_id": "4_17707450",
+      "trip_id": "4_17735629",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -13215,7 +13215,7 @@
       ]
     },
     {
-      "trip_id": "4_17707586",
+      "trip_id": "4_17735764",
       "direction_id": "0",
       "headsign": "Świdnicka",
       "service_id": "4",
@@ -13538,7 +13538,7 @@
       ]
     },
     {
-      "trip_id": "6_17713512",
+      "trip_id": "6_17741694",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "6",
@@ -13987,7 +13987,7 @@
       ]
     },
     {
-      "trip_id": "6_17713628",
+      "trip_id": "6_17741809",
       "direction_id": "0",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -14175,7 +14175,7 @@
       ]
     },
     {
-      "trip_id": "6_17713629",
+      "trip_id": "6_17741810",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "6",
@@ -14678,7 +14678,7 @@
       ]
     },
     {
-      "trip_id": "6_17713630",
+      "trip_id": "6_17741811",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -15244,7 +15244,7 @@
       ]
     },
     {
-      "trip_id": "6_17713631",
+      "trip_id": "6_17741812",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "6",
@@ -15774,7 +15774,7 @@
       ]
     },
     {
-      "trip_id": "6_17713632",
+      "trip_id": "6_17741813",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -16178,7 +16178,7 @@
       ]
     },
     {
-      "trip_id": "6_17713633",
+      "trip_id": "6_17741814",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -16348,7 +16348,7 @@
       ]
     },
     {
-      "trip_id": "6_17713637",
+      "trip_id": "6_17741818",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -16914,7 +16914,7 @@
       ]
     },
     {
-      "trip_id": "6_17713638",
+      "trip_id": "6_17741819",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "6",
@@ -17444,7 +17444,7 @@
       ]
     },
     {
-      "trip_id": "6_17713639",
+      "trip_id": "6_17741820",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -18010,7 +18010,7 @@
       ]
     },
     {
-      "trip_id": "6_17713640",
+      "trip_id": "6_17741821",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -18180,7 +18180,7 @@
       ]
     },
     {
-      "trip_id": "6_17713641",
+      "trip_id": "6_17741822",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -18359,7 +18359,7 @@
       ]
     },
     {
-      "trip_id": "6_17713645",
+      "trip_id": "6_17741826",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -18538,7 +18538,7 @@
       ]
     },
     {
-      "trip_id": "6_17713646",
+      "trip_id": "6_17741827",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "6",
@@ -19068,7 +19068,7 @@
       ]
     },
     {
-      "trip_id": "6_17713647",
+      "trip_id": "6_17741828",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -19634,7 +19634,7 @@
       ]
     },
     {
-      "trip_id": "6_17713648",
+      "trip_id": "6_17741829",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -19804,7 +19804,7 @@
       ]
     },
     {
-      "trip_id": "6_17713649",
+      "trip_id": "6_17741830",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -19983,7 +19983,7 @@
       ]
     },
     {
-      "trip_id": "6_17713776",
+      "trip_id": "6_17741956",
       "direction_id": "0",
       "headsign": "Świdnicka",
       "service_id": "6",
@@ -20306,7 +20306,7 @@
       ]
     },
     {
-      "trip_id": "8_17720338",
+      "trip_id": "8_17748523",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "8",
@@ -20755,7 +20755,7 @@
       ]
     },
     {
-      "trip_id": "8_17720454",
+      "trip_id": "8_17748638",
       "direction_id": "0",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -20943,7 +20943,7 @@
       ]
     },
     {
-      "trip_id": "8_17720455",
+      "trip_id": "8_17748639",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "8",
@@ -21446,7 +21446,7 @@
       ]
     },
     {
-      "trip_id": "8_17720456",
+      "trip_id": "8_17748640",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -22012,7 +22012,7 @@
       ]
     },
     {
-      "trip_id": "8_17720457",
+      "trip_id": "8_17748641",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "8",
@@ -22542,7 +22542,7 @@
       ]
     },
     {
-      "trip_id": "8_17720458",
+      "trip_id": "8_17748642",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -22946,7 +22946,7 @@
       ]
     },
     {
-      "trip_id": "8_17720459",
+      "trip_id": "8_17748643",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -23116,7 +23116,7 @@
       ]
     },
     {
-      "trip_id": "8_17720463",
+      "trip_id": "8_17748647",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -23682,7 +23682,7 @@
       ]
     },
     {
-      "trip_id": "8_17720464",
+      "trip_id": "8_17748648",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "8",
@@ -24212,7 +24212,7 @@
       ]
     },
     {
-      "trip_id": "8_17720465",
+      "trip_id": "8_17748649",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -24778,7 +24778,7 @@
       ]
     },
     {
-      "trip_id": "8_17720466",
+      "trip_id": "8_17748650",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -24948,7 +24948,7 @@
       ]
     },
     {
-      "trip_id": "8_17720467",
+      "trip_id": "8_17748651",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -25127,7 +25127,7 @@
       ]
     },
     {
-      "trip_id": "8_17720471",
+      "trip_id": "8_17748655",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -25306,7 +25306,7 @@
       ]
     },
     {
-      "trip_id": "8_17720472",
+      "trip_id": "8_17748656",
       "direction_id": "1",
       "headsign": "PRACZE ODRZAŃSKIE",
       "service_id": "8",
@@ -25836,7 +25836,7 @@
       ]
     },
     {
-      "trip_id": "8_17720473",
+      "trip_id": "8_17748657",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -26402,7 +26402,7 @@
       ]
     },
     {
-      "trip_id": "8_17720474",
+      "trip_id": "8_17748658",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -26572,7 +26572,7 @@
       ]
     },
     {
-      "trip_id": "8_17720475",
+      "trip_id": "8_17748659",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -26751,7 +26751,7 @@
       ]
     },
     {
-      "trip_id": "8_17720607",
+      "trip_id": "8_17748790",
       "direction_id": "0",
       "headsign": "Świdnicka",
       "service_id": "8",

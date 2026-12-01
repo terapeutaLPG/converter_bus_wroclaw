@@ -2,7 +2,7 @@
   "line": "111",
   "trips": [
     {
-      "trip_id": "3_17700076",
+      "trip_id": "3_17728252",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -307,7 +307,7 @@
       ]
     },
     {
-      "trip_id": "3_17700077",
+      "trip_id": "3_17728253",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -693,7 +693,7 @@
       ]
     },
     {
-      "trip_id": "3_17700078",
+      "trip_id": "3_17728254",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -1097,7 +1097,7 @@
       ]
     },
     {
-      "trip_id": "3_17700079",
+      "trip_id": "3_17728255",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -1483,7 +1483,7 @@
       ]
     },
     {
-      "trip_id": "3_17700080",
+      "trip_id": "3_17728256",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -1887,7 +1887,7 @@
       ]
     },
     {
-      "trip_id": "3_17700081",
+      "trip_id": "3_17728257",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -2273,7 +2273,7 @@
       ]
     },
     {
-      "trip_id": "3_17700082",
+      "trip_id": "3_17728258",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -2677,7 +2677,7 @@
       ]
     },
     {
-      "trip_id": "3_17700083",
+      "trip_id": "3_17728259",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -3063,7 +3063,7 @@
       ]
     },
     {
-      "trip_id": "3_17700084",
+      "trip_id": "3_17728260",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -3467,7 +3467,7 @@
       ]
     },
     {
-      "trip_id": "3_17700085",
+      "trip_id": "3_17728261",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -3853,7 +3853,7 @@
       ]
     },
     {
-      "trip_id": "3_17700086",
+      "trip_id": "3_17728262",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -4257,7 +4257,7 @@
       ]
     },
     {
-      "trip_id": "3_17700087",
+      "trip_id": "3_17728263",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -4643,7 +4643,7 @@
       ]
     },
     {
-      "trip_id": "3_17700092",
+      "trip_id": "3_17728268",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -4831,7 +4831,7 @@
       ]
     },
     {
-      "trip_id": "3_17700093",
+      "trip_id": "3_17728269",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -5235,7 +5235,7 @@
       ]
     },
     {
-      "trip_id": "3_17700094",
+      "trip_id": "3_17728270",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -5621,7 +5621,7 @@
       ]
     },
     {
-      "trip_id": "3_17700095",
+      "trip_id": "3_17728271",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -6025,7 +6025,7 @@
       ]
     },
     {
-      "trip_id": "3_17700096",
+      "trip_id": "3_17728272",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -6411,7 +6411,7 @@
       ]
     },
     {
-      "trip_id": "3_17700097",
+      "trip_id": "3_17728273",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -6815,7 +6815,7 @@
       ]
     },
     {
-      "trip_id": "3_17700098",
+      "trip_id": "3_17728274",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -7201,7 +7201,7 @@
       ]
     },
     {
-      "trip_id": "3_17700099",
+      "trip_id": "3_17728275",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -7605,7 +7605,7 @@
       ]
     },
     {
-      "trip_id": "3_17700100",
+      "trip_id": "3_17728276",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -7991,7 +7991,7 @@
       ]
     },
     {
-      "trip_id": "3_17700101",
+      "trip_id": "3_17728277",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -8395,7 +8395,7 @@
       ]
     },
     {
-      "trip_id": "3_17700102",
+      "trip_id": "3_17728278",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -8781,7 +8781,7 @@
       ]
     },
     {
-      "trip_id": "3_17700103",
+      "trip_id": "3_17728279",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -9185,7 +9185,7 @@
       ]
     },
     {
-      "trip_id": "3_17700104",
+      "trip_id": "3_17728280",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -9571,7 +9571,7 @@
       ]
     },
     {
-      "trip_id": "3_17700105",
+      "trip_id": "3_17728281",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -9696,7 +9696,7 @@
       ]
     },
     {
-      "trip_id": "3_17700106",
+      "trip_id": "3_17728282",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -9812,7 +9812,7 @@
       ]
     },
     {
-      "trip_id": "3_17700107",
+      "trip_id": "3_17728283",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -10216,7 +10216,7 @@
       ]
     },
     {
-      "trip_id": "3_17700108",
+      "trip_id": "3_17728284",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -10602,7 +10602,7 @@
       ]
     },
     {
-      "trip_id": "3_17700109",
+      "trip_id": "3_17728285",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -11006,7 +11006,7 @@
       ]
     },
     {
-      "trip_id": "3_17700110",
+      "trip_id": "3_17728286",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -11392,7 +11392,7 @@
       ]
     },
     {
-      "trip_id": "3_17700111",
+      "trip_id": "3_17728287",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -11796,7 +11796,7 @@
       ]
     },
     {
-      "trip_id": "3_17700112",
+      "trip_id": "3_17728288",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -12182,7 +12182,7 @@
       ]
     },
     {
-      "trip_id": "3_17700113",
+      "trip_id": "3_17728289",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -12586,7 +12586,7 @@
       ]
     },
     {
-      "trip_id": "3_17700114",
+      "trip_id": "3_17728290",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -12972,7 +12972,7 @@
       ]
     },
     {
-      "trip_id": "3_17700115",
+      "trip_id": "3_17728291",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -13376,7 +13376,7 @@
       ]
     },
     {
-      "trip_id": "3_17700116",
+      "trip_id": "3_17728292",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -13762,7 +13762,7 @@
       ]
     },
     {
-      "trip_id": "3_17700117",
+      "trip_id": "3_17728293",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -14166,7 +14166,7 @@
       ]
     },
     {
-      "trip_id": "3_17700118",
+      "trip_id": "3_17728294",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -14552,7 +14552,7 @@
       ]
     },
     {
-      "trip_id": "3_17700119",
+      "trip_id": "3_17728295",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -14956,7 +14956,7 @@
       ]
     },
     {
-      "trip_id": "3_17700120",
+      "trip_id": "3_17728296",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -15252,7 +15252,7 @@
       ]
     },
     {
-      "trip_id": "3_17700121",
+      "trip_id": "3_17728297",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -15440,7 +15440,7 @@
       ]
     },
     {
-      "trip_id": "3_17700122",
+      "trip_id": "3_17728298",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -15844,7 +15844,7 @@
       ]
     },
     {
-      "trip_id": "3_17700123",
+      "trip_id": "3_17728299",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -16230,7 +16230,7 @@
       ]
     },
     {
-      "trip_id": "3_17700124",
+      "trip_id": "3_17728300",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -16634,7 +16634,7 @@
       ]
     },
     {
-      "trip_id": "3_17700125",
+      "trip_id": "3_17728301",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -17020,7 +17020,7 @@
       ]
     },
     {
-      "trip_id": "3_17700126",
+      "trip_id": "3_17728302",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -17424,7 +17424,7 @@
       ]
     },
     {
-      "trip_id": "3_17700127",
+      "trip_id": "3_17728303",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -17810,7 +17810,7 @@
       ]
     },
     {
-      "trip_id": "3_17700128",
+      "trip_id": "3_17728304",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -18214,7 +18214,7 @@
       ]
     },
     {
-      "trip_id": "3_17700129",
+      "trip_id": "3_17728305",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -18600,7 +18600,7 @@
       ]
     },
     {
-      "trip_id": "3_17700130",
+      "trip_id": "3_17728306",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -19004,7 +19004,7 @@
       ]
     },
     {
-      "trip_id": "3_17700131",
+      "trip_id": "3_17728307",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -19390,7 +19390,7 @@
       ]
     },
     {
-      "trip_id": "3_17700132",
+      "trip_id": "3_17728308",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -19794,7 +19794,7 @@
       ]
     },
     {
-      "trip_id": "3_17700133",
+      "trip_id": "3_17728309",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -20180,7 +20180,7 @@
       ]
     },
     {
-      "trip_id": "3_17700134",
+      "trip_id": "3_17728310",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -20305,7 +20305,7 @@
       ]
     },
     {
-      "trip_id": "3_17700135",
+      "trip_id": "3_17728311",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -20610,7 +20610,7 @@
       ]
     },
     {
-      "trip_id": "3_17700136",
+      "trip_id": "3_17728312",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -20996,7 +20996,7 @@
       ]
     },
     {
-      "trip_id": "3_17700137",
+      "trip_id": "3_17728313",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -21400,7 +21400,7 @@
       ]
     },
     {
-      "trip_id": "3_17700138",
+      "trip_id": "3_17728314",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -21786,7 +21786,7 @@
       ]
     },
     {
-      "trip_id": "3_17700139",
+      "trip_id": "3_17728315",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -22190,7 +22190,7 @@
       ]
     },
     {
-      "trip_id": "3_17700140",
+      "trip_id": "3_17728316",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -22576,7 +22576,7 @@
       ]
     },
     {
-      "trip_id": "3_17700141",
+      "trip_id": "3_17728317",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -22980,7 +22980,7 @@
       ]
     },
     {
-      "trip_id": "3_17700142",
+      "trip_id": "3_17728318",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -23366,7 +23366,7 @@
       ]
     },
     {
-      "trip_id": "3_17700143",
+      "trip_id": "3_17728319",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -23770,7 +23770,7 @@
       ]
     },
     {
-      "trip_id": "3_17700144",
+      "trip_id": "3_17728320",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -24156,7 +24156,7 @@
       ]
     },
     {
-      "trip_id": "3_17700145",
+      "trip_id": "3_17728321",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -24560,7 +24560,7 @@
       ]
     },
     {
-      "trip_id": "3_17700146",
+      "trip_id": "3_17728322",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -24946,7 +24946,7 @@
       ]
     },
     {
-      "trip_id": "3_17700147",
+      "trip_id": "3_17728323",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -25071,7 +25071,7 @@
       ]
     },
     {
-      "trip_id": "3_17700148",
+      "trip_id": "3_17728324",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -25376,7 +25376,7 @@
       ]
     },
     {
-      "trip_id": "3_17700149",
+      "trip_id": "3_17728325",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -25762,7 +25762,7 @@
       ]
     },
     {
-      "trip_id": "3_17700150",
+      "trip_id": "3_17728326",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -26166,7 +26166,7 @@
       ]
     },
     {
-      "trip_id": "3_17700151",
+      "trip_id": "3_17728327",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -26552,7 +26552,7 @@
       ]
     },
     {
-      "trip_id": "3_17700152",
+      "trip_id": "3_17728328",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -26956,7 +26956,7 @@
       ]
     },
     {
-      "trip_id": "3_17700153",
+      "trip_id": "3_17728329",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -27342,7 +27342,7 @@
       ]
     },
     {
-      "trip_id": "3_17700154",
+      "trip_id": "3_17728330",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -27746,7 +27746,7 @@
       ]
     },
     {
-      "trip_id": "3_17700155",
+      "trip_id": "3_17728331",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -28132,7 +28132,7 @@
       ]
     },
     {
-      "trip_id": "3_17700156",
+      "trip_id": "3_17728332",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -28536,7 +28536,7 @@
       ]
     },
     {
-      "trip_id": "3_17700157",
+      "trip_id": "3_17728333",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -28922,7 +28922,7 @@
       ]
     },
     {
-      "trip_id": "3_17700158",
+      "trip_id": "3_17728334",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -29326,7 +29326,7 @@
       ]
     },
     {
-      "trip_id": "3_17700159",
+      "trip_id": "3_17728335",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -29712,7 +29712,7 @@
       ]
     },
     {
-      "trip_id": "3_17700160",
+      "trip_id": "3_17728336",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -29837,7 +29837,7 @@
       ]
     },
     {
-      "trip_id": "3_17702810",
+      "trip_id": "3_17730986",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -30241,7 +30241,7 @@
       ]
     },
     {
-      "trip_id": "3_17702811",
+      "trip_id": "3_17730987",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -30627,7 +30627,7 @@
       ]
     },
     {
-      "trip_id": "3_17703141",
+      "trip_id": "3_17731316",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -30743,7 +30743,7 @@
       ]
     },
     {
-      "trip_id": "3_17703142",
+      "trip_id": "3_17731317",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -31147,7 +31147,7 @@
       ]
     },
     {
-      "trip_id": "3_17703143",
+      "trip_id": "3_17731318",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -31533,7 +31533,7 @@
       ]
     },
     {
-      "trip_id": "3_17703144",
+      "trip_id": "3_17731319",
       "direction_id": "1",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -31802,7 +31802,7 @@
       ]
     },
     {
-      "trip_id": "3_17703152",
+      "trip_id": "3_17731326",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -31918,7 +31918,7 @@
       ]
     },
     {
-      "trip_id": "3_17703153",
+      "trip_id": "3_17731327",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "3",
@@ -32322,7 +32322,7 @@
       ]
     },
     {
-      "trip_id": "4_17704631",
+      "trip_id": "4_17732811",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -32627,7 +32627,7 @@
       ]
     },
     {
-      "trip_id": "4_17704632",
+      "trip_id": "4_17732812",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -33013,7 +33013,7 @@
       ]
     },
     {
-      "trip_id": "4_17704633",
+      "trip_id": "4_17732813",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -33417,7 +33417,7 @@
       ]
     },
     {
-      "trip_id": "4_17704634",
+      "trip_id": "4_17732814",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -33803,7 +33803,7 @@
       ]
     },
     {
-      "trip_id": "4_17704635",
+      "trip_id": "4_17732815",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -34207,7 +34207,7 @@
       ]
     },
     {
-      "trip_id": "4_17704636",
+      "trip_id": "4_17732816",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -34593,7 +34593,7 @@
       ]
     },
     {
-      "trip_id": "4_17704637",
+      "trip_id": "4_17732817",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -34997,7 +34997,7 @@
       ]
     },
     {
-      "trip_id": "4_17704638",
+      "trip_id": "4_17732818",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -35383,7 +35383,7 @@
       ]
     },
     {
-      "trip_id": "4_17704639",
+      "trip_id": "4_17732819",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -35787,7 +35787,7 @@
       ]
     },
     {
-      "trip_id": "4_17704640",
+      "trip_id": "4_17732820",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -36173,7 +36173,7 @@
       ]
     },
     {
-      "trip_id": "4_17704641",
+      "trip_id": "4_17732821",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -36577,7 +36577,7 @@
       ]
     },
     {
-      "trip_id": "4_17704642",
+      "trip_id": "4_17732822",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -36963,7 +36963,7 @@
       ]
     },
     {
-      "trip_id": "4_17704647",
+      "trip_id": "4_17732827",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -37151,7 +37151,7 @@
       ]
     },
     {
-      "trip_id": "4_17704648",
+      "trip_id": "4_17732828",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -37555,7 +37555,7 @@
       ]
     },
     {
-      "trip_id": "4_17704649",
+      "trip_id": "4_17732829",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -37941,7 +37941,7 @@
       ]
     },
     {
-      "trip_id": "4_17704650",
+      "trip_id": "4_17732830",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -38345,7 +38345,7 @@
       ]
     },
     {
-      "trip_id": "4_17704651",
+      "trip_id": "4_17732831",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -38731,7 +38731,7 @@
       ]
     },
     {
-      "trip_id": "4_17704652",
+      "trip_id": "4_17732832",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -39135,7 +39135,7 @@
       ]
     },
     {
-      "trip_id": "4_17704653",
+      "trip_id": "4_17732833",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -39521,7 +39521,7 @@
       ]
     },
     {
-      "trip_id": "4_17704654",
+      "trip_id": "4_17732834",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -39925,7 +39925,7 @@
       ]
     },
     {
-      "trip_id": "4_17704655",
+      "trip_id": "4_17732835",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -40311,7 +40311,7 @@
       ]
     },
     {
-      "trip_id": "4_17704656",
+      "trip_id": "4_17732836",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -40715,7 +40715,7 @@
       ]
     },
     {
-      "trip_id": "4_17704657",
+      "trip_id": "4_17732837",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -41101,7 +41101,7 @@
       ]
     },
     {
-      "trip_id": "4_17704658",
+      "trip_id": "4_17732838",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -41505,7 +41505,7 @@
       ]
     },
     {
-      "trip_id": "4_17704659",
+      "trip_id": "4_17732839",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -41891,7 +41891,7 @@
       ]
     },
     {
-      "trip_id": "4_17704660",
+      "trip_id": "4_17732840",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -42016,7 +42016,7 @@
       ]
     },
     {
-      "trip_id": "4_17704661",
+      "trip_id": "4_17732841",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -42132,7 +42132,7 @@
       ]
     },
     {
-      "trip_id": "4_17704662",
+      "trip_id": "4_17732842",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -42536,7 +42536,7 @@
       ]
     },
     {
-      "trip_id": "4_17704663",
+      "trip_id": "4_17732843",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -42922,7 +42922,7 @@
       ]
     },
     {
-      "trip_id": "4_17704664",
+      "trip_id": "4_17732844",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -43326,7 +43326,7 @@
       ]
     },
     {
-      "trip_id": "4_17704665",
+      "trip_id": "4_17732845",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -43712,7 +43712,7 @@
       ]
     },
     {
-      "trip_id": "4_17704666",
+      "trip_id": "4_17732846",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -44116,7 +44116,7 @@
       ]
     },
     {
-      "trip_id": "4_17704667",
+      "trip_id": "4_17732847",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -44502,7 +44502,7 @@
       ]
     },
     {
-      "trip_id": "4_17704668",
+      "trip_id": "4_17732848",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -44906,7 +44906,7 @@
       ]
     },
     {
-      "trip_id": "4_17704669",
+      "trip_id": "4_17732849",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -45292,7 +45292,7 @@
       ]
     },
     {
-      "trip_id": "4_17704670",
+      "trip_id": "4_17732850",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -45696,7 +45696,7 @@
       ]
     },
     {
-      "trip_id": "4_17704671",
+      "trip_id": "4_17732851",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -46082,7 +46082,7 @@
       ]
     },
     {
-      "trip_id": "4_17704672",
+      "trip_id": "4_17732852",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -46486,7 +46486,7 @@
       ]
     },
     {
-      "trip_id": "4_17704673",
+      "trip_id": "4_17732853",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -46872,7 +46872,7 @@
       ]
     },
     {
-      "trip_id": "4_17704674",
+      "trip_id": "4_17732854",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -47276,7 +47276,7 @@
       ]
     },
     {
-      "trip_id": "4_17704675",
+      "trip_id": "4_17732855",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -47572,7 +47572,7 @@
       ]
     },
     {
-      "trip_id": "4_17704676",
+      "trip_id": "4_17732856",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -47760,7 +47760,7 @@
       ]
     },
     {
-      "trip_id": "4_17704677",
+      "trip_id": "4_17732857",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -48164,7 +48164,7 @@
       ]
     },
     {
-      "trip_id": "4_17704678",
+      "trip_id": "4_17732858",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -48550,7 +48550,7 @@
       ]
     },
     {
-      "trip_id": "4_17704679",
+      "trip_id": "4_17732859",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -48954,7 +48954,7 @@
       ]
     },
     {
-      "trip_id": "4_17704680",
+      "trip_id": "4_17732860",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -49340,7 +49340,7 @@
       ]
     },
     {
-      "trip_id": "4_17704681",
+      "trip_id": "4_17732861",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -49744,7 +49744,7 @@
       ]
     },
     {
-      "trip_id": "4_17704682",
+      "trip_id": "4_17732862",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -50130,7 +50130,7 @@
       ]
     },
     {
-      "trip_id": "4_17704683",
+      "trip_id": "4_17732863",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -50534,7 +50534,7 @@
       ]
     },
     {
-      "trip_id": "4_17704684",
+      "trip_id": "4_17732864",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -50920,7 +50920,7 @@
       ]
     },
     {
-      "trip_id": "4_17704685",
+      "trip_id": "4_17732865",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -51324,7 +51324,7 @@
       ]
     },
     {
-      "trip_id": "4_17704686",
+      "trip_id": "4_17732866",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -51710,7 +51710,7 @@
       ]
     },
     {
-      "trip_id": "4_17704687",
+      "trip_id": "4_17732867",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -52114,7 +52114,7 @@
       ]
     },
     {
-      "trip_id": "4_17704688",
+      "trip_id": "4_17732868",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -52500,7 +52500,7 @@
       ]
     },
     {
-      "trip_id": "4_17704689",
+      "trip_id": "4_17732869",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -52625,7 +52625,7 @@
       ]
     },
     {
-      "trip_id": "4_17704690",
+      "trip_id": "4_17732870",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -52930,7 +52930,7 @@
       ]
     },
     {
-      "trip_id": "4_17704691",
+      "trip_id": "4_17732871",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -53316,7 +53316,7 @@
       ]
     },
     {
-      "trip_id": "4_17704692",
+      "trip_id": "4_17732872",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -53720,7 +53720,7 @@
       ]
     },
     {
-      "trip_id": "4_17704693",
+      "trip_id": "4_17732873",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -54106,7 +54106,7 @@
       ]
     },
     {
-      "trip_id": "4_17704694",
+      "trip_id": "4_17732874",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -54510,7 +54510,7 @@
       ]
     },
     {
-      "trip_id": "4_17704695",
+      "trip_id": "4_17732875",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -54896,7 +54896,7 @@
       ]
     },
     {
-      "trip_id": "4_17704696",
+      "trip_id": "4_17732876",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -55300,7 +55300,7 @@
       ]
     },
     {
-      "trip_id": "4_17704697",
+      "trip_id": "4_17732877",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -55686,7 +55686,7 @@
       ]
     },
     {
-      "trip_id": "4_17704698",
+      "trip_id": "4_17732878",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -56090,7 +56090,7 @@
       ]
     },
     {
-      "trip_id": "4_17704699",
+      "trip_id": "4_17732879",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -56476,7 +56476,7 @@
       ]
     },
     {
-      "trip_id": "4_17704700",
+      "trip_id": "4_17732880",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -56880,7 +56880,7 @@
       ]
     },
     {
-      "trip_id": "4_17704701",
+      "trip_id": "4_17732881",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -57266,7 +57266,7 @@
       ]
     },
     {
-      "trip_id": "4_17704702",
+      "trip_id": "4_17732882",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -57391,7 +57391,7 @@
       ]
     },
     {
-      "trip_id": "4_17704703",
+      "trip_id": "4_17732883",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -57696,7 +57696,7 @@
       ]
     },
     {
-      "trip_id": "4_17704704",
+      "trip_id": "4_17732884",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -58082,7 +58082,7 @@
       ]
     },
     {
-      "trip_id": "4_17704705",
+      "trip_id": "4_17732885",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -58486,7 +58486,7 @@
       ]
     },
     {
-      "trip_id": "4_17704706",
+      "trip_id": "4_17732886",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -58872,7 +58872,7 @@
       ]
     },
     {
-      "trip_id": "4_17704707",
+      "trip_id": "4_17732887",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -59276,7 +59276,7 @@
       ]
     },
     {
-      "trip_id": "4_17704708",
+      "trip_id": "4_17732888",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -59662,7 +59662,7 @@
       ]
     },
     {
-      "trip_id": "4_17704709",
+      "trip_id": "4_17732889",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -60066,7 +60066,7 @@
       ]
     },
     {
-      "trip_id": "4_17704710",
+      "trip_id": "4_17732890",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -60452,7 +60452,7 @@
       ]
     },
     {
-      "trip_id": "4_17704711",
+      "trip_id": "4_17732891",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -60856,7 +60856,7 @@
       ]
     },
     {
-      "trip_id": "4_17704712",
+      "trip_id": "4_17732892",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -61242,7 +61242,7 @@
       ]
     },
     {
-      "trip_id": "4_17704713",
+      "trip_id": "4_17732893",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -61646,7 +61646,7 @@
       ]
     },
     {
-      "trip_id": "4_17704714",
+      "trip_id": "4_17732894",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -62032,7 +62032,7 @@
       ]
     },
     {
-      "trip_id": "4_17704715",
+      "trip_id": "4_17732895",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -62157,7 +62157,7 @@
       ]
     },
     {
-      "trip_id": "4_17707222",
+      "trip_id": "4_17735402",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -62561,7 +62561,7 @@
       ]
     },
     {
-      "trip_id": "4_17707223",
+      "trip_id": "4_17735403",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -62947,7 +62947,7 @@
       ]
     },
     {
-      "trip_id": "4_17707549",
+      "trip_id": "4_17735728",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -63063,7 +63063,7 @@
       ]
     },
     {
-      "trip_id": "4_17707550",
+      "trip_id": "4_17735729",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -63467,7 +63467,7 @@
       ]
     },
     {
-      "trip_id": "4_17707551",
+      "trip_id": "4_17735730",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -63853,7 +63853,7 @@
       ]
     },
     {
-      "trip_id": "4_17707552",
+      "trip_id": "4_17735731",
       "direction_id": "1",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -64122,7 +64122,7 @@
       ]
     },
     {
-      "trip_id": "4_17707560",
+      "trip_id": "4_17735738",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -64238,7 +64238,7 @@
       ]
     },
     {
-      "trip_id": "4_17707561",
+      "trip_id": "4_17735739",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "4",
@@ -64642,7 +64642,7 @@
       ]
     },
     {
-      "trip_id": "6_17709294",
+      "trip_id": "6_17737476",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -65028,7 +65028,7 @@
       ]
     },
     {
-      "trip_id": "6_17709295",
+      "trip_id": "6_17737477",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -65432,7 +65432,7 @@
       ]
     },
     {
-      "trip_id": "6_17709296",
+      "trip_id": "6_17737478",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -65818,7 +65818,7 @@
       ]
     },
     {
-      "trip_id": "6_17709297",
+      "trip_id": "6_17737479",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -66222,7 +66222,7 @@
       ]
     },
     {
-      "trip_id": "6_17709298",
+      "trip_id": "6_17737480",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -66608,7 +66608,7 @@
       ]
     },
     {
-      "trip_id": "6_17709299",
+      "trip_id": "6_17737481",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -67012,7 +67012,7 @@
       ]
     },
     {
-      "trip_id": "6_17709300",
+      "trip_id": "6_17737482",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -67398,7 +67398,7 @@
       ]
     },
     {
-      "trip_id": "6_17709301",
+      "trip_id": "6_17737483",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -67802,7 +67802,7 @@
       ]
     },
     {
-      "trip_id": "6_17709302",
+      "trip_id": "6_17737484",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -68188,7 +68188,7 @@
       ]
     },
     {
-      "trip_id": "6_17709303",
+      "trip_id": "6_17737485",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -68592,7 +68592,7 @@
       ]
     },
     {
-      "trip_id": "6_17709304",
+      "trip_id": "6_17737486",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -68978,7 +68978,7 @@
       ]
     },
     {
-      "trip_id": "6_17709305",
+      "trip_id": "6_17737487",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -69103,7 +69103,7 @@
       ]
     },
     {
-      "trip_id": "6_17709307",
+      "trip_id": "6_17737489",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -69489,7 +69489,7 @@
       ]
     },
     {
-      "trip_id": "6_17709308",
+      "trip_id": "6_17737490",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -69893,7 +69893,7 @@
       ]
     },
     {
-      "trip_id": "6_17709309",
+      "trip_id": "6_17737491",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -70279,7 +70279,7 @@
       ]
     },
     {
-      "trip_id": "6_17709310",
+      "trip_id": "6_17737492",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -70683,7 +70683,7 @@
       ]
     },
     {
-      "trip_id": "6_17709311",
+      "trip_id": "6_17737493",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -71069,7 +71069,7 @@
       ]
     },
     {
-      "trip_id": "6_17709312",
+      "trip_id": "6_17737494",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -71473,7 +71473,7 @@
       ]
     },
     {
-      "trip_id": "6_17709313",
+      "trip_id": "6_17737495",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -71859,7 +71859,7 @@
       ]
     },
     {
-      "trip_id": "6_17709314",
+      "trip_id": "6_17737496",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -72263,7 +72263,7 @@
       ]
     },
     {
-      "trip_id": "6_17709315",
+      "trip_id": "6_17737497",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -72649,7 +72649,7 @@
       ]
     },
     {
-      "trip_id": "6_17709316",
+      "trip_id": "6_17737498",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -73053,7 +73053,7 @@
       ]
     },
     {
-      "trip_id": "6_17709317",
+      "trip_id": "6_17737499",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -73439,7 +73439,7 @@
       ]
     },
     {
-      "trip_id": "6_17709318",
+      "trip_id": "6_17737500",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -73564,7 +73564,7 @@
       ]
     },
     {
-      "trip_id": "6_17709319",
+      "trip_id": "6_17737501",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -73752,7 +73752,7 @@
       ]
     },
     {
-      "trip_id": "6_17709320",
+      "trip_id": "6_17737502",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -74156,7 +74156,7 @@
       ]
     },
     {
-      "trip_id": "6_17709321",
+      "trip_id": "6_17737503",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -74542,7 +74542,7 @@
       ]
     },
     {
-      "trip_id": "6_17709322",
+      "trip_id": "6_17737504",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -74946,7 +74946,7 @@
       ]
     },
     {
-      "trip_id": "6_17709323",
+      "trip_id": "6_17737505",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -75332,7 +75332,7 @@
       ]
     },
     {
-      "trip_id": "6_17709324",
+      "trip_id": "6_17737506",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -75736,7 +75736,7 @@
       ]
     },
     {
-      "trip_id": "6_17709325",
+      "trip_id": "6_17737507",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -76122,7 +76122,7 @@
       ]
     },
     {
-      "trip_id": "6_17709326",
+      "trip_id": "6_17737508",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -76526,7 +76526,7 @@
       ]
     },
     {
-      "trip_id": "6_17709327",
+      "trip_id": "6_17737509",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -76912,7 +76912,7 @@
       ]
     },
     {
-      "trip_id": "6_17709328",
+      "trip_id": "6_17737510",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -77316,7 +77316,7 @@
       ]
     },
     {
-      "trip_id": "6_17709329",
+      "trip_id": "6_17737511",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -77702,7 +77702,7 @@
       ]
     },
     {
-      "trip_id": "6_17709330",
+      "trip_id": "6_17737512",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -77827,7 +77827,7 @@
       ]
     },
     {
-      "trip_id": "6_17709331",
+      "trip_id": "6_17737513",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -78132,7 +78132,7 @@
       ]
     },
     {
-      "trip_id": "6_17709332",
+      "trip_id": "6_17737514",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -78518,7 +78518,7 @@
       ]
     },
     {
-      "trip_id": "6_17709333",
+      "trip_id": "6_17737515",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -78922,7 +78922,7 @@
       ]
     },
     {
-      "trip_id": "6_17709334",
+      "trip_id": "6_17737516",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -79308,7 +79308,7 @@
       ]
     },
     {
-      "trip_id": "6_17709335",
+      "trip_id": "6_17737517",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -79712,7 +79712,7 @@
       ]
     },
     {
-      "trip_id": "6_17709336",
+      "trip_id": "6_17737518",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -80098,7 +80098,7 @@
       ]
     },
     {
-      "trip_id": "6_17709337",
+      "trip_id": "6_17737519",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -80502,7 +80502,7 @@
       ]
     },
     {
-      "trip_id": "6_17709338",
+      "trip_id": "6_17737520",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -80888,7 +80888,7 @@
       ]
     },
     {
-      "trip_id": "6_17709339",
+      "trip_id": "6_17737521",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -81292,7 +81292,7 @@
       ]
     },
     {
-      "trip_id": "6_17709340",
+      "trip_id": "6_17737522",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -81678,7 +81678,7 @@
       ]
     },
     {
-      "trip_id": "6_17709341",
+      "trip_id": "6_17737523",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -82082,7 +82082,7 @@
       ]
     },
     {
-      "trip_id": "6_17709342",
+      "trip_id": "6_17737524",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -82468,7 +82468,7 @@
       ]
     },
     {
-      "trip_id": "6_17709343",
+      "trip_id": "6_17737525",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -82593,7 +82593,7 @@
       ]
     },
     {
-      "trip_id": "6_17709344",
+      "trip_id": "6_17737526",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -82709,7 +82709,7 @@
       ]
     },
     {
-      "trip_id": "6_17709345",
+      "trip_id": "6_17737527",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -83113,7 +83113,7 @@
       ]
     },
     {
-      "trip_id": "6_17709346",
+      "trip_id": "6_17737528",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -83499,7 +83499,7 @@
       ]
     },
     {
-      "trip_id": "6_17709347",
+      "trip_id": "6_17737529",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -83903,7 +83903,7 @@
       ]
     },
     {
-      "trip_id": "6_17709348",
+      "trip_id": "6_17737530",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -84289,7 +84289,7 @@
       ]
     },
     {
-      "trip_id": "6_17709349",
+      "trip_id": "6_17737531",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -84693,7 +84693,7 @@
       ]
     },
     {
-      "trip_id": "6_17709350",
+      "trip_id": "6_17737532",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -85079,7 +85079,7 @@
       ]
     },
     {
-      "trip_id": "6_17709351",
+      "trip_id": "6_17737533",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -85483,7 +85483,7 @@
       ]
     },
     {
-      "trip_id": "6_17709352",
+      "trip_id": "6_17737534",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -85869,7 +85869,7 @@
       ]
     },
     {
-      "trip_id": "6_17709353",
+      "trip_id": "6_17737535",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -86273,7 +86273,7 @@
       ]
     },
     {
-      "trip_id": "6_17709354",
+      "trip_id": "6_17737536",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -86659,7 +86659,7 @@
       ]
     },
     {
-      "trip_id": "6_17709355",
+      "trip_id": "6_17737537",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -87063,7 +87063,7 @@
       ]
     },
     {
-      "trip_id": "6_17709356",
+      "trip_id": "6_17737538",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -87449,7 +87449,7 @@
       ]
     },
     {
-      "trip_id": "6_17709357",
+      "trip_id": "6_17737539",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -87574,7 +87574,7 @@
       ]
     },
     {
-      "trip_id": "6_17709359",
+      "trip_id": "6_17737541",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -87960,7 +87960,7 @@
       ]
     },
     {
-      "trip_id": "6_17709360",
+      "trip_id": "6_17737542",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -88364,7 +88364,7 @@
       ]
     },
     {
-      "trip_id": "6_17709361",
+      "trip_id": "6_17737543",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -88750,7 +88750,7 @@
       ]
     },
     {
-      "trip_id": "6_17709362",
+      "trip_id": "6_17737544",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -89154,7 +89154,7 @@
       ]
     },
     {
-      "trip_id": "6_17709363",
+      "trip_id": "6_17737545",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -89540,7 +89540,7 @@
       ]
     },
     {
-      "trip_id": "6_17709364",
+      "trip_id": "6_17737546",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -89944,7 +89944,7 @@
       ]
     },
     {
-      "trip_id": "6_17709365",
+      "trip_id": "6_17737547",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -90330,7 +90330,7 @@
       ]
     },
     {
-      "trip_id": "6_17709366",
+      "trip_id": "6_17737548",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -90734,7 +90734,7 @@
       ]
     },
     {
-      "trip_id": "6_17709367",
+      "trip_id": "6_17737549",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -91120,7 +91120,7 @@
       ]
     },
     {
-      "trip_id": "6_17709368",
+      "trip_id": "6_17737550",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -91524,7 +91524,7 @@
       ]
     },
     {
-      "trip_id": "6_17709369",
+      "trip_id": "6_17737551",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -91910,7 +91910,7 @@
       ]
     },
     {
-      "trip_id": "6_17709370",
+      "trip_id": "6_17737552",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -92314,7 +92314,7 @@
       ]
     },
     {
-      "trip_id": "6_17709374",
+      "trip_id": "6_17737556",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -92700,7 +92700,7 @@
       ]
     },
     {
-      "trip_id": "6_17709375",
+      "trip_id": "6_17737557",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -93104,7 +93104,7 @@
       ]
     },
     {
-      "trip_id": "6_17709376",
+      "trip_id": "6_17737558",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -93490,7 +93490,7 @@
       ]
     },
     {
-      "trip_id": "6_17709377",
+      "trip_id": "6_17737559",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -93894,7 +93894,7 @@
       ]
     },
     {
-      "trip_id": "6_17709378",
+      "trip_id": "6_17737560",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -94280,7 +94280,7 @@
       ]
     },
     {
-      "trip_id": "6_17709379",
+      "trip_id": "6_17737561",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -94684,7 +94684,7 @@
       ]
     },
     {
-      "trip_id": "6_17709380",
+      "trip_id": "6_17737562",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -95070,7 +95070,7 @@
       ]
     },
     {
-      "trip_id": "6_17709381",
+      "trip_id": "6_17737563",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -95474,7 +95474,7 @@
       ]
     },
     {
-      "trip_id": "6_17709382",
+      "trip_id": "6_17737564",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -95860,7 +95860,7 @@
       ]
     },
     {
-      "trip_id": "6_17709383",
+      "trip_id": "6_17737565",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -96264,7 +96264,7 @@
       ]
     },
     {
-      "trip_id": "6_17709384",
+      "trip_id": "6_17737566",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -96650,7 +96650,7 @@
       ]
     },
     {
-      "trip_id": "6_17709385",
+      "trip_id": "6_17737567",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -96775,7 +96775,7 @@
       ]
     },
     {
-      "trip_id": "6_17709386",
+      "trip_id": "6_17737568",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -96891,7 +96891,7 @@
       ]
     },
     {
-      "trip_id": "6_17709387",
+      "trip_id": "6_17737569",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -97295,7 +97295,7 @@
       ]
     },
     {
-      "trip_id": "6_17709388",
+      "trip_id": "6_17737570",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -97681,7 +97681,7 @@
       ]
     },
     {
-      "trip_id": "6_17709389",
+      "trip_id": "6_17737571",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -98085,7 +98085,7 @@
       ]
     },
     {
-      "trip_id": "6_17709390",
+      "trip_id": "6_17737572",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -98471,7 +98471,7 @@
       ]
     },
     {
-      "trip_id": "6_17709391",
+      "trip_id": "6_17737573",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -98875,7 +98875,7 @@
       ]
     },
     {
-      "trip_id": "6_17709392",
+      "trip_id": "6_17737574",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -99261,7 +99261,7 @@
       ]
     },
     {
-      "trip_id": "6_17709393",
+      "trip_id": "6_17737575",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -99665,7 +99665,7 @@
       ]
     },
     {
-      "trip_id": "6_17709394",
+      "trip_id": "6_17737576",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -100051,7 +100051,7 @@
       ]
     },
     {
-      "trip_id": "6_17709395",
+      "trip_id": "6_17737577",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -100455,7 +100455,7 @@
       ]
     },
     {
-      "trip_id": "6_17709397",
+      "trip_id": "6_17737579",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -100571,7 +100571,7 @@
       ]
     },
     {
-      "trip_id": "6_17709398",
+      "trip_id": "6_17737580",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -100975,7 +100975,7 @@
       ]
     },
     {
-      "trip_id": "6_17709399",
+      "trip_id": "6_17737581",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -101361,7 +101361,7 @@
       ]
     },
     {
-      "trip_id": "6_17709400",
+      "trip_id": "6_17737582",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -101765,7 +101765,7 @@
       ]
     },
     {
-      "trip_id": "6_17709401",
+      "trip_id": "6_17737583",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -102151,7 +102151,7 @@
       ]
     },
     {
-      "trip_id": "6_17709402",
+      "trip_id": "6_17737584",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -102555,7 +102555,7 @@
       ]
     },
     {
-      "trip_id": "6_17709403",
+      "trip_id": "6_17737585",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -102941,7 +102941,7 @@
       ]
     },
     {
-      "trip_id": "6_17709404",
+      "trip_id": "6_17737586",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -103345,7 +103345,7 @@
       ]
     },
     {
-      "trip_id": "6_17709405",
+      "trip_id": "6_17737587",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -103731,7 +103731,7 @@
       ]
     },
     {
-      "trip_id": "6_17709406",
+      "trip_id": "6_17737588",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -104135,7 +104135,7 @@
       ]
     },
     {
-      "trip_id": "6_17709407",
+      "trip_id": "6_17737589",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -104521,7 +104521,7 @@
       ]
     },
     {
-      "trip_id": "6_17709408",
+      "trip_id": "6_17737590",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -104925,7 +104925,7 @@
       ]
     },
     {
-      "trip_id": "6_17709409",
+      "trip_id": "6_17737591",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -105311,7 +105311,7 @@
       ]
     },
     {
-      "trip_id": "6_17709413",
+      "trip_id": "6_17737595",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -105499,7 +105499,7 @@
       ]
     },
     {
-      "trip_id": "6_17709414",
+      "trip_id": "6_17737596",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -105903,7 +105903,7 @@
       ]
     },
     {
-      "trip_id": "6_17709415",
+      "trip_id": "6_17737597",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -106289,7 +106289,7 @@
       ]
     },
     {
-      "trip_id": "6_17709416",
+      "trip_id": "6_17737598",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -106693,7 +106693,7 @@
       ]
     },
     {
-      "trip_id": "6_17709417",
+      "trip_id": "6_17737599",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -107079,7 +107079,7 @@
       ]
     },
     {
-      "trip_id": "6_17709418",
+      "trip_id": "6_17737600",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -107483,7 +107483,7 @@
       ]
     },
     {
-      "trip_id": "6_17709419",
+      "trip_id": "6_17737601",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -107869,7 +107869,7 @@
       ]
     },
     {
-      "trip_id": "6_17709420",
+      "trip_id": "6_17737602",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -108273,7 +108273,7 @@
       ]
     },
     {
-      "trip_id": "6_17709421",
+      "trip_id": "6_17737603",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -108659,7 +108659,7 @@
       ]
     },
     {
-      "trip_id": "6_17709422",
+      "trip_id": "6_17737604",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -109063,7 +109063,7 @@
       ]
     },
     {
-      "trip_id": "6_17709423",
+      "trip_id": "6_17737605",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -109449,7 +109449,7 @@
       ]
     },
     {
-      "trip_id": "6_17709424",
+      "trip_id": "6_17737606",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -109853,7 +109853,7 @@
       ]
     },
     {
-      "trip_id": "6_17709425",
+      "trip_id": "6_17737607",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -110239,7 +110239,7 @@
       ]
     },
     {
-      "trip_id": "6_17709426",
+      "trip_id": "6_17737608",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -110364,7 +110364,7 @@
       ]
     },
     {
-      "trip_id": "6_17709427",
+      "trip_id": "6_17737609",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -110480,7 +110480,7 @@
       ]
     },
     {
-      "trip_id": "6_17709428",
+      "trip_id": "6_17737610",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -110884,7 +110884,7 @@
       ]
     },
     {
-      "trip_id": "6_17709429",
+      "trip_id": "6_17737611",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -111270,7 +111270,7 @@
       ]
     },
     {
-      "trip_id": "6_17709430",
+      "trip_id": "6_17737612",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -111674,7 +111674,7 @@
       ]
     },
     {
-      "trip_id": "6_17709431",
+      "trip_id": "6_17737613",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -112060,7 +112060,7 @@
       ]
     },
     {
-      "trip_id": "6_17709432",
+      "trip_id": "6_17737614",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -112464,7 +112464,7 @@
       ]
     },
     {
-      "trip_id": "6_17709433",
+      "trip_id": "6_17737615",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -112850,7 +112850,7 @@
       ]
     },
     {
-      "trip_id": "6_17709434",
+      "trip_id": "6_17737616",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -113254,7 +113254,7 @@
       ]
     },
     {
-      "trip_id": "6_17709435",
+      "trip_id": "6_17737617",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -113640,7 +113640,7 @@
       ]
     },
     {
-      "trip_id": "6_17709436",
+      "trip_id": "6_17737618",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -114044,7 +114044,7 @@
       ]
     },
     {
-      "trip_id": "6_17709437",
+      "trip_id": "6_17737619",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -114430,7 +114430,7 @@
       ]
     },
     {
-      "trip_id": "6_17709438",
+      "trip_id": "6_17737620",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -114555,7 +114555,7 @@
       ]
     },
     {
-      "trip_id": "6_17709439",
+      "trip_id": "6_17737621",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -114671,7 +114671,7 @@
       ]
     },
     {
-      "trip_id": "6_17709440",
+      "trip_id": "6_17737622",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -115075,7 +115075,7 @@
       ]
     },
     {
-      "trip_id": "6_17709441",
+      "trip_id": "6_17737623",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -115461,7 +115461,7 @@
       ]
     },
     {
-      "trip_id": "6_17709442",
+      "trip_id": "6_17737624",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -115865,7 +115865,7 @@
       ]
     },
     {
-      "trip_id": "6_17709443",
+      "trip_id": "6_17737625",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -116251,7 +116251,7 @@
       ]
     },
     {
-      "trip_id": "6_17709444",
+      "trip_id": "6_17737626",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -116655,7 +116655,7 @@
       ]
     },
     {
-      "trip_id": "6_17709445",
+      "trip_id": "6_17737627",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -117041,7 +117041,7 @@
       ]
     },
     {
-      "trip_id": "6_17709446",
+      "trip_id": "6_17737628",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -117445,7 +117445,7 @@
       ]
     },
     {
-      "trip_id": "6_17709447",
+      "trip_id": "6_17737629",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -117831,7 +117831,7 @@
       ]
     },
     {
-      "trip_id": "6_17709448",
+      "trip_id": "6_17737630",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -118235,7 +118235,7 @@
       ]
     },
     {
-      "trip_id": "6_17709449",
+      "trip_id": "6_17737631",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -118621,7 +118621,7 @@
       ]
     },
     {
-      "trip_id": "6_17709450",
+      "trip_id": "6_17737632",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -119025,7 +119025,7 @@
       ]
     },
     {
-      "trip_id": "6_17709451",
+      "trip_id": "6_17737633",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -119411,7 +119411,7 @@
       ]
     },
     {
-      "trip_id": "6_17709452",
+      "trip_id": "6_17737634",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -119536,7 +119536,7 @@
       ]
     },
     {
-      "trip_id": "6_17713739",
+      "trip_id": "6_17741920",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -119652,7 +119652,7 @@
       ]
     },
     {
-      "trip_id": "6_17713740",
+      "trip_id": "6_17741921",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -120056,7 +120056,7 @@
       ]
     },
     {
-      "trip_id": "6_17713741",
+      "trip_id": "6_17741922",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -120442,7 +120442,7 @@
       ]
     },
     {
-      "trip_id": "6_17713742",
+      "trip_id": "6_17741923",
       "direction_id": "1",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -120711,7 +120711,7 @@
       ]
     },
     {
-      "trip_id": "6_17713750",
+      "trip_id": "6_17741930",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -120827,7 +120827,7 @@
       ]
     },
     {
-      "trip_id": "6_17713751",
+      "trip_id": "6_17741931",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "6",
@@ -121231,7 +121231,7 @@
       ]
     },
     {
-      "trip_id": "8_17716120",
+      "trip_id": "8_17744305",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -121617,7 +121617,7 @@
       ]
     },
     {
-      "trip_id": "8_17716121",
+      "trip_id": "8_17744306",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -122021,7 +122021,7 @@
       ]
     },
     {
-      "trip_id": "8_17716122",
+      "trip_id": "8_17744307",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -122407,7 +122407,7 @@
       ]
     },
     {
-      "trip_id": "8_17716123",
+      "trip_id": "8_17744308",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -122811,7 +122811,7 @@
       ]
     },
     {
-      "trip_id": "8_17716124",
+      "trip_id": "8_17744309",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -123197,7 +123197,7 @@
       ]
     },
     {
-      "trip_id": "8_17716125",
+      "trip_id": "8_17744310",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -123601,7 +123601,7 @@
       ]
     },
     {
-      "trip_id": "8_17716126",
+      "trip_id": "8_17744311",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -123987,7 +123987,7 @@
       ]
     },
     {
-      "trip_id": "8_17716127",
+      "trip_id": "8_17744312",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -124391,7 +124391,7 @@
       ]
     },
     {
-      "trip_id": "8_17716128",
+      "trip_id": "8_17744313",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -124777,7 +124777,7 @@
       ]
     },
     {
-      "trip_id": "8_17716129",
+      "trip_id": "8_17744314",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -125181,7 +125181,7 @@
       ]
     },
     {
-      "trip_id": "8_17716130",
+      "trip_id": "8_17744315",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -125567,7 +125567,7 @@
       ]
     },
     {
-      "trip_id": "8_17716131",
+      "trip_id": "8_17744316",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -125692,7 +125692,7 @@
       ]
     },
     {
-      "trip_id": "8_17716133",
+      "trip_id": "8_17744318",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -126078,7 +126078,7 @@
       ]
     },
     {
-      "trip_id": "8_17716134",
+      "trip_id": "8_17744319",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -126482,7 +126482,7 @@
       ]
     },
     {
-      "trip_id": "8_17716135",
+      "trip_id": "8_17744320",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -126868,7 +126868,7 @@
       ]
     },
     {
-      "trip_id": "8_17716136",
+      "trip_id": "8_17744321",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -127272,7 +127272,7 @@
       ]
     },
     {
-      "trip_id": "8_17716137",
+      "trip_id": "8_17744322",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -127658,7 +127658,7 @@
       ]
     },
     {
-      "trip_id": "8_17716138",
+      "trip_id": "8_17744323",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -128062,7 +128062,7 @@
       ]
     },
     {
-      "trip_id": "8_17716139",
+      "trip_id": "8_17744324",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -128448,7 +128448,7 @@
       ]
     },
     {
-      "trip_id": "8_17716140",
+      "trip_id": "8_17744325",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -128852,7 +128852,7 @@
       ]
     },
     {
-      "trip_id": "8_17716141",
+      "trip_id": "8_17744326",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -129238,7 +129238,7 @@
       ]
     },
     {
-      "trip_id": "8_17716142",
+      "trip_id": "8_17744327",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -129642,7 +129642,7 @@
       ]
     },
     {
-      "trip_id": "8_17716143",
+      "trip_id": "8_17744328",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -130028,7 +130028,7 @@
       ]
     },
     {
-      "trip_id": "8_17716144",
+      "trip_id": "8_17744329",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -130153,7 +130153,7 @@
       ]
     },
     {
-      "trip_id": "8_17716145",
+      "trip_id": "8_17744330",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -130341,7 +130341,7 @@
       ]
     },
     {
-      "trip_id": "8_17716146",
+      "trip_id": "8_17744331",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -130745,7 +130745,7 @@
       ]
     },
     {
-      "trip_id": "8_17716147",
+      "trip_id": "8_17744332",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -131131,7 +131131,7 @@
       ]
     },
     {
-      "trip_id": "8_17716148",
+      "trip_id": "8_17744333",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -131535,7 +131535,7 @@
       ]
     },
     {
-      "trip_id": "8_17716149",
+      "trip_id": "8_17744334",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -131921,7 +131921,7 @@
       ]
     },
     {
-      "trip_id": "8_17716150",
+      "trip_id": "8_17744335",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -132325,7 +132325,7 @@
       ]
     },
     {
-      "trip_id": "8_17716151",
+      "trip_id": "8_17744336",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -132711,7 +132711,7 @@
       ]
     },
     {
-      "trip_id": "8_17716152",
+      "trip_id": "8_17744337",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -133115,7 +133115,7 @@
       ]
     },
     {
-      "trip_id": "8_17716153",
+      "trip_id": "8_17744338",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -133501,7 +133501,7 @@
       ]
     },
     {
-      "trip_id": "8_17716154",
+      "trip_id": "8_17744339",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -133905,7 +133905,7 @@
       ]
     },
     {
-      "trip_id": "8_17716155",
+      "trip_id": "8_17744340",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -134291,7 +134291,7 @@
       ]
     },
     {
-      "trip_id": "8_17716156",
+      "trip_id": "8_17744341",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -134416,7 +134416,7 @@
       ]
     },
     {
-      "trip_id": "8_17716157",
+      "trip_id": "8_17744342",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -134721,7 +134721,7 @@
       ]
     },
     {
-      "trip_id": "8_17716158",
+      "trip_id": "8_17744343",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -135107,7 +135107,7 @@
       ]
     },
     {
-      "trip_id": "8_17716159",
+      "trip_id": "8_17744344",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -135511,7 +135511,7 @@
       ]
     },
     {
-      "trip_id": "8_17716160",
+      "trip_id": "8_17744345",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -135897,7 +135897,7 @@
       ]
     },
     {
-      "trip_id": "8_17716161",
+      "trip_id": "8_17744346",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -136301,7 +136301,7 @@
       ]
     },
     {
-      "trip_id": "8_17716162",
+      "trip_id": "8_17744347",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -136687,7 +136687,7 @@
       ]
     },
     {
-      "trip_id": "8_17716163",
+      "trip_id": "8_17744348",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -137091,7 +137091,7 @@
       ]
     },
     {
-      "trip_id": "8_17716164",
+      "trip_id": "8_17744349",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -137477,7 +137477,7 @@
       ]
     },
     {
-      "trip_id": "8_17716165",
+      "trip_id": "8_17744350",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -137881,7 +137881,7 @@
       ]
     },
     {
-      "trip_id": "8_17716166",
+      "trip_id": "8_17744351",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -138267,7 +138267,7 @@
       ]
     },
     {
-      "trip_id": "8_17716167",
+      "trip_id": "8_17744352",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -138671,7 +138671,7 @@
       ]
     },
     {
-      "trip_id": "8_17716168",
+      "trip_id": "8_17744353",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -139057,7 +139057,7 @@
       ]
     },
     {
-      "trip_id": "8_17716169",
+      "trip_id": "8_17744354",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -139182,7 +139182,7 @@
       ]
     },
     {
-      "trip_id": "8_17716170",
+      "trip_id": "8_17744355",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -139298,7 +139298,7 @@
       ]
     },
     {
-      "trip_id": "8_17716171",
+      "trip_id": "8_17744356",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -139702,7 +139702,7 @@
       ]
     },
     {
-      "trip_id": "8_17716172",
+      "trip_id": "8_17744357",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -140088,7 +140088,7 @@
       ]
     },
     {
-      "trip_id": "8_17716173",
+      "trip_id": "8_17744358",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -140492,7 +140492,7 @@
       ]
     },
     {
-      "trip_id": "8_17716174",
+      "trip_id": "8_17744359",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -140878,7 +140878,7 @@
       ]
     },
     {
-      "trip_id": "8_17716175",
+      "trip_id": "8_17744360",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -141282,7 +141282,7 @@
       ]
     },
     {
-      "trip_id": "8_17716176",
+      "trip_id": "8_17744361",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -141668,7 +141668,7 @@
       ]
     },
     {
-      "trip_id": "8_17716177",
+      "trip_id": "8_17744362",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -142072,7 +142072,7 @@
       ]
     },
     {
-      "trip_id": "8_17716178",
+      "trip_id": "8_17744363",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -142458,7 +142458,7 @@
       ]
     },
     {
-      "trip_id": "8_17716179",
+      "trip_id": "8_17744364",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -142862,7 +142862,7 @@
       ]
     },
     {
-      "trip_id": "8_17716180",
+      "trip_id": "8_17744365",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -143248,7 +143248,7 @@
       ]
     },
     {
-      "trip_id": "8_17716181",
+      "trip_id": "8_17744366",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -143652,7 +143652,7 @@
       ]
     },
     {
-      "trip_id": "8_17716182",
+      "trip_id": "8_17744367",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -144038,7 +144038,7 @@
       ]
     },
     {
-      "trip_id": "8_17716183",
+      "trip_id": "8_17744368",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -144163,7 +144163,7 @@
       ]
     },
     {
-      "trip_id": "8_17716185",
+      "trip_id": "8_17744370",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -144549,7 +144549,7 @@
       ]
     },
     {
-      "trip_id": "8_17716186",
+      "trip_id": "8_17744371",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -144953,7 +144953,7 @@
       ]
     },
     {
-      "trip_id": "8_17716187",
+      "trip_id": "8_17744372",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -145339,7 +145339,7 @@
       ]
     },
     {
-      "trip_id": "8_17716188",
+      "trip_id": "8_17744373",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -145743,7 +145743,7 @@
       ]
     },
     {
-      "trip_id": "8_17716189",
+      "trip_id": "8_17744374",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -146129,7 +146129,7 @@
       ]
     },
     {
-      "trip_id": "8_17716190",
+      "trip_id": "8_17744375",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -146533,7 +146533,7 @@
       ]
     },
     {
-      "trip_id": "8_17716191",
+      "trip_id": "8_17744376",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -146919,7 +146919,7 @@
       ]
     },
     {
-      "trip_id": "8_17716192",
+      "trip_id": "8_17744377",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -147323,7 +147323,7 @@
       ]
     },
     {
-      "trip_id": "8_17716193",
+      "trip_id": "8_17744378",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -147709,7 +147709,7 @@
       ]
     },
     {
-      "trip_id": "8_17716194",
+      "trip_id": "8_17744379",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -148113,7 +148113,7 @@
       ]
     },
     {
-      "trip_id": "8_17716195",
+      "trip_id": "8_17744380",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -148499,7 +148499,7 @@
       ]
     },
     {
-      "trip_id": "8_17716196",
+      "trip_id": "8_17744381",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -148903,7 +148903,7 @@
       ]
     },
     {
-      "trip_id": "8_17716200",
+      "trip_id": "8_17744385",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -149289,7 +149289,7 @@
       ]
     },
     {
-      "trip_id": "8_17716201",
+      "trip_id": "8_17744386",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -149693,7 +149693,7 @@
       ]
     },
     {
-      "trip_id": "8_17716202",
+      "trip_id": "8_17744387",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -150079,7 +150079,7 @@
       ]
     },
     {
-      "trip_id": "8_17716203",
+      "trip_id": "8_17744388",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -150483,7 +150483,7 @@
       ]
     },
     {
-      "trip_id": "8_17716204",
+      "trip_id": "8_17744389",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -150869,7 +150869,7 @@
       ]
     },
     {
-      "trip_id": "8_17716205",
+      "trip_id": "8_17744390",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -151273,7 +151273,7 @@
       ]
     },
     {
-      "trip_id": "8_17716206",
+      "trip_id": "8_17744391",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -151659,7 +151659,7 @@
       ]
     },
     {
-      "trip_id": "8_17716207",
+      "trip_id": "8_17744392",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -152063,7 +152063,7 @@
       ]
     },
     {
-      "trip_id": "8_17716208",
+      "trip_id": "8_17744393",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -152449,7 +152449,7 @@
       ]
     },
     {
-      "trip_id": "8_17716209",
+      "trip_id": "8_17744394",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -152853,7 +152853,7 @@
       ]
     },
     {
-      "trip_id": "8_17716210",
+      "trip_id": "8_17744395",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -153239,7 +153239,7 @@
       ]
     },
     {
-      "trip_id": "8_17716211",
+      "trip_id": "8_17744396",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -153364,7 +153364,7 @@
       ]
     },
     {
-      "trip_id": "8_17716212",
+      "trip_id": "8_17744397",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -153480,7 +153480,7 @@
       ]
     },
     {
-      "trip_id": "8_17716213",
+      "trip_id": "8_17744398",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -153884,7 +153884,7 @@
       ]
     },
     {
-      "trip_id": "8_17716214",
+      "trip_id": "8_17744399",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -154270,7 +154270,7 @@
       ]
     },
     {
-      "trip_id": "8_17716215",
+      "trip_id": "8_17744400",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -154674,7 +154674,7 @@
       ]
     },
     {
-      "trip_id": "8_17716216",
+      "trip_id": "8_17744401",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -155060,7 +155060,7 @@
       ]
     },
     {
-      "trip_id": "8_17716217",
+      "trip_id": "8_17744402",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -155464,7 +155464,7 @@
       ]
     },
     {
-      "trip_id": "8_17716218",
+      "trip_id": "8_17744403",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -155850,7 +155850,7 @@
       ]
     },
     {
-      "trip_id": "8_17716219",
+      "trip_id": "8_17744404",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -156254,7 +156254,7 @@
       ]
     },
     {
-      "trip_id": "8_17716220",
+      "trip_id": "8_17744405",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -156640,7 +156640,7 @@
       ]
     },
     {
-      "trip_id": "8_17716221",
+      "trip_id": "8_17744406",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -157044,7 +157044,7 @@
       ]
     },
     {
-      "trip_id": "8_17716223",
+      "trip_id": "8_17744408",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -157160,7 +157160,7 @@
       ]
     },
     {
-      "trip_id": "8_17716224",
+      "trip_id": "8_17744409",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -157564,7 +157564,7 @@
       ]
     },
     {
-      "trip_id": "8_17716225",
+      "trip_id": "8_17744410",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -157950,7 +157950,7 @@
       ]
     },
     {
-      "trip_id": "8_17716226",
+      "trip_id": "8_17744411",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -158354,7 +158354,7 @@
       ]
     },
     {
-      "trip_id": "8_17716227",
+      "trip_id": "8_17744412",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -158740,7 +158740,7 @@
       ]
     },
     {
-      "trip_id": "8_17716228",
+      "trip_id": "8_17744413",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -159144,7 +159144,7 @@
       ]
     },
     {
-      "trip_id": "8_17716229",
+      "trip_id": "8_17744414",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -159530,7 +159530,7 @@
       ]
     },
     {
-      "trip_id": "8_17716230",
+      "trip_id": "8_17744415",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -159934,7 +159934,7 @@
       ]
     },
     {
-      "trip_id": "8_17716231",
+      "trip_id": "8_17744416",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -160320,7 +160320,7 @@
       ]
     },
     {
-      "trip_id": "8_17716232",
+      "trip_id": "8_17744417",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -160724,7 +160724,7 @@
       ]
     },
     {
-      "trip_id": "8_17716233",
+      "trip_id": "8_17744418",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -161110,7 +161110,7 @@
       ]
     },
     {
-      "trip_id": "8_17716234",
+      "trip_id": "8_17744419",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -161514,7 +161514,7 @@
       ]
     },
     {
-      "trip_id": "8_17716235",
+      "trip_id": "8_17744420",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -161900,7 +161900,7 @@
       ]
     },
     {
-      "trip_id": "8_17716239",
+      "trip_id": "8_17744424",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -162088,7 +162088,7 @@
       ]
     },
     {
-      "trip_id": "8_17716240",
+      "trip_id": "8_17744425",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -162492,7 +162492,7 @@
       ]
     },
     {
-      "trip_id": "8_17716241",
+      "trip_id": "8_17744426",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -162878,7 +162878,7 @@
       ]
     },
     {
-      "trip_id": "8_17716242",
+      "trip_id": "8_17744427",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -163282,7 +163282,7 @@
       ]
     },
     {
-      "trip_id": "8_17716243",
+      "trip_id": "8_17744428",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -163668,7 +163668,7 @@
       ]
     },
     {
-      "trip_id": "8_17716244",
+      "trip_id": "8_17744429",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -164072,7 +164072,7 @@
       ]
     },
     {
-      "trip_id": "8_17716245",
+      "trip_id": "8_17744430",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -164458,7 +164458,7 @@
       ]
     },
     {
-      "trip_id": "8_17716246",
+      "trip_id": "8_17744431",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -164862,7 +164862,7 @@
       ]
     },
     {
-      "trip_id": "8_17716247",
+      "trip_id": "8_17744432",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -165248,7 +165248,7 @@
       ]
     },
     {
-      "trip_id": "8_17716248",
+      "trip_id": "8_17744433",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -165652,7 +165652,7 @@
       ]
     },
     {
-      "trip_id": "8_17716249",
+      "trip_id": "8_17744434",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -166038,7 +166038,7 @@
       ]
     },
     {
-      "trip_id": "8_17716250",
+      "trip_id": "8_17744435",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -166442,7 +166442,7 @@
       ]
     },
     {
-      "trip_id": "8_17716251",
+      "trip_id": "8_17744436",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -166828,7 +166828,7 @@
       ]
     },
     {
-      "trip_id": "8_17716252",
+      "trip_id": "8_17744437",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -166953,7 +166953,7 @@
       ]
     },
     {
-      "trip_id": "8_17716253",
+      "trip_id": "8_17744438",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -167069,7 +167069,7 @@
       ]
     },
     {
-      "trip_id": "8_17716254",
+      "trip_id": "8_17744439",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -167473,7 +167473,7 @@
       ]
     },
     {
-      "trip_id": "8_17716255",
+      "trip_id": "8_17744440",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -167859,7 +167859,7 @@
       ]
     },
     {
-      "trip_id": "8_17716256",
+      "trip_id": "8_17744441",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -168263,7 +168263,7 @@
       ]
     },
     {
-      "trip_id": "8_17716257",
+      "trip_id": "8_17744442",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -168649,7 +168649,7 @@
       ]
     },
     {
-      "trip_id": "8_17716258",
+      "trip_id": "8_17744443",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -169053,7 +169053,7 @@
       ]
     },
     {
-      "trip_id": "8_17716259",
+      "trip_id": "8_17744444",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -169439,7 +169439,7 @@
       ]
     },
     {
-      "trip_id": "8_17716260",
+      "trip_id": "8_17744445",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -169843,7 +169843,7 @@
       ]
     },
     {
-      "trip_id": "8_17716261",
+      "trip_id": "8_17744446",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -170229,7 +170229,7 @@
       ]
     },
     {
-      "trip_id": "8_17716262",
+      "trip_id": "8_17744447",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -170633,7 +170633,7 @@
       ]
     },
     {
-      "trip_id": "8_17716263",
+      "trip_id": "8_17744448",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -171019,7 +171019,7 @@
       ]
     },
     {
-      "trip_id": "8_17716264",
+      "trip_id": "8_17744449",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -171144,7 +171144,7 @@
       ]
     },
     {
-      "trip_id": "8_17716265",
+      "trip_id": "8_17744450",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -171260,7 +171260,7 @@
       ]
     },
     {
-      "trip_id": "8_17716266",
+      "trip_id": "8_17744451",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -171664,7 +171664,7 @@
       ]
     },
     {
-      "trip_id": "8_17716267",
+      "trip_id": "8_17744452",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -172050,7 +172050,7 @@
       ]
     },
     {
-      "trip_id": "8_17716268",
+      "trip_id": "8_17744453",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -172454,7 +172454,7 @@
       ]
     },
     {
-      "trip_id": "8_17716269",
+      "trip_id": "8_17744454",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -172840,7 +172840,7 @@
       ]
     },
     {
-      "trip_id": "8_17716270",
+      "trip_id": "8_17744455",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -173244,7 +173244,7 @@
       ]
     },
     {
-      "trip_id": "8_17716271",
+      "trip_id": "8_17744456",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -173630,7 +173630,7 @@
       ]
     },
     {
-      "trip_id": "8_17716272",
+      "trip_id": "8_17744457",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -174034,7 +174034,7 @@
       ]
     },
     {
-      "trip_id": "8_17716273",
+      "trip_id": "8_17744458",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -174420,7 +174420,7 @@
       ]
     },
     {
-      "trip_id": "8_17716274",
+      "trip_id": "8_17744459",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -174824,7 +174824,7 @@
       ]
     },
     {
-      "trip_id": "8_17716275",
+      "trip_id": "8_17744460",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -175210,7 +175210,7 @@
       ]
     },
     {
-      "trip_id": "8_17716276",
+      "trip_id": "8_17744461",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -175614,7 +175614,7 @@
       ]
     },
     {
-      "trip_id": "8_17716277",
+      "trip_id": "8_17744462",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -176000,7 +176000,7 @@
       ]
     },
     {
-      "trip_id": "8_17716278",
+      "trip_id": "8_17744463",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -176125,7 +176125,7 @@
       ]
     },
     {
-      "trip_id": "8_17720569",
+      "trip_id": "8_17748753",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -176241,7 +176241,7 @@
       ]
     },
     {
-      "trip_id": "8_17720570",
+      "trip_id": "8_17748754",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",
@@ -176645,7 +176645,7 @@
       ]
     },
     {
-      "trip_id": "8_17720571",
+      "trip_id": "8_17748755",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -177031,7 +177031,7 @@
       ]
     },
     {
-      "trip_id": "8_17720572",
+      "trip_id": "8_17748756",
       "direction_id": "1",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -177300,7 +177300,7 @@
       ]
     },
     {
-      "trip_id": "8_17720580",
+      "trip_id": "8_17748763",
       "direction_id": "0",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -177416,7 +177416,7 @@
       ]
     },
     {
-      "trip_id": "8_17720581",
+      "trip_id": "8_17748764",
       "direction_id": "1",
       "headsign": "OSIEDLE SOBIESKIEGO",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "903",
   "trips": [
     {
-      "trip_id": "3_17535962",
+      "trip_id": "3_17726498",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "trip_id": "3_17535963",
+      "trip_id": "3_17726499",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -333,7 +333,7 @@
       ]
     },
     {
-      "trip_id": "3_17535964",
+      "trip_id": "3_17726500",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -503,7 +503,7 @@
       ]
     },
     {
-      "trip_id": "3_17535965",
+      "trip_id": "3_17726501",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -682,7 +682,7 @@
       ]
     },
     {
-      "trip_id": "3_17535966",
+      "trip_id": "3_17726502",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -852,7 +852,7 @@
       ]
     },
     {
-      "trip_id": "3_17535967",
+      "trip_id": "3_17726503",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -1031,7 +1031,7 @@
       ]
     },
     {
-      "trip_id": "3_17535968",
+      "trip_id": "3_17726504",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -1201,7 +1201,7 @@
       ]
     },
     {
-      "trip_id": "3_17535969",
+      "trip_id": "3_17726505",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -1362,7 +1362,7 @@
       ]
     },
     {
-      "trip_id": "3_17535970",
+      "trip_id": "3_17726506",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -1514,7 +1514,7 @@
       ]
     },
     {
-      "trip_id": "3_17535971",
+      "trip_id": "3_17726507",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -1693,7 +1693,7 @@
       ]
     },
     {
-      "trip_id": "3_17535972",
+      "trip_id": "3_17726508",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -1863,7 +1863,7 @@
       ]
     },
     {
-      "trip_id": "3_17535973",
+      "trip_id": "3_17726509",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -2042,7 +2042,7 @@
       ]
     },
     {
-      "trip_id": "3_17535974",
+      "trip_id": "3_17726510",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -2194,7 +2194,7 @@
       ]
     },
     {
-      "trip_id": "3_17535975",
+      "trip_id": "3_17726511",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -2355,7 +2355,7 @@
       ]
     },
     {
-      "trip_id": "3_17535976",
+      "trip_id": "3_17726512",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -2525,7 +2525,7 @@
       ]
     },
     {
-      "trip_id": "3_17535977",
+      "trip_id": "3_17726513",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -2704,7 +2704,7 @@
       ]
     },
     {
-      "trip_id": "3_17535978",
+      "trip_id": "3_17726514",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -2874,7 +2874,7 @@
       ]
     },
     {
-      "trip_id": "3_17535979",
+      "trip_id": "3_17726515",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -3053,7 +3053,7 @@
       ]
     },
     {
-      "trip_id": "4_17535980",
+      "trip_id": "4_17726677",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -3214,7 +3214,7 @@
       ]
     },
     {
-      "trip_id": "4_17535981",
+      "trip_id": "4_17726678",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -3384,7 +3384,7 @@
       ]
     },
     {
-      "trip_id": "4_17535982",
+      "trip_id": "4_17726679",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -3563,7 +3563,7 @@
       ]
     },
     {
-      "trip_id": "4_17535983",
+      "trip_id": "4_17726680",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -3733,7 +3733,7 @@
       ]
     },
     {
-      "trip_id": "4_17535984",
+      "trip_id": "4_17726681",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -3894,7 +3894,7 @@
       ]
     },
     {
-      "trip_id": "4_17535985",
+      "trip_id": "4_17726682",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -4046,7 +4046,7 @@
       ]
     },
     {
-      "trip_id": "4_17535986",
+      "trip_id": "4_17726683",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -4225,7 +4225,7 @@
       ]
     },
     {
-      "trip_id": "4_17535987",
+      "trip_id": "4_17726684",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -4395,7 +4395,7 @@
       ]
     },
     {
-      "trip_id": "4_17535988",
+      "trip_id": "4_17726685",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -4574,7 +4574,7 @@
       ]
     },
     {
-      "trip_id": "4_17535989",
+      "trip_id": "4_17726686",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -4726,7 +4726,7 @@
       ]
     },
     {
-      "trip_id": "4_17535990",
+      "trip_id": "4_17726687",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -4887,7 +4887,7 @@
       ]
     },
     {
-      "trip_id": "4_17535991",
+      "trip_id": "4_17726688",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -5057,7 +5057,7 @@
       ]
     },
     {
-      "trip_id": "4_17535992",
+      "trip_id": "4_17726689",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -5236,7 +5236,7 @@
       ]
     },
     {
-      "trip_id": "6_17535338",
+      "trip_id": "6_17726863",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -5415,7 +5415,7 @@
       ]
     },
     {
-      "trip_id": "6_17535339",
+      "trip_id": "6_17726864",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -5585,7 +5585,7 @@
       ]
     },
     {
-      "trip_id": "6_17535340",
+      "trip_id": "6_17726865",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -5764,7 +5764,7 @@
       ]
     },
     {
-      "trip_id": "6_17535341",
+      "trip_id": "6_17726866",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -5934,7 +5934,7 @@
       ]
     },
     {
-      "trip_id": "6_17535342",
+      "trip_id": "6_17726867",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -6113,7 +6113,7 @@
       ]
     },
     {
-      "trip_id": "6_17535343",
+      "trip_id": "6_17726868",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -6283,7 +6283,7 @@
       ]
     },
     {
-      "trip_id": "6_17535344",
+      "trip_id": "6_17726869",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -6462,7 +6462,7 @@
       ]
     },
     {
-      "trip_id": "6_17535345",
+      "trip_id": "6_17726870",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -6632,7 +6632,7 @@
       ]
     },
     {
-      "trip_id": "6_17535346",
+      "trip_id": "6_17726871",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -6811,7 +6811,7 @@
       ]
     },
     {
-      "trip_id": "6_17535347",
+      "trip_id": "6_17726872",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -6981,7 +6981,7 @@
       ]
     },
     {
-      "trip_id": "6_17535348",
+      "trip_id": "6_17726873",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -7160,7 +7160,7 @@
       ]
     },
     {
-      "trip_id": "6_17535349",
+      "trip_id": "6_17726874",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -7330,7 +7330,7 @@
       ]
     },
     {
-      "trip_id": "6_17535350",
+      "trip_id": "6_17726875",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -7509,7 +7509,7 @@
       ]
     },
     {
-      "trip_id": "6_17535351",
+      "trip_id": "6_17726876",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -7679,7 +7679,7 @@
       ]
     },
     {
-      "trip_id": "6_17535352",
+      "trip_id": "6_17726877",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -7858,7 +7858,7 @@
       ]
     },
     {
-      "trip_id": "6_17535353",
+      "trip_id": "6_17726878",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -8028,7 +8028,7 @@
       ]
     },
     {
-      "trip_id": "6_17535354",
+      "trip_id": "6_17726879",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -8207,7 +8207,7 @@
       ]
     },
     {
-      "trip_id": "6_17535355",
+      "trip_id": "6_17726880",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -8377,7 +8377,7 @@
       ]
     },
     {
-      "trip_id": "6_17535356",
+      "trip_id": "6_17726881",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -8556,7 +8556,7 @@
       ]
     },
     {
-      "trip_id": "6_17535357",
+      "trip_id": "6_17726882",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -8726,7 +8726,7 @@
       ]
     },
     {
-      "trip_id": "6_17535358",
+      "trip_id": "6_17726883",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -8887,7 +8887,7 @@
       ]
     },
     {
-      "trip_id": "6_17535359",
+      "trip_id": "6_17726884",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -9057,7 +9057,7 @@
       ]
     },
     {
-      "trip_id": "6_17535360",
+      "trip_id": "6_17726885",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -9236,7 +9236,7 @@
       ]
     },
     {
-      "trip_id": "6_17535361",
+      "trip_id": "6_17726886",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -9406,7 +9406,7 @@
       ]
     },
     {
-      "trip_id": "6_17535362",
+      "trip_id": "6_17726887",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -9585,7 +9585,7 @@
       ]
     },
     {
-      "trip_id": "6_17535363",
+      "trip_id": "6_17726888",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -9755,7 +9755,7 @@
       ]
     },
     {
-      "trip_id": "6_17535364",
+      "trip_id": "6_17726889",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -9934,7 +9934,7 @@
       ]
     },
     {
-      "trip_id": "6_17535365",
+      "trip_id": "6_17726890",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -10104,7 +10104,7 @@
       ]
     },
     {
-      "trip_id": "6_17535366",
+      "trip_id": "6_17726891",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -10283,7 +10283,7 @@
       ]
     },
     {
-      "trip_id": "6_17535367",
+      "trip_id": "6_17726892",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -10453,7 +10453,7 @@
       ]
     },
     {
-      "trip_id": "6_17535368",
+      "trip_id": "6_17726893",
       "direction_id": "0",
       "headsign": "Świeradowska",
       "service_id": "6",
@@ -10596,7 +10596,7 @@
       ]
     },
     {
-      "trip_id": "8_17535684",
+      "trip_id": "8_17727209",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -10775,7 +10775,7 @@
       ]
     },
     {
-      "trip_id": "8_17535685",
+      "trip_id": "8_17727210",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -10945,7 +10945,7 @@
       ]
     },
     {
-      "trip_id": "8_17535686",
+      "trip_id": "8_17727211",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -11124,7 +11124,7 @@
       ]
     },
     {
-      "trip_id": "8_17535687",
+      "trip_id": "8_17727212",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -11294,7 +11294,7 @@
       ]
     },
     {
-      "trip_id": "8_17535688",
+      "trip_id": "8_17727213",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -11473,7 +11473,7 @@
       ]
     },
     {
-      "trip_id": "8_17535689",
+      "trip_id": "8_17727214",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -11643,7 +11643,7 @@
       ]
     },
     {
-      "trip_id": "8_17535690",
+      "trip_id": "8_17727215",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -11822,7 +11822,7 @@
       ]
     },
     {
-      "trip_id": "8_17535691",
+      "trip_id": "8_17727216",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -11992,7 +11992,7 @@
       ]
     },
     {
-      "trip_id": "8_17535692",
+      "trip_id": "8_17727217",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -12171,7 +12171,7 @@
       ]
     },
     {
-      "trip_id": "8_17535693",
+      "trip_id": "8_17727218",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -12341,7 +12341,7 @@
       ]
     },
     {
-      "trip_id": "8_17535694",
+      "trip_id": "8_17727219",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -12520,7 +12520,7 @@
       ]
     },
     {
-      "trip_id": "8_17535695",
+      "trip_id": "8_17727220",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -12690,7 +12690,7 @@
       ]
     },
     {
-      "trip_id": "8_17535696",
+      "trip_id": "8_17727221",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -12869,7 +12869,7 @@
       ]
     },
     {
-      "trip_id": "8_17535697",
+      "trip_id": "8_17727222",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -13039,7 +13039,7 @@
       ]
     },
     {
-      "trip_id": "8_17535698",
+      "trip_id": "8_17727223",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -13218,7 +13218,7 @@
       ]
     },
     {
-      "trip_id": "8_17535699",
+      "trip_id": "8_17727224",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -13388,7 +13388,7 @@
       ]
     },
     {
-      "trip_id": "8_17535700",
+      "trip_id": "8_17727225",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -13567,7 +13567,7 @@
       ]
     },
     {
-      "trip_id": "8_17535701",
+      "trip_id": "8_17727226",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -13737,7 +13737,7 @@
       ]
     },
     {
-      "trip_id": "8_17535702",
+      "trip_id": "8_17727227",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -13916,7 +13916,7 @@
       ]
     },
     {
-      "trip_id": "8_17535703",
+      "trip_id": "8_17727228",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -14086,7 +14086,7 @@
       ]
     },
     {
-      "trip_id": "8_17535704",
+      "trip_id": "8_17727229",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -14247,7 +14247,7 @@
       ]
     },
     {
-      "trip_id": "8_17535705",
+      "trip_id": "8_17727230",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -14417,7 +14417,7 @@
       ]
     },
     {
-      "trip_id": "8_17535706",
+      "trip_id": "8_17727231",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -14596,7 +14596,7 @@
       ]
     },
     {
-      "trip_id": "8_17535707",
+      "trip_id": "8_17727232",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -14766,7 +14766,7 @@
       ]
     },
     {
-      "trip_id": "8_17535708",
+      "trip_id": "8_17727233",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -14945,7 +14945,7 @@
       ]
     },
     {
-      "trip_id": "8_17535709",
+      "trip_id": "8_17727234",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -15115,7 +15115,7 @@
       ]
     },
     {
-      "trip_id": "8_17535710",
+      "trip_id": "8_17727235",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -15294,7 +15294,7 @@
       ]
     },
     {
-      "trip_id": "8_17535711",
+      "trip_id": "8_17727236",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -15464,7 +15464,7 @@
       ]
     },
     {
-      "trip_id": "8_17535712",
+      "trip_id": "8_17727237",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -15643,7 +15643,7 @@
       ]
     },
     {
-      "trip_id": "8_17535713",
+      "trip_id": "8_17727238",
       "direction_id": "0",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -15813,7 +15813,7 @@
       ]
     },
     {
-      "trip_id": "8_17535714",
+      "trip_id": "8_17727239",
       "direction_id": "0",
       "headsign": "Świeradowska",
       "service_id": "8",

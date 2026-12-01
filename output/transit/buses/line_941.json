@@ -2,7 +2,7 @@
   "line": "941",
   "trips": [
     {
-      "trip_id": "6_17638624",
+      "trip_id": "6_17752157",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -262,7 +262,7 @@
       ]
     },
     {
-      "trip_id": "6_17638625",
+      "trip_id": "6_17752158",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -522,7 +522,7 @@
       ]
     },
     {
-      "trip_id": "6_17638626",
+      "trip_id": "6_17752159",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -782,7 +782,7 @@
       ]
     },
     {
-      "trip_id": "6_17638627",
+      "trip_id": "6_17752160",
       "direction_id": "1",
       "headsign": "Łozina - Kościół",
       "service_id": "6",
@@ -1096,7 +1096,7 @@
       ]
     },
     {
-      "trip_id": "6_17638628",
+      "trip_id": "6_17752161",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -1419,7 +1419,7 @@
       ]
     },
     {
-      "trip_id": "6_17638629",
+      "trip_id": "6_17752162",
       "direction_id": "1",
       "headsign": "Łozina - Kościół",
       "service_id": "6",
@@ -1733,7 +1733,7 @@
       ]
     },
     {
-      "trip_id": "6_17638630",
+      "trip_id": "6_17752163",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -2056,7 +2056,7 @@
       ]
     },
     {
-      "trip_id": "6_17638631",
+      "trip_id": "6_17752164",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -2316,7 +2316,7 @@
       ]
     },
     {
-      "trip_id": "6_17638632",
+      "trip_id": "6_17752165",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -2576,7 +2576,7 @@
       ]
     },
     {
-      "trip_id": "6_17638633",
+      "trip_id": "6_17752166",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -2836,7 +2836,7 @@
       ]
     },
     {
-      "trip_id": "6_17638639",
+      "trip_id": "6_17752172",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -2979,7 +2979,7 @@
       ]
     },
     {
-      "trip_id": "6_17638640",
+      "trip_id": "6_17752173",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -3239,7 +3239,7 @@
       ]
     },
     {
-      "trip_id": "6_17638641",
+      "trip_id": "6_17752174",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -3499,7 +3499,7 @@
       ]
     },
     {
-      "trip_id": "6_17638642",
+      "trip_id": "6_17752175",
       "direction_id": "1",
       "headsign": "Łozina - Kościół",
       "service_id": "6",
@@ -3813,7 +3813,7 @@
       ]
     },
     {
-      "trip_id": "6_17638643",
+      "trip_id": "6_17752176",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -4136,7 +4136,7 @@
       ]
     },
     {
-      "trip_id": "6_17638644",
+      "trip_id": "6_17752177",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -4396,7 +4396,7 @@
       ]
     },
     {
-      "trip_id": "6_17638645",
+      "trip_id": "6_17752178",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -4656,7 +4656,7 @@
       ]
     },
     {
-      "trip_id": "6_17638646",
+      "trip_id": "6_17752179",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -4916,7 +4916,7 @@
       ]
     },
     {
-      "trip_id": "6_17638647",
+      "trip_id": "6_17752180",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -5176,7 +5176,7 @@
       ]
     },
     {
-      "trip_id": "6_17638648",
+      "trip_id": "6_17752181",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -5436,7 +5436,7 @@
       ]
     },
     {
-      "trip_id": "6_17638649",
+      "trip_id": "6_17752182",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -5696,7 +5696,7 @@
       ]
     },
     {
-      "trip_id": "6_17638650",
+      "trip_id": "6_17752183",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -5956,7 +5956,7 @@
       ]
     },
     {
-      "trip_id": "6_17638651",
+      "trip_id": "6_17752184",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -6216,7 +6216,7 @@
       ]
     },
     {
-      "trip_id": "6_17638652",
+      "trip_id": "6_17752185",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -6476,7 +6476,7 @@
       ]
     },
     {
-      "trip_id": "6_17638653",
+      "trip_id": "6_17752186",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -6736,7 +6736,7 @@
       ]
     },
     {
-      "trip_id": "6_17638654",
+      "trip_id": "6_17752187",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -6996,7 +6996,7 @@
       ]
     },
     {
-      "trip_id": "6_17638655",
+      "trip_id": "6_17752188",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "6",
@@ -7256,7 +7256,7 @@
       ]
     },
     {
-      "trip_id": "6_17638656",
+      "trip_id": "6_17752189",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "6",
@@ -7516,7 +7516,7 @@
       ]
     },
     {
-      "trip_id": "8_17639670",
+      "trip_id": "8_17753213",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -7776,7 +7776,7 @@
       ]
     },
     {
-      "trip_id": "8_17639671",
+      "trip_id": "8_17753214",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -8036,7 +8036,7 @@
       ]
     },
     {
-      "trip_id": "8_17639672",
+      "trip_id": "8_17753215",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -8296,7 +8296,7 @@
       ]
     },
     {
-      "trip_id": "8_17639673",
+      "trip_id": "8_17753216",
       "direction_id": "1",
       "headsign": "Łozina - Kościół",
       "service_id": "8",
@@ -8610,7 +8610,7 @@
       ]
     },
     {
-      "trip_id": "8_17639674",
+      "trip_id": "8_17753217",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -8933,7 +8933,7 @@
       ]
     },
     {
-      "trip_id": "8_17639675",
+      "trip_id": "8_17753218",
       "direction_id": "1",
       "headsign": "Łozina - Kościół",
       "service_id": "8",
@@ -9247,7 +9247,7 @@
       ]
     },
     {
-      "trip_id": "8_17639676",
+      "trip_id": "8_17753219",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -9570,7 +9570,7 @@
       ]
     },
     {
-      "trip_id": "8_17639677",
+      "trip_id": "8_17753220",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -9830,7 +9830,7 @@
       ]
     },
     {
-      "trip_id": "8_17639678",
+      "trip_id": "8_17753221",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -10090,7 +10090,7 @@
       ]
     },
     {
-      "trip_id": "8_17639679",
+      "trip_id": "8_17753222",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -10350,7 +10350,7 @@
       ]
     },
     {
-      "trip_id": "8_17639685",
+      "trip_id": "8_17753228",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -10493,7 +10493,7 @@
       ]
     },
     {
-      "trip_id": "8_17639686",
+      "trip_id": "8_17753229",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -10753,7 +10753,7 @@
       ]
     },
     {
-      "trip_id": "8_17639687",
+      "trip_id": "8_17753230",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -11013,7 +11013,7 @@
       ]
     },
     {
-      "trip_id": "8_17639688",
+      "trip_id": "8_17753231",
       "direction_id": "1",
       "headsign": "Łozina - Kościół",
       "service_id": "8",
@@ -11327,7 +11327,7 @@
       ]
     },
     {
-      "trip_id": "8_17639689",
+      "trip_id": "8_17753232",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -11650,7 +11650,7 @@
       ]
     },
     {
-      "trip_id": "8_17639690",
+      "trip_id": "8_17753233",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -11910,7 +11910,7 @@
       ]
     },
     {
-      "trip_id": "8_17639691",
+      "trip_id": "8_17753234",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -12170,7 +12170,7 @@
       ]
     },
     {
-      "trip_id": "8_17639692",
+      "trip_id": "8_17753235",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -12430,7 +12430,7 @@
       ]
     },
     {
-      "trip_id": "8_17639693",
+      "trip_id": "8_17753236",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -12690,7 +12690,7 @@
       ]
     },
     {
-      "trip_id": "8_17639694",
+      "trip_id": "8_17753237",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -12950,7 +12950,7 @@
       ]
     },
     {
-      "trip_id": "8_17639695",
+      "trip_id": "8_17753238",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -13210,7 +13210,7 @@
       ]
     },
     {
-      "trip_id": "8_17639696",
+      "trip_id": "8_17753239",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -13470,7 +13470,7 @@
       ]
     },
     {
-      "trip_id": "8_17639697",
+      "trip_id": "8_17753240",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -13730,7 +13730,7 @@
       ]
     },
     {
-      "trip_id": "8_17639698",
+      "trip_id": "8_17753241",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -13990,7 +13990,7 @@
       ]
     },
     {
-      "trip_id": "8_17639699",
+      "trip_id": "8_17753242",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -14250,7 +14250,7 @@
       ]
     },
     {
-      "trip_id": "8_17639700",
+      "trip_id": "8_17753243",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",
@@ -14510,7 +14510,7 @@
       ]
     },
     {
-      "trip_id": "8_17639701",
+      "trip_id": "8_17753244",
       "direction_id": "0",
       "headsign": "Stadion Olimpijski",
       "service_id": "8",
@@ -14770,7 +14770,7 @@
       ]
     },
     {
-      "trip_id": "8_17639702",
+      "trip_id": "8_17753245",
       "direction_id": "1",
       "headsign": "Szczodre - pętla",
       "service_id": "8",

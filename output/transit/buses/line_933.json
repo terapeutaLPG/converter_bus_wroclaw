@@ -2,7 +2,7 @@
   "line": "933",
   "trips": [
     {
-      "trip_id": "3_17534898",
+      "trip_id": "3_17726423",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "trip_id": "3_17534899",
+      "trip_id": "3_17726424",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -234,7 +234,7 @@
       ]
     },
     {
-      "trip_id": "3_17534904",
+      "trip_id": "3_17726429",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -350,7 +350,7 @@
       ]
     },
     {
-      "trip_id": "3_17534905",
+      "trip_id": "3_17726430",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -466,7 +466,7 @@
       ]
     },
     {
-      "trip_id": "3_17534910",
+      "trip_id": "3_17726435",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -582,7 +582,7 @@
       ]
     },
     {
-      "trip_id": "3_17534911",
+      "trip_id": "3_17726436",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -698,7 +698,7 @@
       ]
     },
     {
-      "trip_id": "3_17534920",
+      "trip_id": "3_17726445",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -814,7 +814,7 @@
       ]
     },
     {
-      "trip_id": "3_17534921",
+      "trip_id": "3_17726446",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -930,7 +930,7 @@
       ]
     },
     {
-      "trip_id": "3_17534926",
+      "trip_id": "3_17726451",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -1046,7 +1046,7 @@
       ]
     },
     {
-      "trip_id": "3_17534927",
+      "trip_id": "3_17726452",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1162,7 +1162,7 @@
       ]
     },
     {
-      "trip_id": "3_17534933",
+      "trip_id": "3_17726458",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -1278,7 +1278,7 @@
       ]
     },
     {
-      "trip_id": "3_17534934",
+      "trip_id": "3_17726459",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1394,7 +1394,7 @@
       ]
     },
     {
-      "trip_id": "3_17534937",
+      "trip_id": "3_17726462",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -1510,7 +1510,7 @@
       ]
     },
     {
-      "trip_id": "3_17534938",
+      "trip_id": "3_17726463",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1626,7 +1626,7 @@
       ]
     },
     {
-      "trip_id": "3_17534943",
+      "trip_id": "3_17726468",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -1742,7 +1742,7 @@
       ]
     },
     {
-      "trip_id": "3_17534944",
+      "trip_id": "3_17726469",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1858,7 +1858,7 @@
       ]
     },
     {
-      "trip_id": "3_17534949",
+      "trip_id": "3_17726474",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "3",
@@ -1974,7 +1974,7 @@
       ]
     },
     {
-      "trip_id": "3_17534950",
+      "trip_id": "3_17726475",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -2090,7 +2090,7 @@
       ]
     },
     {
-      "trip_id": "4_17535079",
+      "trip_id": "4_17726604",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -2206,7 +2206,7 @@
       ]
     },
     {
-      "trip_id": "4_17535080",
+      "trip_id": "4_17726605",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -2322,7 +2322,7 @@
       ]
     },
     {
-      "trip_id": "4_17535083",
+      "trip_id": "4_17726608",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -2438,7 +2438,7 @@
       ]
     },
     {
-      "trip_id": "4_17535084",
+      "trip_id": "4_17726609",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -2554,7 +2554,7 @@
       ]
     },
     {
-      "trip_id": "4_17535089",
+      "trip_id": "4_17726614",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -2670,7 +2670,7 @@
       ]
     },
     {
-      "trip_id": "4_17535090",
+      "trip_id": "4_17726615",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -2786,7 +2786,7 @@
       ]
     },
     {
-      "trip_id": "4_17535095",
+      "trip_id": "4_17726620",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -2902,7 +2902,7 @@
       ]
     },
     {
-      "trip_id": "4_17535096",
+      "trip_id": "4_17726621",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -3018,7 +3018,7 @@
       ]
     },
     {
-      "trip_id": "4_17535098",
+      "trip_id": "4_17726623",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -3134,7 +3134,7 @@
       ]
     },
     {
-      "trip_id": "4_17535099",
+      "trip_id": "4_17726624",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -3250,7 +3250,7 @@
       ]
     },
     {
-      "trip_id": "4_17535104",
+      "trip_id": "4_17726629",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -3366,7 +3366,7 @@
       ]
     },
     {
-      "trip_id": "4_17535105",
+      "trip_id": "4_17726630",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -3482,7 +3482,7 @@
       ]
     },
     {
-      "trip_id": "4_17535110",
+      "trip_id": "4_17726635",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -3598,7 +3598,7 @@
       ]
     },
     {
-      "trip_id": "4_17535111",
+      "trip_id": "4_17726636",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -3714,7 +3714,7 @@
       ]
     },
     {
-      "trip_id": "4_17535120",
+      "trip_id": "4_17726645",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -3830,7 +3830,7 @@
       ]
     },
     {
-      "trip_id": "4_17535121",
+      "trip_id": "4_17726646",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -3946,7 +3946,7 @@
       ]
     },
     {
-      "trip_id": "4_17535126",
+      "trip_id": "4_17726651",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "4",
@@ -4062,7 +4062,7 @@
       ]
     },
     {
-      "trip_id": "4_17535127",
+      "trip_id": "4_17726652",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -4178,7 +4178,7 @@
       ]
     },
     {
-      "trip_id": "6_17535275",
+      "trip_id": "6_17726800",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -4294,7 +4294,7 @@
       ]
     },
     {
-      "trip_id": "6_17535276",
+      "trip_id": "6_17726801",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -4410,7 +4410,7 @@
       ]
     },
     {
-      "trip_id": "6_17535277",
+      "trip_id": "6_17726802",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -4526,7 +4526,7 @@
       ]
     },
     {
-      "trip_id": "6_17535278",
+      "trip_id": "6_17726803",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -4642,7 +4642,7 @@
       ]
     },
     {
-      "trip_id": "6_17535279",
+      "trip_id": "6_17726804",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -4758,7 +4758,7 @@
       ]
     },
     {
-      "trip_id": "6_17535280",
+      "trip_id": "6_17726805",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -4874,7 +4874,7 @@
       ]
     },
     {
-      "trip_id": "6_17535281",
+      "trip_id": "6_17726806",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -4990,7 +4990,7 @@
       ]
     },
     {
-      "trip_id": "6_17535282",
+      "trip_id": "6_17726807",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -5106,7 +5106,7 @@
       ]
     },
     {
-      "trip_id": "6_17535283",
+      "trip_id": "6_17726808",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -5222,7 +5222,7 @@
       ]
     },
     {
-      "trip_id": "6_17535284",
+      "trip_id": "6_17726809",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -5338,7 +5338,7 @@
       ]
     },
     {
-      "trip_id": "6_17535285",
+      "trip_id": "6_17726810",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -5454,7 +5454,7 @@
       ]
     },
     {
-      "trip_id": "6_17535286",
+      "trip_id": "6_17726811",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -5570,7 +5570,7 @@
       ]
     },
     {
-      "trip_id": "6_17535287",
+      "trip_id": "6_17726812",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -5686,7 +5686,7 @@
       ]
     },
     {
-      "trip_id": "6_17535288",
+      "trip_id": "6_17726813",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -5802,7 +5802,7 @@
       ]
     },
     {
-      "trip_id": "6_17535289",
+      "trip_id": "6_17726814",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -5918,7 +5918,7 @@
       ]
     },
     {
-      "trip_id": "6_17535290",
+      "trip_id": "6_17726815",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6034,7 +6034,7 @@
       ]
     },
     {
-      "trip_id": "6_17535291",
+      "trip_id": "6_17726816",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -6150,7 +6150,7 @@
       ]
     },
     {
-      "trip_id": "6_17535292",
+      "trip_id": "6_17726817",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6266,7 +6266,7 @@
       ]
     },
     {
-      "trip_id": "6_17535293",
+      "trip_id": "6_17726818",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -6382,7 +6382,7 @@
       ]
     },
     {
-      "trip_id": "6_17535294",
+      "trip_id": "6_17726819",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6498,7 +6498,7 @@
       ]
     },
     {
-      "trip_id": "6_17535295",
+      "trip_id": "6_17726820",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -6614,7 +6614,7 @@
       ]
     },
     {
-      "trip_id": "6_17535296",
+      "trip_id": "6_17726821",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6730,7 +6730,7 @@
       ]
     },
     {
-      "trip_id": "6_17535297",
+      "trip_id": "6_17726822",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -6846,7 +6846,7 @@
       ]
     },
     {
-      "trip_id": "6_17535298",
+      "trip_id": "6_17726823",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6962,7 +6962,7 @@
       ]
     },
     {
-      "trip_id": "6_17535299",
+      "trip_id": "6_17726824",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -7078,7 +7078,7 @@
       ]
     },
     {
-      "trip_id": "6_17535300",
+      "trip_id": "6_17726825",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -7194,7 +7194,7 @@
       ]
     },
     {
-      "trip_id": "6_17535319",
+      "trip_id": "6_17726844",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -7310,7 +7310,7 @@
       ]
     },
     {
-      "trip_id": "6_17535320",
+      "trip_id": "6_17726845",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -7426,7 +7426,7 @@
       ]
     },
     {
-      "trip_id": "6_17535321",
+      "trip_id": "6_17726846",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -7542,7 +7542,7 @@
       ]
     },
     {
-      "trip_id": "6_17535322",
+      "trip_id": "6_17726847",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -7658,7 +7658,7 @@
       ]
     },
     {
-      "trip_id": "6_17535323",
+      "trip_id": "6_17726848",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -7774,7 +7774,7 @@
       ]
     },
     {
-      "trip_id": "6_17535480",
+      "trip_id": "6_17727005",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -7890,7 +7890,7 @@
       ]
     },
     {
-      "trip_id": "6_17535481",
+      "trip_id": "6_17727006",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8006,7 +8006,7 @@
       ]
     },
     {
-      "trip_id": "6_17535482",
+      "trip_id": "6_17727007",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -8122,7 +8122,7 @@
       ]
     },
     {
-      "trip_id": "6_17535483",
+      "trip_id": "6_17727008",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8238,7 +8238,7 @@
       ]
     },
     {
-      "trip_id": "6_17535484",
+      "trip_id": "6_17727009",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -8354,7 +8354,7 @@
       ]
     },
     {
-      "trip_id": "6_17535485",
+      "trip_id": "6_17727010",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8470,7 +8470,7 @@
       ]
     },
     {
-      "trip_id": "6_17535569",
+      "trip_id": "6_17727094",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -8586,7 +8586,7 @@
       ]
     },
     {
-      "trip_id": "6_17535570",
+      "trip_id": "6_17727095",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8702,7 +8702,7 @@
       ]
     },
     {
-      "trip_id": "6_17535571",
+      "trip_id": "6_17727096",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -8818,7 +8818,7 @@
       ]
     },
     {
-      "trip_id": "6_17535572",
+      "trip_id": "6_17727097",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8934,7 +8934,7 @@
       ]
     },
     {
-      "trip_id": "6_17535573",
+      "trip_id": "6_17727098",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -9050,7 +9050,7 @@
       ]
     },
     {
-      "trip_id": "6_17535574",
+      "trip_id": "6_17727099",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -9166,7 +9166,7 @@
       ]
     },
     {
-      "trip_id": "6_17535575",
+      "trip_id": "6_17727100",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -9282,7 +9282,7 @@
       ]
     },
     {
-      "trip_id": "6_17535576",
+      "trip_id": "6_17727101",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -9398,7 +9398,7 @@
       ]
     },
     {
-      "trip_id": "6_17535577",
+      "trip_id": "6_17727102",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -9514,7 +9514,7 @@
       ]
     },
     {
-      "trip_id": "6_17535578",
+      "trip_id": "6_17727103",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -9630,7 +9630,7 @@
       ]
     },
     {
-      "trip_id": "6_17535579",
+      "trip_id": "6_17727104",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -9746,7 +9746,7 @@
       ]
     },
     {
-      "trip_id": "6_17535580",
+      "trip_id": "6_17727105",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -9862,7 +9862,7 @@
       ]
     },
     {
-      "trip_id": "6_17535581",
+      "trip_id": "6_17727106",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -9978,7 +9978,7 @@
       ]
     },
     {
-      "trip_id": "6_17535582",
+      "trip_id": "6_17727107",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -10094,7 +10094,7 @@
       ]
     },
     {
-      "trip_id": "6_17535583",
+      "trip_id": "6_17727108",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "6",
@@ -10210,7 +10210,7 @@
       ]
     },
     {
-      "trip_id": "6_17535584",
+      "trip_id": "6_17727109",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -10326,7 +10326,7 @@
       ]
     },
     {
-      "trip_id": "8_17535621",
+      "trip_id": "8_17727146",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -10442,7 +10442,7 @@
       ]
     },
     {
-      "trip_id": "8_17535622",
+      "trip_id": "8_17727147",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -10558,7 +10558,7 @@
       ]
     },
     {
-      "trip_id": "8_17535623",
+      "trip_id": "8_17727148",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -10674,7 +10674,7 @@
       ]
     },
     {
-      "trip_id": "8_17535624",
+      "trip_id": "8_17727149",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -10790,7 +10790,7 @@
       ]
     },
     {
-      "trip_id": "8_17535625",
+      "trip_id": "8_17727150",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -10906,7 +10906,7 @@
       ]
     },
     {
-      "trip_id": "8_17535626",
+      "trip_id": "8_17727151",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -11022,7 +11022,7 @@
       ]
     },
     {
-      "trip_id": "8_17535627",
+      "trip_id": "8_17727152",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -11138,7 +11138,7 @@
       ]
     },
     {
-      "trip_id": "8_17535628",
+      "trip_id": "8_17727153",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -11254,7 +11254,7 @@
       ]
     },
     {
-      "trip_id": "8_17535629",
+      "trip_id": "8_17727154",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -11370,7 +11370,7 @@
       ]
     },
     {
-      "trip_id": "8_17535630",
+      "trip_id": "8_17727155",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -11486,7 +11486,7 @@
       ]
     },
     {
-      "trip_id": "8_17535631",
+      "trip_id": "8_17727156",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -11602,7 +11602,7 @@
       ]
     },
     {
-      "trip_id": "8_17535632",
+      "trip_id": "8_17727157",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -11718,7 +11718,7 @@
       ]
     },
     {
-      "trip_id": "8_17535633",
+      "trip_id": "8_17727158",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -11834,7 +11834,7 @@
       ]
     },
     {
-      "trip_id": "8_17535634",
+      "trip_id": "8_17727159",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -11950,7 +11950,7 @@
       ]
     },
     {
-      "trip_id": "8_17535635",
+      "trip_id": "8_17727160",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -12066,7 +12066,7 @@
       ]
     },
     {
-      "trip_id": "8_17535636",
+      "trip_id": "8_17727161",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -12182,7 +12182,7 @@
       ]
     },
     {
-      "trip_id": "8_17535637",
+      "trip_id": "8_17727162",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -12298,7 +12298,7 @@
       ]
     },
     {
-      "trip_id": "8_17535638",
+      "trip_id": "8_17727163",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -12414,7 +12414,7 @@
       ]
     },
     {
-      "trip_id": "8_17535639",
+      "trip_id": "8_17727164",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -12530,7 +12530,7 @@
       ]
     },
     {
-      "trip_id": "8_17535640",
+      "trip_id": "8_17727165",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -12646,7 +12646,7 @@
       ]
     },
     {
-      "trip_id": "8_17535641",
+      "trip_id": "8_17727166",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -12762,7 +12762,7 @@
       ]
     },
     {
-      "trip_id": "8_17535642",
+      "trip_id": "8_17727167",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -12878,7 +12878,7 @@
       ]
     },
     {
-      "trip_id": "8_17535643",
+      "trip_id": "8_17727168",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -12994,7 +12994,7 @@
       ]
     },
     {
-      "trip_id": "8_17535644",
+      "trip_id": "8_17727169",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13110,7 +13110,7 @@
       ]
     },
     {
-      "trip_id": "8_17535645",
+      "trip_id": "8_17727170",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -13226,7 +13226,7 @@
       ]
     },
     {
-      "trip_id": "8_17535646",
+      "trip_id": "8_17727171",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13342,7 +13342,7 @@
       ]
     },
     {
-      "trip_id": "8_17535665",
+      "trip_id": "8_17727190",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13458,7 +13458,7 @@
       ]
     },
     {
-      "trip_id": "8_17535666",
+      "trip_id": "8_17727191",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -13574,7 +13574,7 @@
       ]
     },
     {
-      "trip_id": "8_17535667",
+      "trip_id": "8_17727192",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13690,7 +13690,7 @@
       ]
     },
     {
-      "trip_id": "8_17535668",
+      "trip_id": "8_17727193",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -13806,7 +13806,7 @@
       ]
     },
     {
-      "trip_id": "8_17535669",
+      "trip_id": "8_17727194",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13922,7 +13922,7 @@
       ]
     },
     {
-      "trip_id": "8_17535826",
+      "trip_id": "8_17727351",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -14038,7 +14038,7 @@
       ]
     },
     {
-      "trip_id": "8_17535827",
+      "trip_id": "8_17727352",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -14154,7 +14154,7 @@
       ]
     },
     {
-      "trip_id": "8_17535828",
+      "trip_id": "8_17727353",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -14270,7 +14270,7 @@
       ]
     },
     {
-      "trip_id": "8_17535829",
+      "trip_id": "8_17727354",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -14386,7 +14386,7 @@
       ]
     },
     {
-      "trip_id": "8_17535830",
+      "trip_id": "8_17727355",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -14502,7 +14502,7 @@
       ]
     },
     {
-      "trip_id": "8_17535831",
+      "trip_id": "8_17727356",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -14618,7 +14618,7 @@
       ]
     },
     {
-      "trip_id": "8_17535915",
+      "trip_id": "8_17727440",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -14734,7 +14734,7 @@
       ]
     },
     {
-      "trip_id": "8_17535916",
+      "trip_id": "8_17727441",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -14850,7 +14850,7 @@
       ]
     },
     {
-      "trip_id": "8_17535917",
+      "trip_id": "8_17727442",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -14966,7 +14966,7 @@
       ]
     },
     {
-      "trip_id": "8_17535918",
+      "trip_id": "8_17727443",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -15082,7 +15082,7 @@
       ]
     },
     {
-      "trip_id": "8_17535919",
+      "trip_id": "8_17727444",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -15198,7 +15198,7 @@
       ]
     },
     {
-      "trip_id": "8_17535920",
+      "trip_id": "8_17727445",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -15314,7 +15314,7 @@
       ]
     },
     {
-      "trip_id": "8_17535921",
+      "trip_id": "8_17727446",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -15430,7 +15430,7 @@
       ]
     },
     {
-      "trip_id": "8_17535922",
+      "trip_id": "8_17727447",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -15546,7 +15546,7 @@
       ]
     },
     {
-      "trip_id": "8_17535923",
+      "trip_id": "8_17727448",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -15662,7 +15662,7 @@
       ]
     },
     {
-      "trip_id": "8_17535924",
+      "trip_id": "8_17727449",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -15778,7 +15778,7 @@
       ]
     },
     {
-      "trip_id": "8_17535925",
+      "trip_id": "8_17727450",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -15894,7 +15894,7 @@
       ]
     },
     {
-      "trip_id": "8_17535926",
+      "trip_id": "8_17727451",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -16010,7 +16010,7 @@
       ]
     },
     {
-      "trip_id": "8_17535927",
+      "trip_id": "8_17727452",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -16126,7 +16126,7 @@
       ]
     },
     {
-      "trip_id": "8_17535928",
+      "trip_id": "8_17727453",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -16242,7 +16242,7 @@
       ]
     },
     {
-      "trip_id": "8_17535929",
+      "trip_id": "8_17727454",
       "direction_id": "1",
       "headsign": "Zabrodzie - pętla",
       "service_id": "8",
@@ -16358,7 +16358,7 @@
       ]
     },
     {
-      "trip_id": "8_17535930",
+      "trip_id": "8_17727455",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",

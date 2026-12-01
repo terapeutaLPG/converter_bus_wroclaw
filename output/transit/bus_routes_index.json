@@ -17,7 +17,7 @@
   "103": {
     "line": "103",
     "file": "buses/line_103.json",
-    "trips_count": 382
+    "trips_count": 386
   },
   "104": {
     "line": "104",
@@ -42,7 +42,7 @@
   "108": {
     "line": "108",
     "file": "buses/line_108.json",
-    "trips_count": 319
+    "trips_count": 321
   },
   "110": {
     "line": "110",
@@ -102,7 +102,7 @@
   "121": {
     "line": "121",
     "file": "buses/line_121.json",
-    "trips_count": 329
+    "trips_count": 341
   },
   "122": {
     "line": "122",
@@ -252,7 +252,7 @@
   "240": {
     "line": "240",
     "file": "buses/line_240.json",
-    "trips_count": 32
+    "trips_count": 28
   },
   "241": {
     "line": "241",
@@ -302,7 +302,7 @@
   "250": {
     "line": "250",
     "file": "buses/line_250.json",
-    "trips_count": 40
+    "trips_count": 36
   },
   "251": {
     "line": "251",
@@ -377,7 +377,7 @@
   "715": {
     "line": "715",
     "file": "buses/line_715.json",
-    "trips_count": 656
+    "trips_count": 672
   },
   "747": {
     "line": "747",
@@ -397,7 +397,7 @@
   "905": {
     "line": "905",
     "file": "buses/line_905.json",
-    "trips_count": 103
+    "trips_count": 105
   },
   "907": {
     "line": "907",
@@ -427,7 +427,7 @@
   "914": {
     "line": "914",
     "file": "buses/line_914.json",
-    "trips_count": 204
+    "trips_count": 202
   },
   "917": {
     "line": "917",
@@ -452,7 +452,7 @@
   "924": {
     "line": "924",
     "file": "buses/line_924.json",
-    "trips_count": 199
+    "trips_count": 205
   },
   "927": {
     "line": "927",
@@ -547,7 +547,7 @@
   "D": {
     "line": "D",
     "file": "buses/line_D.json",
-    "trips_count": 632
+    "trips_count": 634
   },
   "K": {
     "line": "K",

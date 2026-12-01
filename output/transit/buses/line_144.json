@@ -2,7 +2,7 @@
   "line": "144",
   "trips": [
     {
-      "trip_id": "3_17702099",
+      "trip_id": "3_17730275",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -154,7 +154,7 @@
       ]
     },
     {
-      "trip_id": "3_17702100",
+      "trip_id": "3_17730276",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -468,7 +468,7 @@
       ]
     },
     {
-      "trip_id": "3_17702101",
+      "trip_id": "3_17730277",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -782,7 +782,7 @@
       ]
     },
     {
-      "trip_id": "3_17702102",
+      "trip_id": "3_17730278",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -1096,7 +1096,7 @@
       ]
     },
     {
-      "trip_id": "3_17702103",
+      "trip_id": "3_17730279",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -1410,7 +1410,7 @@
       ]
     },
     {
-      "trip_id": "3_17702104",
+      "trip_id": "3_17730280",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -1724,7 +1724,7 @@
       ]
     },
     {
-      "trip_id": "3_17702105",
+      "trip_id": "3_17730281",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -2038,7 +2038,7 @@
       ]
     },
     {
-      "trip_id": "3_17702106",
+      "trip_id": "3_17730282",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -2352,7 +2352,7 @@
       ]
     },
     {
-      "trip_id": "3_17702107",
+      "trip_id": "3_17730283",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -2666,7 +2666,7 @@
       ]
     },
     {
-      "trip_id": "3_17702108",
+      "trip_id": "3_17730284",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -2980,7 +2980,7 @@
       ]
     },
     {
-      "trip_id": "3_17702109",
+      "trip_id": "3_17730285",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -3294,7 +3294,7 @@
       ]
     },
     {
-      "trip_id": "3_17702110",
+      "trip_id": "3_17730286",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -3608,7 +3608,7 @@
       ]
     },
     {
-      "trip_id": "3_17702111",
+      "trip_id": "3_17730287",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -3922,7 +3922,7 @@
       ]
     },
     {
-      "trip_id": "3_17702112",
+      "trip_id": "3_17730288",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -4065,7 +4065,7 @@
       ]
     },
     {
-      "trip_id": "3_17702113",
+      "trip_id": "3_17730289",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -4217,7 +4217,7 @@
       ]
     },
     {
-      "trip_id": "3_17702114",
+      "trip_id": "3_17730290",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -4531,7 +4531,7 @@
       ]
     },
     {
-      "trip_id": "3_17702115",
+      "trip_id": "3_17730291",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -4845,7 +4845,7 @@
       ]
     },
     {
-      "trip_id": "3_17702116",
+      "trip_id": "3_17730292",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -5159,7 +5159,7 @@
       ]
     },
     {
-      "trip_id": "3_17702117",
+      "trip_id": "3_17730293",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -5473,7 +5473,7 @@
       ]
     },
     {
-      "trip_id": "3_17702118",
+      "trip_id": "3_17730294",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -5787,7 +5787,7 @@
       ]
     },
     {
-      "trip_id": "3_17702119",
+      "trip_id": "3_17730295",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -6101,7 +6101,7 @@
       ]
     },
     {
-      "trip_id": "3_17702120",
+      "trip_id": "3_17730296",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -6415,7 +6415,7 @@
       ]
     },
     {
-      "trip_id": "3_17702121",
+      "trip_id": "3_17730297",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -6729,7 +6729,7 @@
       ]
     },
     {
-      "trip_id": "3_17702122",
+      "trip_id": "3_17730298",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -7043,7 +7043,7 @@
       ]
     },
     {
-      "trip_id": "3_17702123",
+      "trip_id": "3_17730299",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -7357,7 +7357,7 @@
       ]
     },
     {
-      "trip_id": "3_17702124",
+      "trip_id": "3_17730300",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -7671,7 +7671,7 @@
       ]
     },
     {
-      "trip_id": "3_17702125",
+      "trip_id": "3_17730301",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -7940,7 +7940,7 @@
       ]
     },
     {
-      "trip_id": "3_17702126",
+      "trip_id": "3_17730302",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -8209,7 +8209,7 @@
       ]
     },
     {
-      "trip_id": "3_17702127",
+      "trip_id": "3_17730303",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -8523,7 +8523,7 @@
       ]
     },
     {
-      "trip_id": "3_17702128",
+      "trip_id": "3_17730304",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -8837,7 +8837,7 @@
       ]
     },
     {
-      "trip_id": "3_17702129",
+      "trip_id": "3_17730305",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -9151,7 +9151,7 @@
       ]
     },
     {
-      "trip_id": "3_17702130",
+      "trip_id": "3_17730306",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -9465,7 +9465,7 @@
       ]
     },
     {
-      "trip_id": "3_17702131",
+      "trip_id": "3_17730307",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -9779,7 +9779,7 @@
       ]
     },
     {
-      "trip_id": "3_17702132",
+      "trip_id": "3_17730308",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -10093,7 +10093,7 @@
       ]
     },
     {
-      "trip_id": "3_17702133",
+      "trip_id": "3_17730309",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -10407,7 +10407,7 @@
       ]
     },
     {
-      "trip_id": "3_17702134",
+      "trip_id": "3_17730310",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -10721,7 +10721,7 @@
       ]
     },
     {
-      "trip_id": "3_17702135",
+      "trip_id": "3_17730311",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -11035,7 +11035,7 @@
       ]
     },
     {
-      "trip_id": "3_17702136",
+      "trip_id": "3_17730312",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -11349,7 +11349,7 @@
       ]
     },
     {
-      "trip_id": "3_17702137",
+      "trip_id": "3_17730313",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -11663,7 +11663,7 @@
       ]
     },
     {
-      "trip_id": "3_17702138",
+      "trip_id": "3_17730314",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -11806,7 +11806,7 @@
       ]
     },
     {
-      "trip_id": "3_17702139",
+      "trip_id": "3_17730315",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -11958,7 +11958,7 @@
       ]
     },
     {
-      "trip_id": "3_17702140",
+      "trip_id": "3_17730316",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -12272,7 +12272,7 @@
       ]
     },
     {
-      "trip_id": "3_17702141",
+      "trip_id": "3_17730317",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -12586,7 +12586,7 @@
       ]
     },
     {
-      "trip_id": "3_17702142",
+      "trip_id": "3_17730318",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -12900,7 +12900,7 @@
       ]
     },
     {
-      "trip_id": "3_17702143",
+      "trip_id": "3_17730319",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -13214,7 +13214,7 @@
       ]
     },
     {
-      "trip_id": "3_17702144",
+      "trip_id": "3_17730320",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -13528,7 +13528,7 @@
       ]
     },
     {
-      "trip_id": "3_17702145",
+      "trip_id": "3_17730321",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -13842,7 +13842,7 @@
       ]
     },
     {
-      "trip_id": "3_17702146",
+      "trip_id": "3_17730322",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -14156,7 +14156,7 @@
       ]
     },
     {
-      "trip_id": "3_17702147",
+      "trip_id": "3_17730323",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -14470,7 +14470,7 @@
       ]
     },
     {
-      "trip_id": "3_17702148",
+      "trip_id": "3_17730324",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -14784,7 +14784,7 @@
       ]
     },
     {
-      "trip_id": "3_17702149",
+      "trip_id": "3_17730325",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -15098,7 +15098,7 @@
       ]
     },
     {
-      "trip_id": "3_17702150",
+      "trip_id": "3_17730326",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -15412,7 +15412,7 @@
       ]
     },
     {
-      "trip_id": "3_17702151",
+      "trip_id": "3_17730327",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -15681,7 +15681,7 @@
       ]
     },
     {
-      "trip_id": "3_17702152",
+      "trip_id": "3_17730328",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -15950,7 +15950,7 @@
       ]
     },
     {
-      "trip_id": "3_17702153",
+      "trip_id": "3_17730329",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -16264,7 +16264,7 @@
       ]
     },
     {
-      "trip_id": "3_17702154",
+      "trip_id": "3_17730330",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -16578,7 +16578,7 @@
       ]
     },
     {
-      "trip_id": "3_17702155",
+      "trip_id": "3_17730331",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -16892,7 +16892,7 @@
       ]
     },
     {
-      "trip_id": "3_17702156",
+      "trip_id": "3_17730332",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -17206,7 +17206,7 @@
       ]
     },
     {
-      "trip_id": "3_17702157",
+      "trip_id": "3_17730333",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -17520,7 +17520,7 @@
       ]
     },
     {
-      "trip_id": "3_17702158",
+      "trip_id": "3_17730334",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -17834,7 +17834,7 @@
       ]
     },
     {
-      "trip_id": "3_17702159",
+      "trip_id": "3_17730335",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -18148,7 +18148,7 @@
       ]
     },
     {
-      "trip_id": "3_17702160",
+      "trip_id": "3_17730336",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -18462,7 +18462,7 @@
       ]
     },
     {
-      "trip_id": "3_17702161",
+      "trip_id": "3_17730337",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -18776,7 +18776,7 @@
       ]
     },
     {
-      "trip_id": "3_17702162",
+      "trip_id": "3_17730338",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -19090,7 +19090,7 @@
       ]
     },
     {
-      "trip_id": "3_17702163",
+      "trip_id": "3_17730339",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -19404,7 +19404,7 @@
       ]
     },
     {
-      "trip_id": "3_17702164",
+      "trip_id": "3_17730340",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -19547,7 +19547,7 @@
       ]
     },
     {
-      "trip_id": "3_17702165",
+      "trip_id": "3_17730341",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -19699,7 +19699,7 @@
       ]
     },
     {
-      "trip_id": "3_17702166",
+      "trip_id": "3_17730342",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -20013,7 +20013,7 @@
       ]
     },
     {
-      "trip_id": "3_17702167",
+      "trip_id": "3_17730343",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -20327,7 +20327,7 @@
       ]
     },
     {
-      "trip_id": "3_17702168",
+      "trip_id": "3_17730344",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -20641,7 +20641,7 @@
       ]
     },
     {
-      "trip_id": "3_17702169",
+      "trip_id": "3_17730345",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -20955,7 +20955,7 @@
       ]
     },
     {
-      "trip_id": "3_17702170",
+      "trip_id": "3_17730346",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -21269,7 +21269,7 @@
       ]
     },
     {
-      "trip_id": "3_17702171",
+      "trip_id": "3_17730347",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -21583,7 +21583,7 @@
       ]
     },
     {
-      "trip_id": "3_17702172",
+      "trip_id": "3_17730348",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -21897,7 +21897,7 @@
       ]
     },
     {
-      "trip_id": "3_17702173",
+      "trip_id": "3_17730349",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -22211,7 +22211,7 @@
       ]
     },
     {
-      "trip_id": "3_17702174",
+      "trip_id": "3_17730350",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -22525,7 +22525,7 @@
       ]
     },
     {
-      "trip_id": "3_17702175",
+      "trip_id": "3_17730351",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -22839,7 +22839,7 @@
       ]
     },
     {
-      "trip_id": "3_17702176",
+      "trip_id": "3_17730352",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -23153,7 +23153,7 @@
       ]
     },
     {
-      "trip_id": "3_17702177",
+      "trip_id": "3_17730353",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -23467,7 +23467,7 @@
       ]
     },
     {
-      "trip_id": "3_17702178",
+      "trip_id": "3_17730354",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -23610,7 +23610,7 @@
       ]
     },
     {
-      "trip_id": "3_17702179",
+      "trip_id": "3_17730355",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -23879,7 +23879,7 @@
       ]
     },
     {
-      "trip_id": "3_17702180",
+      "trip_id": "3_17730356",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -24193,7 +24193,7 @@
       ]
     },
     {
-      "trip_id": "3_17702181",
+      "trip_id": "3_17730357",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -24507,7 +24507,7 @@
       ]
     },
     {
-      "trip_id": "3_17702182",
+      "trip_id": "3_17730358",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -24821,7 +24821,7 @@
       ]
     },
     {
-      "trip_id": "3_17702183",
+      "trip_id": "3_17730359",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -25135,7 +25135,7 @@
       ]
     },
     {
-      "trip_id": "3_17702184",
+      "trip_id": "3_17730360",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -25449,7 +25449,7 @@
       ]
     },
     {
-      "trip_id": "3_17702185",
+      "trip_id": "3_17730361",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -25763,7 +25763,7 @@
       ]
     },
     {
-      "trip_id": "3_17702186",
+      "trip_id": "3_17730362",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -26077,7 +26077,7 @@
       ]
     },
     {
-      "trip_id": "3_17702187",
+      "trip_id": "3_17730363",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -26391,7 +26391,7 @@
       ]
     },
     {
-      "trip_id": "3_17702188",
+      "trip_id": "3_17730364",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -26705,7 +26705,7 @@
       ]
     },
     {
-      "trip_id": "3_17702189",
+      "trip_id": "3_17730365",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -27019,7 +27019,7 @@
       ]
     },
     {
-      "trip_id": "3_17702190",
+      "trip_id": "3_17730366",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -27333,7 +27333,7 @@
       ]
     },
     {
-      "trip_id": "3_17702191",
+      "trip_id": "3_17730367",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -27647,7 +27647,7 @@
       ]
     },
     {
-      "trip_id": "3_17702192",
+      "trip_id": "3_17730368",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -27961,7 +27961,7 @@
       ]
     },
     {
-      "trip_id": "3_17702193",
+      "trip_id": "3_17730369",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -28104,7 +28104,7 @@
       ]
     },
     {
-      "trip_id": "3_17702194",
+      "trip_id": "3_17730370",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -28373,7 +28373,7 @@
       ]
     },
     {
-      "trip_id": "3_17702195",
+      "trip_id": "3_17730371",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -28687,7 +28687,7 @@
       ]
     },
     {
-      "trip_id": "3_17702196",
+      "trip_id": "3_17730372",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -29001,7 +29001,7 @@
       ]
     },
     {
-      "trip_id": "3_17702197",
+      "trip_id": "3_17730373",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -29315,7 +29315,7 @@
       ]
     },
     {
-      "trip_id": "3_17702198",
+      "trip_id": "3_17730374",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -29629,7 +29629,7 @@
       ]
     },
     {
-      "trip_id": "3_17702199",
+      "trip_id": "3_17730375",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -29943,7 +29943,7 @@
       ]
     },
     {
-      "trip_id": "3_17702200",
+      "trip_id": "3_17730376",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -30257,7 +30257,7 @@
       ]
     },
     {
-      "trip_id": "3_17702201",
+      "trip_id": "3_17730377",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -30571,7 +30571,7 @@
       ]
     },
     {
-      "trip_id": "3_17702202",
+      "trip_id": "3_17730378",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -30885,7 +30885,7 @@
       ]
     },
     {
-      "trip_id": "3_17702203",
+      "trip_id": "3_17730379",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -31199,7 +31199,7 @@
       ]
     },
     {
-      "trip_id": "3_17702204",
+      "trip_id": "3_17730380",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -31513,7 +31513,7 @@
       ]
     },
     {
-      "trip_id": "3_17702205",
+      "trip_id": "3_17730381",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -31827,7 +31827,7 @@
       ]
     },
     {
-      "trip_id": "3_17702206",
+      "trip_id": "3_17730382",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -31970,7 +31970,7 @@
       ]
     },
     {
-      "trip_id": "3_17702208",
+      "trip_id": "3_17730384",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -32041,7 +32041,7 @@
       ]
     },
     {
-      "trip_id": "3_17702209",
+      "trip_id": "3_17730385",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -32355,7 +32355,7 @@
       ]
     },
     {
-      "trip_id": "3_17702210",
+      "trip_id": "3_17730386",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -32669,7 +32669,7 @@
       ]
     },
     {
-      "trip_id": "3_17702211",
+      "trip_id": "3_17730387",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -32983,7 +32983,7 @@
       ]
     },
     {
-      "trip_id": "3_17702212",
+      "trip_id": "3_17730388",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -33297,7 +33297,7 @@
       ]
     },
     {
-      "trip_id": "3_17702213",
+      "trip_id": "3_17730389",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -33611,7 +33611,7 @@
       ]
     },
     {
-      "trip_id": "3_17702214",
+      "trip_id": "3_17730390",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -33925,7 +33925,7 @@
       ]
     },
     {
-      "trip_id": "3_17702215",
+      "trip_id": "3_17730391",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -34239,7 +34239,7 @@
       ]
     },
     {
-      "trip_id": "3_17702216",
+      "trip_id": "3_17730392",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -34553,7 +34553,7 @@
       ]
     },
     {
-      "trip_id": "3_17702217",
+      "trip_id": "3_17730393",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -34867,7 +34867,7 @@
       ]
     },
     {
-      "trip_id": "3_17702218",
+      "trip_id": "3_17730394",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -35181,7 +35181,7 @@
       ]
     },
     {
-      "trip_id": "3_17702219",
+      "trip_id": "3_17730395",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -35495,7 +35495,7 @@
       ]
     },
     {
-      "trip_id": "3_17702220",
+      "trip_id": "3_17730396",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -35809,7 +35809,7 @@
       ]
     },
     {
-      "trip_id": "3_17702221",
+      "trip_id": "3_17730397",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -36078,7 +36078,7 @@
       ]
     },
     {
-      "trip_id": "3_17702222",
+      "trip_id": "3_17730398",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -36230,7 +36230,7 @@
       ]
     },
     {
-      "trip_id": "3_17702223",
+      "trip_id": "3_17730399",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -36544,7 +36544,7 @@
       ]
     },
     {
-      "trip_id": "3_17702224",
+      "trip_id": "3_17730400",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -36858,7 +36858,7 @@
       ]
     },
     {
-      "trip_id": "3_17702225",
+      "trip_id": "3_17730401",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -37172,7 +37172,7 @@
       ]
     },
     {
-      "trip_id": "3_17702226",
+      "trip_id": "3_17730402",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -37486,7 +37486,7 @@
       ]
     },
     {
-      "trip_id": "3_17702227",
+      "trip_id": "3_17730403",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -37800,7 +37800,7 @@
       ]
     },
     {
-      "trip_id": "3_17702228",
+      "trip_id": "3_17730404",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -38114,7 +38114,7 @@
       ]
     },
     {
-      "trip_id": "3_17702229",
+      "trip_id": "3_17730405",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -38428,7 +38428,7 @@
       ]
     },
     {
-      "trip_id": "3_17702230",
+      "trip_id": "3_17730406",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -38742,7 +38742,7 @@
       ]
     },
     {
-      "trip_id": "3_17702231",
+      "trip_id": "3_17730407",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -39056,7 +39056,7 @@
       ]
     },
     {
-      "trip_id": "3_17702232",
+      "trip_id": "3_17730408",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -39370,7 +39370,7 @@
       ]
     },
     {
-      "trip_id": "3_17702233",
+      "trip_id": "3_17730409",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -39513,7 +39513,7 @@
       ]
     },
     {
-      "trip_id": "3_17703239",
+      "trip_id": "3_17731413",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -39665,7 +39665,7 @@
       ]
     },
     {
-      "trip_id": "3_17703240",
+      "trip_id": "3_17731414",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -39979,7 +39979,7 @@
       ]
     },
     {
-      "trip_id": "3_17703246",
+      "trip_id": "3_17731420",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -40131,7 +40131,7 @@
       ]
     },
     {
-      "trip_id": "3_17703247",
+      "trip_id": "3_17731421",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "3",
@@ -40445,7 +40445,7 @@
       ]
     },
     {
-      "trip_id": "4_17706536",
+      "trip_id": "4_17734716",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -40597,7 +40597,7 @@
       ]
     },
     {
-      "trip_id": "4_17706537",
+      "trip_id": "4_17734717",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -40911,7 +40911,7 @@
       ]
     },
     {
-      "trip_id": "4_17706538",
+      "trip_id": "4_17734718",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -41225,7 +41225,7 @@
       ]
     },
     {
-      "trip_id": "4_17706539",
+      "trip_id": "4_17734719",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -41539,7 +41539,7 @@
       ]
     },
     {
-      "trip_id": "4_17706540",
+      "trip_id": "4_17734720",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -41853,7 +41853,7 @@
       ]
     },
     {
-      "trip_id": "4_17706541",
+      "trip_id": "4_17734721",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -42167,7 +42167,7 @@
       ]
     },
     {
-      "trip_id": "4_17706542",
+      "trip_id": "4_17734722",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -42481,7 +42481,7 @@
       ]
     },
     {
-      "trip_id": "4_17706543",
+      "trip_id": "4_17734723",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -42795,7 +42795,7 @@
       ]
     },
     {
-      "trip_id": "4_17706544",
+      "trip_id": "4_17734724",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -43109,7 +43109,7 @@
       ]
     },
     {
-      "trip_id": "4_17706545",
+      "trip_id": "4_17734725",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -43423,7 +43423,7 @@
       ]
     },
     {
-      "trip_id": "4_17706546",
+      "trip_id": "4_17734726",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -43737,7 +43737,7 @@
       ]
     },
     {
-      "trip_id": "4_17706547",
+      "trip_id": "4_17734727",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -43880,7 +43880,7 @@
       ]
     },
     {
-      "trip_id": "4_17706548",
+      "trip_id": "4_17734728",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -44032,7 +44032,7 @@
       ]
     },
     {
-      "trip_id": "4_17706549",
+      "trip_id": "4_17734729",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -44346,7 +44346,7 @@
       ]
     },
     {
-      "trip_id": "4_17706550",
+      "trip_id": "4_17734730",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -44660,7 +44660,7 @@
       ]
     },
     {
-      "trip_id": "4_17706551",
+      "trip_id": "4_17734731",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -44974,7 +44974,7 @@
       ]
     },
     {
-      "trip_id": "4_17706552",
+      "trip_id": "4_17734732",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -45288,7 +45288,7 @@
       ]
     },
     {
-      "trip_id": "4_17706553",
+      "trip_id": "4_17734733",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -45602,7 +45602,7 @@
       ]
     },
     {
-      "trip_id": "4_17706554",
+      "trip_id": "4_17734734",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -45916,7 +45916,7 @@
       ]
     },
     {
-      "trip_id": "4_17706555",
+      "trip_id": "4_17734735",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -46230,7 +46230,7 @@
       ]
     },
     {
-      "trip_id": "4_17706556",
+      "trip_id": "4_17734736",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -46544,7 +46544,7 @@
       ]
     },
     {
-      "trip_id": "4_17706557",
+      "trip_id": "4_17734737",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -46858,7 +46858,7 @@
       ]
     },
     {
-      "trip_id": "4_17706558",
+      "trip_id": "4_17734738",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -47172,7 +47172,7 @@
       ]
     },
     {
-      "trip_id": "4_17706559",
+      "trip_id": "4_17734739",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -47486,7 +47486,7 @@
       ]
     },
     {
-      "trip_id": "4_17706560",
+      "trip_id": "4_17734740",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -47755,7 +47755,7 @@
       ]
     },
     {
-      "trip_id": "4_17706561",
+      "trip_id": "4_17734741",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -47907,7 +47907,7 @@
       ]
     },
     {
-      "trip_id": "4_17706562",
+      "trip_id": "4_17734742",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -48221,7 +48221,7 @@
       ]
     },
     {
-      "trip_id": "4_17706563",
+      "trip_id": "4_17734743",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -48535,7 +48535,7 @@
       ]
     },
     {
-      "trip_id": "4_17706564",
+      "trip_id": "4_17734744",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -48849,7 +48849,7 @@
       ]
     },
     {
-      "trip_id": "4_17706565",
+      "trip_id": "4_17734745",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -49163,7 +49163,7 @@
       ]
     },
     {
-      "trip_id": "4_17706566",
+      "trip_id": "4_17734746",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -49477,7 +49477,7 @@
       ]
     },
     {
-      "trip_id": "4_17706567",
+      "trip_id": "4_17734747",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -49791,7 +49791,7 @@
       ]
     },
     {
-      "trip_id": "4_17706568",
+      "trip_id": "4_17734748",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -50105,7 +50105,7 @@
       ]
     },
     {
-      "trip_id": "4_17706569",
+      "trip_id": "4_17734749",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -50419,7 +50419,7 @@
       ]
     },
     {
-      "trip_id": "4_17706570",
+      "trip_id": "4_17734750",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -50733,7 +50733,7 @@
       ]
     },
     {
-      "trip_id": "4_17706571",
+      "trip_id": "4_17734751",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -51047,7 +51047,7 @@
       ]
     },
     {
-      "trip_id": "4_17706572",
+      "trip_id": "4_17734752",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -51361,7 +51361,7 @@
       ]
     },
     {
-      "trip_id": "4_17706573",
+      "trip_id": "4_17734753",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -51675,7 +51675,7 @@
       ]
     },
     {
-      "trip_id": "4_17706574",
+      "trip_id": "4_17734754",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -51818,7 +51818,7 @@
       ]
     },
     {
-      "trip_id": "4_17706575",
+      "trip_id": "4_17734755",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -51970,7 +51970,7 @@
       ]
     },
     {
-      "trip_id": "4_17706576",
+      "trip_id": "4_17734756",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -52284,7 +52284,7 @@
       ]
     },
     {
-      "trip_id": "4_17706577",
+      "trip_id": "4_17734757",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -52598,7 +52598,7 @@
       ]
     },
     {
-      "trip_id": "4_17706578",
+      "trip_id": "4_17734758",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -52912,7 +52912,7 @@
       ]
     },
     {
-      "trip_id": "4_17706579",
+      "trip_id": "4_17734759",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -53226,7 +53226,7 @@
       ]
     },
     {
-      "trip_id": "4_17706580",
+      "trip_id": "4_17734760",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -53540,7 +53540,7 @@
       ]
     },
     {
-      "trip_id": "4_17706581",
+      "trip_id": "4_17734761",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -53854,7 +53854,7 @@
       ]
     },
     {
-      "trip_id": "4_17706582",
+      "trip_id": "4_17734762",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -54168,7 +54168,7 @@
       ]
     },
     {
-      "trip_id": "4_17706583",
+      "trip_id": "4_17734763",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -54482,7 +54482,7 @@
       ]
     },
     {
-      "trip_id": "4_17706584",
+      "trip_id": "4_17734764",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -54796,7 +54796,7 @@
       ]
     },
     {
-      "trip_id": "4_17706585",
+      "trip_id": "4_17734765",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -55110,7 +55110,7 @@
       ]
     },
     {
-      "trip_id": "4_17706586",
+      "trip_id": "4_17734766",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -55424,7 +55424,7 @@
       ]
     },
     {
-      "trip_id": "4_17706587",
+      "trip_id": "4_17734767",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -55693,7 +55693,7 @@
       ]
     },
     {
-      "trip_id": "4_17706588",
+      "trip_id": "4_17734768",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -55962,7 +55962,7 @@
       ]
     },
     {
-      "trip_id": "4_17706589",
+      "trip_id": "4_17734769",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -56276,7 +56276,7 @@
       ]
     },
     {
-      "trip_id": "4_17706590",
+      "trip_id": "4_17734770",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -56590,7 +56590,7 @@
       ]
     },
     {
-      "trip_id": "4_17706591",
+      "trip_id": "4_17734771",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -56904,7 +56904,7 @@
       ]
     },
     {
-      "trip_id": "4_17706592",
+      "trip_id": "4_17734772",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -57218,7 +57218,7 @@
       ]
     },
     {
-      "trip_id": "4_17706593",
+      "trip_id": "4_17734773",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -57532,7 +57532,7 @@
       ]
     },
     {
-      "trip_id": "4_17706594",
+      "trip_id": "4_17734774",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -57846,7 +57846,7 @@
       ]
     },
     {
-      "trip_id": "4_17706595",
+      "trip_id": "4_17734775",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -58160,7 +58160,7 @@
       ]
     },
     {
-      "trip_id": "4_17706596",
+      "trip_id": "4_17734776",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -58474,7 +58474,7 @@
       ]
     },
     {
-      "trip_id": "4_17706597",
+      "trip_id": "4_17734777",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -58788,7 +58788,7 @@
       ]
     },
     {
-      "trip_id": "4_17706598",
+      "trip_id": "4_17734778",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -59102,7 +59102,7 @@
       ]
     },
     {
-      "trip_id": "4_17706599",
+      "trip_id": "4_17734779",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -59416,7 +59416,7 @@
       ]
     },
     {
-      "trip_id": "4_17706600",
+      "trip_id": "4_17734780",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -59559,7 +59559,7 @@
       ]
     },
     {
-      "trip_id": "4_17706601",
+      "trip_id": "4_17734781",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -59711,7 +59711,7 @@
       ]
     },
     {
-      "trip_id": "4_17706602",
+      "trip_id": "4_17734782",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -60025,7 +60025,7 @@
       ]
     },
     {
-      "trip_id": "4_17706603",
+      "trip_id": "4_17734783",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -60339,7 +60339,7 @@
       ]
     },
     {
-      "trip_id": "4_17706604",
+      "trip_id": "4_17734784",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -60653,7 +60653,7 @@
       ]
     },
     {
-      "trip_id": "4_17706605",
+      "trip_id": "4_17734785",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -60967,7 +60967,7 @@
       ]
     },
     {
-      "trip_id": "4_17706606",
+      "trip_id": "4_17734786",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -61281,7 +61281,7 @@
       ]
     },
     {
-      "trip_id": "4_17706607",
+      "trip_id": "4_17734787",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -61595,7 +61595,7 @@
       ]
     },
     {
-      "trip_id": "4_17706608",
+      "trip_id": "4_17734788",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -61909,7 +61909,7 @@
       ]
     },
     {
-      "trip_id": "4_17706609",
+      "trip_id": "4_17734789",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -62223,7 +62223,7 @@
       ]
     },
     {
-      "trip_id": "4_17706610",
+      "trip_id": "4_17734790",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -62537,7 +62537,7 @@
       ]
     },
     {
-      "trip_id": "4_17706611",
+      "trip_id": "4_17734791",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -62851,7 +62851,7 @@
       ]
     },
     {
-      "trip_id": "4_17706612",
+      "trip_id": "4_17734792",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -63165,7 +63165,7 @@
       ]
     },
     {
-      "trip_id": "4_17706613",
+      "trip_id": "4_17734793",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -63479,7 +63479,7 @@
       ]
     },
     {
-      "trip_id": "4_17706614",
+      "trip_id": "4_17734794",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -63622,7 +63622,7 @@
       ]
     },
     {
-      "trip_id": "4_17706615",
+      "trip_id": "4_17734795",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -63891,7 +63891,7 @@
       ]
     },
     {
-      "trip_id": "4_17706616",
+      "trip_id": "4_17734796",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -64205,7 +64205,7 @@
       ]
     },
     {
-      "trip_id": "4_17706617",
+      "trip_id": "4_17734797",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -64519,7 +64519,7 @@
       ]
     },
     {
-      "trip_id": "4_17706618",
+      "trip_id": "4_17734798",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -64833,7 +64833,7 @@
       ]
     },
     {
-      "trip_id": "4_17706619",
+      "trip_id": "4_17734799",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -65147,7 +65147,7 @@
       ]
     },
     {
-      "trip_id": "4_17706620",
+      "trip_id": "4_17734800",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -65461,7 +65461,7 @@
       ]
     },
     {
-      "trip_id": "4_17706621",
+      "trip_id": "4_17734801",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -65775,7 +65775,7 @@
       ]
     },
     {
-      "trip_id": "4_17706622",
+      "trip_id": "4_17734802",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -66089,7 +66089,7 @@
       ]
     },
     {
-      "trip_id": "4_17706623",
+      "trip_id": "4_17734803",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -66403,7 +66403,7 @@
       ]
     },
     {
-      "trip_id": "4_17706624",
+      "trip_id": "4_17734804",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -66717,7 +66717,7 @@
       ]
     },
     {
-      "trip_id": "4_17706625",
+      "trip_id": "4_17734805",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -67031,7 +67031,7 @@
       ]
     },
     {
-      "trip_id": "4_17706626",
+      "trip_id": "4_17734806",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -67345,7 +67345,7 @@
       ]
     },
     {
-      "trip_id": "4_17706627",
+      "trip_id": "4_17734807",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -67659,7 +67659,7 @@
       ]
     },
     {
-      "trip_id": "4_17706628",
+      "trip_id": "4_17734808",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -67973,7 +67973,7 @@
       ]
     },
     {
-      "trip_id": "4_17706629",
+      "trip_id": "4_17734809",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -68116,7 +68116,7 @@
       ]
     },
     {
-      "trip_id": "4_17706630",
+      "trip_id": "4_17734810",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -68385,7 +68385,7 @@
       ]
     },
     {
-      "trip_id": "4_17706631",
+      "trip_id": "4_17734811",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -68699,7 +68699,7 @@
       ]
     },
     {
-      "trip_id": "4_17706632",
+      "trip_id": "4_17734812",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -69013,7 +69013,7 @@
       ]
     },
     {
-      "trip_id": "4_17706633",
+      "trip_id": "4_17734813",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -69327,7 +69327,7 @@
       ]
     },
     {
-      "trip_id": "4_17706634",
+      "trip_id": "4_17734814",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -69641,7 +69641,7 @@
       ]
     },
     {
-      "trip_id": "4_17706635",
+      "trip_id": "4_17734815",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -69955,7 +69955,7 @@
       ]
     },
     {
-      "trip_id": "4_17706636",
+      "trip_id": "4_17734816",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -70269,7 +70269,7 @@
       ]
     },
     {
-      "trip_id": "4_17706637",
+      "trip_id": "4_17734817",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -70583,7 +70583,7 @@
       ]
     },
     {
-      "trip_id": "4_17706638",
+      "trip_id": "4_17734818",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -70897,7 +70897,7 @@
       ]
     },
     {
-      "trip_id": "4_17706639",
+      "trip_id": "4_17734819",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -71211,7 +71211,7 @@
       ]
     },
     {
-      "trip_id": "4_17706640",
+      "trip_id": "4_17734820",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -71525,7 +71525,7 @@
       ]
     },
     {
-      "trip_id": "4_17706641",
+      "trip_id": "4_17734821",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -71839,7 +71839,7 @@
       ]
     },
     {
-      "trip_id": "4_17706642",
+      "trip_id": "4_17734822",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -71982,7 +71982,7 @@
       ]
     },
     {
-      "trip_id": "4_17706643",
+      "trip_id": "4_17734823",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -72134,7 +72134,7 @@
       ]
     },
     {
-      "trip_id": "4_17706644",
+      "trip_id": "4_17734824",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -72448,7 +72448,7 @@
       ]
     },
     {
-      "trip_id": "4_17706645",
+      "trip_id": "4_17734825",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -72762,7 +72762,7 @@
       ]
     },
     {
-      "trip_id": "4_17706646",
+      "trip_id": "4_17734826",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -73076,7 +73076,7 @@
       ]
     },
     {
-      "trip_id": "4_17706647",
+      "trip_id": "4_17734827",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -73390,7 +73390,7 @@
       ]
     },
     {
-      "trip_id": "4_17706648",
+      "trip_id": "4_17734828",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -73704,7 +73704,7 @@
       ]
     },
     {
-      "trip_id": "4_17706649",
+      "trip_id": "4_17734829",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -74018,7 +74018,7 @@
       ]
     },
     {
-      "trip_id": "4_17706650",
+      "trip_id": "4_17734830",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -74332,7 +74332,7 @@
       ]
     },
     {
-      "trip_id": "4_17706651",
+      "trip_id": "4_17734831",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -74646,7 +74646,7 @@
       ]
     },
     {
-      "trip_id": "4_17706652",
+      "trip_id": "4_17734832",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -74960,7 +74960,7 @@
       ]
     },
     {
-      "trip_id": "4_17706653",
+      "trip_id": "4_17734833",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -75274,7 +75274,7 @@
       ]
     },
     {
-      "trip_id": "4_17706654",
+      "trip_id": "4_17734834",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -75588,7 +75588,7 @@
       ]
     },
     {
-      "trip_id": "4_17706655",
+      "trip_id": "4_17734835",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -75857,7 +75857,7 @@
       ]
     },
     {
-      "trip_id": "4_17706656",
+      "trip_id": "4_17734836",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -76009,7 +76009,7 @@
       ]
     },
     {
-      "trip_id": "4_17706657",
+      "trip_id": "4_17734837",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -76323,7 +76323,7 @@
       ]
     },
     {
-      "trip_id": "4_17706658",
+      "trip_id": "4_17734838",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -76637,7 +76637,7 @@
       ]
     },
     {
-      "trip_id": "4_17706659",
+      "trip_id": "4_17734839",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -76951,7 +76951,7 @@
       ]
     },
     {
-      "trip_id": "4_17706660",
+      "trip_id": "4_17734840",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -77265,7 +77265,7 @@
       ]
     },
     {
-      "trip_id": "4_17706661",
+      "trip_id": "4_17734841",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -77579,7 +77579,7 @@
       ]
     },
     {
-      "trip_id": "4_17706662",
+      "trip_id": "4_17734842",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -77893,7 +77893,7 @@
       ]
     },
     {
-      "trip_id": "4_17706663",
+      "trip_id": "4_17734843",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -78207,7 +78207,7 @@
       ]
     },
     {
-      "trip_id": "4_17706664",
+      "trip_id": "4_17734844",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -78521,7 +78521,7 @@
       ]
     },
     {
-      "trip_id": "4_17706665",
+      "trip_id": "4_17734845",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -78835,7 +78835,7 @@
       ]
     },
     {
-      "trip_id": "4_17706666",
+      "trip_id": "4_17734846",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -79149,7 +79149,7 @@
       ]
     },
     {
-      "trip_id": "4_17706667",
+      "trip_id": "4_17734847",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -79292,7 +79292,7 @@
       ]
     },
     {
-      "trip_id": "4_17707646",
+      "trip_id": "4_17735824",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -79444,7 +79444,7 @@
       ]
     },
     {
-      "trip_id": "4_17707647",
+      "trip_id": "4_17735825",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -79758,7 +79758,7 @@
       ]
     },
     {
-      "trip_id": "4_17707655",
+      "trip_id": "4_17735833",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -79910,7 +79910,7 @@
       ]
     },
     {
-      "trip_id": "4_17707656",
+      "trip_id": "4_17735834",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "4",
@@ -80224,7 +80224,7 @@
       ]
     },
     {
-      "trip_id": "6_17712281",
+      "trip_id": "6_17740463",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -80376,7 +80376,7 @@
       ]
     },
     {
-      "trip_id": "6_17712282",
+      "trip_id": "6_17740464",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -80690,7 +80690,7 @@
       ]
     },
     {
-      "trip_id": "6_17712283",
+      "trip_id": "6_17740465",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -81004,7 +81004,7 @@
       ]
     },
     {
-      "trip_id": "6_17712284",
+      "trip_id": "6_17740466",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -81318,7 +81318,7 @@
       ]
     },
     {
-      "trip_id": "6_17712285",
+      "trip_id": "6_17740467",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -81632,7 +81632,7 @@
       ]
     },
     {
-      "trip_id": "6_17712286",
+      "trip_id": "6_17740468",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -81946,7 +81946,7 @@
       ]
     },
     {
-      "trip_id": "6_17712287",
+      "trip_id": "6_17740469",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -82260,7 +82260,7 @@
       ]
     },
     {
-      "trip_id": "6_17712288",
+      "trip_id": "6_17740470",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -82574,7 +82574,7 @@
       ]
     },
     {
-      "trip_id": "6_17712289",
+      "trip_id": "6_17740471",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -82888,7 +82888,7 @@
       ]
     },
     {
-      "trip_id": "6_17712290",
+      "trip_id": "6_17740472",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -83202,7 +83202,7 @@
       ]
     },
     {
-      "trip_id": "6_17712291",
+      "trip_id": "6_17740473",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -83516,7 +83516,7 @@
       ]
     },
     {
-      "trip_id": "6_17712292",
+      "trip_id": "6_17740474",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -83830,7 +83830,7 @@
       ]
     },
     {
-      "trip_id": "6_17712293",
+      "trip_id": "6_17740475",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -84144,7 +84144,7 @@
       ]
     },
     {
-      "trip_id": "6_17712294",
+      "trip_id": "6_17740476",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -84458,7 +84458,7 @@
       ]
     },
     {
-      "trip_id": "6_17712295",
+      "trip_id": "6_17740477",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -84772,7 +84772,7 @@
       ]
     },
     {
-      "trip_id": "6_17712296",
+      "trip_id": "6_17740478",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -84915,7 +84915,7 @@
       ]
     },
     {
-      "trip_id": "6_17712299",
+      "trip_id": "6_17740481",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -85229,7 +85229,7 @@
       ]
     },
     {
-      "trip_id": "6_17712300",
+      "trip_id": "6_17740482",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -85543,7 +85543,7 @@
       ]
     },
     {
-      "trip_id": "6_17712301",
+      "trip_id": "6_17740483",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -85857,7 +85857,7 @@
       ]
     },
     {
-      "trip_id": "6_17712302",
+      "trip_id": "6_17740484",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -86171,7 +86171,7 @@
       ]
     },
     {
-      "trip_id": "6_17712303",
+      "trip_id": "6_17740485",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -86485,7 +86485,7 @@
       ]
     },
     {
-      "trip_id": "6_17712304",
+      "trip_id": "6_17740486",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -86799,7 +86799,7 @@
       ]
     },
     {
-      "trip_id": "6_17712305",
+      "trip_id": "6_17740487",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -87113,7 +87113,7 @@
       ]
     },
     {
-      "trip_id": "6_17712306",
+      "trip_id": "6_17740488",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -87427,7 +87427,7 @@
       ]
     },
     {
-      "trip_id": "6_17712307",
+      "trip_id": "6_17740489",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -87741,7 +87741,7 @@
       ]
     },
     {
-      "trip_id": "6_17712308",
+      "trip_id": "6_17740490",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -87884,7 +87884,7 @@
       ]
     },
     {
-      "trip_id": "6_17712310",
+      "trip_id": "6_17740492",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -87955,7 +87955,7 @@
       ]
     },
     {
-      "trip_id": "6_17712311",
+      "trip_id": "6_17740493",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -88269,7 +88269,7 @@
       ]
     },
     {
-      "trip_id": "6_17712312",
+      "trip_id": "6_17740494",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -88583,7 +88583,7 @@
       ]
     },
     {
-      "trip_id": "6_17712313",
+      "trip_id": "6_17740495",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -88897,7 +88897,7 @@
       ]
     },
     {
-      "trip_id": "6_17712314",
+      "trip_id": "6_17740496",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -89211,7 +89211,7 @@
       ]
     },
     {
-      "trip_id": "6_17712315",
+      "trip_id": "6_17740497",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -89525,7 +89525,7 @@
       ]
     },
     {
-      "trip_id": "6_17712316",
+      "trip_id": "6_17740498",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -89839,7 +89839,7 @@
       ]
     },
     {
-      "trip_id": "6_17712317",
+      "trip_id": "6_17740499",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -90153,7 +90153,7 @@
       ]
     },
     {
-      "trip_id": "6_17712318",
+      "trip_id": "6_17740500",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -90467,7 +90467,7 @@
       ]
     },
     {
-      "trip_id": "6_17712319",
+      "trip_id": "6_17740501",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -90781,7 +90781,7 @@
       ]
     },
     {
-      "trip_id": "6_17712320",
+      "trip_id": "6_17740502",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -91095,7 +91095,7 @@
       ]
     },
     {
-      "trip_id": "6_17712321",
+      "trip_id": "6_17740503",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -91409,7 +91409,7 @@
       ]
     },
     {
-      "trip_id": "6_17712322",
+      "trip_id": "6_17740504",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -91723,7 +91723,7 @@
       ]
     },
     {
-      "trip_id": "6_17712323",
+      "trip_id": "6_17740505",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -91992,7 +91992,7 @@
       ]
     },
     {
-      "trip_id": "6_17712324",
+      "trip_id": "6_17740506",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -92261,7 +92261,7 @@
       ]
     },
     {
-      "trip_id": "6_17712325",
+      "trip_id": "6_17740507",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -92575,7 +92575,7 @@
       ]
     },
     {
-      "trip_id": "6_17712326",
+      "trip_id": "6_17740508",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -92889,7 +92889,7 @@
       ]
     },
     {
-      "trip_id": "6_17712327",
+      "trip_id": "6_17740509",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -93203,7 +93203,7 @@
       ]
     },
     {
-      "trip_id": "6_17712328",
+      "trip_id": "6_17740510",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -93517,7 +93517,7 @@
       ]
     },
     {
-      "trip_id": "6_17712329",
+      "trip_id": "6_17740511",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -93831,7 +93831,7 @@
       ]
     },
     {
-      "trip_id": "6_17712330",
+      "trip_id": "6_17740512",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -94145,7 +94145,7 @@
       ]
     },
     {
-      "trip_id": "6_17712331",
+      "trip_id": "6_17740513",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -94459,7 +94459,7 @@
       ]
     },
     {
-      "trip_id": "6_17712332",
+      "trip_id": "6_17740514",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -94773,7 +94773,7 @@
       ]
     },
     {
-      "trip_id": "6_17712333",
+      "trip_id": "6_17740515",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -95087,7 +95087,7 @@
       ]
     },
     {
-      "trip_id": "6_17712334",
+      "trip_id": "6_17740516",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -95401,7 +95401,7 @@
       ]
     },
     {
-      "trip_id": "6_17712335",
+      "trip_id": "6_17740517",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -95715,7 +95715,7 @@
       ]
     },
     {
-      "trip_id": "6_17712336",
+      "trip_id": "6_17740518",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -95858,7 +95858,7 @@
       ]
     },
     {
-      "trip_id": "6_17712337",
+      "trip_id": "6_17740519",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -96010,7 +96010,7 @@
       ]
     },
     {
-      "trip_id": "6_17712338",
+      "trip_id": "6_17740520",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -96324,7 +96324,7 @@
       ]
     },
     {
-      "trip_id": "6_17712339",
+      "trip_id": "6_17740521",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -96638,7 +96638,7 @@
       ]
     },
     {
-      "trip_id": "6_17712340",
+      "trip_id": "6_17740522",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -96952,7 +96952,7 @@
       ]
     },
     {
-      "trip_id": "6_17712341",
+      "trip_id": "6_17740523",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -97266,7 +97266,7 @@
       ]
     },
     {
-      "trip_id": "6_17712342",
+      "trip_id": "6_17740524",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -97580,7 +97580,7 @@
       ]
     },
     {
-      "trip_id": "6_17712343",
+      "trip_id": "6_17740525",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -97894,7 +97894,7 @@
       ]
     },
     {
-      "trip_id": "6_17712344",
+      "trip_id": "6_17740526",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -98208,7 +98208,7 @@
       ]
     },
     {
-      "trip_id": "6_17712345",
+      "trip_id": "6_17740527",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -98522,7 +98522,7 @@
       ]
     },
     {
-      "trip_id": "6_17712346",
+      "trip_id": "6_17740528",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -98836,7 +98836,7 @@
       ]
     },
     {
-      "trip_id": "6_17712347",
+      "trip_id": "6_17740529",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -99150,7 +99150,7 @@
       ]
     },
     {
-      "trip_id": "6_17712348",
+      "trip_id": "6_17740530",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -99464,7 +99464,7 @@
       ]
     },
     {
-      "trip_id": "6_17712349",
+      "trip_id": "6_17740531",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -99778,7 +99778,7 @@
       ]
     },
     {
-      "trip_id": "6_17712350",
+      "trip_id": "6_17740532",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -100092,7 +100092,7 @@
       ]
     },
     {
-      "trip_id": "6_17712351",
+      "trip_id": "6_17740533",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -100361,7 +100361,7 @@
       ]
     },
     {
-      "trip_id": "6_17712352",
+      "trip_id": "6_17740534",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -100630,7 +100630,7 @@
       ]
     },
     {
-      "trip_id": "6_17712353",
+      "trip_id": "6_17740535",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -100944,7 +100944,7 @@
       ]
     },
     {
-      "trip_id": "6_17712354",
+      "trip_id": "6_17740536",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -101258,7 +101258,7 @@
       ]
     },
     {
-      "trip_id": "6_17712355",
+      "trip_id": "6_17740537",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -101572,7 +101572,7 @@
       ]
     },
     {
-      "trip_id": "6_17712356",
+      "trip_id": "6_17740538",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -101886,7 +101886,7 @@
       ]
     },
     {
-      "trip_id": "6_17712357",
+      "trip_id": "6_17740539",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -102200,7 +102200,7 @@
       ]
     },
     {
-      "trip_id": "6_17712358",
+      "trip_id": "6_17740540",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -102514,7 +102514,7 @@
       ]
     },
     {
-      "trip_id": "6_17712359",
+      "trip_id": "6_17740541",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -102828,7 +102828,7 @@
       ]
     },
     {
-      "trip_id": "6_17712360",
+      "trip_id": "6_17740542",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -103142,7 +103142,7 @@
       ]
     },
     {
-      "trip_id": "6_17712361",
+      "trip_id": "6_17740543",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -103456,7 +103456,7 @@
       ]
     },
     {
-      "trip_id": "6_17712362",
+      "trip_id": "6_17740544",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -103770,7 +103770,7 @@
       ]
     },
     {
-      "trip_id": "6_17712363",
+      "trip_id": "6_17740545",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -104084,7 +104084,7 @@
       ]
     },
     {
-      "trip_id": "6_17712364",
+      "trip_id": "6_17740546",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -104398,7 +104398,7 @@
       ]
     },
     {
-      "trip_id": "6_17712365",
+      "trip_id": "6_17740547",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -104712,7 +104712,7 @@
       ]
     },
     {
-      "trip_id": "6_17712366",
+      "trip_id": "6_17740548",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -104855,7 +104855,7 @@
       ]
     },
     {
-      "trip_id": "6_17712367",
+      "trip_id": "6_17740549",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -105124,7 +105124,7 @@
       ]
     },
     {
-      "trip_id": "6_17712368",
+      "trip_id": "6_17740550",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -105438,7 +105438,7 @@
       ]
     },
     {
-      "trip_id": "6_17712369",
+      "trip_id": "6_17740551",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -105752,7 +105752,7 @@
       ]
     },
     {
-      "trip_id": "6_17712370",
+      "trip_id": "6_17740552",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -106066,7 +106066,7 @@
       ]
     },
     {
-      "trip_id": "6_17712371",
+      "trip_id": "6_17740553",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -106380,7 +106380,7 @@
       ]
     },
     {
-      "trip_id": "6_17712372",
+      "trip_id": "6_17740554",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -106694,7 +106694,7 @@
       ]
     },
     {
-      "trip_id": "6_17712373",
+      "trip_id": "6_17740555",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -107008,7 +107008,7 @@
       ]
     },
     {
-      "trip_id": "6_17712374",
+      "trip_id": "6_17740556",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -107322,7 +107322,7 @@
       ]
     },
     {
-      "trip_id": "6_17712375",
+      "trip_id": "6_17740557",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -107636,7 +107636,7 @@
       ]
     },
     {
-      "trip_id": "6_17712376",
+      "trip_id": "6_17740558",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -107950,7 +107950,7 @@
       ]
     },
     {
-      "trip_id": "6_17712377",
+      "trip_id": "6_17740559",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -108264,7 +108264,7 @@
       ]
     },
     {
-      "trip_id": "6_17712378",
+      "trip_id": "6_17740560",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -108533,7 +108533,7 @@
       ]
     },
     {
-      "trip_id": "6_17712379",
+      "trip_id": "6_17740561",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -108685,7 +108685,7 @@
       ]
     },
     {
-      "trip_id": "6_17712380",
+      "trip_id": "6_17740562",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -108999,7 +108999,7 @@
       ]
     },
     {
-      "trip_id": "6_17712381",
+      "trip_id": "6_17740563",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -109313,7 +109313,7 @@
       ]
     },
     {
-      "trip_id": "6_17712382",
+      "trip_id": "6_17740564",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -109627,7 +109627,7 @@
       ]
     },
     {
-      "trip_id": "6_17712383",
+      "trip_id": "6_17740565",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -109941,7 +109941,7 @@
       ]
     },
     {
-      "trip_id": "6_17712384",
+      "trip_id": "6_17740566",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -110255,7 +110255,7 @@
       ]
     },
     {
-      "trip_id": "6_17712385",
+      "trip_id": "6_17740567",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -110569,7 +110569,7 @@
       ]
     },
     {
-      "trip_id": "6_17712386",
+      "trip_id": "6_17740568",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -110883,7 +110883,7 @@
       ]
     },
     {
-      "trip_id": "6_17712387",
+      "trip_id": "6_17740569",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -111197,7 +111197,7 @@
       ]
     },
     {
-      "trip_id": "6_17712388",
+      "trip_id": "6_17740570",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -111511,7 +111511,7 @@
       ]
     },
     {
-      "trip_id": "6_17712389",
+      "trip_id": "6_17740571",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -111825,7 +111825,7 @@
       ]
     },
     {
-      "trip_id": "6_17712390",
+      "trip_id": "6_17740572",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -112139,7 +112139,7 @@
       ]
     },
     {
-      "trip_id": "6_17712391",
+      "trip_id": "6_17740573",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -112453,7 +112453,7 @@
       ]
     },
     {
-      "trip_id": "6_17712392",
+      "trip_id": "6_17740574",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -112596,7 +112596,7 @@
       ]
     },
     {
-      "trip_id": "6_17712393",
+      "trip_id": "6_17740575",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -112748,7 +112748,7 @@
       ]
     },
     {
-      "trip_id": "6_17712394",
+      "trip_id": "6_17740576",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -113062,7 +113062,7 @@
       ]
     },
     {
-      "trip_id": "6_17712395",
+      "trip_id": "6_17740577",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -113376,7 +113376,7 @@
       ]
     },
     {
-      "trip_id": "6_17712396",
+      "trip_id": "6_17740578",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -113690,7 +113690,7 @@
       ]
     },
     {
-      "trip_id": "6_17712397",
+      "trip_id": "6_17740579",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -114004,7 +114004,7 @@
       ]
     },
     {
-      "trip_id": "6_17712398",
+      "trip_id": "6_17740580",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -114318,7 +114318,7 @@
       ]
     },
     {
-      "trip_id": "6_17712399",
+      "trip_id": "6_17740581",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -114632,7 +114632,7 @@
       ]
     },
     {
-      "trip_id": "6_17712400",
+      "trip_id": "6_17740582",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -114946,7 +114946,7 @@
       ]
     },
     {
-      "trip_id": "6_17712401",
+      "trip_id": "6_17740583",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -115260,7 +115260,7 @@
       ]
     },
     {
-      "trip_id": "6_17712402",
+      "trip_id": "6_17740584",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -115574,7 +115574,7 @@
       ]
     },
     {
-      "trip_id": "6_17712403",
+      "trip_id": "6_17740585",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -115888,7 +115888,7 @@
       ]
     },
     {
-      "trip_id": "6_17712404",
+      "trip_id": "6_17740586",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -116202,7 +116202,7 @@
       ]
     },
     {
-      "trip_id": "6_17712405",
+      "trip_id": "6_17740587",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -116516,7 +116516,7 @@
       ]
     },
     {
-      "trip_id": "6_17712406",
+      "trip_id": "6_17740588",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -116830,7 +116830,7 @@
       ]
     },
     {
-      "trip_id": "6_17712407",
+      "trip_id": "6_17740589",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -117144,7 +117144,7 @@
       ]
     },
     {
-      "trip_id": "6_17712408",
+      "trip_id": "6_17740590",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -117287,7 +117287,7 @@
       ]
     },
     {
-      "trip_id": "6_17712409",
+      "trip_id": "6_17740591",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -117556,7 +117556,7 @@
       ]
     },
     {
-      "trip_id": "6_17712410",
+      "trip_id": "6_17740592",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -117870,7 +117870,7 @@
       ]
     },
     {
-      "trip_id": "6_17712411",
+      "trip_id": "6_17740593",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -118184,7 +118184,7 @@
       ]
     },
     {
-      "trip_id": "6_17712412",
+      "trip_id": "6_17740594",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -118498,7 +118498,7 @@
       ]
     },
     {
-      "trip_id": "6_17712413",
+      "trip_id": "6_17740595",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -118812,7 +118812,7 @@
       ]
     },
     {
-      "trip_id": "6_17712414",
+      "trip_id": "6_17740596",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -119126,7 +119126,7 @@
       ]
     },
     {
-      "trip_id": "6_17712415",
+      "trip_id": "6_17740597",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -119440,7 +119440,7 @@
       ]
     },
     {
-      "trip_id": "6_17712416",
+      "trip_id": "6_17740598",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -119754,7 +119754,7 @@
       ]
     },
     {
-      "trip_id": "6_17712417",
+      "trip_id": "6_17740599",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -120068,7 +120068,7 @@
       ]
     },
     {
-      "trip_id": "6_17712418",
+      "trip_id": "6_17740600",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -120382,7 +120382,7 @@
       ]
     },
     {
-      "trip_id": "6_17712419",
+      "trip_id": "6_17740601",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -120696,7 +120696,7 @@
       ]
     },
     {
-      "trip_id": "6_17712420",
+      "trip_id": "6_17740602",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -120965,7 +120965,7 @@
       ]
     },
     {
-      "trip_id": "6_17712421",
+      "trip_id": "6_17740603",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -121117,7 +121117,7 @@
       ]
     },
     {
-      "trip_id": "6_17712422",
+      "trip_id": "6_17740604",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -121431,7 +121431,7 @@
       ]
     },
     {
-      "trip_id": "6_17712423",
+      "trip_id": "6_17740605",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -121745,7 +121745,7 @@
       ]
     },
     {
-      "trip_id": "6_17712424",
+      "trip_id": "6_17740606",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -122059,7 +122059,7 @@
       ]
     },
     {
-      "trip_id": "6_17712425",
+      "trip_id": "6_17740607",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -122373,7 +122373,7 @@
       ]
     },
     {
-      "trip_id": "6_17712426",
+      "trip_id": "6_17740608",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -122687,7 +122687,7 @@
       ]
     },
     {
-      "trip_id": "6_17712427",
+      "trip_id": "6_17740609",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -123001,7 +123001,7 @@
       ]
     },
     {
-      "trip_id": "6_17712428",
+      "trip_id": "6_17740610",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -123315,7 +123315,7 @@
       ]
     },
     {
-      "trip_id": "6_17712429",
+      "trip_id": "6_17740611",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -123629,7 +123629,7 @@
       ]
     },
     {
-      "trip_id": "6_17712430",
+      "trip_id": "6_17740612",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -123943,7 +123943,7 @@
       ]
     },
     {
-      "trip_id": "6_17712431",
+      "trip_id": "6_17740613",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -124257,7 +124257,7 @@
       ]
     },
     {
-      "trip_id": "6_17712432",
+      "trip_id": "6_17740614",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -124571,7 +124571,7 @@
       ]
     },
     {
-      "trip_id": "6_17712433",
+      "trip_id": "6_17740615",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -124885,7 +124885,7 @@
       ]
     },
     {
-      "trip_id": "6_17712434",
+      "trip_id": "6_17740616",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -125028,7 +125028,7 @@
       ]
     },
     {
-      "trip_id": "6_17713829",
+      "trip_id": "6_17742009",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -125180,7 +125180,7 @@
       ]
     },
     {
-      "trip_id": "6_17713830",
+      "trip_id": "6_17742010",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -125494,7 +125494,7 @@
       ]
     },
     {
-      "trip_id": "6_17713838",
+      "trip_id": "6_17742018",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -125646,7 +125646,7 @@
       ]
     },
     {
-      "trip_id": "6_17713839",
+      "trip_id": "6_17742019",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "6",
@@ -125960,7 +125960,7 @@
       ]
     },
     {
-      "trip_id": "8_17719107",
+      "trip_id": "8_17747292",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -126112,7 +126112,7 @@
       ]
     },
     {
-      "trip_id": "8_17719108",
+      "trip_id": "8_17747293",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -126426,7 +126426,7 @@
       ]
     },
     {
-      "trip_id": "8_17719109",
+      "trip_id": "8_17747294",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -126740,7 +126740,7 @@
       ]
     },
     {
-      "trip_id": "8_17719110",
+      "trip_id": "8_17747295",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -127054,7 +127054,7 @@
       ]
     },
     {
-      "trip_id": "8_17719111",
+      "trip_id": "8_17747296",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -127368,7 +127368,7 @@
       ]
     },
     {
-      "trip_id": "8_17719112",
+      "trip_id": "8_17747297",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -127682,7 +127682,7 @@
       ]
     },
     {
-      "trip_id": "8_17719113",
+      "trip_id": "8_17747298",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -127996,7 +127996,7 @@
       ]
     },
     {
-      "trip_id": "8_17719114",
+      "trip_id": "8_17747299",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -128310,7 +128310,7 @@
       ]
     },
     {
-      "trip_id": "8_17719115",
+      "trip_id": "8_17747300",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -128624,7 +128624,7 @@
       ]
     },
     {
-      "trip_id": "8_17719116",
+      "trip_id": "8_17747301",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -128938,7 +128938,7 @@
       ]
     },
     {
-      "trip_id": "8_17719117",
+      "trip_id": "8_17747302",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -129252,7 +129252,7 @@
       ]
     },
     {
-      "trip_id": "8_17719118",
+      "trip_id": "8_17747303",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -129566,7 +129566,7 @@
       ]
     },
     {
-      "trip_id": "8_17719119",
+      "trip_id": "8_17747304",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -129880,7 +129880,7 @@
       ]
     },
     {
-      "trip_id": "8_17719120",
+      "trip_id": "8_17747305",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -130194,7 +130194,7 @@
       ]
     },
     {
-      "trip_id": "8_17719121",
+      "trip_id": "8_17747306",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -130508,7 +130508,7 @@
       ]
     },
     {
-      "trip_id": "8_17719122",
+      "trip_id": "8_17747307",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -130651,7 +130651,7 @@
       ]
     },
     {
-      "trip_id": "8_17719125",
+      "trip_id": "8_17747310",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -130965,7 +130965,7 @@
       ]
     },
     {
-      "trip_id": "8_17719126",
+      "trip_id": "8_17747311",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -131279,7 +131279,7 @@
       ]
     },
     {
-      "trip_id": "8_17719127",
+      "trip_id": "8_17747312",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -131593,7 +131593,7 @@
       ]
     },
     {
-      "trip_id": "8_17719128",
+      "trip_id": "8_17747313",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -131907,7 +131907,7 @@
       ]
     },
     {
-      "trip_id": "8_17719129",
+      "trip_id": "8_17747314",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -132221,7 +132221,7 @@
       ]
     },
     {
-      "trip_id": "8_17719130",
+      "trip_id": "8_17747315",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -132535,7 +132535,7 @@
       ]
     },
     {
-      "trip_id": "8_17719131",
+      "trip_id": "8_17747316",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -132849,7 +132849,7 @@
       ]
     },
     {
-      "trip_id": "8_17719132",
+      "trip_id": "8_17747317",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -133163,7 +133163,7 @@
       ]
     },
     {
-      "trip_id": "8_17719133",
+      "trip_id": "8_17747318",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -133477,7 +133477,7 @@
       ]
     },
     {
-      "trip_id": "8_17719134",
+      "trip_id": "8_17747319",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -133620,7 +133620,7 @@
       ]
     },
     {
-      "trip_id": "8_17719136",
+      "trip_id": "8_17747321",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -133691,7 +133691,7 @@
       ]
     },
     {
-      "trip_id": "8_17719137",
+      "trip_id": "8_17747322",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -134005,7 +134005,7 @@
       ]
     },
     {
-      "trip_id": "8_17719138",
+      "trip_id": "8_17747323",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -134319,7 +134319,7 @@
       ]
     },
     {
-      "trip_id": "8_17719139",
+      "trip_id": "8_17747324",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -134633,7 +134633,7 @@
       ]
     },
     {
-      "trip_id": "8_17719140",
+      "trip_id": "8_17747325",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -134947,7 +134947,7 @@
       ]
     },
     {
-      "trip_id": "8_17719141",
+      "trip_id": "8_17747326",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -135261,7 +135261,7 @@
       ]
     },
     {
-      "trip_id": "8_17719142",
+      "trip_id": "8_17747327",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -135575,7 +135575,7 @@
       ]
     },
     {
-      "trip_id": "8_17719143",
+      "trip_id": "8_17747328",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -135889,7 +135889,7 @@
       ]
     },
     {
-      "trip_id": "8_17719144",
+      "trip_id": "8_17747329",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -136203,7 +136203,7 @@
       ]
     },
     {
-      "trip_id": "8_17719145",
+      "trip_id": "8_17747330",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -136517,7 +136517,7 @@
       ]
     },
     {
-      "trip_id": "8_17719146",
+      "trip_id": "8_17747331",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -136831,7 +136831,7 @@
       ]
     },
     {
-      "trip_id": "8_17719147",
+      "trip_id": "8_17747332",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -137145,7 +137145,7 @@
       ]
     },
     {
-      "trip_id": "8_17719148",
+      "trip_id": "8_17747333",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -137459,7 +137459,7 @@
       ]
     },
     {
-      "trip_id": "8_17719149",
+      "trip_id": "8_17747334",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -137728,7 +137728,7 @@
       ]
     },
     {
-      "trip_id": "8_17719150",
+      "trip_id": "8_17747335",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -137997,7 +137997,7 @@
       ]
     },
     {
-      "trip_id": "8_17719151",
+      "trip_id": "8_17747336",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -138311,7 +138311,7 @@
       ]
     },
     {
-      "trip_id": "8_17719152",
+      "trip_id": "8_17747337",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -138625,7 +138625,7 @@
       ]
     },
     {
-      "trip_id": "8_17719153",
+      "trip_id": "8_17747338",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -138939,7 +138939,7 @@
       ]
     },
     {
-      "trip_id": "8_17719154",
+      "trip_id": "8_17747339",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -139253,7 +139253,7 @@
       ]
     },
     {
-      "trip_id": "8_17719155",
+      "trip_id": "8_17747340",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -139567,7 +139567,7 @@
       ]
     },
     {
-      "trip_id": "8_17719156",
+      "trip_id": "8_17747341",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -139881,7 +139881,7 @@
       ]
     },
     {
-      "trip_id": "8_17719157",
+      "trip_id": "8_17747342",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -140195,7 +140195,7 @@
       ]
     },
     {
-      "trip_id": "8_17719158",
+      "trip_id": "8_17747343",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -140509,7 +140509,7 @@
       ]
     },
     {
-      "trip_id": "8_17719159",
+      "trip_id": "8_17747344",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -140823,7 +140823,7 @@
       ]
     },
     {
-      "trip_id": "8_17719160",
+      "trip_id": "8_17747345",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -141137,7 +141137,7 @@
       ]
     },
     {
-      "trip_id": "8_17719161",
+      "trip_id": "8_17747346",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -141451,7 +141451,7 @@
       ]
     },
     {
-      "trip_id": "8_17719162",
+      "trip_id": "8_17747347",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -141594,7 +141594,7 @@
       ]
     },
     {
-      "trip_id": "8_17719163",
+      "trip_id": "8_17747348",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -141746,7 +141746,7 @@
       ]
     },
     {
-      "trip_id": "8_17719164",
+      "trip_id": "8_17747349",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -142060,7 +142060,7 @@
       ]
     },
     {
-      "trip_id": "8_17719165",
+      "trip_id": "8_17747350",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -142374,7 +142374,7 @@
       ]
     },
     {
-      "trip_id": "8_17719166",
+      "trip_id": "8_17747351",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -142688,7 +142688,7 @@
       ]
     },
     {
-      "trip_id": "8_17719167",
+      "trip_id": "8_17747352",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -143002,7 +143002,7 @@
       ]
     },
     {
-      "trip_id": "8_17719168",
+      "trip_id": "8_17747353",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -143316,7 +143316,7 @@
       ]
     },
     {
-      "trip_id": "8_17719169",
+      "trip_id": "8_17747354",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -143630,7 +143630,7 @@
       ]
     },
     {
-      "trip_id": "8_17719170",
+      "trip_id": "8_17747355",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -143944,7 +143944,7 @@
       ]
     },
     {
-      "trip_id": "8_17719171",
+      "trip_id": "8_17747356",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -144258,7 +144258,7 @@
       ]
     },
     {
-      "trip_id": "8_17719172",
+      "trip_id": "8_17747357",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -144572,7 +144572,7 @@
       ]
     },
     {
-      "trip_id": "8_17719173",
+      "trip_id": "8_17747358",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -144886,7 +144886,7 @@
       ]
     },
     {
-      "trip_id": "8_17719174",
+      "trip_id": "8_17747359",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -145200,7 +145200,7 @@
       ]
     },
     {
-      "trip_id": "8_17719175",
+      "trip_id": "8_17747360",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -145514,7 +145514,7 @@
       ]
     },
     {
-      "trip_id": "8_17719176",
+      "trip_id": "8_17747361",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -145828,7 +145828,7 @@
       ]
     },
     {
-      "trip_id": "8_17719177",
+      "trip_id": "8_17747362",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -146097,7 +146097,7 @@
       ]
     },
     {
-      "trip_id": "8_17719178",
+      "trip_id": "8_17747363",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -146366,7 +146366,7 @@
       ]
     },
     {
-      "trip_id": "8_17719179",
+      "trip_id": "8_17747364",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -146680,7 +146680,7 @@
       ]
     },
     {
-      "trip_id": "8_17719180",
+      "trip_id": "8_17747365",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -146994,7 +146994,7 @@
       ]
     },
     {
-      "trip_id": "8_17719181",
+      "trip_id": "8_17747366",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -147308,7 +147308,7 @@
       ]
     },
     {
-      "trip_id": "8_17719182",
+      "trip_id": "8_17747367",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -147622,7 +147622,7 @@
       ]
     },
     {
-      "trip_id": "8_17719183",
+      "trip_id": "8_17747368",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -147936,7 +147936,7 @@
       ]
     },
     {
-      "trip_id": "8_17719184",
+      "trip_id": "8_17747369",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -148250,7 +148250,7 @@
       ]
     },
     {
-      "trip_id": "8_17719185",
+      "trip_id": "8_17747370",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -148564,7 +148564,7 @@
       ]
     },
     {
-      "trip_id": "8_17719186",
+      "trip_id": "8_17747371",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -148878,7 +148878,7 @@
       ]
     },
     {
-      "trip_id": "8_17719187",
+      "trip_id": "8_17747372",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -149192,7 +149192,7 @@
       ]
     },
     {
-      "trip_id": "8_17719188",
+      "trip_id": "8_17747373",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -149506,7 +149506,7 @@
       ]
     },
     {
-      "trip_id": "8_17719189",
+      "trip_id": "8_17747374",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -149820,7 +149820,7 @@
       ]
     },
     {
-      "trip_id": "8_17719190",
+      "trip_id": "8_17747375",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -150134,7 +150134,7 @@
       ]
     },
     {
-      "trip_id": "8_17719191",
+      "trip_id": "8_17747376",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -150448,7 +150448,7 @@
       ]
     },
     {
-      "trip_id": "8_17719192",
+      "trip_id": "8_17747377",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -150591,7 +150591,7 @@
       ]
     },
     {
-      "trip_id": "8_17719193",
+      "trip_id": "8_17747378",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -150860,7 +150860,7 @@
       ]
     },
     {
-      "trip_id": "8_17719194",
+      "trip_id": "8_17747379",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -151174,7 +151174,7 @@
       ]
     },
     {
-      "trip_id": "8_17719195",
+      "trip_id": "8_17747380",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -151488,7 +151488,7 @@
       ]
     },
     {
-      "trip_id": "8_17719196",
+      "trip_id": "8_17747381",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -151802,7 +151802,7 @@
       ]
     },
     {
-      "trip_id": "8_17719197",
+      "trip_id": "8_17747382",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -152116,7 +152116,7 @@
       ]
     },
     {
-      "trip_id": "8_17719198",
+      "trip_id": "8_17747383",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -152430,7 +152430,7 @@
       ]
     },
     {
-      "trip_id": "8_17719199",
+      "trip_id": "8_17747384",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -152744,7 +152744,7 @@
       ]
     },
     {
-      "trip_id": "8_17719200",
+      "trip_id": "8_17747385",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -153058,7 +153058,7 @@
       ]
     },
     {
-      "trip_id": "8_17719201",
+      "trip_id": "8_17747386",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -153372,7 +153372,7 @@
       ]
     },
     {
-      "trip_id": "8_17719202",
+      "trip_id": "8_17747387",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -153686,7 +153686,7 @@
       ]
     },
     {
-      "trip_id": "8_17719203",
+      "trip_id": "8_17747388",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -154000,7 +154000,7 @@
       ]
     },
     {
-      "trip_id": "8_17719204",
+      "trip_id": "8_17747389",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -154269,7 +154269,7 @@
       ]
     },
     {
-      "trip_id": "8_17719205",
+      "trip_id": "8_17747390",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -154421,7 +154421,7 @@
       ]
     },
     {
-      "trip_id": "8_17719206",
+      "trip_id": "8_17747391",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -154735,7 +154735,7 @@
       ]
     },
     {
-      "trip_id": "8_17719207",
+      "trip_id": "8_17747392",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -155049,7 +155049,7 @@
       ]
     },
     {
-      "trip_id": "8_17719208",
+      "trip_id": "8_17747393",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -155363,7 +155363,7 @@
       ]
     },
     {
-      "trip_id": "8_17719209",
+      "trip_id": "8_17747394",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -155677,7 +155677,7 @@
       ]
     },
     {
-      "trip_id": "8_17719210",
+      "trip_id": "8_17747395",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -155991,7 +155991,7 @@
       ]
     },
     {
-      "trip_id": "8_17719211",
+      "trip_id": "8_17747396",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -156305,7 +156305,7 @@
       ]
     },
     {
-      "trip_id": "8_17719212",
+      "trip_id": "8_17747397",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -156619,7 +156619,7 @@
       ]
     },
     {
-      "trip_id": "8_17719213",
+      "trip_id": "8_17747398",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -156933,7 +156933,7 @@
       ]
     },
     {
-      "trip_id": "8_17719214",
+      "trip_id": "8_17747399",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -157247,7 +157247,7 @@
       ]
     },
     {
-      "trip_id": "8_17719215",
+      "trip_id": "8_17747400",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -157561,7 +157561,7 @@
       ]
     },
     {
-      "trip_id": "8_17719216",
+      "trip_id": "8_17747401",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -157875,7 +157875,7 @@
       ]
     },
     {
-      "trip_id": "8_17719217",
+      "trip_id": "8_17747402",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -158189,7 +158189,7 @@
       ]
     },
     {
-      "trip_id": "8_17719218",
+      "trip_id": "8_17747403",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -158332,7 +158332,7 @@
       ]
     },
     {
-      "trip_id": "8_17719219",
+      "trip_id": "8_17747404",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -158484,7 +158484,7 @@
       ]
     },
     {
-      "trip_id": "8_17719220",
+      "trip_id": "8_17747405",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -158798,7 +158798,7 @@
       ]
     },
     {
-      "trip_id": "8_17719221",
+      "trip_id": "8_17747406",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -159112,7 +159112,7 @@
       ]
     },
     {
-      "trip_id": "8_17719222",
+      "trip_id": "8_17747407",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -159426,7 +159426,7 @@
       ]
     },
     {
-      "trip_id": "8_17719223",
+      "trip_id": "8_17747408",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -159740,7 +159740,7 @@
       ]
     },
     {
-      "trip_id": "8_17719224",
+      "trip_id": "8_17747409",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -160054,7 +160054,7 @@
       ]
     },
     {
-      "trip_id": "8_17719225",
+      "trip_id": "8_17747410",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -160368,7 +160368,7 @@
       ]
     },
     {
-      "trip_id": "8_17719226",
+      "trip_id": "8_17747411",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -160682,7 +160682,7 @@
       ]
     },
     {
-      "trip_id": "8_17719227",
+      "trip_id": "8_17747412",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -160996,7 +160996,7 @@
       ]
     },
     {
-      "trip_id": "8_17719228",
+      "trip_id": "8_17747413",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -161310,7 +161310,7 @@
       ]
     },
     {
-      "trip_id": "8_17719229",
+      "trip_id": "8_17747414",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -161624,7 +161624,7 @@
       ]
     },
     {
-      "trip_id": "8_17719230",
+      "trip_id": "8_17747415",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -161938,7 +161938,7 @@
       ]
     },
     {
-      "trip_id": "8_17719231",
+      "trip_id": "8_17747416",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -162252,7 +162252,7 @@
       ]
     },
     {
-      "trip_id": "8_17719232",
+      "trip_id": "8_17747417",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -162566,7 +162566,7 @@
       ]
     },
     {
-      "trip_id": "8_17719233",
+      "trip_id": "8_17747418",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -162880,7 +162880,7 @@
       ]
     },
     {
-      "trip_id": "8_17719234",
+      "trip_id": "8_17747419",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -163023,7 +163023,7 @@
       ]
     },
     {
-      "trip_id": "8_17719235",
+      "trip_id": "8_17747420",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -163292,7 +163292,7 @@
       ]
     },
     {
-      "trip_id": "8_17719236",
+      "trip_id": "8_17747421",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -163606,7 +163606,7 @@
       ]
     },
     {
-      "trip_id": "8_17719237",
+      "trip_id": "8_17747422",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -163920,7 +163920,7 @@
       ]
     },
     {
-      "trip_id": "8_17719238",
+      "trip_id": "8_17747423",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -164234,7 +164234,7 @@
       ]
     },
     {
-      "trip_id": "8_17719239",
+      "trip_id": "8_17747424",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -164548,7 +164548,7 @@
       ]
     },
     {
-      "trip_id": "8_17719240",
+      "trip_id": "8_17747425",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -164862,7 +164862,7 @@
       ]
     },
     {
-      "trip_id": "8_17719241",
+      "trip_id": "8_17747426",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -165176,7 +165176,7 @@
       ]
     },
     {
-      "trip_id": "8_17719242",
+      "trip_id": "8_17747427",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -165490,7 +165490,7 @@
       ]
     },
     {
-      "trip_id": "8_17719243",
+      "trip_id": "8_17747428",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -165804,7 +165804,7 @@
       ]
     },
     {
-      "trip_id": "8_17719244",
+      "trip_id": "8_17747429",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -166118,7 +166118,7 @@
       ]
     },
     {
-      "trip_id": "8_17719245",
+      "trip_id": "8_17747430",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -166432,7 +166432,7 @@
       ]
     },
     {
-      "trip_id": "8_17719246",
+      "trip_id": "8_17747431",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -166701,7 +166701,7 @@
       ]
     },
     {
-      "trip_id": "8_17719247",
+      "trip_id": "8_17747432",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -166853,7 +166853,7 @@
       ]
     },
     {
-      "trip_id": "8_17719248",
+      "trip_id": "8_17747433",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -167167,7 +167167,7 @@
       ]
     },
     {
-      "trip_id": "8_17719249",
+      "trip_id": "8_17747434",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -167481,7 +167481,7 @@
       ]
     },
     {
-      "trip_id": "8_17719250",
+      "trip_id": "8_17747435",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -167795,7 +167795,7 @@
       ]
     },
     {
-      "trip_id": "8_17719251",
+      "trip_id": "8_17747436",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -168109,7 +168109,7 @@
       ]
     },
     {
-      "trip_id": "8_17719252",
+      "trip_id": "8_17747437",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -168423,7 +168423,7 @@
       ]
     },
     {
-      "trip_id": "8_17719253",
+      "trip_id": "8_17747438",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -168737,7 +168737,7 @@
       ]
     },
     {
-      "trip_id": "8_17719254",
+      "trip_id": "8_17747439",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -169051,7 +169051,7 @@
       ]
     },
     {
-      "trip_id": "8_17719255",
+      "trip_id": "8_17747440",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -169365,7 +169365,7 @@
       ]
     },
     {
-      "trip_id": "8_17719256",
+      "trip_id": "8_17747441",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -169679,7 +169679,7 @@
       ]
     },
     {
-      "trip_id": "8_17719257",
+      "trip_id": "8_17747442",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -169993,7 +169993,7 @@
       ]
     },
     {
-      "trip_id": "8_17719258",
+      "trip_id": "8_17747443",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -170307,7 +170307,7 @@
       ]
     },
     {
-      "trip_id": "8_17719259",
+      "trip_id": "8_17747444",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -170621,7 +170621,7 @@
       ]
     },
     {
-      "trip_id": "8_17719260",
+      "trip_id": "8_17747445",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -170764,7 +170764,7 @@
       ]
     },
     {
-      "trip_id": "8_17720660",
+      "trip_id": "8_17748843",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -170916,7 +170916,7 @@
       ]
     },
     {
-      "trip_id": "8_17720661",
+      "trip_id": "8_17748844",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",
@@ -171230,7 +171230,7 @@
       ]
     },
     {
-      "trip_id": "8_17720667",
+      "trip_id": "8_17748850",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -171382,7 +171382,7 @@
       ]
     },
     {
-      "trip_id": "8_17720668",
+      "trip_id": "8_17748851",
       "direction_id": "1",
       "headsign": "ZWYCIĘSKA",
       "service_id": "8",

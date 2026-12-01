@@ -2,7 +2,7 @@
   "line": "244",
   "trips": [
     {
-      "trip_id": "3_17699747",
+      "trip_id": "3_17727923",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -307,7 +307,7 @@
       ]
     },
     {
-      "trip_id": "3_17699748",
+      "trip_id": "3_17727924",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -576,7 +576,7 @@
       ]
     },
     {
-      "trip_id": "3_17699749",
+      "trip_id": "3_17727925",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -701,7 +701,7 @@
       ]
     },
     {
-      "trip_id": "3_17702812",
+      "trip_id": "3_17730988",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -1015,7 +1015,7 @@
       ]
     },
     {
-      "trip_id": "3_17702863",
+      "trip_id": "3_17731039",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -1284,7 +1284,7 @@
       ]
     },
     {
-      "trip_id": "3_17702864",
+      "trip_id": "3_17731040",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -1409,7 +1409,7 @@
       ]
     },
     {
-      "trip_id": "3_17702954",
+      "trip_id": "3_17731129",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -1678,7 +1678,7 @@
       ]
     },
     {
-      "trip_id": "3_17702955",
+      "trip_id": "3_17731130",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -1992,7 +1992,7 @@
       ]
     },
     {
-      "trip_id": "3_17702998",
+      "trip_id": "3_17731173",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -2306,7 +2306,7 @@
       ]
     },
     {
-      "trip_id": "3_17702999",
+      "trip_id": "3_17731174",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -2575,7 +2575,7 @@
       ]
     },
     {
-      "trip_id": "3_17703000",
+      "trip_id": "3_17731175",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -2889,7 +2889,7 @@
       ]
     },
     {
-      "trip_id": "3_17703001",
+      "trip_id": "3_17731176",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -3149,7 +3149,7 @@
       ]
     },
     {
-      "trip_id": "3_17703002",
+      "trip_id": "3_17731177",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -3454,7 +3454,7 @@
       ]
     },
     {
-      "trip_id": "3_17703003",
+      "trip_id": "3_17731178",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -3723,7 +3723,7 @@
       ]
     },
     {
-      "trip_id": "3_17703004",
+      "trip_id": "3_17731179",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -3848,7 +3848,7 @@
       ]
     },
     {
-      "trip_id": "3_17703008",
+      "trip_id": "3_17731183",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -4162,7 +4162,7 @@
       ]
     },
     {
-      "trip_id": "3_17703009",
+      "trip_id": "3_17731184",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -4422,7 +4422,7 @@
       ]
     },
     {
-      "trip_id": "3_17703010",
+      "trip_id": "3_17731185",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -4727,7 +4727,7 @@
       ]
     },
     {
-      "trip_id": "3_17703011",
+      "trip_id": "3_17731186",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "3",
@@ -4996,7 +4996,7 @@
       ]
     },
     {
-      "trip_id": "3_17703012",
+      "trip_id": "3_17731187",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -5310,7 +5310,7 @@
       ]
     },
     {
-      "trip_id": "3_17703177",
+      "trip_id": "3_17731351",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5489,7 +5489,7 @@
       ]
     },
     {
-      "trip_id": "4_17704304",
+      "trip_id": "4_17732484",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -5794,7 +5794,7 @@
       ]
     },
     {
-      "trip_id": "4_17704305",
+      "trip_id": "4_17732485",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -6063,7 +6063,7 @@
       ]
     },
     {
-      "trip_id": "4_17704306",
+      "trip_id": "4_17732486",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -6188,7 +6188,7 @@
       ]
     },
     {
-      "trip_id": "4_17707224",
+      "trip_id": "4_17735404",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -6502,7 +6502,7 @@
       ]
     },
     {
-      "trip_id": "4_17707275",
+      "trip_id": "4_17735455",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -6771,7 +6771,7 @@
       ]
     },
     {
-      "trip_id": "4_17707276",
+      "trip_id": "4_17735456",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -6896,7 +6896,7 @@
       ]
     },
     {
-      "trip_id": "4_17707366",
+      "trip_id": "4_17735545",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -7165,7 +7165,7 @@
       ]
     },
     {
-      "trip_id": "4_17707367",
+      "trip_id": "4_17735546",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -7479,7 +7479,7 @@
       ]
     },
     {
-      "trip_id": "4_17707410",
+      "trip_id": "4_17735589",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -7793,7 +7793,7 @@
       ]
     },
     {
-      "trip_id": "4_17707411",
+      "trip_id": "4_17735590",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -8062,7 +8062,7 @@
       ]
     },
     {
-      "trip_id": "4_17707412",
+      "trip_id": "4_17735591",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -8376,7 +8376,7 @@
       ]
     },
     {
-      "trip_id": "4_17707413",
+      "trip_id": "4_17735592",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -8636,7 +8636,7 @@
       ]
     },
     {
-      "trip_id": "4_17707414",
+      "trip_id": "4_17735593",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -8941,7 +8941,7 @@
       ]
     },
     {
-      "trip_id": "4_17707415",
+      "trip_id": "4_17735594",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -9210,7 +9210,7 @@
       ]
     },
     {
-      "trip_id": "4_17707416",
+      "trip_id": "4_17735595",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -9335,7 +9335,7 @@
       ]
     },
     {
-      "trip_id": "4_17707420",
+      "trip_id": "4_17735599",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -9649,7 +9649,7 @@
       ]
     },
     {
-      "trip_id": "4_17707421",
+      "trip_id": "4_17735600",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -9909,7 +9909,7 @@
       ]
     },
     {
-      "trip_id": "4_17707422",
+      "trip_id": "4_17735601",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -10214,7 +10214,7 @@
       ]
     },
     {
-      "trip_id": "4_17707423",
+      "trip_id": "4_17735602",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "4",
@@ -10483,7 +10483,7 @@
       ]
     },
     {
-      "trip_id": "4_17707424",
+      "trip_id": "4_17735603",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -10797,7 +10797,7 @@
       ]
     },
     {
-      "trip_id": "6_17709410",
+      "trip_id": "6_17737592",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -11111,7 +11111,7 @@
       ]
     },
     {
-      "trip_id": "6_17710175",
+      "trip_id": "6_17738357",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -11416,7 +11416,7 @@
       ]
     },
     {
-      "trip_id": "6_17710176",
+      "trip_id": "6_17738358",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -11685,7 +11685,7 @@
       ]
     },
     {
-      "trip_id": "6_17710177",
+      "trip_id": "6_17738359",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -11810,7 +11810,7 @@
       ]
     },
     {
-      "trip_id": "6_17713433",
+      "trip_id": "6_17741615",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -12079,7 +12079,7 @@
       ]
     },
     {
-      "trip_id": "6_17713434",
+      "trip_id": "6_17741616",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -12204,7 +12204,7 @@
       ]
     },
     {
-      "trip_id": "6_17713565",
+      "trip_id": "6_17741746",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -12473,7 +12473,7 @@
       ]
     },
     {
-      "trip_id": "6_17713566",
+      "trip_id": "6_17741747",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -12787,7 +12787,7 @@
       ]
     },
     {
-      "trip_id": "6_17713609",
+      "trip_id": "6_17741790",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -13101,7 +13101,7 @@
       ]
     },
     {
-      "trip_id": "6_17713610",
+      "trip_id": "6_17741791",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -13370,7 +13370,7 @@
       ]
     },
     {
-      "trip_id": "6_17713611",
+      "trip_id": "6_17741792",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -13684,7 +13684,7 @@
       ]
     },
     {
-      "trip_id": "6_17713612",
+      "trip_id": "6_17741793",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -13944,7 +13944,7 @@
       ]
     },
     {
-      "trip_id": "6_17713613",
+      "trip_id": "6_17741794",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -14249,7 +14249,7 @@
       ]
     },
     {
-      "trip_id": "6_17713614",
+      "trip_id": "6_17741795",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -14518,7 +14518,7 @@
       ]
     },
     {
-      "trip_id": "6_17713615",
+      "trip_id": "6_17741796",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -14643,7 +14643,7 @@
       ]
     },
     {
-      "trip_id": "6_17713619",
+      "trip_id": "6_17741800",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -14957,7 +14957,7 @@
       ]
     },
     {
-      "trip_id": "6_17713620",
+      "trip_id": "6_17741801",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -15217,7 +15217,7 @@
       ]
     },
     {
-      "trip_id": "6_17713621",
+      "trip_id": "6_17741802",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -15522,7 +15522,7 @@
       ]
     },
     {
-      "trip_id": "6_17713622",
+      "trip_id": "6_17741803",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "6",
@@ -15791,7 +15791,7 @@
       ]
     },
     {
-      "trip_id": "6_17713623",
+      "trip_id": "6_17741804",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -16105,7 +16105,7 @@
       ]
     },
     {
-      "trip_id": "8_17716236",
+      "trip_id": "8_17744421",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -16419,7 +16419,7 @@
       ]
     },
     {
-      "trip_id": "8_17717001",
+      "trip_id": "8_17745186",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -16724,7 +16724,7 @@
       ]
     },
     {
-      "trip_id": "8_17717002",
+      "trip_id": "8_17745187",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -16993,7 +16993,7 @@
       ]
     },
     {
-      "trip_id": "8_17717003",
+      "trip_id": "8_17745188",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -17118,7 +17118,7 @@
       ]
     },
     {
-      "trip_id": "8_17720259",
+      "trip_id": "8_17748444",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -17387,7 +17387,7 @@
       ]
     },
     {
-      "trip_id": "8_17720260",
+      "trip_id": "8_17748445",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -17512,7 +17512,7 @@
       ]
     },
     {
-      "trip_id": "8_17720391",
+      "trip_id": "8_17748575",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -17781,7 +17781,7 @@
       ]
     },
     {
-      "trip_id": "8_17720392",
+      "trip_id": "8_17748576",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -18095,7 +18095,7 @@
       ]
     },
     {
-      "trip_id": "8_17720435",
+      "trip_id": "8_17748619",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -18409,7 +18409,7 @@
       ]
     },
     {
-      "trip_id": "8_17720436",
+      "trip_id": "8_17748620",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -18678,7 +18678,7 @@
       ]
     },
     {
-      "trip_id": "8_17720437",
+      "trip_id": "8_17748621",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -18992,7 +18992,7 @@
       ]
     },
     {
-      "trip_id": "8_17720438",
+      "trip_id": "8_17748622",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -19252,7 +19252,7 @@
       ]
     },
     {
-      "trip_id": "8_17720439",
+      "trip_id": "8_17748623",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -19557,7 +19557,7 @@
       ]
     },
     {
-      "trip_id": "8_17720440",
+      "trip_id": "8_17748624",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -19826,7 +19826,7 @@
       ]
     },
     {
-      "trip_id": "8_17720441",
+      "trip_id": "8_17748625",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -19951,7 +19951,7 @@
       ]
     },
     {
-      "trip_id": "8_17720445",
+      "trip_id": "8_17748629",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -20265,7 +20265,7 @@
       ]
     },
     {
-      "trip_id": "8_17720446",
+      "trip_id": "8_17748630",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -20525,7 +20525,7 @@
       ]
     },
     {
-      "trip_id": "8_17720447",
+      "trip_id": "8_17748631",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -20830,7 +20830,7 @@
       ]
     },
     {
-      "trip_id": "8_17720448",
+      "trip_id": "8_17748632",
       "direction_id": "1",
       "headsign": "KMINKOWA",
       "service_id": "8",
@@ -21099,7 +21099,7 @@
       ]
     },
     {
-      "trip_id": "8_17720449",
+      "trip_id": "8_17748633",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -21413,7 +21413,7 @@
       ]
     },
     {
-      "trip_id": "8_17720605",
+      "trip_id": "8_17748788",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "928",
   "trips": [
     {
-      "trip_id": "3_17637053",
+      "trip_id": "3_17750579",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -325,7 +325,7 @@
       ]
     },
     {
-      "trip_id": "3_17637054",
+      "trip_id": "3_17750580",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -639,7 +639,7 @@
       ]
     },
     {
-      "trip_id": "3_17637055",
+      "trip_id": "3_17750581",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -935,7 +935,7 @@
       ]
     },
     {
-      "trip_id": "3_17637056",
+      "trip_id": "3_17750582",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -1231,7 +1231,7 @@
       ]
     },
     {
-      "trip_id": "3_17637057",
+      "trip_id": "3_17750583",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -1527,7 +1527,7 @@
       ]
     },
     {
-      "trip_id": "3_17637058",
+      "trip_id": "3_17750584",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -1823,7 +1823,7 @@
       ]
     },
     {
-      "trip_id": "3_17637059",
+      "trip_id": "3_17750585",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -2119,7 +2119,7 @@
       ]
     },
     {
-      "trip_id": "3_17637060",
+      "trip_id": "3_17750586",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -2415,7 +2415,7 @@
       ]
     },
     {
-      "trip_id": "3_17637061",
+      "trip_id": "3_17750587",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -2738,7 +2738,7 @@
       ]
     },
     {
-      "trip_id": "3_17637062",
+      "trip_id": "3_17750588",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -3052,7 +3052,7 @@
       ]
     },
     {
-      "trip_id": "3_17637063",
+      "trip_id": "3_17750589",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -3348,7 +3348,7 @@
       ]
     },
     {
-      "trip_id": "3_17637064",
+      "trip_id": "3_17750590",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -3644,7 +3644,7 @@
       ]
     },
     {
-      "trip_id": "3_17637065",
+      "trip_id": "3_17750591",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -3940,7 +3940,7 @@
       ]
     },
     {
-      "trip_id": "3_17637066",
+      "trip_id": "3_17750592",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -4236,7 +4236,7 @@
       ]
     },
     {
-      "trip_id": "3_17637067",
+      "trip_id": "3_17750593",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -4532,7 +4532,7 @@
       ]
     },
     {
-      "trip_id": "3_17637068",
+      "trip_id": "3_17750594",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -4828,7 +4828,7 @@
       ]
     },
     {
-      "trip_id": "3_17637069",
+      "trip_id": "3_17750595",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -5151,7 +5151,7 @@
       ]
     },
     {
-      "trip_id": "3_17637070",
+      "trip_id": "3_17750596",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -5465,7 +5465,7 @@
       ]
     },
     {
-      "trip_id": "3_17637071",
+      "trip_id": "3_17750597",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -5761,7 +5761,7 @@
       ]
     },
     {
-      "trip_id": "3_17637072",
+      "trip_id": "3_17750598",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -6057,7 +6057,7 @@
       ]
     },
     {
-      "trip_id": "3_17637073",
+      "trip_id": "3_17750599",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -6335,7 +6335,7 @@
       ]
     },
     {
-      "trip_id": "3_17637074",
+      "trip_id": "3_17750600",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -6613,7 +6613,7 @@
       ]
     },
     {
-      "trip_id": "3_17637075",
+      "trip_id": "3_17750601",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -6891,7 +6891,7 @@
       ]
     },
     {
-      "trip_id": "3_17637076",
+      "trip_id": "3_17750602",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -7169,7 +7169,7 @@
       ]
     },
     {
-      "trip_id": "3_17637077",
+      "trip_id": "3_17750603",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -7447,7 +7447,7 @@
       ]
     },
     {
-      "trip_id": "3_17637078",
+      "trip_id": "3_17750604",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -7725,7 +7725,7 @@
       ]
     },
     {
-      "trip_id": "3_17637079",
+      "trip_id": "3_17750605",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -8003,7 +8003,7 @@
       ]
     },
     {
-      "trip_id": "3_17637080",
+      "trip_id": "3_17750606",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -8281,7 +8281,7 @@
       ]
     },
     {
-      "trip_id": "3_17637081",
+      "trip_id": "3_17750607",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -8559,7 +8559,7 @@
       ]
     },
     {
-      "trip_id": "3_17637082",
+      "trip_id": "3_17750608",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -8837,7 +8837,7 @@
       ]
     },
     {
-      "trip_id": "3_17637083",
+      "trip_id": "3_17750609",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -9115,7 +9115,7 @@
       ]
     },
     {
-      "trip_id": "3_17637084",
+      "trip_id": "3_17750610",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -9393,7 +9393,7 @@
       ]
     },
     {
-      "trip_id": "3_17637085",
+      "trip_id": "3_17750611",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -9671,7 +9671,7 @@
       ]
     },
     {
-      "trip_id": "3_17637086",
+      "trip_id": "3_17750612",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -9949,7 +9949,7 @@
       ]
     },
     {
-      "trip_id": "3_17637087",
+      "trip_id": "3_17750613",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -10245,7 +10245,7 @@
       ]
     },
     {
-      "trip_id": "3_17637088",
+      "trip_id": "3_17750614",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "3",
@@ -10541,7 +10541,7 @@
       ]
     },
     {
-      "trip_id": "4_17637647",
+      "trip_id": "4_17751173",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -10837,7 +10837,7 @@
       ]
     },
     {
-      "trip_id": "4_17637648",
+      "trip_id": "4_17751174",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -11133,7 +11133,7 @@
       ]
     },
     {
-      "trip_id": "4_17637649",
+      "trip_id": "4_17751175",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -11429,7 +11429,7 @@
       ]
     },
     {
-      "trip_id": "4_17637650",
+      "trip_id": "4_17751176",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -11725,7 +11725,7 @@
       ]
     },
     {
-      "trip_id": "4_17637651",
+      "trip_id": "4_17751177",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -12021,7 +12021,7 @@
       ]
     },
     {
-      "trip_id": "4_17637652",
+      "trip_id": "4_17751178",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -12317,7 +12317,7 @@
       ]
     },
     {
-      "trip_id": "4_17637653",
+      "trip_id": "4_17751179",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -12640,7 +12640,7 @@
       ]
     },
     {
-      "trip_id": "4_17637654",
+      "trip_id": "4_17751180",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -12954,7 +12954,7 @@
       ]
     },
     {
-      "trip_id": "4_17637655",
+      "trip_id": "4_17751181",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -13250,7 +13250,7 @@
       ]
     },
     {
-      "trip_id": "4_17637656",
+      "trip_id": "4_17751182",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -13546,7 +13546,7 @@
       ]
     },
     {
-      "trip_id": "4_17637657",
+      "trip_id": "4_17751183",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -13842,7 +13842,7 @@
       ]
     },
     {
-      "trip_id": "4_17637658",
+      "trip_id": "4_17751184",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -14138,7 +14138,7 @@
       ]
     },
     {
-      "trip_id": "4_17637659",
+      "trip_id": "4_17751185",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -14434,7 +14434,7 @@
       ]
     },
     {
-      "trip_id": "4_17637660",
+      "trip_id": "4_17751186",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -14730,7 +14730,7 @@
       ]
     },
     {
-      "trip_id": "4_17637661",
+      "trip_id": "4_17751187",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -15053,7 +15053,7 @@
       ]
     },
     {
-      "trip_id": "4_17637662",
+      "trip_id": "4_17751188",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -15367,7 +15367,7 @@
       ]
     },
     {
-      "trip_id": "4_17637663",
+      "trip_id": "4_17751189",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -15663,7 +15663,7 @@
       ]
     },
     {
-      "trip_id": "4_17637664",
+      "trip_id": "4_17751190",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -15959,7 +15959,7 @@
       ]
     },
     {
-      "trip_id": "4_17637665",
+      "trip_id": "4_17751191",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -16237,7 +16237,7 @@
       ]
     },
     {
-      "trip_id": "4_17637666",
+      "trip_id": "4_17751192",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -16515,7 +16515,7 @@
       ]
     },
     {
-      "trip_id": "4_17637667",
+      "trip_id": "4_17751193",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -16793,7 +16793,7 @@
       ]
     },
     {
-      "trip_id": "4_17637668",
+      "trip_id": "4_17751194",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -17071,7 +17071,7 @@
       ]
     },
     {
-      "trip_id": "4_17637669",
+      "trip_id": "4_17751195",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -17349,7 +17349,7 @@
       ]
     },
     {
-      "trip_id": "4_17637670",
+      "trip_id": "4_17751196",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -17627,7 +17627,7 @@
       ]
     },
     {
-      "trip_id": "4_17637671",
+      "trip_id": "4_17751197",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -17905,7 +17905,7 @@
       ]
     },
     {
-      "trip_id": "4_17637672",
+      "trip_id": "4_17751198",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -18183,7 +18183,7 @@
       ]
     },
     {
-      "trip_id": "4_17637673",
+      "trip_id": "4_17751199",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -18461,7 +18461,7 @@
       ]
     },
     {
-      "trip_id": "4_17637674",
+      "trip_id": "4_17751200",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -18739,7 +18739,7 @@
       ]
     },
     {
-      "trip_id": "4_17637675",
+      "trip_id": "4_17751201",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -19017,7 +19017,7 @@
       ]
     },
     {
-      "trip_id": "4_17637676",
+      "trip_id": "4_17751202",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -19295,7 +19295,7 @@
       ]
     },
     {
-      "trip_id": "4_17637677",
+      "trip_id": "4_17751203",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -19573,7 +19573,7 @@
       ]
     },
     {
-      "trip_id": "4_17637678",
+      "trip_id": "4_17751204",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "4",
@@ -19851,509 +19851,7 @@
       ]
     },
     {
-      "trip_id": "6_17638095",
-      "direction_id": "1",
-      "headsign": "Bierzyce - wieś",
-      "service_id": "6",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "1248",
-          "stop_name": "KROMERA",
-          "arrival_time": "05:36:00",
-          "departure_time": "05:36:00",
-          "lat": 51.13222406,
-          "lon": 17.06514893
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "3461",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "05:37:00",
-          "departure_time": "05:37:00",
-          "lat": 51.13631426,
-          "lon": 17.07044445
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "2594",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "05:38:00",
-          "departure_time": "05:38:00",
-          "lat": 51.13794927,
-          "lon": 17.07506203
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "1188",
-          "stop_name": "Brücknera",
-          "arrival_time": "05:39:00",
-          "departure_time": "05:39:00",
-          "lat": 51.13916827,
-          "lon": 17.08080603
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "708",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "05:41:00",
-          "departure_time": "05:41:00",
-          "lat": 51.14178282,
-          "lon": 17.09328258
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "709",
-          "stop_name": "Zielna",
-          "arrival_time": "05:43:00",
-          "departure_time": "05:43:00",
-          "lat": 51.14511355,
-          "lon": 17.1072601
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "711",
-          "stop_name": "Psie Pole",
-          "arrival_time": "05:44:00",
-          "departure_time": "05:44:00",
-          "lat": 51.14555136,
-          "lon": 17.1109989
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "3421",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "05:45:00",
-          "departure_time": "05:45:00",
-          "lat": 51.14780568,
-          "lon": 17.1149333
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "2273",
-          "stop_name": "Zakrzowska",
-          "arrival_time": "05:46:00",
-          "departure_time": "05:46:00",
-          "lat": 51.15203011,
-          "lon": 17.11656448
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "713",
-          "stop_name": "Kopańskiego",
-          "arrival_time": "05:47:00",
-          "departure_time": "05:47:00",
-          "lat": 51.15453338,
-          "lon": 17.11896705
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "2305",
-          "stop_name": "Wallenroda",
-          "arrival_time": "05:48:00",
-          "departure_time": "05:48:00",
-          "lat": 51.15616012,
-          "lon": 17.12046583
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "6099",
-          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
-          "arrival_time": "05:49:00",
-          "departure_time": "05:49:00",
-          "lat": 51.16042707,
-          "lon": 17.12241711
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "728",
-          "stop_name": "ZAKRZÓW",
-          "arrival_time": "05:50:00",
-          "departure_time": "05:50:00",
-          "lat": 51.16201253,
-          "lon": 17.12469012
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "3247",
-          "stop_name": "Odrodzenia Polski",
-          "arrival_time": "05:51:00",
-          "departure_time": "05:51:00",
-          "lat": 51.1642934,
-          "lon": 17.12620111
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "3244",
-          "stop_name": "Odolanowska",
-          "arrival_time": "05:51:00",
-          "departure_time": "05:51:00",
-          "lat": 51.16692221,
-          "lon": 17.12915965
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "2105",
-          "stop_name": "Pruszowice - las",
-          "arrival_time": "05:54:00",
-          "departure_time": "05:54:00",
-          "lat": 51.1835,
-          "lon": 17.1451
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "3656",
-          "stop_name": "Domaszczyn - skrzy.",
-          "arrival_time": "05:55:00",
-          "departure_time": "05:55:00",
-          "lat": 51.18919191,
-          "lon": 17.15121034
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "4596",
-          "stop_name": "Domaszczyn - Trzebnicka",
-          "arrival_time": "05:56:00",
-          "departure_time": "05:56:00",
-          "lat": 51.1962,
-          "lon": 17.152
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "3669",
-          "stop_name": "Bukowina - skrzy.",
-          "arrival_time": "05:57:00",
-          "departure_time": "05:57:00",
-          "lat": 51.20519053,
-          "lon": 17.15382769
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "1702",
-          "stop_name": "Bąków",
-          "arrival_time": "05:58:00",
-          "departure_time": "05:58:00",
-          "lat": 51.21175702,
-          "lon": 17.15947424
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "3706",
-          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
-          "arrival_time": "06:01:00",
-          "departure_time": "06:01:00",
-          "lat": 51.23001156,
-          "lon": 17.17257964
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "3709",
-          "stop_name": "Łozina - skrzy.",
-          "arrival_time": "06:02:00",
-          "departure_time": "06:02:00",
-          "lat": 51.23243976,
-          "lon": 17.17529152
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "3711",
-          "stop_name": "Łozina - Milicka/poczta",
-          "arrival_time": "06:03:00",
-          "departure_time": "06:03:00",
-          "lat": 51.23317734,
-          "lon": 17.17752062
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "3713",
-          "stop_name": "Łozina - Milicka/szkoła",
-          "arrival_time": "06:03:00",
-          "departure_time": "06:03:00",
-          "lat": 51.23473975,
-          "lon": 17.1813188
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "1081",
-          "stop_name": "Bierzyce",
-          "arrival_time": "06:04:00",
-          "departure_time": "06:04:00",
-          "lat": 51.23578317,
-          "lon": 17.18376696
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "2076",
-          "stop_name": "Bierzyce - wieś",
-          "arrival_time": "06:05:00",
-          "departure_time": "06:05:00",
-          "lat": 51.23840362,
-          "lon": 17.1848725
-        }
-      ]
-    },
-    {
-      "trip_id": "6_17638096",
-      "direction_id": "0",
-      "headsign": "KROMERA",
-      "service_id": "6",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "2076",
-          "stop_name": "Bierzyce - wieś",
-          "arrival_time": "06:49:00",
-          "departure_time": "06:49:00",
-          "lat": 51.23840362,
-          "lon": 17.1848725
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "1082",
-          "stop_name": "Bierzyce",
-          "arrival_time": "06:51:00",
-          "departure_time": "06:51:00",
-          "lat": 51.2360076,
-          "lon": 17.18408522
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "3712",
-          "stop_name": "Łozina - Milicka/szkoła",
-          "arrival_time": "06:51:00",
-          "departure_time": "06:51:00",
-          "lat": 51.23485211,
-          "lon": 17.18123834
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "3710",
-          "stop_name": "Łozina - Milicka/poczta",
-          "arrival_time": "06:52:00",
-          "departure_time": "06:52:00",
-          "lat": 51.23335056,
-          "lon": 17.1776437
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "3707",
-          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
-          "arrival_time": "06:53:00",
-          "departure_time": "06:53:00",
-          "lat": 51.23040291,
-          "lon": 17.17271723
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "1703",
-          "stop_name": "Bąków",
-          "arrival_time": "06:56:00",
-          "departure_time": "06:56:00",
-          "lat": 51.21193532,
-          "lon": 17.1594618
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "3670",
-          "stop_name": "Bukowina - skrzy.",
-          "arrival_time": "06:57:00",
-          "departure_time": "06:57:00",
-          "lat": 51.2046,
-          "lon": 17.1537
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "4597",
-          "stop_name": "Domaszczyn - Trzebnicka",
-          "arrival_time": "06:59:00",
-          "departure_time": "06:59:00",
-          "lat": 51.196,
-          "lon": 17.1518
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3683",
-          "stop_name": "Domaszczyn - skrzy.",
-          "arrival_time": "07:00:00",
-          "departure_time": "07:00:00",
-          "lat": 51.1889128,
-          "lon": 17.15110356
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "4541",
-          "stop_name": "Domaszczyn - Stawowa",
-          "arrival_time": "07:00:00",
-          "departure_time": "07:00:00",
-          "lat": 51.1887982,
-          "lon": 17.1502999
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "3720",
-          "stop_name": "Pruszowice",
-          "arrival_time": "07:02:00",
-          "departure_time": "07:02:00",
-          "lat": 51.18862528,
-          "lon": 17.13417885
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "4540",
-          "stop_name": "Domaszczyn - Stawowa",
-          "arrival_time": "07:04:00",
-          "departure_time": "07:04:00",
-          "lat": 51.18881162,
-          "lon": 17.15049004
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "2106",
-          "stop_name": "Pruszowice - las",
-          "arrival_time": "07:05:00",
-          "departure_time": "07:05:00",
-          "lat": 51.1835,
-          "lon": 17.1449
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "3245",
-          "stop_name": "Odolanowska",
-          "arrival_time": "07:09:00",
-          "departure_time": "07:09:00",
-          "lat": 51.16594097,
-          "lon": 17.12796916
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "3246",
-          "stop_name": "Odrodzenia Polski",
-          "arrival_time": "07:09:00",
-          "departure_time": "07:09:00",
-          "lat": 51.16407187,
-          "lon": 17.12583922
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "727",
-          "stop_name": "ZAKRZÓW",
-          "arrival_time": "07:10:00",
-          "departure_time": "07:10:00",
-          "lat": 51.1618697,
-          "lon": 17.12441774
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "6078",
-          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
-          "arrival_time": "07:11:00",
-          "departure_time": "07:11:00",
-          "lat": 51.15966419,
-          "lon": 17.12150618
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "2274",
-          "stop_name": "Wallenroda",
-          "arrival_time": "07:12:00",
-          "departure_time": "07:12:00",
-          "lat": 51.15496665,
-          "lon": 17.11912776
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "2304",
-          "stop_name": "Zakrzowska",
-          "arrival_time": "07:13:00",
-          "departure_time": "07:13:00",
-          "lat": 51.15165159,
-          "lon": 17.11564092
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "3415",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "07:15:00",
-          "departure_time": "07:15:00",
-          "lat": 51.14714,
-          "lon": 17.114363
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "2828",
-          "stop_name": "Psie Pole",
-          "arrival_time": "07:16:00",
-          "departure_time": "07:16:00",
-          "lat": 51.14583174,
-          "lon": 17.11143505
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "710",
-          "stop_name": "Zielna",
-          "arrival_time": "07:17:00",
-          "departure_time": "07:17:00",
-          "lat": 51.14544975,
-          "lon": 17.10791441
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "1030",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:19:00",
-          "departure_time": "07:19:00",
-          "lat": 51.14212427,
-          "lon": 17.09270855
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "707",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:20:00",
-          "departure_time": "07:20:00",
-          "lat": 51.14110423,
-          "lon": 17.08765021
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "612",
-          "stop_name": "Brücknera",
-          "arrival_time": "07:22:00",
-          "departure_time": "07:22:00",
-          "lat": 51.13951485,
-          "lon": 17.08107914
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "611",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "07:23:00",
-          "departure_time": "07:23:00",
-          "lat": 51.13788049,
-          "lon": 17.07363454
-        },
-        {
-          "stop_sequence": 26,
-          "stop_id": "3460",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "07:25:00",
-          "departure_time": "07:25:00",
-          "lat": 51.13557581,
-          "lon": 17.06907505
-        },
-        {
-          "stop_sequence": 27,
-          "stop_id": "5908",
-          "stop_name": "KROMERA",
-          "arrival_time": "07:26:00",
-          "departure_time": "07:26:00",
-          "lat": 51.13202211,
-          "lon": 17.06568137
-        }
-      ]
-    },
-    {
-      "trip_id": "6_17638289",
+      "trip_id": "6_17751814",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -20586,7 +20084,7 @@
       ]
     },
     {
-      "trip_id": "6_17638300",
+      "trip_id": "6_17751825",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "6",
@@ -20855,7 +20353,7 @@
       ]
     },
     {
-      "trip_id": "6_17638301",
+      "trip_id": "6_17751826",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -21088,7 +20586,7 @@
       ]
     },
     {
-      "trip_id": "6_17638534",
+      "trip_id": "6_17752067",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -21348,7 +20846,7 @@
       ]
     },
     {
-      "trip_id": "6_17638535",
+      "trip_id": "6_17752068",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "6",
@@ -21590,7 +21088,7 @@
       ]
     },
     {
-      "trip_id": "6_17638536",
+      "trip_id": "6_17752069",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -21850,7 +21348,7 @@
       ]
     },
     {
-      "trip_id": "6_17638537",
+      "trip_id": "6_17752070",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "6",
@@ -22092,7 +21590,7 @@
       ]
     },
     {
-      "trip_id": "6_17638538",
+      "trip_id": "6_17752071",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -22325,7 +21823,7 @@
       ]
     },
     {
-      "trip_id": "6_17638539",
+      "trip_id": "6_17752072",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "6",
@@ -22594,7 +22092,7 @@
       ]
     },
     {
-      "trip_id": "6_17638540",
+      "trip_id": "6_17752073",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -22827,7 +22325,7 @@
       ]
     },
     {
-      "trip_id": "6_17638541",
+      "trip_id": "6_17752074",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "6",
@@ -23069,7 +22567,7 @@
       ]
     },
     {
-      "trip_id": "6_17638586",
+      "trip_id": "6_17752119",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -23365,7 +22863,7 @@
       ]
     },
     {
-      "trip_id": "6_17638587",
+      "trip_id": "6_17752120",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -23661,7 +23159,7 @@
       ]
     },
     {
-      "trip_id": "6_17638588",
+      "trip_id": "6_17752121",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -23957,7 +23455,7 @@
       ]
     },
     {
-      "trip_id": "6_17638589",
+      "trip_id": "6_17752122",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -24271,7 +23769,7 @@
       ]
     },
     {
-      "trip_id": "6_17638590",
+      "trip_id": "6_17752123",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -24567,7 +24065,7 @@
       ]
     },
     {
-      "trip_id": "6_17638591",
+      "trip_id": "6_17752124",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -24845,7 +24343,7 @@
       ]
     },
     {
-      "trip_id": "6_17638592",
+      "trip_id": "6_17752125",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -25141,7 +24639,7 @@
       ]
     },
     {
-      "trip_id": "6_17638593",
+      "trip_id": "6_17752126",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -25419,7 +24917,7 @@
       ]
     },
     {
-      "trip_id": "6_17638594",
+      "trip_id": "6_17752127",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -25742,7 +25240,7 @@
       ]
     },
     {
-      "trip_id": "6_17638595",
+      "trip_id": "6_17752128",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -26038,7 +25536,7 @@
       ]
     },
     {
-      "trip_id": "6_17638596",
+      "trip_id": "6_17752129",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -26334,7 +25832,7 @@
       ]
     },
     {
-      "trip_id": "6_17638597",
+      "trip_id": "6_17752130",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -26630,7 +26128,7 @@
       ]
     },
     {
-      "trip_id": "6_17638598",
+      "trip_id": "6_17752131",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -26926,7 +26424,7 @@
       ]
     },
     {
-      "trip_id": "6_17638599",
+      "trip_id": "6_17752132",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -27222,7 +26720,7 @@
       ]
     },
     {
-      "trip_id": "6_17638600",
+      "trip_id": "6_17752133",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -27545,7 +27043,7 @@
       ]
     },
     {
-      "trip_id": "6_17638601",
+      "trip_id": "6_17752134",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -27859,7 +27357,7 @@
       ]
     },
     {
-      "trip_id": "6_17638602",
+      "trip_id": "6_17752135",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -28182,7 +27680,7 @@
       ]
     },
     {
-      "trip_id": "6_17638603",
+      "trip_id": "6_17752136",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -28478,7 +27976,7 @@
       ]
     },
     {
-      "trip_id": "6_17638604",
+      "trip_id": "6_17752137",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -28774,7 +28272,7 @@
       ]
     },
     {
-      "trip_id": "6_17638605",
+      "trip_id": "6_17752138",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -29088,7 +28586,7 @@
       ]
     },
     {
-      "trip_id": "6_17638606",
+      "trip_id": "6_17752139",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -29411,7 +28909,7 @@
       ]
     },
     {
-      "trip_id": "6_17638607",
+      "trip_id": "6_17752140",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -29725,7 +29223,7 @@
       ]
     },
     {
-      "trip_id": "6_17638608",
+      "trip_id": "6_17752141",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -30021,7 +29519,7 @@
       ]
     },
     {
-      "trip_id": "6_17638609",
+      "trip_id": "6_17752142",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -30317,7 +29815,7 @@
       ]
     },
     {
-      "trip_id": "6_17638610",
+      "trip_id": "6_17752143",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -30595,7 +30093,7 @@
       ]
     },
     {
-      "trip_id": "6_17638611",
+      "trip_id": "6_17752144",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -30891,7 +30389,7 @@
       ]
     },
     {
-      "trip_id": "6_17638612",
+      "trip_id": "6_17752145",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -31169,7 +30667,7 @@
       ]
     },
     {
-      "trip_id": "6_17638613",
+      "trip_id": "6_17752146",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -31465,7 +30963,7 @@
       ]
     },
     {
-      "trip_id": "6_17638614",
+      "trip_id": "6_17752147",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -31761,7 +31259,7 @@
       ]
     },
     {
-      "trip_id": "6_17638615",
+      "trip_id": "6_17752148",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -32075,7 +31573,7 @@
       ]
     },
     {
-      "trip_id": "6_17638616",
+      "trip_id": "6_17752149",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -32353,7 +31851,7 @@
       ]
     },
     {
-      "trip_id": "6_17638617",
+      "trip_id": "6_17752150",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -32649,7 +32147,7 @@
       ]
     },
     {
-      "trip_id": "6_17638618",
+      "trip_id": "6_17752151",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -32927,7 +32425,7 @@
       ]
     },
     {
-      "trip_id": "6_17638619",
+      "trip_id": "6_17752152",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -33205,7 +32703,7 @@
       ]
     },
     {
-      "trip_id": "6_17638620",
+      "trip_id": "6_17752153",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -33483,7 +32981,7 @@
       ]
     },
     {
-      "trip_id": "6_17638621",
+      "trip_id": "6_17752154",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -33761,7 +33259,7 @@
       ]
     },
     {
-      "trip_id": "6_17638622",
+      "trip_id": "6_17752155",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -34084,7 +33582,7 @@
       ]
     },
     {
-      "trip_id": "6_17638623",
+      "trip_id": "6_17752156",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "6",
@@ -34398,7 +33896,509 @@
       ]
     },
     {
-      "trip_id": "6_17638801",
+      "trip_id": "6_17752332",
+      "direction_id": "1",
+      "headsign": "Bierzyce - wieś",
+      "service_id": "6",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "1248",
+          "stop_name": "KROMERA",
+          "arrival_time": "05:36:00",
+          "departure_time": "05:36:00",
+          "lat": 51.13222406,
+          "lon": 17.06514893
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "3461",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "05:37:00",
+          "departure_time": "05:37:00",
+          "lat": 51.13631426,
+          "lon": 17.07044445
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2594",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "05:38:00",
+          "departure_time": "05:38:00",
+          "lat": 51.13794927,
+          "lon": 17.07506203
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1188",
+          "stop_name": "Brücknera",
+          "arrival_time": "05:39:00",
+          "departure_time": "05:39:00",
+          "lat": 51.13916827,
+          "lon": 17.08080603
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "708",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "05:41:00",
+          "departure_time": "05:41:00",
+          "lat": 51.14178282,
+          "lon": 17.09328258
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "709",
+          "stop_name": "Zielna",
+          "arrival_time": "05:43:00",
+          "departure_time": "05:43:00",
+          "lat": 51.14511355,
+          "lon": 17.1072601
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "711",
+          "stop_name": "Psie Pole",
+          "arrival_time": "05:44:00",
+          "departure_time": "05:44:00",
+          "lat": 51.14555136,
+          "lon": 17.1109989
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "3421",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "05:45:00",
+          "departure_time": "05:45:00",
+          "lat": 51.14780568,
+          "lon": 17.1149333
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2273",
+          "stop_name": "Zakrzowska",
+          "arrival_time": "05:46:00",
+          "departure_time": "05:46:00",
+          "lat": 51.15203011,
+          "lon": 17.11656448
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "713",
+          "stop_name": "Kopańskiego",
+          "arrival_time": "05:47:00",
+          "departure_time": "05:47:00",
+          "lat": 51.15453338,
+          "lon": 17.11896705
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "2305",
+          "stop_name": "Wallenroda",
+          "arrival_time": "05:48:00",
+          "departure_time": "05:48:00",
+          "lat": 51.15616012,
+          "lon": 17.12046583
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "6099",
+          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
+          "arrival_time": "05:49:00",
+          "departure_time": "05:49:00",
+          "lat": 51.16042707,
+          "lon": 17.12241711
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "728",
+          "stop_name": "ZAKRZÓW",
+          "arrival_time": "05:50:00",
+          "departure_time": "05:50:00",
+          "lat": 51.16201253,
+          "lon": 17.12469012
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "3247",
+          "stop_name": "Odrodzenia Polski",
+          "arrival_time": "05:51:00",
+          "departure_time": "05:51:00",
+          "lat": 51.1642934,
+          "lon": 17.12620111
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "3244",
+          "stop_name": "Odolanowska",
+          "arrival_time": "05:51:00",
+          "departure_time": "05:51:00",
+          "lat": 51.16692221,
+          "lon": 17.12915965
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "2105",
+          "stop_name": "Pruszowice - las",
+          "arrival_time": "05:54:00",
+          "departure_time": "05:54:00",
+          "lat": 51.1835,
+          "lon": 17.1451
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "3656",
+          "stop_name": "Domaszczyn - skrzy.",
+          "arrival_time": "05:55:00",
+          "departure_time": "05:55:00",
+          "lat": 51.18919191,
+          "lon": 17.15121034
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "4596",
+          "stop_name": "Domaszczyn - Trzebnicka",
+          "arrival_time": "05:56:00",
+          "departure_time": "05:56:00",
+          "lat": 51.1962,
+          "lon": 17.152
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "3669",
+          "stop_name": "Bukowina - skrzy.",
+          "arrival_time": "05:57:00",
+          "departure_time": "05:57:00",
+          "lat": 51.20519053,
+          "lon": 17.15382769
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "1702",
+          "stop_name": "Bąków",
+          "arrival_time": "05:58:00",
+          "departure_time": "05:58:00",
+          "lat": 51.21175702,
+          "lon": 17.15947424
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "3706",
+          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
+          "arrival_time": "06:01:00",
+          "departure_time": "06:01:00",
+          "lat": 51.23001156,
+          "lon": 17.17257964
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "3709",
+          "stop_name": "Łozina - skrzy.",
+          "arrival_time": "06:02:00",
+          "departure_time": "06:02:00",
+          "lat": 51.23243976,
+          "lon": 17.17529152
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "3711",
+          "stop_name": "Łozina - Milicka/poczta",
+          "arrival_time": "06:03:00",
+          "departure_time": "06:03:00",
+          "lat": 51.23317734,
+          "lon": 17.17752062
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "3713",
+          "stop_name": "Łozina - Milicka/szkoła",
+          "arrival_time": "06:03:00",
+          "departure_time": "06:03:00",
+          "lat": 51.23473975,
+          "lon": 17.1813188
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1081",
+          "stop_name": "Bierzyce",
+          "arrival_time": "06:04:00",
+          "departure_time": "06:04:00",
+          "lat": 51.23578317,
+          "lon": 17.18376696
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2076",
+          "stop_name": "Bierzyce - wieś",
+          "arrival_time": "06:05:00",
+          "departure_time": "06:05:00",
+          "lat": 51.23840362,
+          "lon": 17.1848725
+        }
+      ]
+    },
+    {
+      "trip_id": "6_17752333",
+      "direction_id": "0",
+      "headsign": "KROMERA",
+      "service_id": "6",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "2076",
+          "stop_name": "Bierzyce - wieś",
+          "arrival_time": "06:49:00",
+          "departure_time": "06:49:00",
+          "lat": 51.23840362,
+          "lon": 17.1848725
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "1082",
+          "stop_name": "Bierzyce",
+          "arrival_time": "06:51:00",
+          "departure_time": "06:51:00",
+          "lat": 51.2360076,
+          "lon": 17.18408522
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "3712",
+          "stop_name": "Łozina - Milicka/szkoła",
+          "arrival_time": "06:51:00",
+          "departure_time": "06:51:00",
+          "lat": 51.23485211,
+          "lon": 17.18123834
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "3710",
+          "stop_name": "Łozina - Milicka/poczta",
+          "arrival_time": "06:52:00",
+          "departure_time": "06:52:00",
+          "lat": 51.23335056,
+          "lon": 17.1776437
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "3707",
+          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
+          "arrival_time": "06:53:00",
+          "departure_time": "06:53:00",
+          "lat": 51.23040291,
+          "lon": 17.17271723
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1703",
+          "stop_name": "Bąków",
+          "arrival_time": "06:56:00",
+          "departure_time": "06:56:00",
+          "lat": 51.21193532,
+          "lon": 17.1594618
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "3670",
+          "stop_name": "Bukowina - skrzy.",
+          "arrival_time": "06:57:00",
+          "departure_time": "06:57:00",
+          "lat": 51.2046,
+          "lon": 17.1537
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "4597",
+          "stop_name": "Domaszczyn - Trzebnicka",
+          "arrival_time": "06:59:00",
+          "departure_time": "06:59:00",
+          "lat": 51.196,
+          "lon": 17.1518
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3683",
+          "stop_name": "Domaszczyn - skrzy.",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "lat": 51.1889128,
+          "lon": 17.15110356
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "4541",
+          "stop_name": "Domaszczyn - Stawowa",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "lat": 51.1887982,
+          "lon": 17.1502999
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "3720",
+          "stop_name": "Pruszowice",
+          "arrival_time": "07:02:00",
+          "departure_time": "07:02:00",
+          "lat": 51.18862528,
+          "lon": 17.13417885
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "4540",
+          "stop_name": "Domaszczyn - Stawowa",
+          "arrival_time": "07:04:00",
+          "departure_time": "07:04:00",
+          "lat": 51.18881162,
+          "lon": 17.15049004
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "2106",
+          "stop_name": "Pruszowice - las",
+          "arrival_time": "07:05:00",
+          "departure_time": "07:05:00",
+          "lat": 51.1835,
+          "lon": 17.1449
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "3245",
+          "stop_name": "Odolanowska",
+          "arrival_time": "07:09:00",
+          "departure_time": "07:09:00",
+          "lat": 51.16594097,
+          "lon": 17.12796916
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "3246",
+          "stop_name": "Odrodzenia Polski",
+          "arrival_time": "07:09:00",
+          "departure_time": "07:09:00",
+          "lat": 51.16407187,
+          "lon": 17.12583922
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "727",
+          "stop_name": "ZAKRZÓW",
+          "arrival_time": "07:10:00",
+          "departure_time": "07:10:00",
+          "lat": 51.1618697,
+          "lon": 17.12441774
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "6078",
+          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
+          "arrival_time": "07:11:00",
+          "departure_time": "07:11:00",
+          "lat": 51.15966419,
+          "lon": 17.12150618
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2274",
+          "stop_name": "Wallenroda",
+          "arrival_time": "07:12:00",
+          "departure_time": "07:12:00",
+          "lat": 51.15496665,
+          "lon": 17.11912776
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2304",
+          "stop_name": "Zakrzowska",
+          "arrival_time": "07:13:00",
+          "departure_time": "07:13:00",
+          "lat": 51.15165159,
+          "lon": 17.11564092
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "3415",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "07:15:00",
+          "departure_time": "07:15:00",
+          "lat": 51.14714,
+          "lon": 17.114363
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2828",
+          "stop_name": "Psie Pole",
+          "arrival_time": "07:16:00",
+          "departure_time": "07:16:00",
+          "lat": 51.14583174,
+          "lon": 17.11143505
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "710",
+          "stop_name": "Zielna",
+          "arrival_time": "07:17:00",
+          "departure_time": "07:17:00",
+          "lat": 51.14544975,
+          "lon": 17.10791441
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "1030",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:19:00",
+          "departure_time": "07:19:00",
+          "lat": 51.14212427,
+          "lon": 17.09270855
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "707",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:20:00",
+          "departure_time": "07:20:00",
+          "lat": 51.14110423,
+          "lon": 17.08765021
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "612",
+          "stop_name": "Brücknera",
+          "arrival_time": "07:22:00",
+          "departure_time": "07:22:00",
+          "lat": 51.13951485,
+          "lon": 17.08107914
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "611",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "07:23:00",
+          "departure_time": "07:23:00",
+          "lat": 51.13788049,
+          "lon": 17.07363454
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "3460",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "07:25:00",
+          "departure_time": "07:25:00",
+          "lat": 51.13557581,
+          "lon": 17.06907505
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "5909",
+          "stop_name": "KROMERA",
+          "arrival_time": "07:26:00",
+          "departure_time": "07:26:00",
+          "lat": 51.13200853,
+          "lon": 17.0657783
+        }
+      ]
+    },
+    {
+      "trip_id": "6_17752334",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "6",
@@ -34640,7 +34640,7 @@
       ]
     },
     {
-      "trip_id": "6_17638802",
+      "trip_id": "6_17752335",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -34900,7 +34900,7 @@
       ]
     },
     {
-      "trip_id": "6_17638803",
+      "trip_id": "6_17752336",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "6",
@@ -35169,7 +35169,7 @@
       ]
     },
     {
-      "trip_id": "6_17638804",
+      "trip_id": "6_17752337",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -35402,509 +35402,7 @@
       ]
     },
     {
-      "trip_id": "8_17639141",
-      "direction_id": "1",
-      "headsign": "Bierzyce - wieś",
-      "service_id": "8",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "1248",
-          "stop_name": "KROMERA",
-          "arrival_time": "05:36:00",
-          "departure_time": "05:36:00",
-          "lat": 51.13222406,
-          "lon": 17.06514893
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "3461",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "05:37:00",
-          "departure_time": "05:37:00",
-          "lat": 51.13631426,
-          "lon": 17.07044445
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "2594",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "05:38:00",
-          "departure_time": "05:38:00",
-          "lat": 51.13794927,
-          "lon": 17.07506203
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "1188",
-          "stop_name": "Brücknera",
-          "arrival_time": "05:39:00",
-          "departure_time": "05:39:00",
-          "lat": 51.13916827,
-          "lon": 17.08080603
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "708",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "05:41:00",
-          "departure_time": "05:41:00",
-          "lat": 51.14178282,
-          "lon": 17.09328258
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "709",
-          "stop_name": "Zielna",
-          "arrival_time": "05:43:00",
-          "departure_time": "05:43:00",
-          "lat": 51.14511355,
-          "lon": 17.1072601
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "711",
-          "stop_name": "Psie Pole",
-          "arrival_time": "05:44:00",
-          "departure_time": "05:44:00",
-          "lat": 51.14555136,
-          "lon": 17.1109989
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "3421",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "05:45:00",
-          "departure_time": "05:45:00",
-          "lat": 51.14780568,
-          "lon": 17.1149333
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "2273",
-          "stop_name": "Zakrzowska",
-          "arrival_time": "05:46:00",
-          "departure_time": "05:46:00",
-          "lat": 51.15203011,
-          "lon": 17.11656448
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "713",
-          "stop_name": "Kopańskiego",
-          "arrival_time": "05:47:00",
-          "departure_time": "05:47:00",
-          "lat": 51.15453338,
-          "lon": 17.11896705
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "2305",
-          "stop_name": "Wallenroda",
-          "arrival_time": "05:48:00",
-          "departure_time": "05:48:00",
-          "lat": 51.15616012,
-          "lon": 17.12046583
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "6099",
-          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
-          "arrival_time": "05:49:00",
-          "departure_time": "05:49:00",
-          "lat": 51.16042707,
-          "lon": 17.12241711
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "728",
-          "stop_name": "ZAKRZÓW",
-          "arrival_time": "05:50:00",
-          "departure_time": "05:50:00",
-          "lat": 51.16201253,
-          "lon": 17.12469012
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "3247",
-          "stop_name": "Odrodzenia Polski",
-          "arrival_time": "05:51:00",
-          "departure_time": "05:51:00",
-          "lat": 51.1642934,
-          "lon": 17.12620111
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "3244",
-          "stop_name": "Odolanowska",
-          "arrival_time": "05:51:00",
-          "departure_time": "05:51:00",
-          "lat": 51.16692221,
-          "lon": 17.12915965
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "2105",
-          "stop_name": "Pruszowice - las",
-          "arrival_time": "05:54:00",
-          "departure_time": "05:54:00",
-          "lat": 51.1835,
-          "lon": 17.1451
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "3656",
-          "stop_name": "Domaszczyn - skrzy.",
-          "arrival_time": "05:55:00",
-          "departure_time": "05:55:00",
-          "lat": 51.18919191,
-          "lon": 17.15121034
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "4596",
-          "stop_name": "Domaszczyn - Trzebnicka",
-          "arrival_time": "05:56:00",
-          "departure_time": "05:56:00",
-          "lat": 51.1962,
-          "lon": 17.152
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "3669",
-          "stop_name": "Bukowina - skrzy.",
-          "arrival_time": "05:57:00",
-          "departure_time": "05:57:00",
-          "lat": 51.20519053,
-          "lon": 17.15382769
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "1702",
-          "stop_name": "Bąków",
-          "arrival_time": "05:58:00",
-          "departure_time": "05:58:00",
-          "lat": 51.21175702,
-          "lon": 17.15947424
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "3706",
-          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
-          "arrival_time": "06:01:00",
-          "departure_time": "06:01:00",
-          "lat": 51.23001156,
-          "lon": 17.17257964
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "3709",
-          "stop_name": "Łozina - skrzy.",
-          "arrival_time": "06:02:00",
-          "departure_time": "06:02:00",
-          "lat": 51.23243976,
-          "lon": 17.17529152
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "3711",
-          "stop_name": "Łozina - Milicka/poczta",
-          "arrival_time": "06:03:00",
-          "departure_time": "06:03:00",
-          "lat": 51.23317734,
-          "lon": 17.17752062
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "3713",
-          "stop_name": "Łozina - Milicka/szkoła",
-          "arrival_time": "06:03:00",
-          "departure_time": "06:03:00",
-          "lat": 51.23473975,
-          "lon": 17.1813188
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "1081",
-          "stop_name": "Bierzyce",
-          "arrival_time": "06:04:00",
-          "departure_time": "06:04:00",
-          "lat": 51.23578317,
-          "lon": 17.18376696
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "2076",
-          "stop_name": "Bierzyce - wieś",
-          "arrival_time": "06:05:00",
-          "departure_time": "06:05:00",
-          "lat": 51.23840362,
-          "lon": 17.1848725
-        }
-      ]
-    },
-    {
-      "trip_id": "8_17639142",
-      "direction_id": "0",
-      "headsign": "KROMERA",
-      "service_id": "8",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "2076",
-          "stop_name": "Bierzyce - wieś",
-          "arrival_time": "06:49:00",
-          "departure_time": "06:49:00",
-          "lat": 51.23840362,
-          "lon": 17.1848725
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "1082",
-          "stop_name": "Bierzyce",
-          "arrival_time": "06:51:00",
-          "departure_time": "06:51:00",
-          "lat": 51.2360076,
-          "lon": 17.18408522
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "3712",
-          "stop_name": "Łozina - Milicka/szkoła",
-          "arrival_time": "06:51:00",
-          "departure_time": "06:51:00",
-          "lat": 51.23485211,
-          "lon": 17.18123834
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "3710",
-          "stop_name": "Łozina - Milicka/poczta",
-          "arrival_time": "06:52:00",
-          "departure_time": "06:52:00",
-          "lat": 51.23335056,
-          "lon": 17.1776437
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "3707",
-          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
-          "arrival_time": "06:53:00",
-          "departure_time": "06:53:00",
-          "lat": 51.23040291,
-          "lon": 17.17271723
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "1703",
-          "stop_name": "Bąków",
-          "arrival_time": "06:56:00",
-          "departure_time": "06:56:00",
-          "lat": 51.21193532,
-          "lon": 17.1594618
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "3670",
-          "stop_name": "Bukowina - skrzy.",
-          "arrival_time": "06:57:00",
-          "departure_time": "06:57:00",
-          "lat": 51.2046,
-          "lon": 17.1537
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "4597",
-          "stop_name": "Domaszczyn - Trzebnicka",
-          "arrival_time": "06:59:00",
-          "departure_time": "06:59:00",
-          "lat": 51.196,
-          "lon": 17.1518
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3683",
-          "stop_name": "Domaszczyn - skrzy.",
-          "arrival_time": "07:00:00",
-          "departure_time": "07:00:00",
-          "lat": 51.1889128,
-          "lon": 17.15110356
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "4541",
-          "stop_name": "Domaszczyn - Stawowa",
-          "arrival_time": "07:00:00",
-          "departure_time": "07:00:00",
-          "lat": 51.1887982,
-          "lon": 17.1502999
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "3720",
-          "stop_name": "Pruszowice",
-          "arrival_time": "07:02:00",
-          "departure_time": "07:02:00",
-          "lat": 51.18862528,
-          "lon": 17.13417885
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "4540",
-          "stop_name": "Domaszczyn - Stawowa",
-          "arrival_time": "07:04:00",
-          "departure_time": "07:04:00",
-          "lat": 51.18881162,
-          "lon": 17.15049004
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "2106",
-          "stop_name": "Pruszowice - las",
-          "arrival_time": "07:05:00",
-          "departure_time": "07:05:00",
-          "lat": 51.1835,
-          "lon": 17.1449
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "3245",
-          "stop_name": "Odolanowska",
-          "arrival_time": "07:09:00",
-          "departure_time": "07:09:00",
-          "lat": 51.16594097,
-          "lon": 17.12796916
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "3246",
-          "stop_name": "Odrodzenia Polski",
-          "arrival_time": "07:09:00",
-          "departure_time": "07:09:00",
-          "lat": 51.16407187,
-          "lon": 17.12583922
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "727",
-          "stop_name": "ZAKRZÓW",
-          "arrival_time": "07:10:00",
-          "departure_time": "07:10:00",
-          "lat": 51.1618697,
-          "lon": 17.12441774
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "6078",
-          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
-          "arrival_time": "07:11:00",
-          "departure_time": "07:11:00",
-          "lat": 51.15966419,
-          "lon": 17.12150618
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "2274",
-          "stop_name": "Wallenroda",
-          "arrival_time": "07:12:00",
-          "departure_time": "07:12:00",
-          "lat": 51.15496665,
-          "lon": 17.11912776
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "2304",
-          "stop_name": "Zakrzowska",
-          "arrival_time": "07:13:00",
-          "departure_time": "07:13:00",
-          "lat": 51.15165159,
-          "lon": 17.11564092
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "3415",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "07:15:00",
-          "departure_time": "07:15:00",
-          "lat": 51.14714,
-          "lon": 17.114363
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "2828",
-          "stop_name": "Psie Pole",
-          "arrival_time": "07:16:00",
-          "departure_time": "07:16:00",
-          "lat": 51.14583174,
-          "lon": 17.11143505
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "710",
-          "stop_name": "Zielna",
-          "arrival_time": "07:17:00",
-          "departure_time": "07:17:00",
-          "lat": 51.14544975,
-          "lon": 17.10791441
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "1030",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:19:00",
-          "departure_time": "07:19:00",
-          "lat": 51.14212427,
-          "lon": 17.09270855
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "707",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:20:00",
-          "departure_time": "07:20:00",
-          "lat": 51.14110423,
-          "lon": 17.08765021
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "612",
-          "stop_name": "Brücknera",
-          "arrival_time": "07:22:00",
-          "departure_time": "07:22:00",
-          "lat": 51.13951485,
-          "lon": 17.08107914
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "611",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "07:23:00",
-          "departure_time": "07:23:00",
-          "lat": 51.13788049,
-          "lon": 17.07363454
-        },
-        {
-          "stop_sequence": 26,
-          "stop_id": "3460",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "07:25:00",
-          "departure_time": "07:25:00",
-          "lat": 51.13557581,
-          "lon": 17.06907505
-        },
-        {
-          "stop_sequence": 27,
-          "stop_id": "5908",
-          "stop_name": "KROMERA",
-          "arrival_time": "07:26:00",
-          "departure_time": "07:26:00",
-          "lat": 51.13202211,
-          "lon": 17.06568137
-        }
-      ]
-    },
-    {
-      "trip_id": "8_17639335",
+      "trip_id": "8_17752870",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -36137,7 +35635,7 @@
       ]
     },
     {
-      "trip_id": "8_17639346",
+      "trip_id": "8_17752881",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "8",
@@ -36406,7 +35904,7 @@
       ]
     },
     {
-      "trip_id": "8_17639347",
+      "trip_id": "8_17752882",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -36639,7 +36137,7 @@
       ]
     },
     {
-      "trip_id": "8_17639580",
+      "trip_id": "8_17753123",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -36899,7 +36397,7 @@
       ]
     },
     {
-      "trip_id": "8_17639581",
+      "trip_id": "8_17753124",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "8",
@@ -37141,7 +36639,7 @@
       ]
     },
     {
-      "trip_id": "8_17639582",
+      "trip_id": "8_17753125",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -37401,7 +36899,7 @@
       ]
     },
     {
-      "trip_id": "8_17639583",
+      "trip_id": "8_17753126",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "8",
@@ -37643,7 +37141,7 @@
       ]
     },
     {
-      "trip_id": "8_17639584",
+      "trip_id": "8_17753127",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -37876,7 +37374,7 @@
       ]
     },
     {
-      "trip_id": "8_17639585",
+      "trip_id": "8_17753128",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "8",
@@ -38145,7 +37643,7 @@
       ]
     },
     {
-      "trip_id": "8_17639586",
+      "trip_id": "8_17753129",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -38378,7 +37876,7 @@
       ]
     },
     {
-      "trip_id": "8_17639587",
+      "trip_id": "8_17753130",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "8",
@@ -38620,7 +38118,7 @@
       ]
     },
     {
-      "trip_id": "8_17639632",
+      "trip_id": "8_17753175",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -38916,7 +38414,7 @@
       ]
     },
     {
-      "trip_id": "8_17639633",
+      "trip_id": "8_17753176",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -39212,7 +38710,7 @@
       ]
     },
     {
-      "trip_id": "8_17639634",
+      "trip_id": "8_17753177",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -39508,7 +39006,7 @@
       ]
     },
     {
-      "trip_id": "8_17639635",
+      "trip_id": "8_17753178",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -39822,7 +39320,7 @@
       ]
     },
     {
-      "trip_id": "8_17639636",
+      "trip_id": "8_17753179",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -40118,7 +39616,7 @@
       ]
     },
     {
-      "trip_id": "8_17639637",
+      "trip_id": "8_17753180",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -40396,7 +39894,7 @@
       ]
     },
     {
-      "trip_id": "8_17639638",
+      "trip_id": "8_17753181",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -40692,7 +40190,7 @@
       ]
     },
     {
-      "trip_id": "8_17639639",
+      "trip_id": "8_17753182",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -40970,7 +40468,7 @@
       ]
     },
     {
-      "trip_id": "8_17639640",
+      "trip_id": "8_17753183",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -41293,7 +40791,7 @@
       ]
     },
     {
-      "trip_id": "8_17639641",
+      "trip_id": "8_17753184",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -41589,7 +41087,7 @@
       ]
     },
     {
-      "trip_id": "8_17639642",
+      "trip_id": "8_17753185",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -41885,7 +41383,7 @@
       ]
     },
     {
-      "trip_id": "8_17639643",
+      "trip_id": "8_17753186",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -42181,7 +41679,7 @@
       ]
     },
     {
-      "trip_id": "8_17639644",
+      "trip_id": "8_17753187",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -42477,7 +41975,7 @@
       ]
     },
     {
-      "trip_id": "8_17639645",
+      "trip_id": "8_17753188",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -42773,7 +42271,7 @@
       ]
     },
     {
-      "trip_id": "8_17639646",
+      "trip_id": "8_17753189",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -43096,7 +42594,7 @@
       ]
     },
     {
-      "trip_id": "8_17639647",
+      "trip_id": "8_17753190",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -43410,7 +42908,7 @@
       ]
     },
     {
-      "trip_id": "8_17639648",
+      "trip_id": "8_17753191",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -43733,7 +43231,7 @@
       ]
     },
     {
-      "trip_id": "8_17639649",
+      "trip_id": "8_17753192",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -44029,7 +43527,7 @@
       ]
     },
     {
-      "trip_id": "8_17639650",
+      "trip_id": "8_17753193",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -44325,7 +43823,7 @@
       ]
     },
     {
-      "trip_id": "8_17639651",
+      "trip_id": "8_17753194",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -44639,7 +44137,7 @@
       ]
     },
     {
-      "trip_id": "8_17639652",
+      "trip_id": "8_17753195",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -44962,7 +44460,7 @@
       ]
     },
     {
-      "trip_id": "8_17639653",
+      "trip_id": "8_17753196",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -45276,7 +44774,7 @@
       ]
     },
     {
-      "trip_id": "8_17639654",
+      "trip_id": "8_17753197",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -45572,7 +45070,7 @@
       ]
     },
     {
-      "trip_id": "8_17639655",
+      "trip_id": "8_17753198",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -45868,7 +45366,7 @@
       ]
     },
     {
-      "trip_id": "8_17639656",
+      "trip_id": "8_17753199",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -46146,7 +45644,7 @@
       ]
     },
     {
-      "trip_id": "8_17639657",
+      "trip_id": "8_17753200",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -46442,7 +45940,7 @@
       ]
     },
     {
-      "trip_id": "8_17639658",
+      "trip_id": "8_17753201",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -46720,7 +46218,7 @@
       ]
     },
     {
-      "trip_id": "8_17639659",
+      "trip_id": "8_17753202",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -47016,7 +46514,7 @@
       ]
     },
     {
-      "trip_id": "8_17639660",
+      "trip_id": "8_17753203",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -47312,7 +46810,7 @@
       ]
     },
     {
-      "trip_id": "8_17639661",
+      "trip_id": "8_17753204",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -47626,7 +47124,7 @@
       ]
     },
     {
-      "trip_id": "8_17639662",
+      "trip_id": "8_17753205",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -47904,7 +47402,7 @@
       ]
     },
     {
-      "trip_id": "8_17639663",
+      "trip_id": "8_17753206",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -48200,7 +47698,7 @@
       ]
     },
     {
-      "trip_id": "8_17639664",
+      "trip_id": "8_17753207",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -48478,7 +47976,7 @@
       ]
     },
     {
-      "trip_id": "8_17639665",
+      "trip_id": "8_17753208",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -48756,7 +48254,7 @@
       ]
     },
     {
-      "trip_id": "8_17639666",
+      "trip_id": "8_17753209",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -49034,7 +48532,7 @@
       ]
     },
     {
-      "trip_id": "8_17639667",
+      "trip_id": "8_17753210",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -49312,7 +48810,7 @@
       ]
     },
     {
-      "trip_id": "8_17639668",
+      "trip_id": "8_17753211",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -49635,7 +49133,7 @@
       ]
     },
     {
-      "trip_id": "8_17639669",
+      "trip_id": "8_17753212",
       "direction_id": "1",
       "headsign": "Januszkowice - Wrocławska",
       "service_id": "8",
@@ -49949,7 +49447,509 @@
       ]
     },
     {
-      "trip_id": "8_17639847",
+      "trip_id": "8_17753388",
+      "direction_id": "1",
+      "headsign": "Bierzyce - wieś",
+      "service_id": "8",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "1248",
+          "stop_name": "KROMERA",
+          "arrival_time": "05:36:00",
+          "departure_time": "05:36:00",
+          "lat": 51.13222406,
+          "lon": 17.06514893
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "3461",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "05:37:00",
+          "departure_time": "05:37:00",
+          "lat": 51.13631426,
+          "lon": 17.07044445
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2594",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "05:38:00",
+          "departure_time": "05:38:00",
+          "lat": 51.13794927,
+          "lon": 17.07506203
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1188",
+          "stop_name": "Brücknera",
+          "arrival_time": "05:39:00",
+          "departure_time": "05:39:00",
+          "lat": 51.13916827,
+          "lon": 17.08080603
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "708",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "05:41:00",
+          "departure_time": "05:41:00",
+          "lat": 51.14178282,
+          "lon": 17.09328258
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "709",
+          "stop_name": "Zielna",
+          "arrival_time": "05:43:00",
+          "departure_time": "05:43:00",
+          "lat": 51.14511355,
+          "lon": 17.1072601
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "711",
+          "stop_name": "Psie Pole",
+          "arrival_time": "05:44:00",
+          "departure_time": "05:44:00",
+          "lat": 51.14555136,
+          "lon": 17.1109989
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "3421",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "05:45:00",
+          "departure_time": "05:45:00",
+          "lat": 51.14780568,
+          "lon": 17.1149333
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2273",
+          "stop_name": "Zakrzowska",
+          "arrival_time": "05:46:00",
+          "departure_time": "05:46:00",
+          "lat": 51.15203011,
+          "lon": 17.11656448
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "713",
+          "stop_name": "Kopańskiego",
+          "arrival_time": "05:47:00",
+          "departure_time": "05:47:00",
+          "lat": 51.15453338,
+          "lon": 17.11896705
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "2305",
+          "stop_name": "Wallenroda",
+          "arrival_time": "05:48:00",
+          "departure_time": "05:48:00",
+          "lat": 51.15616012,
+          "lon": 17.12046583
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "6099",
+          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
+          "arrival_time": "05:49:00",
+          "departure_time": "05:49:00",
+          "lat": 51.16042707,
+          "lon": 17.12241711
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "728",
+          "stop_name": "ZAKRZÓW",
+          "arrival_time": "05:50:00",
+          "departure_time": "05:50:00",
+          "lat": 51.16201253,
+          "lon": 17.12469012
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "3247",
+          "stop_name": "Odrodzenia Polski",
+          "arrival_time": "05:51:00",
+          "departure_time": "05:51:00",
+          "lat": 51.1642934,
+          "lon": 17.12620111
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "3244",
+          "stop_name": "Odolanowska",
+          "arrival_time": "05:51:00",
+          "departure_time": "05:51:00",
+          "lat": 51.16692221,
+          "lon": 17.12915965
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "2105",
+          "stop_name": "Pruszowice - las",
+          "arrival_time": "05:54:00",
+          "departure_time": "05:54:00",
+          "lat": 51.1835,
+          "lon": 17.1451
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "3656",
+          "stop_name": "Domaszczyn - skrzy.",
+          "arrival_time": "05:55:00",
+          "departure_time": "05:55:00",
+          "lat": 51.18919191,
+          "lon": 17.15121034
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "4596",
+          "stop_name": "Domaszczyn - Trzebnicka",
+          "arrival_time": "05:56:00",
+          "departure_time": "05:56:00",
+          "lat": 51.1962,
+          "lon": 17.152
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "3669",
+          "stop_name": "Bukowina - skrzy.",
+          "arrival_time": "05:57:00",
+          "departure_time": "05:57:00",
+          "lat": 51.20519053,
+          "lon": 17.15382769
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "1702",
+          "stop_name": "Bąków",
+          "arrival_time": "05:58:00",
+          "departure_time": "05:58:00",
+          "lat": 51.21175702,
+          "lon": 17.15947424
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "3706",
+          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
+          "arrival_time": "06:01:00",
+          "departure_time": "06:01:00",
+          "lat": 51.23001156,
+          "lon": 17.17257964
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "3709",
+          "stop_name": "Łozina - skrzy.",
+          "arrival_time": "06:02:00",
+          "departure_time": "06:02:00",
+          "lat": 51.23243976,
+          "lon": 17.17529152
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "3711",
+          "stop_name": "Łozina - Milicka/poczta",
+          "arrival_time": "06:03:00",
+          "departure_time": "06:03:00",
+          "lat": 51.23317734,
+          "lon": 17.17752062
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "3713",
+          "stop_name": "Łozina - Milicka/szkoła",
+          "arrival_time": "06:03:00",
+          "departure_time": "06:03:00",
+          "lat": 51.23473975,
+          "lon": 17.1813188
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1081",
+          "stop_name": "Bierzyce",
+          "arrival_time": "06:04:00",
+          "departure_time": "06:04:00",
+          "lat": 51.23578317,
+          "lon": 17.18376696
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "2076",
+          "stop_name": "Bierzyce - wieś",
+          "arrival_time": "06:05:00",
+          "departure_time": "06:05:00",
+          "lat": 51.23840362,
+          "lon": 17.1848725
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17753389",
+      "direction_id": "0",
+      "headsign": "KROMERA",
+      "service_id": "8",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "2076",
+          "stop_name": "Bierzyce - wieś",
+          "arrival_time": "06:49:00",
+          "departure_time": "06:49:00",
+          "lat": 51.23840362,
+          "lon": 17.1848725
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "1082",
+          "stop_name": "Bierzyce",
+          "arrival_time": "06:51:00",
+          "departure_time": "06:51:00",
+          "lat": 51.2360076,
+          "lon": 17.18408522
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "3712",
+          "stop_name": "Łozina - Milicka/szkoła",
+          "arrival_time": "06:51:00",
+          "departure_time": "06:51:00",
+          "lat": 51.23485211,
+          "lon": 17.18123834
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "3710",
+          "stop_name": "Łozina - Milicka/poczta",
+          "arrival_time": "06:52:00",
+          "departure_time": "06:52:00",
+          "lat": 51.23335056,
+          "lon": 17.1776437
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "3707",
+          "stop_name": "Łozina - Wrocławska (na wys. nr 18)",
+          "arrival_time": "06:53:00",
+          "departure_time": "06:53:00",
+          "lat": 51.23040291,
+          "lon": 17.17271723
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "1703",
+          "stop_name": "Bąków",
+          "arrival_time": "06:56:00",
+          "departure_time": "06:56:00",
+          "lat": 51.21193532,
+          "lon": 17.1594618
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "3670",
+          "stop_name": "Bukowina - skrzy.",
+          "arrival_time": "06:57:00",
+          "departure_time": "06:57:00",
+          "lat": 51.2046,
+          "lon": 17.1537
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "4597",
+          "stop_name": "Domaszczyn - Trzebnicka",
+          "arrival_time": "06:59:00",
+          "departure_time": "06:59:00",
+          "lat": 51.196,
+          "lon": 17.1518
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3683",
+          "stop_name": "Domaszczyn - skrzy.",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "lat": 51.1889128,
+          "lon": 17.15110356
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "4541",
+          "stop_name": "Domaszczyn - Stawowa",
+          "arrival_time": "07:00:00",
+          "departure_time": "07:00:00",
+          "lat": 51.1887982,
+          "lon": 17.1502999
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "3720",
+          "stop_name": "Pruszowice",
+          "arrival_time": "07:02:00",
+          "departure_time": "07:02:00",
+          "lat": 51.18862528,
+          "lon": 17.13417885
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "4540",
+          "stop_name": "Domaszczyn - Stawowa",
+          "arrival_time": "07:04:00",
+          "departure_time": "07:04:00",
+          "lat": 51.18881162,
+          "lon": 17.15049004
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "2106",
+          "stop_name": "Pruszowice - las",
+          "arrival_time": "07:05:00",
+          "departure_time": "07:05:00",
+          "lat": 51.1835,
+          "lon": 17.1449
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "3245",
+          "stop_name": "Odolanowska",
+          "arrival_time": "07:09:00",
+          "departure_time": "07:09:00",
+          "lat": 51.16594097,
+          "lon": 17.12796916
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "3246",
+          "stop_name": "Odrodzenia Polski",
+          "arrival_time": "07:09:00",
+          "departure_time": "07:09:00",
+          "lat": 51.16407187,
+          "lon": 17.12583922
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "727",
+          "stop_name": "ZAKRZÓW",
+          "arrival_time": "07:10:00",
+          "departure_time": "07:10:00",
+          "lat": 51.1618697,
+          "lon": 17.12441774
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "6078",
+          "stop_name": "Przedwiośnie (Stacja Kolejowa)",
+          "arrival_time": "07:11:00",
+          "departure_time": "07:11:00",
+          "lat": 51.15966419,
+          "lon": 17.12150618
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "2274",
+          "stop_name": "Wallenroda",
+          "arrival_time": "07:12:00",
+          "departure_time": "07:12:00",
+          "lat": 51.15496665,
+          "lon": 17.11912776
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2304",
+          "stop_name": "Zakrzowska",
+          "arrival_time": "07:13:00",
+          "departure_time": "07:13:00",
+          "lat": 51.15165159,
+          "lon": 17.11564092
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "3415",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "07:15:00",
+          "departure_time": "07:15:00",
+          "lat": 51.14714,
+          "lon": 17.114363
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2828",
+          "stop_name": "Psie Pole",
+          "arrival_time": "07:16:00",
+          "departure_time": "07:16:00",
+          "lat": 51.14583174,
+          "lon": 17.11143505
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "710",
+          "stop_name": "Zielna",
+          "arrival_time": "07:17:00",
+          "departure_time": "07:17:00",
+          "lat": 51.14544975,
+          "lon": 17.10791441
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "1030",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:19:00",
+          "departure_time": "07:19:00",
+          "lat": 51.14212427,
+          "lon": 17.09270855
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "707",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:20:00",
+          "departure_time": "07:20:00",
+          "lat": 51.14110423,
+          "lon": 17.08765021
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "612",
+          "stop_name": "Brücknera",
+          "arrival_time": "07:22:00",
+          "departure_time": "07:22:00",
+          "lat": 51.13951485,
+          "lon": 17.08107914
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "611",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "07:23:00",
+          "departure_time": "07:23:00",
+          "lat": 51.13788049,
+          "lon": 17.07363454
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "3460",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "07:25:00",
+          "departure_time": "07:25:00",
+          "lat": 51.13557581,
+          "lon": 17.06907505
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "5909",
+          "stop_name": "KROMERA",
+          "arrival_time": "07:26:00",
+          "departure_time": "07:26:00",
+          "lat": 51.13200853,
+          "lon": 17.0657783
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17753390",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "8",
@@ -50191,7 +50191,7 @@
       ]
     },
     {
-      "trip_id": "8_17639848",
+      "trip_id": "8_17753391",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -50451,7 +50451,7 @@
       ]
     },
     {
-      "trip_id": "8_17639849",
+      "trip_id": "8_17753392",
       "direction_id": "1",
       "headsign": "Bierzyce - wieś",
       "service_id": "8",
@@ -50720,7 +50720,7 @@
       ]
     },
     {
-      "trip_id": "8_17639850",
+      "trip_id": "8_17753393",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",

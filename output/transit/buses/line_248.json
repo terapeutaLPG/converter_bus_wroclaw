@@ -2,7 +2,7 @@
   "line": "248",
   "trips": [
     {
-      "trip_id": "3_17703092",
+      "trip_id": "3_17731267",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "trip_id": "3_17703093",
+      "trip_id": "3_17731268",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -477,7 +477,7 @@
       ]
     },
     {
-      "trip_id": "3_17703094",
+      "trip_id": "3_17731269",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -818,7 +818,7 @@
       ]
     },
     {
-      "trip_id": "3_17703095",
+      "trip_id": "3_17731270",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -1069,7 +1069,7 @@
       ]
     },
     {
-      "trip_id": "3_17703100",
+      "trip_id": "3_17731275",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -1401,7 +1401,7 @@
       ]
     },
     {
-      "trip_id": "3_17703101",
+      "trip_id": "3_17731276",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -1742,7 +1742,7 @@
       ]
     },
     {
-      "trip_id": "3_17703102",
+      "trip_id": "3_17731277",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -2074,7 +2074,7 @@
       ]
     },
     {
-      "trip_id": "3_17703103",
+      "trip_id": "3_17731278",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -2280,7 +2280,7 @@
       ]
     },
     {
-      "trip_id": "3_17703104",
+      "trip_id": "3_17731279",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2441,7 +2441,7 @@
       ]
     },
     {
-      "trip_id": "3_17703107",
+      "trip_id": "3_17731282",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -2620,7 +2620,7 @@
       ]
     },
     {
-      "trip_id": "3_17703108",
+      "trip_id": "3_17731283",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -2961,7 +2961,7 @@
       ]
     },
     {
-      "trip_id": "3_17703109",
+      "trip_id": "3_17731284",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -3293,7 +3293,7 @@
       ]
     },
     {
-      "trip_id": "3_17703110",
+      "trip_id": "3_17731285",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -3589,7 +3589,7 @@
       ]
     },
     {
-      "trip_id": "3_17703111",
+      "trip_id": "3_17731286",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -3777,7 +3777,7 @@
       ]
     },
     {
-      "trip_id": "4_17707503",
+      "trip_id": "4_17735682",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -3920,7 +3920,7 @@
       ]
     },
     {
-      "trip_id": "4_17707504",
+      "trip_id": "4_17735683",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -4252,7 +4252,7 @@
       ]
     },
     {
-      "trip_id": "4_17707505",
+      "trip_id": "4_17735684",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -4593,7 +4593,7 @@
       ]
     },
     {
-      "trip_id": "4_17707506",
+      "trip_id": "4_17735685",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -4844,7 +4844,7 @@
       ]
     },
     {
-      "trip_id": "4_17707511",
+      "trip_id": "4_17735690",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -5176,7 +5176,7 @@
       ]
     },
     {
-      "trip_id": "4_17707512",
+      "trip_id": "4_17735691",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -5517,7 +5517,7 @@
       ]
     },
     {
-      "trip_id": "4_17707513",
+      "trip_id": "4_17735692",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -5831,7 +5831,7 @@
       ]
     },
     {
-      "trip_id": "4_17707516",
+      "trip_id": "4_17735695",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -6010,7 +6010,7 @@
       ]
     },
     {
-      "trip_id": "4_17707517",
+      "trip_id": "4_17735696",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -6351,7 +6351,7 @@
       ]
     },
     {
-      "trip_id": "4_17707518",
+      "trip_id": "4_17735697",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -6683,7 +6683,7 @@
       ]
     },
     {
-      "trip_id": "4_17707519",
+      "trip_id": "4_17735698",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -6979,7 +6979,7 @@
       ]
     },
     {
-      "trip_id": "4_17707520",
+      "trip_id": "4_17735699",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -7167,7 +7167,7 @@
       ]
     },
     {
-      "trip_id": "6_17713695",
+      "trip_id": "6_17741876",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -7310,7 +7310,7 @@
       ]
     },
     {
-      "trip_id": "6_17713696",
+      "trip_id": "6_17741877",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -7642,7 +7642,7 @@
       ]
     },
     {
-      "trip_id": "6_17713697",
+      "trip_id": "6_17741878",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -7983,7 +7983,7 @@
       ]
     },
     {
-      "trip_id": "6_17713698",
+      "trip_id": "6_17741879",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -8234,7 +8234,7 @@
       ]
     },
     {
-      "trip_id": "6_17713703",
+      "trip_id": "6_17741884",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -8566,7 +8566,7 @@
       ]
     },
     {
-      "trip_id": "6_17713704",
+      "trip_id": "6_17741885",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -8907,7 +8907,7 @@
       ]
     },
     {
-      "trip_id": "6_17713705",
+      "trip_id": "6_17741886",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -9221,7 +9221,7 @@
       ]
     },
     {
-      "trip_id": "6_17713708",
+      "trip_id": "6_17741889",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -9400,7 +9400,7 @@
       ]
     },
     {
-      "trip_id": "6_17713709",
+      "trip_id": "6_17741890",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -9741,7 +9741,7 @@
       ]
     },
     {
-      "trip_id": "6_17713710",
+      "trip_id": "6_17741891",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -10073,7 +10073,7 @@
       ]
     },
     {
-      "trip_id": "6_17713711",
+      "trip_id": "6_17741892",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -10369,7 +10369,7 @@
       ]
     },
     {
-      "trip_id": "6_17713712",
+      "trip_id": "6_17741893",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -10557,7 +10557,7 @@
       ]
     },
     {
-      "trip_id": "8_17720522",
+      "trip_id": "8_17748706",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -10700,7 +10700,7 @@
       ]
     },
     {
-      "trip_id": "8_17720523",
+      "trip_id": "8_17748707",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -11032,7 +11032,7 @@
       ]
     },
     {
-      "trip_id": "8_17720524",
+      "trip_id": "8_17748708",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -11373,7 +11373,7 @@
       ]
     },
     {
-      "trip_id": "8_17720525",
+      "trip_id": "8_17748709",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -11624,7 +11624,7 @@
       ]
     },
     {
-      "trip_id": "8_17720530",
+      "trip_id": "8_17748714",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -11956,7 +11956,7 @@
       ]
     },
     {
-      "trip_id": "8_17720531",
+      "trip_id": "8_17748715",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -12297,7 +12297,7 @@
       ]
     },
     {
-      "trip_id": "8_17720532",
+      "trip_id": "8_17748716",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -12629,7 +12629,7 @@
       ]
     },
     {
-      "trip_id": "8_17720533",
+      "trip_id": "8_17748717",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -12835,7 +12835,7 @@
       ]
     },
     {
-      "trip_id": "8_17720534",
+      "trip_id": "8_17748718",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -12996,7 +12996,7 @@
       ]
     },
     {
-      "trip_id": "8_17720537",
+      "trip_id": "8_17748721",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -13175,7 +13175,7 @@
       ]
     },
     {
-      "trip_id": "8_17720538",
+      "trip_id": "8_17748722",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -13516,7 +13516,7 @@
       ]
     },
     {
-      "trip_id": "8_17720539",
+      "trip_id": "8_17748723",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -13848,7 +13848,7 @@
       ]
     },
     {
-      "trip_id": "8_17720540",
+      "trip_id": "8_17748724",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -14144,7 +14144,7 @@
       ]
     },
     {
-      "trip_id": "8_17720541",
+      "trip_id": "8_17748725",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",

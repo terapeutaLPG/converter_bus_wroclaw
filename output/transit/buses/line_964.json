@@ -2,7 +2,7 @@
   "line": "964",
   "trips": [
     {
-      "trip_id": "6_17638182",
+      "trip_id": "6_17751710",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -280,7 +280,7 @@
       ]
     },
     {
-      "trip_id": "6_17638183",
+      "trip_id": "6_17751711",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -540,7 +540,7 @@
       ]
     },
     {
-      "trip_id": "6_17638184",
+      "trip_id": "6_17751712",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -818,7 +818,7 @@
       ]
     },
     {
-      "trip_id": "6_17638185",
+      "trip_id": "6_17751713",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -1105,7 +1105,7 @@
       ]
     },
     {
-      "trip_id": "6_17638186",
+      "trip_id": "6_17751714",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -1410,7 +1410,7 @@
       ]
     },
     {
-      "trip_id": "6_17638187",
+      "trip_id": "6_17751715",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -1697,7 +1697,7 @@
       ]
     },
     {
-      "trip_id": "6_17638188",
+      "trip_id": "6_17751716",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -2002,7 +2002,7 @@
       ]
     },
     {
-      "trip_id": "6_17638189",
+      "trip_id": "6_17751717",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -2289,7 +2289,7 @@
       ]
     },
     {
-      "trip_id": "6_17638197",
+      "trip_id": "6_17751726",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -2594,7 +2594,7 @@
       ]
     },
     {
-      "trip_id": "6_17638198",
+      "trip_id": "6_17751727",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -2881,7 +2881,7 @@
       ]
     },
     {
-      "trip_id": "6_17638199",
+      "trip_id": "6_17751728",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -3186,7 +3186,7 @@
       ]
     },
     {
-      "trip_id": "6_17638200",
+      "trip_id": "6_17751729",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -3473,7 +3473,7 @@
       ]
     },
     {
-      "trip_id": "6_17638201",
+      "trip_id": "6_17751730",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -3778,7 +3778,7 @@
       ]
     },
     {
-      "trip_id": "6_17638202",
+      "trip_id": "6_17751731",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -4065,7 +4065,7 @@
       ]
     },
     {
-      "trip_id": "6_17638203",
+      "trip_id": "6_17751732",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -4370,7 +4370,7 @@
       ]
     },
     {
-      "trip_id": "6_17638204",
+      "trip_id": "6_17751733",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -4657,7 +4657,7 @@
       ]
     },
     {
-      "trip_id": "6_17638205",
+      "trip_id": "6_17751734",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -4962,7 +4962,7 @@
       ]
     },
     {
-      "trip_id": "6_17638206",
+      "trip_id": "6_17751735",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -5222,7 +5222,7 @@
       ]
     },
     {
-      "trip_id": "6_17638207",
+      "trip_id": "6_17751736",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -5500,7 +5500,7 @@
       ]
     },
     {
-      "trip_id": "6_17638208",
+      "trip_id": "6_17751737",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -5760,7 +5760,7 @@
       ]
     },
     {
-      "trip_id": "6_17638209",
+      "trip_id": "6_17751738",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -6038,7 +6038,7 @@
       ]
     },
     {
-      "trip_id": "6_17638210",
+      "trip_id": "6_17751739",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -6325,7 +6325,7 @@
       ]
     },
     {
-      "trip_id": "6_17638211",
+      "trip_id": "6_17751740",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -6630,7 +6630,7 @@
       ]
     },
     {
-      "trip_id": "6_17638212",
+      "trip_id": "6_17751741",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -6917,7 +6917,7 @@
       ]
     },
     {
-      "trip_id": "6_17638213",
+      "trip_id": "6_17751742",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -7222,7 +7222,7 @@
       ]
     },
     {
-      "trip_id": "6_17638214",
+      "trip_id": "6_17751743",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -7509,7 +7509,7 @@
       ]
     },
     {
-      "trip_id": "6_17638280",
+      "trip_id": "6_17751805",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -7814,7 +7814,7 @@
       ]
     },
     {
-      "trip_id": "6_17638281",
+      "trip_id": "6_17751806",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -8101,7 +8101,7 @@
       ]
     },
     {
-      "trip_id": "6_17638282",
+      "trip_id": "6_17751807",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -8406,7 +8406,7 @@
       ]
     },
     {
-      "trip_id": "6_17638283",
+      "trip_id": "6_17751808",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -8693,7 +8693,7 @@
       ]
     },
     {
-      "trip_id": "6_17638284",
+      "trip_id": "6_17751809",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -8998,7 +8998,7 @@
       ]
     },
     {
-      "trip_id": "6_17638285",
+      "trip_id": "6_17751810",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -9285,7 +9285,7 @@
       ]
     },
     {
-      "trip_id": "6_17638286",
+      "trip_id": "6_17751811",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -9590,7 +9590,7 @@
       ]
     },
     {
-      "trip_id": "6_17638287",
+      "trip_id": "6_17751812",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -9877,7 +9877,7 @@
       ]
     },
     {
-      "trip_id": "6_17638288",
+      "trip_id": "6_17751813",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -10182,7 +10182,7 @@
       ]
     },
     {
-      "trip_id": "6_17638542",
+      "trip_id": "6_17752075",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -10487,7 +10487,7 @@
       ]
     },
     {
-      "trip_id": "6_17638543",
+      "trip_id": "6_17752076",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -10774,7 +10774,7 @@
       ]
     },
     {
-      "trip_id": "6_17638544",
+      "trip_id": "6_17752077",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -11079,7 +11079,7 @@
       ]
     },
     {
-      "trip_id": "6_17638545",
+      "trip_id": "6_17752078",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -11339,7 +11339,7 @@
       ]
     },
     {
-      "trip_id": "6_17638546",
+      "trip_id": "6_17752079",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -11617,7 +11617,7 @@
       ]
     },
     {
-      "trip_id": "6_17638547",
+      "trip_id": "6_17752080",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -11877,545 +11877,7 @@
       ]
     },
     {
-      "trip_id": "6_17638806",
-      "direction_id": "1",
-      "headsign": "Brzezia Łąka - Główna pętla",
-      "service_id": "6",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "5715",
-          "stop_name": "KROMERA",
-          "arrival_time": "06:13:00",
-          "departure_time": "06:13:00",
-          "lat": 51.13261703,
-          "lon": 17.06571787
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "3461",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "06:14:00",
-          "departure_time": "06:14:00",
-          "lat": 51.13631426,
-          "lon": 17.07044445
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "2594",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "06:15:00",
-          "departure_time": "06:15:00",
-          "lat": 51.13794927,
-          "lon": 17.07506203
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "1188",
-          "stop_name": "Brücknera",
-          "arrival_time": "06:16:00",
-          "departure_time": "06:16:00",
-          "lat": 51.13916827,
-          "lon": 17.08080603
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "708",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "06:18:00",
-          "departure_time": "06:18:00",
-          "lat": 51.14178282,
-          "lon": 17.09328258
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "709",
-          "stop_name": "Zielna",
-          "arrival_time": "06:20:00",
-          "departure_time": "06:20:00",
-          "lat": 51.14511355,
-          "lon": 17.1072601
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "711",
-          "stop_name": "Psie Pole",
-          "arrival_time": "06:21:00",
-          "departure_time": "06:21:00",
-          "lat": 51.14555136,
-          "lon": 17.1109989
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "3422",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "06:22:00",
-          "departure_time": "06:22:00",
-          "lat": 51.14659,
-          "lon": 17.115364
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3195",
-          "stop_name": "MULICKA",
-          "arrival_time": "06:23:00",
-          "departure_time": "06:23:00",
-          "lat": 51.14506,
-          "lon": 17.116839
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "763",
-          "stop_name": "Gorlicka",
-          "arrival_time": "06:24:00",
-          "departure_time": "06:24:00",
-          "lat": 51.14325843,
-          "lon": 17.12050192
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "2013",
-          "stop_name": "Szewczenki",
-          "arrival_time": "06:25:00",
-          "departure_time": "06:25:00",
-          "lat": 51.14178408,
-          "lon": 17.12546921
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "6159",
-          "stop_name": "Inflancka (pętla)",
-          "arrival_time": "06:26:00",
-          "departure_time": "06:26:00",
-          "lat": 51.14245055,
-          "lon": 17.12714936
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "755",
-          "stop_name": "Poleska",
-          "arrival_time": "06:28:00",
-          "departure_time": "06:28:00",
-          "lat": 51.14617788,
-          "lon": 17.13049347
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "756",
-          "stop_name": "Kiełczowska",
-          "arrival_time": "06:29:00",
-          "departure_time": "06:29:00",
-          "lat": 51.14552316,
-          "lon": 17.13706342
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "892",
-          "stop_name": "Żmudzka",
-          "arrival_time": "06:30:00",
-          "departure_time": "06:30:00",
-          "lat": 51.145381,
-          "lon": 17.141698
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "5592",
-          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
-          "arrival_time": "06:32:00",
-          "departure_time": "06:32:00",
-          "lat": 51.14470388,
-          "lon": 17.15089832
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "3714",
-          "stop_name": "Kiełczów - Sosnowa",
-          "arrival_time": "06:33:00",
-          "departure_time": "06:33:00",
-          "lat": 51.14364876,
-          "lon": 17.15865851
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "3715",
-          "stop_name": "Kiełczów - Biedronka",
-          "arrival_time": "06:34:00",
-          "departure_time": "06:34:00",
-          "lat": 51.14283574,
-          "lon": 17.16487192
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "2930",
-          "stop_name": "Kiełczów - Wrocławska",
-          "arrival_time": "06:35:00",
-          "departure_time": "06:35:00",
-          "lat": 51.1409341,
-          "lon": 17.17432029
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "3641",
-          "stop_name": "Kiełczów - pętla/Wrocławska",
-          "arrival_time": "06:36:00",
-          "departure_time": "06:36:00",
-          "lat": 51.13942098,
-          "lon": 17.18003443
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "2927",
-          "stop_name": "Kiełczów - Zgodna",
-          "arrival_time": "06:37:00",
-          "departure_time": "06:37:00",
-          "lat": 51.13762207,
-          "lon": 17.18692866
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "3027",
-          "stop_name": "Śliwice",
-          "arrival_time": "06:41:00",
-          "departure_time": "06:41:00",
-          "lat": 51.12908987,
-          "lon": 17.21311938
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "3025",
-          "stop_name": "Pietrzykowice",
-          "arrival_time": "06:44:00",
-          "departure_time": "06:44:00",
-          "lat": 51.12385745,
-          "lon": 17.23114929
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "2253",
-          "stop_name": "Brzezia Łąka - cmentarz",
-          "arrival_time": "06:45:00",
-          "departure_time": "06:45:00",
-          "lat": 51.1227191,
-          "lon": 17.23910457
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "3685",
-          "stop_name": "Brzezia Łąka - Wrocławska",
-          "arrival_time": "06:46:00",
-          "departure_time": "06:46:00",
-          "lat": 51.12335205,
-          "lon": 17.24563825
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "4551",
-          "stop_name": "Brzezia Łąka - skrzy. Orzechowa",
-          "arrival_time": "06:47:00",
-          "departure_time": "06:47:00",
-          "lat": 51.12363987,
-          "lon": 17.2544914
-        },
-        {
-          "stop_sequence": 26,
-          "stop_id": "4545",
-          "stop_name": "Brzezia Łąka - Główna",
-          "arrival_time": "06:48:00",
-          "departure_time": "06:48:00",
-          "lat": 51.12254252,
-          "lon": 17.26496862
-        },
-        {
-          "stop_sequence": 27,
-          "stop_id": "4544",
-          "stop_name": "Brzezia Łąka - Główna pętla",
-          "arrival_time": "06:49:00",
-          "departure_time": "06:49:00",
-          "lat": 51.12180577,
-          "lon": 17.2721003
-        }
-      ]
-    },
-    {
-      "trip_id": "6_17638807",
-      "direction_id": "0",
-      "headsign": "KROMERA",
-      "service_id": "6",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "4544",
-          "stop_name": "Brzezia Łąka - Główna pętla",
-          "arrival_time": "07:06:00",
-          "departure_time": "07:06:00",
-          "lat": 51.12180577,
-          "lon": 17.2721003
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "4546",
-          "stop_name": "Brzezia Łąka - Główna",
-          "arrival_time": "07:07:00",
-          "departure_time": "07:07:00",
-          "lat": 51.12262049,
-          "lon": 17.2649017
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "4552",
-          "stop_name": "Brzezia Łąka - skrzy. Sportowa",
-          "arrival_time": "07:08:00",
-          "departure_time": "07:08:00",
-          "lat": 51.123613,
-          "lon": 17.255524
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "3684",
-          "stop_name": "Brzezia Łąka - Wrocławska",
-          "arrival_time": "07:10:00",
-          "departure_time": "07:10:00",
-          "lat": 51.12347136,
-          "lon": 17.24566591
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "2252",
-          "stop_name": "Brzezia Łąka - cmentarz",
-          "arrival_time": "07:11:00",
-          "departure_time": "07:11:00",
-          "lat": 51.12280855,
-          "lon": 17.23990073
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "3024",
-          "stop_name": "Pietrzykowice",
-          "arrival_time": "07:12:00",
-          "departure_time": "07:12:00",
-          "lat": 51.12322718,
-          "lon": 17.23225326
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "5769",
-          "stop_name": "Śliwice",
-          "arrival_time": "07:14:00",
-          "departure_time": "07:14:00",
-          "lat": 51.12890378,
-          "lon": 17.21347877
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "2941",
-          "stop_name": "Kiełczów - Boczna",
-          "arrival_time": "07:17:00",
-          "departure_time": "07:17:00",
-          "lat": 51.13742822,
-          "lon": 17.18863976
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "2934",
-          "stop_name": "Kiełczów - Mleczna",
-          "arrival_time": "07:18:00",
-          "departure_time": "07:18:00",
-          "lat": 51.14020196,
-          "lon": 17.17808404
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "2931",
-          "stop_name": "Kiełczów - Wrocławska",
-          "arrival_time": "07:19:00",
-          "departure_time": "07:19:00",
-          "lat": 51.14127756,
-          "lon": 17.17335411
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "3612",
-          "stop_name": "Kiełczów - Biedronka",
-          "arrival_time": "07:20:00",
-          "departure_time": "07:20:00",
-          "lat": 51.14267753,
-          "lon": 17.16656505
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "3613",
-          "stop_name": "Kiełczów - Ładna",
-          "arrival_time": "07:22:00",
-          "departure_time": "07:22:00",
-          "lat": 51.14361725,
-          "lon": 17.16000643
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "5585",
-          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
-          "arrival_time": "07:26:00",
-          "departure_time": "07:26:00",
-          "lat": 51.14534175,
-          "lon": 17.14802053
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "1258",
-          "stop_name": "Żmudzka",
-          "arrival_time": "07:27:00",
-          "departure_time": "07:27:00",
-          "lat": 51.145458,
-          "lon": 17.142077
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "761",
-          "stop_name": "Żmudzka",
-          "arrival_time": "07:28:00",
-          "departure_time": "07:28:00",
-          "lat": 51.14468065,
-          "lon": 17.14095665
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "758",
-          "stop_name": "Kowieńska",
-          "arrival_time": "07:29:00",
-          "departure_time": "07:29:00",
-          "lat": 51.14293436,
-          "lon": 17.13440983
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "2696",
-          "stop_name": "Inflancka",
-          "arrival_time": "07:30:00",
-          "departure_time": "07:30:00",
-          "lat": 51.14239785,
-          "lon": 17.12978097
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "3884",
-          "stop_name": "LITEWSKA",
-          "arrival_time": "07:31:00",
-          "departure_time": "07:31:00",
-          "lat": 51.14228892,
-          "lon": 17.12758392
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "2711",
-          "stop_name": "Szewczenki",
-          "arrival_time": "07:32:00",
-          "departure_time": "07:32:00",
-          "lat": 51.14176607,
-          "lon": 17.12335205
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "762",
-          "stop_name": "Gorlicka",
-          "arrival_time": "07:33:00",
-          "departure_time": "07:33:00",
-          "lat": 51.1438095,
-          "lon": 17.11937899
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "3196",
-          "stop_name": "MULICKA",
-          "arrival_time": "07:34:00",
-          "departure_time": "07:34:00",
-          "lat": 51.14574364,
-          "lon": 17.1168372
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "3415",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "07:35:00",
-          "departure_time": "07:35:00",
-          "lat": 51.14714,
-          "lon": 17.114363
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "2828",
-          "stop_name": "Psie Pole",
-          "arrival_time": "07:36:00",
-          "departure_time": "07:36:00",
-          "lat": 51.14583174,
-          "lon": 17.11143505
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "710",
-          "stop_name": "Zielna",
-          "arrival_time": "07:37:00",
-          "departure_time": "07:37:00",
-          "lat": 51.14544975,
-          "lon": 17.10791441
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "1030",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:39:00",
-          "departure_time": "07:39:00",
-          "lat": 51.14212427,
-          "lon": 17.09270855
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "707",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:40:00",
-          "departure_time": "07:40:00",
-          "lat": 51.14110423,
-          "lon": 17.08765021
-        },
-        {
-          "stop_sequence": 26,
-          "stop_id": "612",
-          "stop_name": "Brücknera",
-          "arrival_time": "07:42:00",
-          "departure_time": "07:42:00",
-          "lat": 51.13951485,
-          "lon": 17.08107914
-        },
-        {
-          "stop_sequence": 27,
-          "stop_id": "611",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "07:43:00",
-          "departure_time": "07:43:00",
-          "lat": 51.13788049,
-          "lon": 17.07363454
-        },
-        {
-          "stop_sequence": 28,
-          "stop_id": "3460",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "07:45:00",
-          "departure_time": "07:45:00",
-          "lat": 51.13557581,
-          "lon": 17.06907505
-        },
-        {
-          "stop_sequence": 29,
-          "stop_id": "5907",
-          "stop_name": "KROMERA",
-          "arrival_time": "07:47:00",
-          "departure_time": "07:47:00",
-          "lat": 51.13203261,
-          "lon": 17.06558812
-        }
-      ]
-    },
-    {
-      "trip_id": "6_17638808",
+      "trip_id": "6_17752304",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -12702,7 +12164,7 @@
       ]
     },
     {
-      "trip_id": "6_17638809",
+      "trip_id": "6_17752305",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -13007,7 +12469,7 @@
       ]
     },
     {
-      "trip_id": "6_17638810",
+      "trip_id": "6_17752306",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "6",
@@ -13294,7 +12756,7 @@
       ]
     },
     {
-      "trip_id": "6_17638811",
+      "trip_id": "6_17752307",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -13599,7 +13061,545 @@
       ]
     },
     {
-      "trip_id": "8_17639228",
+      "trip_id": "6_17752309",
+      "direction_id": "1",
+      "headsign": "Brzezia Łąka - Główna pętla",
+      "service_id": "6",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "5715",
+          "stop_name": "KROMERA",
+          "arrival_time": "06:13:00",
+          "departure_time": "06:13:00",
+          "lat": 51.13261703,
+          "lon": 17.06571787
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "3461",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "06:14:00",
+          "departure_time": "06:14:00",
+          "lat": 51.13631426,
+          "lon": 17.07044445
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2594",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "06:15:00",
+          "departure_time": "06:15:00",
+          "lat": 51.13794927,
+          "lon": 17.07506203
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1188",
+          "stop_name": "Brücknera",
+          "arrival_time": "06:16:00",
+          "departure_time": "06:16:00",
+          "lat": 51.13916827,
+          "lon": 17.08080603
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "708",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "06:18:00",
+          "departure_time": "06:18:00",
+          "lat": 51.14178282,
+          "lon": 17.09328258
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "709",
+          "stop_name": "Zielna",
+          "arrival_time": "06:20:00",
+          "departure_time": "06:20:00",
+          "lat": 51.14511355,
+          "lon": 17.1072601
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "711",
+          "stop_name": "Psie Pole",
+          "arrival_time": "06:21:00",
+          "departure_time": "06:21:00",
+          "lat": 51.14555136,
+          "lon": 17.1109989
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "3422",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "06:22:00",
+          "departure_time": "06:22:00",
+          "lat": 51.14659,
+          "lon": 17.115364
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3195",
+          "stop_name": "MULICKA",
+          "arrival_time": "06:23:00",
+          "departure_time": "06:23:00",
+          "lat": 51.14506,
+          "lon": 17.116839
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "763",
+          "stop_name": "Gorlicka",
+          "arrival_time": "06:24:00",
+          "departure_time": "06:24:00",
+          "lat": 51.14325843,
+          "lon": 17.12050192
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "2013",
+          "stop_name": "Szewczenki",
+          "arrival_time": "06:25:00",
+          "departure_time": "06:25:00",
+          "lat": 51.14178408,
+          "lon": 17.12546921
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "6159",
+          "stop_name": "Inflancka (pętla)",
+          "arrival_time": "06:26:00",
+          "departure_time": "06:26:00",
+          "lat": 51.14245055,
+          "lon": 17.12714936
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "755",
+          "stop_name": "Poleska",
+          "arrival_time": "06:28:00",
+          "departure_time": "06:28:00",
+          "lat": 51.14617788,
+          "lon": 17.13049347
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "756",
+          "stop_name": "Kiełczowska",
+          "arrival_time": "06:29:00",
+          "departure_time": "06:29:00",
+          "lat": 51.14552316,
+          "lon": 17.13706342
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "892",
+          "stop_name": "Żmudzka",
+          "arrival_time": "06:30:00",
+          "departure_time": "06:30:00",
+          "lat": 51.145381,
+          "lon": 17.141698
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "5592",
+          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
+          "arrival_time": "06:32:00",
+          "departure_time": "06:32:00",
+          "lat": 51.14470388,
+          "lon": 17.15089832
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "3714",
+          "stop_name": "Kiełczów - Sosnowa",
+          "arrival_time": "06:33:00",
+          "departure_time": "06:33:00",
+          "lat": 51.14364876,
+          "lon": 17.15865851
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "3715",
+          "stop_name": "Kiełczów - Biedronka",
+          "arrival_time": "06:34:00",
+          "departure_time": "06:34:00",
+          "lat": 51.14283574,
+          "lon": 17.16487192
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2930",
+          "stop_name": "Kiełczów - Wrocławska",
+          "arrival_time": "06:35:00",
+          "departure_time": "06:35:00",
+          "lat": 51.1409341,
+          "lon": 17.17432029
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "3641",
+          "stop_name": "Kiełczów - pętla/Wrocławska",
+          "arrival_time": "06:36:00",
+          "departure_time": "06:36:00",
+          "lat": 51.13942098,
+          "lon": 17.18003443
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2927",
+          "stop_name": "Kiełczów - Zgodna",
+          "arrival_time": "06:37:00",
+          "departure_time": "06:37:00",
+          "lat": 51.13762207,
+          "lon": 17.18692866
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "3027",
+          "stop_name": "Śliwice",
+          "arrival_time": "06:41:00",
+          "departure_time": "06:41:00",
+          "lat": 51.12908987,
+          "lon": 17.21311938
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "3025",
+          "stop_name": "Pietrzykowice",
+          "arrival_time": "06:44:00",
+          "departure_time": "06:44:00",
+          "lat": 51.12385745,
+          "lon": 17.23114929
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2253",
+          "stop_name": "Brzezia Łąka - cmentarz",
+          "arrival_time": "06:45:00",
+          "departure_time": "06:45:00",
+          "lat": 51.1227191,
+          "lon": 17.23910457
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "3685",
+          "stop_name": "Brzezia Łąka - Wrocławska",
+          "arrival_time": "06:46:00",
+          "departure_time": "06:46:00",
+          "lat": 51.12335205,
+          "lon": 17.24563825
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "4551",
+          "stop_name": "Brzezia Łąka - skrzy. Orzechowa",
+          "arrival_time": "06:47:00",
+          "departure_time": "06:47:00",
+          "lat": 51.12363987,
+          "lon": 17.2544914
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "4545",
+          "stop_name": "Brzezia Łąka - Główna",
+          "arrival_time": "06:48:00",
+          "departure_time": "06:48:00",
+          "lat": 51.12254252,
+          "lon": 17.26496862
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "4544",
+          "stop_name": "Brzezia Łąka - Główna pętla",
+          "arrival_time": "06:49:00",
+          "departure_time": "06:49:00",
+          "lat": 51.12180577,
+          "lon": 17.2721003
+        }
+      ]
+    },
+    {
+      "trip_id": "6_17752310",
+      "direction_id": "0",
+      "headsign": "KROMERA",
+      "service_id": "6",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "4544",
+          "stop_name": "Brzezia Łąka - Główna pętla",
+          "arrival_time": "07:06:00",
+          "departure_time": "07:06:00",
+          "lat": 51.12180577,
+          "lon": 17.2721003
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "4546",
+          "stop_name": "Brzezia Łąka - Główna",
+          "arrival_time": "07:07:00",
+          "departure_time": "07:07:00",
+          "lat": 51.12262049,
+          "lon": 17.2649017
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "4552",
+          "stop_name": "Brzezia Łąka - skrzy. Sportowa",
+          "arrival_time": "07:08:00",
+          "departure_time": "07:08:00",
+          "lat": 51.123613,
+          "lon": 17.255524
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "3684",
+          "stop_name": "Brzezia Łąka - Wrocławska",
+          "arrival_time": "07:10:00",
+          "departure_time": "07:10:00",
+          "lat": 51.12347136,
+          "lon": 17.24566591
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2252",
+          "stop_name": "Brzezia Łąka - cmentarz",
+          "arrival_time": "07:11:00",
+          "departure_time": "07:11:00",
+          "lat": 51.12280855,
+          "lon": 17.23990073
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "3024",
+          "stop_name": "Pietrzykowice",
+          "arrival_time": "07:12:00",
+          "departure_time": "07:12:00",
+          "lat": 51.12322718,
+          "lon": 17.23225326
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "5769",
+          "stop_name": "Śliwice",
+          "arrival_time": "07:14:00",
+          "departure_time": "07:14:00",
+          "lat": 51.12890378,
+          "lon": 17.21347877
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2941",
+          "stop_name": "Kiełczów - Boczna",
+          "arrival_time": "07:17:00",
+          "departure_time": "07:17:00",
+          "lat": 51.13742822,
+          "lon": 17.18863976
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2934",
+          "stop_name": "Kiełczów - Mleczna",
+          "arrival_time": "07:18:00",
+          "departure_time": "07:18:00",
+          "lat": 51.14020196,
+          "lon": 17.17808404
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2931",
+          "stop_name": "Kiełczów - Wrocławska",
+          "arrival_time": "07:19:00",
+          "departure_time": "07:19:00",
+          "lat": 51.14127756,
+          "lon": 17.17335411
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "3612",
+          "stop_name": "Kiełczów - Biedronka",
+          "arrival_time": "07:20:00",
+          "departure_time": "07:20:00",
+          "lat": 51.14267753,
+          "lon": 17.16656505
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "3613",
+          "stop_name": "Kiełczów - Ładna",
+          "arrival_time": "07:22:00",
+          "departure_time": "07:22:00",
+          "lat": 51.14361725,
+          "lon": 17.16000643
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "5585",
+          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
+          "arrival_time": "07:26:00",
+          "departure_time": "07:26:00",
+          "lat": 51.14534175,
+          "lon": 17.14802053
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "1258",
+          "stop_name": "Żmudzka",
+          "arrival_time": "07:27:00",
+          "departure_time": "07:27:00",
+          "lat": 51.145458,
+          "lon": 17.142077
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "761",
+          "stop_name": "Żmudzka",
+          "arrival_time": "07:28:00",
+          "departure_time": "07:28:00",
+          "lat": 51.14468065,
+          "lon": 17.14095665
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "758",
+          "stop_name": "Kowieńska",
+          "arrival_time": "07:29:00",
+          "departure_time": "07:29:00",
+          "lat": 51.14293436,
+          "lon": 17.13440983
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "2696",
+          "stop_name": "Inflancka",
+          "arrival_time": "07:30:00",
+          "departure_time": "07:30:00",
+          "lat": 51.14239785,
+          "lon": 17.12978097
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "3884",
+          "stop_name": "LITEWSKA",
+          "arrival_time": "07:31:00",
+          "departure_time": "07:31:00",
+          "lat": 51.14228892,
+          "lon": 17.12758392
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2711",
+          "stop_name": "Szewczenki",
+          "arrival_time": "07:32:00",
+          "departure_time": "07:32:00",
+          "lat": 51.14176607,
+          "lon": 17.12335205
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "762",
+          "stop_name": "Gorlicka",
+          "arrival_time": "07:33:00",
+          "departure_time": "07:33:00",
+          "lat": 51.1438095,
+          "lon": 17.11937899
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "3196",
+          "stop_name": "MULICKA",
+          "arrival_time": "07:34:00",
+          "departure_time": "07:34:00",
+          "lat": 51.14574364,
+          "lon": 17.1168372
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "3415",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "07:35:00",
+          "departure_time": "07:35:00",
+          "lat": 51.14714,
+          "lon": 17.114363
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2828",
+          "stop_name": "Psie Pole",
+          "arrival_time": "07:36:00",
+          "departure_time": "07:36:00",
+          "lat": 51.14583174,
+          "lon": 17.11143505
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "710",
+          "stop_name": "Zielna",
+          "arrival_time": "07:37:00",
+          "departure_time": "07:37:00",
+          "lat": 51.14544975,
+          "lon": 17.10791441
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1030",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:39:00",
+          "departure_time": "07:39:00",
+          "lat": 51.14212427,
+          "lon": 17.09270855
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "707",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:40:00",
+          "departure_time": "07:40:00",
+          "lat": 51.14110423,
+          "lon": 17.08765021
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "612",
+          "stop_name": "Brücknera",
+          "arrival_time": "07:42:00",
+          "departure_time": "07:42:00",
+          "lat": 51.13951485,
+          "lon": 17.08107914
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "611",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "07:43:00",
+          "departure_time": "07:43:00",
+          "lat": 51.13788049,
+          "lon": 17.07363454
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3460",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "07:45:00",
+          "departure_time": "07:45:00",
+          "lat": 51.13557581,
+          "lon": 17.06907505
+        },
+        {
+          "stop_sequence": 29,
+          "stop_id": "5907",
+          "stop_name": "KROMERA",
+          "arrival_time": "07:47:00",
+          "departure_time": "07:47:00",
+          "lat": 51.13203261,
+          "lon": 17.06558812
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17752766",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -13877,7 +13877,7 @@
       ]
     },
     {
-      "trip_id": "8_17639229",
+      "trip_id": "8_17752767",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -14137,7 +14137,7 @@
       ]
     },
     {
-      "trip_id": "8_17639230",
+      "trip_id": "8_17752768",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -14415,7 +14415,7 @@
       ]
     },
     {
-      "trip_id": "8_17639231",
+      "trip_id": "8_17752769",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -14702,7 +14702,7 @@
       ]
     },
     {
-      "trip_id": "8_17639232",
+      "trip_id": "8_17752770",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -15007,7 +15007,7 @@
       ]
     },
     {
-      "trip_id": "8_17639233",
+      "trip_id": "8_17752771",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -15294,7 +15294,7 @@
       ]
     },
     {
-      "trip_id": "8_17639234",
+      "trip_id": "8_17752772",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -15599,7 +15599,7 @@
       ]
     },
     {
-      "trip_id": "8_17639235",
+      "trip_id": "8_17752773",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -15886,7 +15886,7 @@
       ]
     },
     {
-      "trip_id": "8_17639243",
+      "trip_id": "8_17752782",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -16191,7 +16191,7 @@
       ]
     },
     {
-      "trip_id": "8_17639244",
+      "trip_id": "8_17752783",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -16478,7 +16478,7 @@
       ]
     },
     {
-      "trip_id": "8_17639245",
+      "trip_id": "8_17752784",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -16783,7 +16783,7 @@
       ]
     },
     {
-      "trip_id": "8_17639246",
+      "trip_id": "8_17752785",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -17070,7 +17070,7 @@
       ]
     },
     {
-      "trip_id": "8_17639247",
+      "trip_id": "8_17752786",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -17375,7 +17375,7 @@
       ]
     },
     {
-      "trip_id": "8_17639248",
+      "trip_id": "8_17752787",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -17662,7 +17662,7 @@
       ]
     },
     {
-      "trip_id": "8_17639249",
+      "trip_id": "8_17752788",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -17967,7 +17967,7 @@
       ]
     },
     {
-      "trip_id": "8_17639250",
+      "trip_id": "8_17752789",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -18254,7 +18254,7 @@
       ]
     },
     {
-      "trip_id": "8_17639251",
+      "trip_id": "8_17752790",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -18559,7 +18559,7 @@
       ]
     },
     {
-      "trip_id": "8_17639252",
+      "trip_id": "8_17752791",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -18819,7 +18819,7 @@
       ]
     },
     {
-      "trip_id": "8_17639253",
+      "trip_id": "8_17752792",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -19097,7 +19097,7 @@
       ]
     },
     {
-      "trip_id": "8_17639254",
+      "trip_id": "8_17752793",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -19357,7 +19357,7 @@
       ]
     },
     {
-      "trip_id": "8_17639255",
+      "trip_id": "8_17752794",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -19635,7 +19635,7 @@
       ]
     },
     {
-      "trip_id": "8_17639256",
+      "trip_id": "8_17752795",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -19922,7 +19922,7 @@
       ]
     },
     {
-      "trip_id": "8_17639257",
+      "trip_id": "8_17752796",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -20227,7 +20227,7 @@
       ]
     },
     {
-      "trip_id": "8_17639258",
+      "trip_id": "8_17752797",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -20514,7 +20514,7 @@
       ]
     },
     {
-      "trip_id": "8_17639259",
+      "trip_id": "8_17752798",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -20819,7 +20819,7 @@
       ]
     },
     {
-      "trip_id": "8_17639260",
+      "trip_id": "8_17752799",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -21106,7 +21106,7 @@
       ]
     },
     {
-      "trip_id": "8_17639326",
+      "trip_id": "8_17752861",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -21411,7 +21411,7 @@
       ]
     },
     {
-      "trip_id": "8_17639327",
+      "trip_id": "8_17752862",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -21698,7 +21698,7 @@
       ]
     },
     {
-      "trip_id": "8_17639328",
+      "trip_id": "8_17752863",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -22003,7 +22003,7 @@
       ]
     },
     {
-      "trip_id": "8_17639329",
+      "trip_id": "8_17752864",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -22290,7 +22290,7 @@
       ]
     },
     {
-      "trip_id": "8_17639330",
+      "trip_id": "8_17752865",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -22595,7 +22595,7 @@
       ]
     },
     {
-      "trip_id": "8_17639331",
+      "trip_id": "8_17752866",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -22882,7 +22882,7 @@
       ]
     },
     {
-      "trip_id": "8_17639332",
+      "trip_id": "8_17752867",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -23187,7 +23187,7 @@
       ]
     },
     {
-      "trip_id": "8_17639333",
+      "trip_id": "8_17752868",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -23474,7 +23474,7 @@
       ]
     },
     {
-      "trip_id": "8_17639334",
+      "trip_id": "8_17752869",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -23779,7 +23779,7 @@
       ]
     },
     {
-      "trip_id": "8_17639588",
+      "trip_id": "8_17753131",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -24084,7 +24084,7 @@
       ]
     },
     {
-      "trip_id": "8_17639589",
+      "trip_id": "8_17753132",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -24371,7 +24371,7 @@
       ]
     },
     {
-      "trip_id": "8_17639590",
+      "trip_id": "8_17753133",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -24676,7 +24676,7 @@
       ]
     },
     {
-      "trip_id": "8_17639591",
+      "trip_id": "8_17753134",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -24936,7 +24936,7 @@
       ]
     },
     {
-      "trip_id": "8_17639592",
+      "trip_id": "8_17753135",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -25214,7 +25214,7 @@
       ]
     },
     {
-      "trip_id": "8_17639593",
+      "trip_id": "8_17753136",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -25474,545 +25474,7 @@
       ]
     },
     {
-      "trip_id": "8_17639852",
-      "direction_id": "1",
-      "headsign": "Brzezia Łąka - Główna pętla",
-      "service_id": "8",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "5715",
-          "stop_name": "KROMERA",
-          "arrival_time": "06:13:00",
-          "departure_time": "06:13:00",
-          "lat": 51.13261703,
-          "lon": 17.06571787
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "3461",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "06:14:00",
-          "departure_time": "06:14:00",
-          "lat": 51.13631426,
-          "lon": 17.07044445
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "2594",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "06:15:00",
-          "departure_time": "06:15:00",
-          "lat": 51.13794927,
-          "lon": 17.07506203
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "1188",
-          "stop_name": "Brücknera",
-          "arrival_time": "06:16:00",
-          "departure_time": "06:16:00",
-          "lat": 51.13916827,
-          "lon": 17.08080603
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "708",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "06:18:00",
-          "departure_time": "06:18:00",
-          "lat": 51.14178282,
-          "lon": 17.09328258
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "709",
-          "stop_name": "Zielna",
-          "arrival_time": "06:20:00",
-          "departure_time": "06:20:00",
-          "lat": 51.14511355,
-          "lon": 17.1072601
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "711",
-          "stop_name": "Psie Pole",
-          "arrival_time": "06:21:00",
-          "departure_time": "06:21:00",
-          "lat": 51.14555136,
-          "lon": 17.1109989
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "3422",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "06:22:00",
-          "departure_time": "06:22:00",
-          "lat": 51.14659,
-          "lon": 17.115364
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "3195",
-          "stop_name": "MULICKA",
-          "arrival_time": "06:23:00",
-          "departure_time": "06:23:00",
-          "lat": 51.14506,
-          "lon": 17.116839
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "763",
-          "stop_name": "Gorlicka",
-          "arrival_time": "06:24:00",
-          "departure_time": "06:24:00",
-          "lat": 51.14325843,
-          "lon": 17.12050192
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "2013",
-          "stop_name": "Szewczenki",
-          "arrival_time": "06:25:00",
-          "departure_time": "06:25:00",
-          "lat": 51.14178408,
-          "lon": 17.12546921
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "6159",
-          "stop_name": "Inflancka (pętla)",
-          "arrival_time": "06:26:00",
-          "departure_time": "06:26:00",
-          "lat": 51.14245055,
-          "lon": 17.12714936
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "755",
-          "stop_name": "Poleska",
-          "arrival_time": "06:28:00",
-          "departure_time": "06:28:00",
-          "lat": 51.14617788,
-          "lon": 17.13049347
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "756",
-          "stop_name": "Kiełczowska",
-          "arrival_time": "06:29:00",
-          "departure_time": "06:29:00",
-          "lat": 51.14552316,
-          "lon": 17.13706342
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "892",
-          "stop_name": "Żmudzka",
-          "arrival_time": "06:30:00",
-          "departure_time": "06:30:00",
-          "lat": 51.145381,
-          "lon": 17.141698
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "5592",
-          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
-          "arrival_time": "06:32:00",
-          "departure_time": "06:32:00",
-          "lat": 51.14470388,
-          "lon": 17.15089832
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "3714",
-          "stop_name": "Kiełczów - Sosnowa",
-          "arrival_time": "06:33:00",
-          "departure_time": "06:33:00",
-          "lat": 51.14364876,
-          "lon": 17.15865851
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "3715",
-          "stop_name": "Kiełczów - Biedronka",
-          "arrival_time": "06:34:00",
-          "departure_time": "06:34:00",
-          "lat": 51.14283574,
-          "lon": 17.16487192
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "2930",
-          "stop_name": "Kiełczów - Wrocławska",
-          "arrival_time": "06:35:00",
-          "departure_time": "06:35:00",
-          "lat": 51.1409341,
-          "lon": 17.17432029
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "3641",
-          "stop_name": "Kiełczów - pętla/Wrocławska",
-          "arrival_time": "06:36:00",
-          "departure_time": "06:36:00",
-          "lat": 51.13942098,
-          "lon": 17.18003443
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "2927",
-          "stop_name": "Kiełczów - Zgodna",
-          "arrival_time": "06:37:00",
-          "departure_time": "06:37:00",
-          "lat": 51.13762207,
-          "lon": 17.18692866
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "3027",
-          "stop_name": "Śliwice",
-          "arrival_time": "06:41:00",
-          "departure_time": "06:41:00",
-          "lat": 51.12908987,
-          "lon": 17.21311938
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "3025",
-          "stop_name": "Pietrzykowice",
-          "arrival_time": "06:44:00",
-          "departure_time": "06:44:00",
-          "lat": 51.12385745,
-          "lon": 17.23114929
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "2253",
-          "stop_name": "Brzezia Łąka - cmentarz",
-          "arrival_time": "06:45:00",
-          "departure_time": "06:45:00",
-          "lat": 51.1227191,
-          "lon": 17.23910457
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "3685",
-          "stop_name": "Brzezia Łąka - Wrocławska",
-          "arrival_time": "06:46:00",
-          "departure_time": "06:46:00",
-          "lat": 51.12335205,
-          "lon": 17.24563825
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "4551",
-          "stop_name": "Brzezia Łąka - skrzy. Orzechowa",
-          "arrival_time": "06:47:00",
-          "departure_time": "06:47:00",
-          "lat": 51.12363987,
-          "lon": 17.2544914
-        },
-        {
-          "stop_sequence": 26,
-          "stop_id": "4545",
-          "stop_name": "Brzezia Łąka - Główna",
-          "arrival_time": "06:48:00",
-          "departure_time": "06:48:00",
-          "lat": 51.12254252,
-          "lon": 17.26496862
-        },
-        {
-          "stop_sequence": 27,
-          "stop_id": "4544",
-          "stop_name": "Brzezia Łąka - Główna pętla",
-          "arrival_time": "06:49:00",
-          "departure_time": "06:49:00",
-          "lat": 51.12180577,
-          "lon": 17.2721003
-        }
-      ]
-    },
-    {
-      "trip_id": "8_17639853",
-      "direction_id": "0",
-      "headsign": "KROMERA",
-      "service_id": "8",
-      "stops": [
-        {
-          "stop_sequence": 0,
-          "stop_id": "4544",
-          "stop_name": "Brzezia Łąka - Główna pętla",
-          "arrival_time": "07:06:00",
-          "departure_time": "07:06:00",
-          "lat": 51.12180577,
-          "lon": 17.2721003
-        },
-        {
-          "stop_sequence": 1,
-          "stop_id": "4546",
-          "stop_name": "Brzezia Łąka - Główna",
-          "arrival_time": "07:07:00",
-          "departure_time": "07:07:00",
-          "lat": 51.12262049,
-          "lon": 17.2649017
-        },
-        {
-          "stop_sequence": 2,
-          "stop_id": "4552",
-          "stop_name": "Brzezia Łąka - skrzy. Sportowa",
-          "arrival_time": "07:08:00",
-          "departure_time": "07:08:00",
-          "lat": 51.123613,
-          "lon": 17.255524
-        },
-        {
-          "stop_sequence": 3,
-          "stop_id": "3684",
-          "stop_name": "Brzezia Łąka - Wrocławska",
-          "arrival_time": "07:10:00",
-          "departure_time": "07:10:00",
-          "lat": 51.12347136,
-          "lon": 17.24566591
-        },
-        {
-          "stop_sequence": 4,
-          "stop_id": "2252",
-          "stop_name": "Brzezia Łąka - cmentarz",
-          "arrival_time": "07:11:00",
-          "departure_time": "07:11:00",
-          "lat": 51.12280855,
-          "lon": 17.23990073
-        },
-        {
-          "stop_sequence": 5,
-          "stop_id": "3024",
-          "stop_name": "Pietrzykowice",
-          "arrival_time": "07:12:00",
-          "departure_time": "07:12:00",
-          "lat": 51.12322718,
-          "lon": 17.23225326
-        },
-        {
-          "stop_sequence": 6,
-          "stop_id": "5769",
-          "stop_name": "Śliwice",
-          "arrival_time": "07:14:00",
-          "departure_time": "07:14:00",
-          "lat": 51.12890378,
-          "lon": 17.21347877
-        },
-        {
-          "stop_sequence": 7,
-          "stop_id": "2941",
-          "stop_name": "Kiełczów - Boczna",
-          "arrival_time": "07:17:00",
-          "departure_time": "07:17:00",
-          "lat": 51.13742822,
-          "lon": 17.18863976
-        },
-        {
-          "stop_sequence": 8,
-          "stop_id": "2934",
-          "stop_name": "Kiełczów - Mleczna",
-          "arrival_time": "07:18:00",
-          "departure_time": "07:18:00",
-          "lat": 51.14020196,
-          "lon": 17.17808404
-        },
-        {
-          "stop_sequence": 9,
-          "stop_id": "2931",
-          "stop_name": "Kiełczów - Wrocławska",
-          "arrival_time": "07:19:00",
-          "departure_time": "07:19:00",
-          "lat": 51.14127756,
-          "lon": 17.17335411
-        },
-        {
-          "stop_sequence": 10,
-          "stop_id": "3612",
-          "stop_name": "Kiełczów - Biedronka",
-          "arrival_time": "07:20:00",
-          "departure_time": "07:20:00",
-          "lat": 51.14267753,
-          "lon": 17.16656505
-        },
-        {
-          "stop_sequence": 11,
-          "stop_id": "3613",
-          "stop_name": "Kiełczów - Ładna",
-          "arrival_time": "07:22:00",
-          "departure_time": "07:22:00",
-          "lat": 51.14361725,
-          "lon": 17.16000643
-        },
-        {
-          "stop_sequence": 12,
-          "stop_id": "5585",
-          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
-          "arrival_time": "07:26:00",
-          "departure_time": "07:26:00",
-          "lat": 51.14534175,
-          "lon": 17.14802053
-        },
-        {
-          "stop_sequence": 13,
-          "stop_id": "1258",
-          "stop_name": "Żmudzka",
-          "arrival_time": "07:27:00",
-          "departure_time": "07:27:00",
-          "lat": 51.145458,
-          "lon": 17.142077
-        },
-        {
-          "stop_sequence": 14,
-          "stop_id": "761",
-          "stop_name": "Żmudzka",
-          "arrival_time": "07:28:00",
-          "departure_time": "07:28:00",
-          "lat": 51.14468065,
-          "lon": 17.14095665
-        },
-        {
-          "stop_sequence": 15,
-          "stop_id": "758",
-          "stop_name": "Kowieńska",
-          "arrival_time": "07:29:00",
-          "departure_time": "07:29:00",
-          "lat": 51.14293436,
-          "lon": 17.13440983
-        },
-        {
-          "stop_sequence": 16,
-          "stop_id": "2696",
-          "stop_name": "Inflancka",
-          "arrival_time": "07:30:00",
-          "departure_time": "07:30:00",
-          "lat": 51.14239785,
-          "lon": 17.12978097
-        },
-        {
-          "stop_sequence": 17,
-          "stop_id": "3884",
-          "stop_name": "LITEWSKA",
-          "arrival_time": "07:31:00",
-          "departure_time": "07:31:00",
-          "lat": 51.14228892,
-          "lon": 17.12758392
-        },
-        {
-          "stop_sequence": 18,
-          "stop_id": "2711",
-          "stop_name": "Szewczenki",
-          "arrival_time": "07:32:00",
-          "departure_time": "07:32:00",
-          "lat": 51.14176607,
-          "lon": 17.12335205
-        },
-        {
-          "stop_sequence": 19,
-          "stop_id": "762",
-          "stop_name": "Gorlicka",
-          "arrival_time": "07:33:00",
-          "departure_time": "07:33:00",
-          "lat": 51.1438095,
-          "lon": 17.11937899
-        },
-        {
-          "stop_sequence": 20,
-          "stop_id": "3196",
-          "stop_name": "MULICKA",
-          "arrival_time": "07:34:00",
-          "departure_time": "07:34:00",
-          "lat": 51.14574364,
-          "lon": 17.1168372
-        },
-        {
-          "stop_sequence": 21,
-          "stop_id": "3415",
-          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
-          "arrival_time": "07:35:00",
-          "departure_time": "07:35:00",
-          "lat": 51.14714,
-          "lon": 17.114363
-        },
-        {
-          "stop_sequence": 22,
-          "stop_id": "2828",
-          "stop_name": "Psie Pole",
-          "arrival_time": "07:36:00",
-          "departure_time": "07:36:00",
-          "lat": 51.14583174,
-          "lon": 17.11143505
-        },
-        {
-          "stop_sequence": 23,
-          "stop_id": "710",
-          "stop_name": "Zielna",
-          "arrival_time": "07:37:00",
-          "departure_time": "07:37:00",
-          "lat": 51.14544975,
-          "lon": 17.10791441
-        },
-        {
-          "stop_sequence": 24,
-          "stop_id": "1030",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:39:00",
-          "departure_time": "07:39:00",
-          "lat": 51.14212427,
-          "lon": 17.09270855
-        },
-        {
-          "stop_sequence": 25,
-          "stop_id": "707",
-          "stop_name": "C.H. Korona",
-          "arrival_time": "07:40:00",
-          "departure_time": "07:40:00",
-          "lat": 51.14110423,
-          "lon": 17.08765021
-        },
-        {
-          "stop_sequence": 26,
-          "stop_id": "612",
-          "stop_name": "Brücknera",
-          "arrival_time": "07:42:00",
-          "departure_time": "07:42:00",
-          "lat": 51.13951485,
-          "lon": 17.08107914
-        },
-        {
-          "stop_sequence": 27,
-          "stop_id": "611",
-          "stop_name": "Grudziądzka",
-          "arrival_time": "07:43:00",
-          "departure_time": "07:43:00",
-          "lat": 51.13788049,
-          "lon": 17.07363454
-        },
-        {
-          "stop_sequence": 28,
-          "stop_id": "3460",
-          "stop_name": "Kromera (Czajkowskiego)",
-          "arrival_time": "07:45:00",
-          "departure_time": "07:45:00",
-          "lat": 51.13557581,
-          "lon": 17.06907505
-        },
-        {
-          "stop_sequence": 29,
-          "stop_id": "5907",
-          "stop_name": "KROMERA",
-          "arrival_time": "07:47:00",
-          "departure_time": "07:47:00",
-          "lat": 51.13203261,
-          "lon": 17.06558812
-        }
-      ]
-    },
-    {
-      "trip_id": "8_17639854",
+      "trip_id": "8_17753360",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -26299,7 +25761,7 @@
       ]
     },
     {
-      "trip_id": "8_17639855",
+      "trip_id": "8_17753361",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -26604,7 +26066,7 @@
       ]
     },
     {
-      "trip_id": "8_17639856",
+      "trip_id": "8_17753362",
       "direction_id": "1",
       "headsign": "Raków IV",
       "service_id": "8",
@@ -26891,7 +26353,7 @@
       ]
     },
     {
-      "trip_id": "8_17639857",
+      "trip_id": "8_17753363",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -27190,6 +26652,544 @@
           "stop_name": "KROMERA",
           "arrival_time": "17:45:00",
           "departure_time": "17:45:00",
+          "lat": 51.13203261,
+          "lon": 17.06558812
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17753365",
+      "direction_id": "1",
+      "headsign": "Brzezia Łąka - Główna pętla",
+      "service_id": "8",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "5715",
+          "stop_name": "KROMERA",
+          "arrival_time": "06:13:00",
+          "departure_time": "06:13:00",
+          "lat": 51.13261703,
+          "lon": 17.06571787
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "3461",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "06:14:00",
+          "departure_time": "06:14:00",
+          "lat": 51.13631426,
+          "lon": 17.07044445
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "2594",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "06:15:00",
+          "departure_time": "06:15:00",
+          "lat": 51.13794927,
+          "lon": 17.07506203
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "1188",
+          "stop_name": "Brücknera",
+          "arrival_time": "06:16:00",
+          "departure_time": "06:16:00",
+          "lat": 51.13916827,
+          "lon": 17.08080603
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "708",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "06:18:00",
+          "departure_time": "06:18:00",
+          "lat": 51.14178282,
+          "lon": 17.09328258
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "709",
+          "stop_name": "Zielna",
+          "arrival_time": "06:20:00",
+          "departure_time": "06:20:00",
+          "lat": 51.14511355,
+          "lon": 17.1072601
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "711",
+          "stop_name": "Psie Pole",
+          "arrival_time": "06:21:00",
+          "departure_time": "06:21:00",
+          "lat": 51.14555136,
+          "lon": 17.1109989
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "3422",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "06:22:00",
+          "departure_time": "06:22:00",
+          "lat": 51.14659,
+          "lon": 17.115364
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "3195",
+          "stop_name": "MULICKA",
+          "arrival_time": "06:23:00",
+          "departure_time": "06:23:00",
+          "lat": 51.14506,
+          "lon": 17.116839
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "763",
+          "stop_name": "Gorlicka",
+          "arrival_time": "06:24:00",
+          "departure_time": "06:24:00",
+          "lat": 51.14325843,
+          "lon": 17.12050192
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "2013",
+          "stop_name": "Szewczenki",
+          "arrival_time": "06:25:00",
+          "departure_time": "06:25:00",
+          "lat": 51.14178408,
+          "lon": 17.12546921
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "6159",
+          "stop_name": "Inflancka (pętla)",
+          "arrival_time": "06:26:00",
+          "departure_time": "06:26:00",
+          "lat": 51.14245055,
+          "lon": 17.12714936
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "755",
+          "stop_name": "Poleska",
+          "arrival_time": "06:28:00",
+          "departure_time": "06:28:00",
+          "lat": 51.14617788,
+          "lon": 17.13049347
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "756",
+          "stop_name": "Kiełczowska",
+          "arrival_time": "06:29:00",
+          "departure_time": "06:29:00",
+          "lat": 51.14552316,
+          "lon": 17.13706342
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "892",
+          "stop_name": "Żmudzka",
+          "arrival_time": "06:30:00",
+          "departure_time": "06:30:00",
+          "lat": 51.145381,
+          "lon": 17.141698
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "5592",
+          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
+          "arrival_time": "06:32:00",
+          "departure_time": "06:32:00",
+          "lat": 51.14470388,
+          "lon": 17.15089832
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "3714",
+          "stop_name": "Kiełczów - Sosnowa",
+          "arrival_time": "06:33:00",
+          "departure_time": "06:33:00",
+          "lat": 51.14364876,
+          "lon": 17.15865851
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "3715",
+          "stop_name": "Kiełczów - Biedronka",
+          "arrival_time": "06:34:00",
+          "departure_time": "06:34:00",
+          "lat": 51.14283574,
+          "lon": 17.16487192
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2930",
+          "stop_name": "Kiełczów - Wrocławska",
+          "arrival_time": "06:35:00",
+          "departure_time": "06:35:00",
+          "lat": 51.1409341,
+          "lon": 17.17432029
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "3641",
+          "stop_name": "Kiełczów - pętla/Wrocławska",
+          "arrival_time": "06:36:00",
+          "departure_time": "06:36:00",
+          "lat": 51.13942098,
+          "lon": 17.18003443
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "2927",
+          "stop_name": "Kiełczów - Zgodna",
+          "arrival_time": "06:37:00",
+          "departure_time": "06:37:00",
+          "lat": 51.13762207,
+          "lon": 17.18692866
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "3027",
+          "stop_name": "Śliwice",
+          "arrival_time": "06:41:00",
+          "departure_time": "06:41:00",
+          "lat": 51.12908987,
+          "lon": 17.21311938
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "3025",
+          "stop_name": "Pietrzykowice",
+          "arrival_time": "06:44:00",
+          "departure_time": "06:44:00",
+          "lat": 51.12385745,
+          "lon": 17.23114929
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "2253",
+          "stop_name": "Brzezia Łąka - cmentarz",
+          "arrival_time": "06:45:00",
+          "departure_time": "06:45:00",
+          "lat": 51.1227191,
+          "lon": 17.23910457
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "3685",
+          "stop_name": "Brzezia Łąka - Wrocławska",
+          "arrival_time": "06:46:00",
+          "departure_time": "06:46:00",
+          "lat": 51.12335205,
+          "lon": 17.24563825
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "4551",
+          "stop_name": "Brzezia Łąka - skrzy. Orzechowa",
+          "arrival_time": "06:47:00",
+          "departure_time": "06:47:00",
+          "lat": 51.12363987,
+          "lon": 17.2544914
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "4545",
+          "stop_name": "Brzezia Łąka - Główna",
+          "arrival_time": "06:48:00",
+          "departure_time": "06:48:00",
+          "lat": 51.12254252,
+          "lon": 17.26496862
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "4544",
+          "stop_name": "Brzezia Łąka - Główna pętla",
+          "arrival_time": "06:49:00",
+          "departure_time": "06:49:00",
+          "lat": 51.12180577,
+          "lon": 17.2721003
+        }
+      ]
+    },
+    {
+      "trip_id": "8_17753366",
+      "direction_id": "0",
+      "headsign": "KROMERA",
+      "service_id": "8",
+      "stops": [
+        {
+          "stop_sequence": 0,
+          "stop_id": "4544",
+          "stop_name": "Brzezia Łąka - Główna pętla",
+          "arrival_time": "07:06:00",
+          "departure_time": "07:06:00",
+          "lat": 51.12180577,
+          "lon": 17.2721003
+        },
+        {
+          "stop_sequence": 1,
+          "stop_id": "4546",
+          "stop_name": "Brzezia Łąka - Główna",
+          "arrival_time": "07:07:00",
+          "departure_time": "07:07:00",
+          "lat": 51.12262049,
+          "lon": 17.2649017
+        },
+        {
+          "stop_sequence": 2,
+          "stop_id": "4552",
+          "stop_name": "Brzezia Łąka - skrzy. Sportowa",
+          "arrival_time": "07:08:00",
+          "departure_time": "07:08:00",
+          "lat": 51.123613,
+          "lon": 17.255524
+        },
+        {
+          "stop_sequence": 3,
+          "stop_id": "3684",
+          "stop_name": "Brzezia Łąka - Wrocławska",
+          "arrival_time": "07:10:00",
+          "departure_time": "07:10:00",
+          "lat": 51.12347136,
+          "lon": 17.24566591
+        },
+        {
+          "stop_sequence": 4,
+          "stop_id": "2252",
+          "stop_name": "Brzezia Łąka - cmentarz",
+          "arrival_time": "07:11:00",
+          "departure_time": "07:11:00",
+          "lat": 51.12280855,
+          "lon": 17.23990073
+        },
+        {
+          "stop_sequence": 5,
+          "stop_id": "3024",
+          "stop_name": "Pietrzykowice",
+          "arrival_time": "07:12:00",
+          "departure_time": "07:12:00",
+          "lat": 51.12322718,
+          "lon": 17.23225326
+        },
+        {
+          "stop_sequence": 6,
+          "stop_id": "5769",
+          "stop_name": "Śliwice",
+          "arrival_time": "07:14:00",
+          "departure_time": "07:14:00",
+          "lat": 51.12890378,
+          "lon": 17.21347877
+        },
+        {
+          "stop_sequence": 7,
+          "stop_id": "2941",
+          "stop_name": "Kiełczów - Boczna",
+          "arrival_time": "07:17:00",
+          "departure_time": "07:17:00",
+          "lat": 51.13742822,
+          "lon": 17.18863976
+        },
+        {
+          "stop_sequence": 8,
+          "stop_id": "2934",
+          "stop_name": "Kiełczów - Mleczna",
+          "arrival_time": "07:18:00",
+          "departure_time": "07:18:00",
+          "lat": 51.14020196,
+          "lon": 17.17808404
+        },
+        {
+          "stop_sequence": 9,
+          "stop_id": "2931",
+          "stop_name": "Kiełczów - Wrocławska",
+          "arrival_time": "07:19:00",
+          "departure_time": "07:19:00",
+          "lat": 51.14127756,
+          "lon": 17.17335411
+        },
+        {
+          "stop_sequence": 10,
+          "stop_id": "3612",
+          "stop_name": "Kiełczów - Biedronka",
+          "arrival_time": "07:20:00",
+          "departure_time": "07:20:00",
+          "lat": 51.14267753,
+          "lon": 17.16656505
+        },
+        {
+          "stop_sequence": 11,
+          "stop_id": "3613",
+          "stop_name": "Kiełczów - Ładna",
+          "arrival_time": "07:22:00",
+          "departure_time": "07:22:00",
+          "lat": 51.14361725,
+          "lon": 17.16000643
+        },
+        {
+          "stop_sequence": 12,
+          "stop_id": "5585",
+          "stop_name": "KIEŁCZOWSKA (Cmentarz)",
+          "arrival_time": "07:26:00",
+          "departure_time": "07:26:00",
+          "lat": 51.14534175,
+          "lon": 17.14802053
+        },
+        {
+          "stop_sequence": 13,
+          "stop_id": "1258",
+          "stop_name": "Żmudzka",
+          "arrival_time": "07:27:00",
+          "departure_time": "07:27:00",
+          "lat": 51.145458,
+          "lon": 17.142077
+        },
+        {
+          "stop_sequence": 14,
+          "stop_id": "761",
+          "stop_name": "Żmudzka",
+          "arrival_time": "07:28:00",
+          "departure_time": "07:28:00",
+          "lat": 51.14468065,
+          "lon": 17.14095665
+        },
+        {
+          "stop_sequence": 15,
+          "stop_id": "758",
+          "stop_name": "Kowieńska",
+          "arrival_time": "07:29:00",
+          "departure_time": "07:29:00",
+          "lat": 51.14293436,
+          "lon": 17.13440983
+        },
+        {
+          "stop_sequence": 16,
+          "stop_id": "2696",
+          "stop_name": "Inflancka",
+          "arrival_time": "07:30:00",
+          "departure_time": "07:30:00",
+          "lat": 51.14239785,
+          "lon": 17.12978097
+        },
+        {
+          "stop_sequence": 17,
+          "stop_id": "3884",
+          "stop_name": "LITEWSKA",
+          "arrival_time": "07:31:00",
+          "departure_time": "07:31:00",
+          "lat": 51.14228892,
+          "lon": 17.12758392
+        },
+        {
+          "stop_sequence": 18,
+          "stop_id": "2711",
+          "stop_name": "Szewczenki",
+          "arrival_time": "07:32:00",
+          "departure_time": "07:32:00",
+          "lat": 51.14176607,
+          "lon": 17.12335205
+        },
+        {
+          "stop_sequence": 19,
+          "stop_id": "762",
+          "stop_name": "Gorlicka",
+          "arrival_time": "07:33:00",
+          "departure_time": "07:33:00",
+          "lat": 51.1438095,
+          "lon": 17.11937899
+        },
+        {
+          "stop_sequence": 20,
+          "stop_id": "3196",
+          "stop_name": "MULICKA",
+          "arrival_time": "07:34:00",
+          "departure_time": "07:34:00",
+          "lat": 51.14574364,
+          "lon": 17.1168372
+        },
+        {
+          "stop_sequence": 21,
+          "stop_id": "3415",
+          "stop_name": "Psie Pole (Rondo Lotników Polskich)",
+          "arrival_time": "07:35:00",
+          "departure_time": "07:35:00",
+          "lat": 51.14714,
+          "lon": 17.114363
+        },
+        {
+          "stop_sequence": 22,
+          "stop_id": "2828",
+          "stop_name": "Psie Pole",
+          "arrival_time": "07:36:00",
+          "departure_time": "07:36:00",
+          "lat": 51.14583174,
+          "lon": 17.11143505
+        },
+        {
+          "stop_sequence": 23,
+          "stop_id": "710",
+          "stop_name": "Zielna",
+          "arrival_time": "07:37:00",
+          "departure_time": "07:37:00",
+          "lat": 51.14544975,
+          "lon": 17.10791441
+        },
+        {
+          "stop_sequence": 24,
+          "stop_id": "1030",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:39:00",
+          "departure_time": "07:39:00",
+          "lat": 51.14212427,
+          "lon": 17.09270855
+        },
+        {
+          "stop_sequence": 25,
+          "stop_id": "707",
+          "stop_name": "C.H. Korona",
+          "arrival_time": "07:40:00",
+          "departure_time": "07:40:00",
+          "lat": 51.14110423,
+          "lon": 17.08765021
+        },
+        {
+          "stop_sequence": 26,
+          "stop_id": "612",
+          "stop_name": "Brücknera",
+          "arrival_time": "07:42:00",
+          "departure_time": "07:42:00",
+          "lat": 51.13951485,
+          "lon": 17.08107914
+        },
+        {
+          "stop_sequence": 27,
+          "stop_id": "611",
+          "stop_name": "Grudziądzka",
+          "arrival_time": "07:43:00",
+          "departure_time": "07:43:00",
+          "lat": 51.13788049,
+          "lon": 17.07363454
+        },
+        {
+          "stop_sequence": 28,
+          "stop_id": "3460",
+          "stop_name": "Kromera (Czajkowskiego)",
+          "arrival_time": "07:45:00",
+          "departure_time": "07:45:00",
+          "lat": 51.13557581,
+          "lon": 17.06907505
+        },
+        {
+          "stop_sequence": 29,
+          "stop_id": "5907",
+          "stop_name": "KROMERA",
+          "arrival_time": "07:47:00",
+          "departure_time": "07:47:00",
           "lat": 51.13203261,
           "lon": 17.06558812
         }

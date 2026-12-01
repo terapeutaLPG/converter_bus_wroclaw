@@ -2,7 +2,7 @@
   "line": "147",
   "trips": [
     {
-      "trip_id": "3_17702398",
+      "trip_id": "3_17730574",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -253,7 +253,7 @@
       ]
     },
     {
-      "trip_id": "3_17702399",
+      "trip_id": "3_17730575",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -324,7 +324,7 @@
       ]
     },
     {
-      "trip_id": "3_17702400",
+      "trip_id": "3_17730576",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -386,7 +386,7 @@
       ]
     },
     {
-      "trip_id": "3_17702401",
+      "trip_id": "3_17730577",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -457,7 +457,7 @@
       ]
     },
     {
-      "trip_id": "3_17702402",
+      "trip_id": "3_17730578",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -519,7 +519,7 @@
       ]
     },
     {
-      "trip_id": "3_17702403",
+      "trip_id": "3_17730579",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -590,7 +590,7 @@
       ]
     },
     {
-      "trip_id": "3_17702404",
+      "trip_id": "3_17730580",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -652,7 +652,7 @@
       ]
     },
     {
-      "trip_id": "3_17702405",
+      "trip_id": "3_17730581",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -723,7 +723,7 @@
       ]
     },
     {
-      "trip_id": "3_17702406",
+      "trip_id": "3_17730582",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -785,7 +785,7 @@
       ]
     },
     {
-      "trip_id": "3_17702407",
+      "trip_id": "3_17730583",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -856,7 +856,7 @@
       ]
     },
     {
-      "trip_id": "3_17702408",
+      "trip_id": "3_17730584",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -918,7 +918,7 @@
       ]
     },
     {
-      "trip_id": "3_17702409",
+      "trip_id": "3_17730585",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -989,7 +989,7 @@
       ]
     },
     {
-      "trip_id": "3_17702410",
+      "trip_id": "3_17730586",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -1051,7 +1051,7 @@
       ]
     },
     {
-      "trip_id": "3_17702411",
+      "trip_id": "3_17730587",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -1122,7 +1122,7 @@
       ]
     },
     {
-      "trip_id": "3_17702412",
+      "trip_id": "3_17730588",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -1184,7 +1184,7 @@
       ]
     },
     {
-      "trip_id": "3_17702413",
+      "trip_id": "3_17730589",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -1255,7 +1255,7 @@
       ]
     },
     {
-      "trip_id": "3_17702414",
+      "trip_id": "3_17730590",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -1317,7 +1317,7 @@
       ]
     },
     {
-      "trip_id": "3_17702415",
+      "trip_id": "3_17730591",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -1415,7 +1415,7 @@
       ]
     },
     {
-      "trip_id": "3_17702416",
+      "trip_id": "3_17730592",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -1504,7 +1504,7 @@
       ]
     },
     {
-      "trip_id": "3_17702417",
+      "trip_id": "3_17730593",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -1602,7 +1602,7 @@
       ]
     },
     {
-      "trip_id": "3_17702418",
+      "trip_id": "3_17730594",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -1691,7 +1691,7 @@
       ]
     },
     {
-      "trip_id": "3_17702419",
+      "trip_id": "3_17730595",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -1789,7 +1789,7 @@
       ]
     },
     {
-      "trip_id": "3_17702420",
+      "trip_id": "3_17730596",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -1878,7 +1878,7 @@
       ]
     },
     {
-      "trip_id": "3_17702421",
+      "trip_id": "3_17730597",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -1976,7 +1976,7 @@
       ]
     },
     {
-      "trip_id": "3_17702422",
+      "trip_id": "3_17730598",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -2065,7 +2065,7 @@
       ]
     },
     {
-      "trip_id": "3_17702423",
+      "trip_id": "3_17730599",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -2163,7 +2163,7 @@
       ]
     },
     {
-      "trip_id": "3_17702424",
+      "trip_id": "3_17730600",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -2252,7 +2252,7 @@
       ]
     },
     {
-      "trip_id": "3_17702425",
+      "trip_id": "3_17730601",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -2350,7 +2350,7 @@
       ]
     },
     {
-      "trip_id": "3_17702426",
+      "trip_id": "3_17730602",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -2439,7 +2439,7 @@
       ]
     },
     {
-      "trip_id": "3_17702427",
+      "trip_id": "3_17730603",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -2537,7 +2537,7 @@
       ]
     },
     {
-      "trip_id": "3_17702428",
+      "trip_id": "3_17730604",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -2626,7 +2626,7 @@
       ]
     },
     {
-      "trip_id": "3_17702429",
+      "trip_id": "3_17730605",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -2724,7 +2724,7 @@
       ]
     },
     {
-      "trip_id": "3_17702430",
+      "trip_id": "3_17730606",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -2813,7 +2813,7 @@
       ]
     },
     {
-      "trip_id": "3_17702431",
+      "trip_id": "3_17730607",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -2911,7 +2911,7 @@
       ]
     },
     {
-      "trip_id": "3_17702432",
+      "trip_id": "3_17730608",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -3000,7 +3000,7 @@
       ]
     },
     {
-      "trip_id": "3_17702433",
+      "trip_id": "3_17730609",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -3098,7 +3098,7 @@
       ]
     },
     {
-      "trip_id": "3_17702434",
+      "trip_id": "3_17730610",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -3187,7 +3187,7 @@
       ]
     },
     {
-      "trip_id": "3_17702435",
+      "trip_id": "3_17730611",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -3285,7 +3285,7 @@
       ]
     },
     {
-      "trip_id": "3_17702436",
+      "trip_id": "3_17730612",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -3374,7 +3374,7 @@
       ]
     },
     {
-      "trip_id": "3_17702437",
+      "trip_id": "3_17730613",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -3472,7 +3472,7 @@
       ]
     },
     {
-      "trip_id": "3_17702438",
+      "trip_id": "3_17730614",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -3561,7 +3561,7 @@
       ]
     },
     {
-      "trip_id": "3_17702439",
+      "trip_id": "3_17730615",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -3848,7 +3848,7 @@
       ]
     },
     {
-      "trip_id": "3_17702440",
+      "trip_id": "3_17730616",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -4099,7 +4099,7 @@
       ]
     },
     {
-      "trip_id": "3_17702441",
+      "trip_id": "3_17730617",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -4188,7 +4188,7 @@
       ]
     },
     {
-      "trip_id": "3_17702442",
+      "trip_id": "3_17730618",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -4286,7 +4286,7 @@
       ]
     },
     {
-      "trip_id": "3_17702443",
+      "trip_id": "3_17730619",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -4375,7 +4375,7 @@
       ]
     },
     {
-      "trip_id": "3_17702444",
+      "trip_id": "3_17730620",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -4473,7 +4473,7 @@
       ]
     },
     {
-      "trip_id": "3_17702445",
+      "trip_id": "3_17730621",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -4562,7 +4562,7 @@
       ]
     },
     {
-      "trip_id": "3_17702446",
+      "trip_id": "3_17730622",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -4660,7 +4660,7 @@
       ]
     },
     {
-      "trip_id": "3_17702447",
+      "trip_id": "3_17730623",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -4749,7 +4749,7 @@
       ]
     },
     {
-      "trip_id": "3_17702448",
+      "trip_id": "3_17730624",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -4847,7 +4847,7 @@
       ]
     },
     {
-      "trip_id": "3_17702449",
+      "trip_id": "3_17730625",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -4936,7 +4936,7 @@
       ]
     },
     {
-      "trip_id": "3_17702450",
+      "trip_id": "3_17730626",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5034,7 +5034,7 @@
       ]
     },
     {
-      "trip_id": "3_17702451",
+      "trip_id": "3_17730627",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -5123,7 +5123,7 @@
       ]
     },
     {
-      "trip_id": "3_17702452",
+      "trip_id": "3_17730628",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5221,7 +5221,7 @@
       ]
     },
     {
-      "trip_id": "3_17702453",
+      "trip_id": "3_17730629",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -5310,7 +5310,7 @@
       ]
     },
     {
-      "trip_id": "3_17702454",
+      "trip_id": "3_17730630",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5408,7 +5408,7 @@
       ]
     },
     {
-      "trip_id": "3_17702455",
+      "trip_id": "3_17730631",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -5497,7 +5497,7 @@
       ]
     },
     {
-      "trip_id": "3_17702456",
+      "trip_id": "3_17730632",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5595,7 +5595,7 @@
       ]
     },
     {
-      "trip_id": "3_17702457",
+      "trip_id": "3_17730633",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -5684,7 +5684,7 @@
       ]
     },
     {
-      "trip_id": "3_17702458",
+      "trip_id": "3_17730634",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5782,7 +5782,7 @@
       ]
     },
     {
-      "trip_id": "3_17702459",
+      "trip_id": "3_17730635",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -5871,7 +5871,7 @@
       ]
     },
     {
-      "trip_id": "3_17702460",
+      "trip_id": "3_17730636",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -5969,7 +5969,7 @@
       ]
     },
     {
-      "trip_id": "3_17702461",
+      "trip_id": "3_17730637",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -6058,7 +6058,7 @@
       ]
     },
     {
-      "trip_id": "3_17702462",
+      "trip_id": "3_17730638",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -6156,7 +6156,7 @@
       ]
     },
     {
-      "trip_id": "3_17702463",
+      "trip_id": "3_17730639",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -6245,7 +6245,7 @@
       ]
     },
     {
-      "trip_id": "3_17702464",
+      "trip_id": "3_17730640",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "3",
@@ -6343,7 +6343,7 @@
       ]
     },
     {
-      "trip_id": "3_17702465",
+      "trip_id": "3_17730641",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -6432,7 +6432,7 @@
       ]
     },
     {
-      "trip_id": "3_17702466",
+      "trip_id": "3_17730642",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -6503,7 +6503,7 @@
       ]
     },
     {
-      "trip_id": "3_17702467",
+      "trip_id": "3_17730643",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -6565,7 +6565,7 @@
       ]
     },
     {
-      "trip_id": "3_17702468",
+      "trip_id": "3_17730644",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -6636,7 +6636,7 @@
       ]
     },
     {
-      "trip_id": "3_17702469",
+      "trip_id": "3_17730645",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -6698,7 +6698,7 @@
       ]
     },
     {
-      "trip_id": "3_17702470",
+      "trip_id": "3_17730646",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -6769,7 +6769,7 @@
       ]
     },
     {
-      "trip_id": "3_17702471",
+      "trip_id": "3_17730647",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -6831,7 +6831,7 @@
       ]
     },
     {
-      "trip_id": "3_17702472",
+      "trip_id": "3_17730648",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -6902,7 +6902,7 @@
       ]
     },
     {
-      "trip_id": "3_17702473",
+      "trip_id": "3_17730649",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -6964,7 +6964,7 @@
       ]
     },
     {
-      "trip_id": "3_17702474",
+      "trip_id": "3_17730650",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "3",
@@ -7035,7 +7035,7 @@
       ]
     },
     {
-      "trip_id": "3_17702475",
+      "trip_id": "3_17730651",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "3",
@@ -7097,7 +7097,7 @@
       ]
     },
     {
-      "trip_id": "3_17702476",
+      "trip_id": "3_17730652",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -7384,7 +7384,7 @@
       ]
     },
     {
-      "trip_id": "4_17706832",
+      "trip_id": "4_17735012",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -7635,7 +7635,7 @@
       ]
     },
     {
-      "trip_id": "4_17706833",
+      "trip_id": "4_17735013",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -7706,7 +7706,7 @@
       ]
     },
     {
-      "trip_id": "4_17706834",
+      "trip_id": "4_17735014",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -7768,7 +7768,7 @@
       ]
     },
     {
-      "trip_id": "4_17706835",
+      "trip_id": "4_17735015",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -7839,7 +7839,7 @@
       ]
     },
     {
-      "trip_id": "4_17706836",
+      "trip_id": "4_17735016",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -7901,7 +7901,7 @@
       ]
     },
     {
-      "trip_id": "4_17706837",
+      "trip_id": "4_17735017",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -7972,7 +7972,7 @@
       ]
     },
     {
-      "trip_id": "4_17706838",
+      "trip_id": "4_17735018",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -8034,7 +8034,7 @@
       ]
     },
     {
-      "trip_id": "4_17706839",
+      "trip_id": "4_17735019",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -8105,7 +8105,7 @@
       ]
     },
     {
-      "trip_id": "4_17706840",
+      "trip_id": "4_17735020",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -8167,7 +8167,7 @@
       ]
     },
     {
-      "trip_id": "4_17706841",
+      "trip_id": "4_17735021",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -8238,7 +8238,7 @@
       ]
     },
     {
-      "trip_id": "4_17706842",
+      "trip_id": "4_17735022",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -8300,7 +8300,7 @@
       ]
     },
     {
-      "trip_id": "4_17706843",
+      "trip_id": "4_17735023",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -8371,7 +8371,7 @@
       ]
     },
     {
-      "trip_id": "4_17706844",
+      "trip_id": "4_17735024",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -8433,7 +8433,7 @@
       ]
     },
     {
-      "trip_id": "4_17706845",
+      "trip_id": "4_17735025",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -8504,7 +8504,7 @@
       ]
     },
     {
-      "trip_id": "4_17706846",
+      "trip_id": "4_17735026",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -8566,7 +8566,7 @@
       ]
     },
     {
-      "trip_id": "4_17706847",
+      "trip_id": "4_17735027",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -8637,7 +8637,7 @@
       ]
     },
     {
-      "trip_id": "4_17706848",
+      "trip_id": "4_17735028",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -8699,7 +8699,7 @@
       ]
     },
     {
-      "trip_id": "4_17706849",
+      "trip_id": "4_17735029",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -8797,7 +8797,7 @@
       ]
     },
     {
-      "trip_id": "4_17706850",
+      "trip_id": "4_17735030",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -8886,7 +8886,7 @@
       ]
     },
     {
-      "trip_id": "4_17706851",
+      "trip_id": "4_17735031",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -8984,7 +8984,7 @@
       ]
     },
     {
-      "trip_id": "4_17706852",
+      "trip_id": "4_17735032",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -9073,7 +9073,7 @@
       ]
     },
     {
-      "trip_id": "4_17706853",
+      "trip_id": "4_17735033",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -9171,7 +9171,7 @@
       ]
     },
     {
-      "trip_id": "4_17706854",
+      "trip_id": "4_17735034",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -9260,7 +9260,7 @@
       ]
     },
     {
-      "trip_id": "4_17706855",
+      "trip_id": "4_17735035",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -9358,7 +9358,7 @@
       ]
     },
     {
-      "trip_id": "4_17706856",
+      "trip_id": "4_17735036",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -9447,7 +9447,7 @@
       ]
     },
     {
-      "trip_id": "4_17706857",
+      "trip_id": "4_17735037",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -9545,7 +9545,7 @@
       ]
     },
     {
-      "trip_id": "4_17706858",
+      "trip_id": "4_17735038",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -9634,7 +9634,7 @@
       ]
     },
     {
-      "trip_id": "4_17706859",
+      "trip_id": "4_17735039",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -9732,7 +9732,7 @@
       ]
     },
     {
-      "trip_id": "4_17706860",
+      "trip_id": "4_17735040",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -9821,7 +9821,7 @@
       ]
     },
     {
-      "trip_id": "4_17706861",
+      "trip_id": "4_17735041",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -9919,7 +9919,7 @@
       ]
     },
     {
-      "trip_id": "4_17706862",
+      "trip_id": "4_17735042",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -10008,7 +10008,7 @@
       ]
     },
     {
-      "trip_id": "4_17706863",
+      "trip_id": "4_17735043",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -10106,7 +10106,7 @@
       ]
     },
     {
-      "trip_id": "4_17706864",
+      "trip_id": "4_17735044",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -10195,7 +10195,7 @@
       ]
     },
     {
-      "trip_id": "4_17706865",
+      "trip_id": "4_17735045",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -10293,7 +10293,7 @@
       ]
     },
     {
-      "trip_id": "4_17706866",
+      "trip_id": "4_17735046",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -10382,7 +10382,7 @@
       ]
     },
     {
-      "trip_id": "4_17706867",
+      "trip_id": "4_17735047",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -10480,7 +10480,7 @@
       ]
     },
     {
-      "trip_id": "4_17706868",
+      "trip_id": "4_17735048",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -10569,7 +10569,7 @@
       ]
     },
     {
-      "trip_id": "4_17706869",
+      "trip_id": "4_17735049",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -10667,7 +10667,7 @@
       ]
     },
     {
-      "trip_id": "4_17706870",
+      "trip_id": "4_17735050",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -10756,7 +10756,7 @@
       ]
     },
     {
-      "trip_id": "4_17706871",
+      "trip_id": "4_17735051",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -10854,7 +10854,7 @@
       ]
     },
     {
-      "trip_id": "4_17706872",
+      "trip_id": "4_17735052",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -10943,7 +10943,7 @@
       ]
     },
     {
-      "trip_id": "4_17706873",
+      "trip_id": "4_17735053",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -11230,7 +11230,7 @@
       ]
     },
     {
-      "trip_id": "4_17706874",
+      "trip_id": "4_17735054",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -11481,7 +11481,7 @@
       ]
     },
     {
-      "trip_id": "4_17706875",
+      "trip_id": "4_17735055",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -11570,7 +11570,7 @@
       ]
     },
     {
-      "trip_id": "4_17706876",
+      "trip_id": "4_17735056",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -11668,7 +11668,7 @@
       ]
     },
     {
-      "trip_id": "4_17706877",
+      "trip_id": "4_17735057",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -11757,7 +11757,7 @@
       ]
     },
     {
-      "trip_id": "4_17706878",
+      "trip_id": "4_17735058",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -11855,7 +11855,7 @@
       ]
     },
     {
-      "trip_id": "4_17706879",
+      "trip_id": "4_17735059",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -11944,7 +11944,7 @@
       ]
     },
     {
-      "trip_id": "4_17706880",
+      "trip_id": "4_17735060",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -12042,7 +12042,7 @@
       ]
     },
     {
-      "trip_id": "4_17706881",
+      "trip_id": "4_17735061",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -12131,7 +12131,7 @@
       ]
     },
     {
-      "trip_id": "4_17706882",
+      "trip_id": "4_17735062",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -12229,7 +12229,7 @@
       ]
     },
     {
-      "trip_id": "4_17706883",
+      "trip_id": "4_17735063",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -12318,7 +12318,7 @@
       ]
     },
     {
-      "trip_id": "4_17706884",
+      "trip_id": "4_17735064",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -12416,7 +12416,7 @@
       ]
     },
     {
-      "trip_id": "4_17706885",
+      "trip_id": "4_17735065",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -12505,7 +12505,7 @@
       ]
     },
     {
-      "trip_id": "4_17706886",
+      "trip_id": "4_17735066",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -12603,7 +12603,7 @@
       ]
     },
     {
-      "trip_id": "4_17706887",
+      "trip_id": "4_17735067",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -12692,7 +12692,7 @@
       ]
     },
     {
-      "trip_id": "4_17706888",
+      "trip_id": "4_17735068",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -12790,7 +12790,7 @@
       ]
     },
     {
-      "trip_id": "4_17706889",
+      "trip_id": "4_17735069",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -12879,7 +12879,7 @@
       ]
     },
     {
-      "trip_id": "4_17706890",
+      "trip_id": "4_17735070",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -12977,7 +12977,7 @@
       ]
     },
     {
-      "trip_id": "4_17706891",
+      "trip_id": "4_17735071",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -13066,7 +13066,7 @@
       ]
     },
     {
-      "trip_id": "4_17706892",
+      "trip_id": "4_17735072",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -13164,7 +13164,7 @@
       ]
     },
     {
-      "trip_id": "4_17706893",
+      "trip_id": "4_17735073",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -13253,7 +13253,7 @@
       ]
     },
     {
-      "trip_id": "4_17706894",
+      "trip_id": "4_17735074",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -13351,7 +13351,7 @@
       ]
     },
     {
-      "trip_id": "4_17706895",
+      "trip_id": "4_17735075",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -13440,7 +13440,7 @@
       ]
     },
     {
-      "trip_id": "4_17706896",
+      "trip_id": "4_17735076",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -13538,7 +13538,7 @@
       ]
     },
     {
-      "trip_id": "4_17706897",
+      "trip_id": "4_17735077",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -13627,7 +13627,7 @@
       ]
     },
     {
-      "trip_id": "4_17706898",
+      "trip_id": "4_17735078",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "4",
@@ -13725,7 +13725,7 @@
       ]
     },
     {
-      "trip_id": "4_17706899",
+      "trip_id": "4_17735079",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -13814,7 +13814,7 @@
       ]
     },
     {
-      "trip_id": "4_17706900",
+      "trip_id": "4_17735080",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -13885,7 +13885,7 @@
       ]
     },
     {
-      "trip_id": "4_17706901",
+      "trip_id": "4_17735081",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -13947,7 +13947,7 @@
       ]
     },
     {
-      "trip_id": "4_17706902",
+      "trip_id": "4_17735082",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -14018,7 +14018,7 @@
       ]
     },
     {
-      "trip_id": "4_17706903",
+      "trip_id": "4_17735083",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -14080,7 +14080,7 @@
       ]
     },
     {
-      "trip_id": "4_17706904",
+      "trip_id": "4_17735084",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -14151,7 +14151,7 @@
       ]
     },
     {
-      "trip_id": "4_17706905",
+      "trip_id": "4_17735085",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -14213,7 +14213,7 @@
       ]
     },
     {
-      "trip_id": "4_17706906",
+      "trip_id": "4_17735086",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -14284,7 +14284,7 @@
       ]
     },
     {
-      "trip_id": "4_17706907",
+      "trip_id": "4_17735087",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -14346,7 +14346,7 @@
       ]
     },
     {
-      "trip_id": "4_17706908",
+      "trip_id": "4_17735088",
       "direction_id": "0",
       "headsign": "MULICKA",
       "service_id": "4",
@@ -14417,7 +14417,7 @@
       ]
     },
     {
-      "trip_id": "4_17706909",
+      "trip_id": "4_17735089",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "4",
@@ -14479,7 +14479,7 @@
       ]
     },
     {
-      "trip_id": "4_17706910",
+      "trip_id": "4_17735090",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -14766,7 +14766,7 @@
       ]
     },
     {
-      "trip_id": "6_17712715",
+      "trip_id": "6_17740897",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -14963,7 +14963,7 @@
       ]
     },
     {
-      "trip_id": "6_17712716",
+      "trip_id": "6_17740898",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15061,7 +15061,7 @@
       ]
     },
     {
-      "trip_id": "6_17712717",
+      "trip_id": "6_17740899",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -15150,7 +15150,7 @@
       ]
     },
     {
-      "trip_id": "6_17712718",
+      "trip_id": "6_17740900",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15248,7 +15248,7 @@
       ]
     },
     {
-      "trip_id": "6_17712719",
+      "trip_id": "6_17740901",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -15337,7 +15337,7 @@
       ]
     },
     {
-      "trip_id": "6_17712720",
+      "trip_id": "6_17740902",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15435,7 +15435,7 @@
       ]
     },
     {
-      "trip_id": "6_17712721",
+      "trip_id": "6_17740903",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -15524,7 +15524,7 @@
       ]
     },
     {
-      "trip_id": "6_17712722",
+      "trip_id": "6_17740904",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15622,7 +15622,7 @@
       ]
     },
     {
-      "trip_id": "6_17712723",
+      "trip_id": "6_17740905",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -15711,7 +15711,7 @@
       ]
     },
     {
-      "trip_id": "6_17712724",
+      "trip_id": "6_17740906",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15809,7 +15809,7 @@
       ]
     },
     {
-      "trip_id": "6_17712725",
+      "trip_id": "6_17740907",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -15898,7 +15898,7 @@
       ]
     },
     {
-      "trip_id": "6_17712726",
+      "trip_id": "6_17740908",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -15996,7 +15996,7 @@
       ]
     },
     {
-      "trip_id": "6_17712727",
+      "trip_id": "6_17740909",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -16085,7 +16085,7 @@
       ]
     },
     {
-      "trip_id": "6_17712728",
+      "trip_id": "6_17740910",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -16183,7 +16183,7 @@
       ]
     },
     {
-      "trip_id": "6_17712729",
+      "trip_id": "6_17740911",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -16272,7 +16272,7 @@
       ]
     },
     {
-      "trip_id": "6_17712730",
+      "trip_id": "6_17740912",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -16370,7 +16370,7 @@
       ]
     },
     {
-      "trip_id": "6_17712731",
+      "trip_id": "6_17740913",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -16459,7 +16459,7 @@
       ]
     },
     {
-      "trip_id": "6_17712732",
+      "trip_id": "6_17740914",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -16557,7 +16557,7 @@
       ]
     },
     {
-      "trip_id": "6_17712733",
+      "trip_id": "6_17740915",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -16646,7 +16646,7 @@
       ]
     },
     {
-      "trip_id": "6_17712734",
+      "trip_id": "6_17740916",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -16744,7 +16744,7 @@
       ]
     },
     {
-      "trip_id": "6_17712735",
+      "trip_id": "6_17740917",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -16833,7 +16833,7 @@
       ]
     },
     {
-      "trip_id": "6_17712736",
+      "trip_id": "6_17740918",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -16931,7 +16931,7 @@
       ]
     },
     {
-      "trip_id": "6_17712737",
+      "trip_id": "6_17740919",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -17020,7 +17020,7 @@
       ]
     },
     {
-      "trip_id": "6_17712738",
+      "trip_id": "6_17740920",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -17226,7 +17226,7 @@
       ]
     },
     {
-      "trip_id": "6_17712741",
+      "trip_id": "6_17740923",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -17324,7 +17324,7 @@
       ]
     },
     {
-      "trip_id": "6_17712742",
+      "trip_id": "6_17740924",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -17413,7 +17413,7 @@
       ]
     },
     {
-      "trip_id": "6_17712743",
+      "trip_id": "6_17740925",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -17511,7 +17511,7 @@
       ]
     },
     {
-      "trip_id": "6_17712744",
+      "trip_id": "6_17740926",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -17600,7 +17600,7 @@
       ]
     },
     {
-      "trip_id": "6_17712745",
+      "trip_id": "6_17740927",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -17698,7 +17698,7 @@
       ]
     },
     {
-      "trip_id": "6_17712746",
+      "trip_id": "6_17740928",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -17787,7 +17787,7 @@
       ]
     },
     {
-      "trip_id": "6_17712747",
+      "trip_id": "6_17740929",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -17885,7 +17885,7 @@
       ]
     },
     {
-      "trip_id": "6_17712748",
+      "trip_id": "6_17740930",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -17974,7 +17974,7 @@
       ]
     },
     {
-      "trip_id": "6_17712749",
+      "trip_id": "6_17740931",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -18072,7 +18072,7 @@
       ]
     },
     {
-      "trip_id": "6_17712750",
+      "trip_id": "6_17740932",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -18161,7 +18161,7 @@
       ]
     },
     {
-      "trip_id": "6_17712751",
+      "trip_id": "6_17740933",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -18259,7 +18259,7 @@
       ]
     },
     {
-      "trip_id": "6_17712752",
+      "trip_id": "6_17740934",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -18348,7 +18348,7 @@
       ]
     },
     {
-      "trip_id": "6_17712753",
+      "trip_id": "6_17740935",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -18446,7 +18446,7 @@
       ]
     },
     {
-      "trip_id": "6_17712754",
+      "trip_id": "6_17740936",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -18535,7 +18535,7 @@
       ]
     },
     {
-      "trip_id": "6_17712755",
+      "trip_id": "6_17740937",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -18633,7 +18633,7 @@
       ]
     },
     {
-      "trip_id": "6_17712756",
+      "trip_id": "6_17740938",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -18722,7 +18722,7 @@
       ]
     },
     {
-      "trip_id": "6_17712757",
+      "trip_id": "6_17740939",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -18820,7 +18820,7 @@
       ]
     },
     {
-      "trip_id": "6_17712758",
+      "trip_id": "6_17740940",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -18909,7 +18909,7 @@
       ]
     },
     {
-      "trip_id": "6_17712759",
+      "trip_id": "6_17740941",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -19007,7 +19007,7 @@
       ]
     },
     {
-      "trip_id": "6_17712760",
+      "trip_id": "6_17740942",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -19096,7 +19096,7 @@
       ]
     },
     {
-      "trip_id": "6_17712761",
+      "trip_id": "6_17740943",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -19194,7 +19194,7 @@
       ]
     },
     {
-      "trip_id": "6_17712762",
+      "trip_id": "6_17740944",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -19283,7 +19283,7 @@
       ]
     },
     {
-      "trip_id": "6_17712763",
+      "trip_id": "6_17740945",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -19489,7 +19489,7 @@
       ]
     },
     {
-      "trip_id": "6_17712764",
+      "trip_id": "6_17740946",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -19686,7 +19686,7 @@
       ]
     },
     {
-      "trip_id": "6_17712765",
+      "trip_id": "6_17740947",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -19775,7 +19775,7 @@
       ]
     },
     {
-      "trip_id": "6_17712766",
+      "trip_id": "6_17740948",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -19873,7 +19873,7 @@
       ]
     },
     {
-      "trip_id": "6_17712767",
+      "trip_id": "6_17740949",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -19962,7 +19962,7 @@
       ]
     },
     {
-      "trip_id": "6_17712768",
+      "trip_id": "6_17740950",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -20060,7 +20060,7 @@
       ]
     },
     {
-      "trip_id": "6_17712769",
+      "trip_id": "6_17740951",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -20149,7 +20149,7 @@
       ]
     },
     {
-      "trip_id": "6_17712770",
+      "trip_id": "6_17740952",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -20247,7 +20247,7 @@
       ]
     },
     {
-      "trip_id": "6_17712771",
+      "trip_id": "6_17740953",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -20336,7 +20336,7 @@
       ]
     },
     {
-      "trip_id": "6_17712772",
+      "trip_id": "6_17740954",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -20434,7 +20434,7 @@
       ]
     },
     {
-      "trip_id": "6_17712773",
+      "trip_id": "6_17740955",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -20523,7 +20523,7 @@
       ]
     },
     {
-      "trip_id": "6_17712774",
+      "trip_id": "6_17740956",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -20621,7 +20621,7 @@
       ]
     },
     {
-      "trip_id": "6_17712775",
+      "trip_id": "6_17740957",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -20710,7 +20710,7 @@
       ]
     },
     {
-      "trip_id": "6_17712776",
+      "trip_id": "6_17740958",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -20808,7 +20808,7 @@
       ]
     },
     {
-      "trip_id": "6_17712777",
+      "trip_id": "6_17740959",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -20897,7 +20897,7 @@
       ]
     },
     {
-      "trip_id": "6_17712778",
+      "trip_id": "6_17740960",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -20995,7 +20995,7 @@
       ]
     },
     {
-      "trip_id": "6_17712779",
+      "trip_id": "6_17740961",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -21084,7 +21084,7 @@
       ]
     },
     {
-      "trip_id": "6_17712780",
+      "trip_id": "6_17740962",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -21182,7 +21182,7 @@
       ]
     },
     {
-      "trip_id": "6_17712781",
+      "trip_id": "6_17740963",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -21271,7 +21271,7 @@
       ]
     },
     {
-      "trip_id": "6_17712782",
+      "trip_id": "6_17740964",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -21369,7 +21369,7 @@
       ]
     },
     {
-      "trip_id": "6_17712783",
+      "trip_id": "6_17740965",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -21458,7 +21458,7 @@
       ]
     },
     {
-      "trip_id": "6_17712784",
+      "trip_id": "6_17740966",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -21556,7 +21556,7 @@
       ]
     },
     {
-      "trip_id": "6_17712785",
+      "trip_id": "6_17740967",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -21645,7 +21645,7 @@
       ]
     },
     {
-      "trip_id": "6_17712786",
+      "trip_id": "6_17740968",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -21743,7 +21743,7 @@
       ]
     },
     {
-      "trip_id": "6_17712787",
+      "trip_id": "6_17740969",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -21832,7 +21832,7 @@
       ]
     },
     {
-      "trip_id": "6_17712788",
+      "trip_id": "6_17740970",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -21930,7 +21930,7 @@
       ]
     },
     {
-      "trip_id": "6_17712789",
+      "trip_id": "6_17740971",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -22019,7 +22019,7 @@
       ]
     },
     {
-      "trip_id": "6_17712790",
+      "trip_id": "6_17740972",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -22117,7 +22117,7 @@
       ]
     },
     {
-      "trip_id": "6_17712791",
+      "trip_id": "6_17740973",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -22206,7 +22206,7 @@
       ]
     },
     {
-      "trip_id": "6_17712792",
+      "trip_id": "6_17740974",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -22304,7 +22304,7 @@
       ]
     },
     {
-      "trip_id": "6_17712793",
+      "trip_id": "6_17740975",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -22393,7 +22393,7 @@
       ]
     },
     {
-      "trip_id": "6_17712794",
+      "trip_id": "6_17740976",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -22491,7 +22491,7 @@
       ]
     },
     {
-      "trip_id": "6_17712795",
+      "trip_id": "6_17740977",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -22580,7 +22580,7 @@
       ]
     },
     {
-      "trip_id": "6_17712796",
+      "trip_id": "6_17740978",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -22678,7 +22678,7 @@
       ]
     },
     {
-      "trip_id": "6_17712797",
+      "trip_id": "6_17740979",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -22767,7 +22767,7 @@
       ]
     },
     {
-      "trip_id": "6_17712798",
+      "trip_id": "6_17740980",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -22865,7 +22865,7 @@
       ]
     },
     {
-      "trip_id": "6_17712799",
+      "trip_id": "6_17740981",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -22954,7 +22954,7 @@
       ]
     },
     {
-      "trip_id": "6_17712800",
+      "trip_id": "6_17740982",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -23052,7 +23052,7 @@
       ]
     },
     {
-      "trip_id": "6_17712801",
+      "trip_id": "6_17740983",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -23141,7 +23141,7 @@
       ]
     },
     {
-      "trip_id": "6_17712802",
+      "trip_id": "6_17740984",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -23239,7 +23239,7 @@
       ]
     },
     {
-      "trip_id": "6_17712803",
+      "trip_id": "6_17740985",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -23328,7 +23328,7 @@
       ]
     },
     {
-      "trip_id": "6_17712804",
+      "trip_id": "6_17740986",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -23426,7 +23426,7 @@
       ]
     },
     {
-      "trip_id": "6_17712805",
+      "trip_id": "6_17740987",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -23515,7 +23515,7 @@
       ]
     },
     {
-      "trip_id": "6_17712806",
+      "trip_id": "6_17740988",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -23613,7 +23613,7 @@
       ]
     },
     {
-      "trip_id": "6_17712807",
+      "trip_id": "6_17740989",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -23702,7 +23702,7 @@
       ]
     },
     {
-      "trip_id": "6_17712808",
+      "trip_id": "6_17740990",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -23800,7 +23800,7 @@
       ]
     },
     {
-      "trip_id": "6_17712809",
+      "trip_id": "6_17740991",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -23889,7 +23889,7 @@
       ]
     },
     {
-      "trip_id": "6_17712810",
+      "trip_id": "6_17740992",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -23987,7 +23987,7 @@
       ]
     },
     {
-      "trip_id": "6_17712811",
+      "trip_id": "6_17740993",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -24076,7 +24076,7 @@
       ]
     },
     {
-      "trip_id": "6_17712812",
+      "trip_id": "6_17740994",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -24174,7 +24174,7 @@
       ]
     },
     {
-      "trip_id": "6_17712813",
+      "trip_id": "6_17740995",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -24263,7 +24263,7 @@
       ]
     },
     {
-      "trip_id": "6_17712814",
+      "trip_id": "6_17740996",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -24361,7 +24361,7 @@
       ]
     },
     {
-      "trip_id": "6_17712815",
+      "trip_id": "6_17740997",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -24450,7 +24450,7 @@
       ]
     },
     {
-      "trip_id": "6_17712816",
+      "trip_id": "6_17740998",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -24548,7 +24548,7 @@
       ]
     },
     {
-      "trip_id": "6_17712817",
+      "trip_id": "6_17740999",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -24637,7 +24637,7 @@
       ]
     },
     {
-      "trip_id": "6_17712818",
+      "trip_id": "6_17741000",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -24735,7 +24735,7 @@
       ]
     },
     {
-      "trip_id": "6_17712819",
+      "trip_id": "6_17741001",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -24824,7 +24824,7 @@
       ]
     },
     {
-      "trip_id": "6_17712820",
+      "trip_id": "6_17741002",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -24922,7 +24922,7 @@
       ]
     },
     {
-      "trip_id": "6_17712821",
+      "trip_id": "6_17741003",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -25011,7 +25011,7 @@
       ]
     },
     {
-      "trip_id": "6_17712822",
+      "trip_id": "6_17741004",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -25109,7 +25109,7 @@
       ]
     },
     {
-      "trip_id": "6_17712823",
+      "trip_id": "6_17741005",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -25198,7 +25198,7 @@
       ]
     },
     {
-      "trip_id": "6_17712824",
+      "trip_id": "6_17741006",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -25296,7 +25296,7 @@
       ]
     },
     {
-      "trip_id": "6_17712825",
+      "trip_id": "6_17741007",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -25385,7 +25385,7 @@
       ]
     },
     {
-      "trip_id": "6_17712826",
+      "trip_id": "6_17741008",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "6",
@@ -25483,7 +25483,7 @@
       ]
     },
     {
-      "trip_id": "6_17712827",
+      "trip_id": "6_17741009",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "6",
@@ -25572,7 +25572,7 @@
       ]
     },
     {
-      "trip_id": "6_17712828",
+      "trip_id": "6_17741010",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -25778,7 +25778,7 @@
       ]
     },
     {
-      "trip_id": "8_17719541",
+      "trip_id": "8_17747726",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -25975,7 +25975,7 @@
       ]
     },
     {
-      "trip_id": "8_17719542",
+      "trip_id": "8_17747727",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -26073,7 +26073,7 @@
       ]
     },
     {
-      "trip_id": "8_17719543",
+      "trip_id": "8_17747728",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -26162,7 +26162,7 @@
       ]
     },
     {
-      "trip_id": "8_17719544",
+      "trip_id": "8_17747729",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -26260,7 +26260,7 @@
       ]
     },
     {
-      "trip_id": "8_17719545",
+      "trip_id": "8_17747730",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -26349,7 +26349,7 @@
       ]
     },
     {
-      "trip_id": "8_17719546",
+      "trip_id": "8_17747731",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -26447,7 +26447,7 @@
       ]
     },
     {
-      "trip_id": "8_17719547",
+      "trip_id": "8_17747732",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -26536,7 +26536,7 @@
       ]
     },
     {
-      "trip_id": "8_17719548",
+      "trip_id": "8_17747733",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -26634,7 +26634,7 @@
       ]
     },
     {
-      "trip_id": "8_17719549",
+      "trip_id": "8_17747734",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -26723,7 +26723,7 @@
       ]
     },
     {
-      "trip_id": "8_17719550",
+      "trip_id": "8_17747735",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -26821,7 +26821,7 @@
       ]
     },
     {
-      "trip_id": "8_17719551",
+      "trip_id": "8_17747736",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -26910,7 +26910,7 @@
       ]
     },
     {
-      "trip_id": "8_17719552",
+      "trip_id": "8_17747737",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -27008,7 +27008,7 @@
       ]
     },
     {
-      "trip_id": "8_17719553",
+      "trip_id": "8_17747738",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -27097,7 +27097,7 @@
       ]
     },
     {
-      "trip_id": "8_17719554",
+      "trip_id": "8_17747739",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -27195,7 +27195,7 @@
       ]
     },
     {
-      "trip_id": "8_17719555",
+      "trip_id": "8_17747740",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -27284,7 +27284,7 @@
       ]
     },
     {
-      "trip_id": "8_17719556",
+      "trip_id": "8_17747741",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -27382,7 +27382,7 @@
       ]
     },
     {
-      "trip_id": "8_17719557",
+      "trip_id": "8_17747742",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -27471,7 +27471,7 @@
       ]
     },
     {
-      "trip_id": "8_17719558",
+      "trip_id": "8_17747743",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -27569,7 +27569,7 @@
       ]
     },
     {
-      "trip_id": "8_17719559",
+      "trip_id": "8_17747744",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -27658,7 +27658,7 @@
       ]
     },
     {
-      "trip_id": "8_17719560",
+      "trip_id": "8_17747745",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -27756,7 +27756,7 @@
       ]
     },
     {
-      "trip_id": "8_17719561",
+      "trip_id": "8_17747746",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -27845,7 +27845,7 @@
       ]
     },
     {
-      "trip_id": "8_17719562",
+      "trip_id": "8_17747747",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -27943,7 +27943,7 @@
       ]
     },
     {
-      "trip_id": "8_17719563",
+      "trip_id": "8_17747748",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -28032,7 +28032,7 @@
       ]
     },
     {
-      "trip_id": "8_17719564",
+      "trip_id": "8_17747749",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -28238,7 +28238,7 @@
       ]
     },
     {
-      "trip_id": "8_17719567",
+      "trip_id": "8_17747752",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -28336,7 +28336,7 @@
       ]
     },
     {
-      "trip_id": "8_17719568",
+      "trip_id": "8_17747753",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -28425,7 +28425,7 @@
       ]
     },
     {
-      "trip_id": "8_17719569",
+      "trip_id": "8_17747754",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -28523,7 +28523,7 @@
       ]
     },
     {
-      "trip_id": "8_17719570",
+      "trip_id": "8_17747755",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -28612,7 +28612,7 @@
       ]
     },
     {
-      "trip_id": "8_17719571",
+      "trip_id": "8_17747756",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -28710,7 +28710,7 @@
       ]
     },
     {
-      "trip_id": "8_17719572",
+      "trip_id": "8_17747757",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -28799,7 +28799,7 @@
       ]
     },
     {
-      "trip_id": "8_17719573",
+      "trip_id": "8_17747758",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -28897,7 +28897,7 @@
       ]
     },
     {
-      "trip_id": "8_17719574",
+      "trip_id": "8_17747759",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -28986,7 +28986,7 @@
       ]
     },
     {
-      "trip_id": "8_17719575",
+      "trip_id": "8_17747760",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -29084,7 +29084,7 @@
       ]
     },
     {
-      "trip_id": "8_17719576",
+      "trip_id": "8_17747761",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -29173,7 +29173,7 @@
       ]
     },
     {
-      "trip_id": "8_17719577",
+      "trip_id": "8_17747762",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -29271,7 +29271,7 @@
       ]
     },
     {
-      "trip_id": "8_17719578",
+      "trip_id": "8_17747763",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -29360,7 +29360,7 @@
       ]
     },
     {
-      "trip_id": "8_17719579",
+      "trip_id": "8_17747764",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -29458,7 +29458,7 @@
       ]
     },
     {
-      "trip_id": "8_17719580",
+      "trip_id": "8_17747765",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -29547,7 +29547,7 @@
       ]
     },
     {
-      "trip_id": "8_17719581",
+      "trip_id": "8_17747766",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -29645,7 +29645,7 @@
       ]
     },
     {
-      "trip_id": "8_17719582",
+      "trip_id": "8_17747767",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -29734,7 +29734,7 @@
       ]
     },
     {
-      "trip_id": "8_17719583",
+      "trip_id": "8_17747768",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -29832,7 +29832,7 @@
       ]
     },
     {
-      "trip_id": "8_17719584",
+      "trip_id": "8_17747769",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -29921,7 +29921,7 @@
       ]
     },
     {
-      "trip_id": "8_17719585",
+      "trip_id": "8_17747770",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -30019,7 +30019,7 @@
       ]
     },
     {
-      "trip_id": "8_17719586",
+      "trip_id": "8_17747771",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -30108,7 +30108,7 @@
       ]
     },
     {
-      "trip_id": "8_17719587",
+      "trip_id": "8_17747772",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -30206,7 +30206,7 @@
       ]
     },
     {
-      "trip_id": "8_17719588",
+      "trip_id": "8_17747773",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -30295,7 +30295,7 @@
       ]
     },
     {
-      "trip_id": "8_17719589",
+      "trip_id": "8_17747774",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -30501,7 +30501,7 @@
       ]
     },
     {
-      "trip_id": "8_17719590",
+      "trip_id": "8_17747775",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -30698,7 +30698,7 @@
       ]
     },
     {
-      "trip_id": "8_17719591",
+      "trip_id": "8_17747776",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -30787,7 +30787,7 @@
       ]
     },
     {
-      "trip_id": "8_17719592",
+      "trip_id": "8_17747777",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -30885,7 +30885,7 @@
       ]
     },
     {
-      "trip_id": "8_17719593",
+      "trip_id": "8_17747778",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -30974,7 +30974,7 @@
       ]
     },
     {
-      "trip_id": "8_17719594",
+      "trip_id": "8_17747779",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -31072,7 +31072,7 @@
       ]
     },
     {
-      "trip_id": "8_17719595",
+      "trip_id": "8_17747780",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -31161,7 +31161,7 @@
       ]
     },
     {
-      "trip_id": "8_17719596",
+      "trip_id": "8_17747781",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -31259,7 +31259,7 @@
       ]
     },
     {
-      "trip_id": "8_17719597",
+      "trip_id": "8_17747782",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -31348,7 +31348,7 @@
       ]
     },
     {
-      "trip_id": "8_17719598",
+      "trip_id": "8_17747783",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -31446,7 +31446,7 @@
       ]
     },
     {
-      "trip_id": "8_17719599",
+      "trip_id": "8_17747784",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -31535,7 +31535,7 @@
       ]
     },
     {
-      "trip_id": "8_17719600",
+      "trip_id": "8_17747785",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -31633,7 +31633,7 @@
       ]
     },
     {
-      "trip_id": "8_17719601",
+      "trip_id": "8_17747786",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -31722,7 +31722,7 @@
       ]
     },
     {
-      "trip_id": "8_17719602",
+      "trip_id": "8_17747787",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -31820,7 +31820,7 @@
       ]
     },
     {
-      "trip_id": "8_17719603",
+      "trip_id": "8_17747788",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -31909,7 +31909,7 @@
       ]
     },
     {
-      "trip_id": "8_17719604",
+      "trip_id": "8_17747789",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -32007,7 +32007,7 @@
       ]
     },
     {
-      "trip_id": "8_17719605",
+      "trip_id": "8_17747790",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -32096,7 +32096,7 @@
       ]
     },
     {
-      "trip_id": "8_17719606",
+      "trip_id": "8_17747791",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -32194,7 +32194,7 @@
       ]
     },
     {
-      "trip_id": "8_17719607",
+      "trip_id": "8_17747792",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -32283,7 +32283,7 @@
       ]
     },
     {
-      "trip_id": "8_17719608",
+      "trip_id": "8_17747793",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -32381,7 +32381,7 @@
       ]
     },
     {
-      "trip_id": "8_17719609",
+      "trip_id": "8_17747794",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -32470,7 +32470,7 @@
       ]
     },
     {
-      "trip_id": "8_17719610",
+      "trip_id": "8_17747795",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -32568,7 +32568,7 @@
       ]
     },
     {
-      "trip_id": "8_17719611",
+      "trip_id": "8_17747796",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -32657,7 +32657,7 @@
       ]
     },
     {
-      "trip_id": "8_17719612",
+      "trip_id": "8_17747797",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -32755,7 +32755,7 @@
       ]
     },
     {
-      "trip_id": "8_17719613",
+      "trip_id": "8_17747798",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -32844,7 +32844,7 @@
       ]
     },
     {
-      "trip_id": "8_17719614",
+      "trip_id": "8_17747799",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -32942,7 +32942,7 @@
       ]
     },
     {
-      "trip_id": "8_17719615",
+      "trip_id": "8_17747800",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -33031,7 +33031,7 @@
       ]
     },
     {
-      "trip_id": "8_17719616",
+      "trip_id": "8_17747801",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -33129,7 +33129,7 @@
       ]
     },
     {
-      "trip_id": "8_17719617",
+      "trip_id": "8_17747802",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -33218,7 +33218,7 @@
       ]
     },
     {
-      "trip_id": "8_17719618",
+      "trip_id": "8_17747803",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -33316,7 +33316,7 @@
       ]
     },
     {
-      "trip_id": "8_17719619",
+      "trip_id": "8_17747804",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -33405,7 +33405,7 @@
       ]
     },
     {
-      "trip_id": "8_17719620",
+      "trip_id": "8_17747805",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -33503,7 +33503,7 @@
       ]
     },
     {
-      "trip_id": "8_17719621",
+      "trip_id": "8_17747806",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -33592,7 +33592,7 @@
       ]
     },
     {
-      "trip_id": "8_17719622",
+      "trip_id": "8_17747807",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -33690,7 +33690,7 @@
       ]
     },
     {
-      "trip_id": "8_17719623",
+      "trip_id": "8_17747808",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -33779,7 +33779,7 @@
       ]
     },
     {
-      "trip_id": "8_17719624",
+      "trip_id": "8_17747809",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -33877,7 +33877,7 @@
       ]
     },
     {
-      "trip_id": "8_17719625",
+      "trip_id": "8_17747810",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -33966,7 +33966,7 @@
       ]
     },
     {
-      "trip_id": "8_17719626",
+      "trip_id": "8_17747811",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -34064,7 +34064,7 @@
       ]
     },
     {
-      "trip_id": "8_17719627",
+      "trip_id": "8_17747812",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -34153,7 +34153,7 @@
       ]
     },
     {
-      "trip_id": "8_17719628",
+      "trip_id": "8_17747813",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -34251,7 +34251,7 @@
       ]
     },
     {
-      "trip_id": "8_17719629",
+      "trip_id": "8_17747814",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -34340,7 +34340,7 @@
       ]
     },
     {
-      "trip_id": "8_17719630",
+      "trip_id": "8_17747815",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -34438,7 +34438,7 @@
       ]
     },
     {
-      "trip_id": "8_17719631",
+      "trip_id": "8_17747816",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -34527,7 +34527,7 @@
       ]
     },
     {
-      "trip_id": "8_17719632",
+      "trip_id": "8_17747817",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -34625,7 +34625,7 @@
       ]
     },
     {
-      "trip_id": "8_17719633",
+      "trip_id": "8_17747818",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -34714,7 +34714,7 @@
       ]
     },
     {
-      "trip_id": "8_17719634",
+      "trip_id": "8_17747819",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -34812,7 +34812,7 @@
       ]
     },
     {
-      "trip_id": "8_17719635",
+      "trip_id": "8_17747820",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -34901,7 +34901,7 @@
       ]
     },
     {
-      "trip_id": "8_17719636",
+      "trip_id": "8_17747821",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -34999,7 +34999,7 @@
       ]
     },
     {
-      "trip_id": "8_17719637",
+      "trip_id": "8_17747822",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -35088,7 +35088,7 @@
       ]
     },
     {
-      "trip_id": "8_17719638",
+      "trip_id": "8_17747823",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -35186,7 +35186,7 @@
       ]
     },
     {
-      "trip_id": "8_17719639",
+      "trip_id": "8_17747824",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -35275,7 +35275,7 @@
       ]
     },
     {
-      "trip_id": "8_17719640",
+      "trip_id": "8_17747825",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -35373,7 +35373,7 @@
       ]
     },
     {
-      "trip_id": "8_17719641",
+      "trip_id": "8_17747826",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -35462,7 +35462,7 @@
       ]
     },
     {
-      "trip_id": "8_17719642",
+      "trip_id": "8_17747827",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -35560,7 +35560,7 @@
       ]
     },
     {
-      "trip_id": "8_17719643",
+      "trip_id": "8_17747828",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -35649,7 +35649,7 @@
       ]
     },
     {
-      "trip_id": "8_17719644",
+      "trip_id": "8_17747829",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -35747,7 +35747,7 @@
       ]
     },
     {
-      "trip_id": "8_17719645",
+      "trip_id": "8_17747830",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -35836,7 +35836,7 @@
       ]
     },
     {
-      "trip_id": "8_17719646",
+      "trip_id": "8_17747831",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -35934,7 +35934,7 @@
       ]
     },
     {
-      "trip_id": "8_17719647",
+      "trip_id": "8_17747832",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -36023,7 +36023,7 @@
       ]
     },
     {
-      "trip_id": "8_17719648",
+      "trip_id": "8_17747833",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -36121,7 +36121,7 @@
       ]
     },
     {
-      "trip_id": "8_17719649",
+      "trip_id": "8_17747834",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -36210,7 +36210,7 @@
       ]
     },
     {
-      "trip_id": "8_17719650",
+      "trip_id": "8_17747835",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -36308,7 +36308,7 @@
       ]
     },
     {
-      "trip_id": "8_17719651",
+      "trip_id": "8_17747836",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -36397,7 +36397,7 @@
       ]
     },
     {
-      "trip_id": "8_17719652",
+      "trip_id": "8_17747837",
       "direction_id": "0",
       "headsign": "LITEWSKA",
       "service_id": "8",
@@ -36495,7 +36495,7 @@
       ]
     },
     {
-      "trip_id": "8_17719653",
+      "trip_id": "8_17747838",
       "direction_id": "1",
       "headsign": "ROD Pod Dębem",
       "service_id": "8",
@@ -36584,7 +36584,7 @@
       ]
     },
     {
-      "trip_id": "8_17719654",
+      "trip_id": "8_17747839",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

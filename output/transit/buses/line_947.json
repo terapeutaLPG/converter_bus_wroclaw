@@ -2,7 +2,7 @@
   "line": "947",
   "trips": [
     {
-      "trip_id": "3_17534963",
+      "trip_id": "3_17726488",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "3",
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "trip_id": "3_17534964",
+      "trip_id": "3_17726489",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -306,7 +306,7 @@
       ]
     },
     {
-      "trip_id": "3_17534967",
+      "trip_id": "3_17726492",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "3",
@@ -422,7 +422,7 @@
       ]
     },
     {
-      "trip_id": "3_17534968",
+      "trip_id": "3_17726493",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -529,7 +529,7 @@
       ]
     },
     {
-      "trip_id": "3_17534971",
+      "trip_id": "3_17726496",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "3",
@@ -690,7 +690,7 @@
       ]
     },
     {
-      "trip_id": "3_17534972",
+      "trip_id": "3_17726497",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -833,7 +833,7 @@
       ]
     },
     {
-      "trip_id": "3_17534992",
+      "trip_id": "3_17726517",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "3",
@@ -994,7 +994,7 @@
       ]
     },
     {
-      "trip_id": "3_17534993",
+      "trip_id": "3_17726518",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1137,7 +1137,7 @@
       ]
     },
     {
-      "trip_id": "3_17534996",
+      "trip_id": "3_17726521",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "3",
@@ -1253,7 +1253,7 @@
       ]
     },
     {
-      "trip_id": "3_17534997",
+      "trip_id": "3_17726522",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1360,7 +1360,7 @@
       ]
     },
     {
-      "trip_id": "3_17535000",
+      "trip_id": "3_17726525",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "3",
@@ -1521,7 +1521,7 @@
       ]
     },
     {
-      "trip_id": "3_17535001",
+      "trip_id": "3_17726526",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1664,7 +1664,7 @@
       ]
     },
     {
-      "trip_id": "3_17535004",
+      "trip_id": "3_17726529",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "3",
@@ -1780,7 +1780,7 @@
       ]
     },
     {
-      "trip_id": "3_17535005",
+      "trip_id": "3_17726530",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1887,7 +1887,7 @@
       ]
     },
     {
-      "trip_id": "3_17535031",
+      "trip_id": "3_17726556",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "3",
@@ -2003,7 +2003,7 @@
       ]
     },
     {
-      "trip_id": "3_17535032",
+      "trip_id": "3_17726557",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -2110,7 +2110,7 @@
       ]
     },
     {
-      "trip_id": "3_17535035",
+      "trip_id": "3_17726560",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "3",
@@ -2226,7 +2226,7 @@
       ]
     },
     {
-      "trip_id": "4_17535142",
+      "trip_id": "4_17726667",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "4",
@@ -2387,7 +2387,7 @@
       ]
     },
     {
-      "trip_id": "4_17535143",
+      "trip_id": "4_17726668",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -2530,7 +2530,7 @@
       ]
     },
     {
-      "trip_id": "4_17535146",
+      "trip_id": "4_17726671",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "4",
@@ -2646,7 +2646,7 @@
       ]
     },
     {
-      "trip_id": "4_17535147",
+      "trip_id": "4_17726672",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -2753,7 +2753,7 @@
       ]
     },
     {
-      "trip_id": "4_17535150",
+      "trip_id": "4_17726675",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "4",
@@ -2914,7 +2914,7 @@
       ]
     },
     {
-      "trip_id": "4_17535151",
+      "trip_id": "4_17726676",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3057,7 +3057,7 @@
       ]
     },
     {
-      "trip_id": "4_17535167",
+      "trip_id": "4_17726692",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "4",
@@ -3173,7 +3173,7 @@
       ]
     },
     {
-      "trip_id": "4_17535168",
+      "trip_id": "4_17726693",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3280,7 +3280,7 @@
       ]
     },
     {
-      "trip_id": "4_17535171",
+      "trip_id": "4_17726696",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "4",
@@ -3441,7 +3441,7 @@
       ]
     },
     {
-      "trip_id": "4_17535172",
+      "trip_id": "4_17726697",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3584,7 +3584,7 @@
       ]
     },
     {
-      "trip_id": "4_17535175",
+      "trip_id": "4_17726700",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "4",
@@ -3700,7 +3700,7 @@
       ]
     },
     {
-      "trip_id": "4_17535176",
+      "trip_id": "4_17726701",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3807,7 +3807,7 @@
       ]
     },
     {
-      "trip_id": "4_17535202",
+      "trip_id": "4_17726727",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "4",
@@ -3923,7 +3923,7 @@
       ]
     },
     {
-      "trip_id": "4_17535203",
+      "trip_id": "4_17726728",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -4030,7 +4030,7 @@
       ]
     },
     {
-      "trip_id": "6_17535410",
+      "trip_id": "6_17726935",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "6",
@@ -4191,7 +4191,7 @@
       ]
     },
     {
-      "trip_id": "6_17535411",
+      "trip_id": "6_17726936",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -4334,7 +4334,7 @@
       ]
     },
     {
-      "trip_id": "6_17535412",
+      "trip_id": "6_17726937",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -4450,7 +4450,7 @@
       ]
     },
     {
-      "trip_id": "6_17535413",
+      "trip_id": "6_17726938",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -4557,7 +4557,7 @@
       ]
     },
     {
-      "trip_id": "6_17535414",
+      "trip_id": "6_17726939",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -4673,7 +4673,7 @@
       ]
     },
     {
-      "trip_id": "6_17535415",
+      "trip_id": "6_17726940",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -4780,7 +4780,7 @@
       ]
     },
     {
-      "trip_id": "6_17535418",
+      "trip_id": "6_17726943",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -4896,7 +4896,7 @@
       ]
     },
     {
-      "trip_id": "6_17535419",
+      "trip_id": "6_17726944",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -5003,7 +5003,7 @@
       ]
     },
     {
-      "trip_id": "6_17535422",
+      "trip_id": "6_17726947",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -5119,7 +5119,7 @@
       ]
     },
     {
-      "trip_id": "6_17535423",
+      "trip_id": "6_17726948",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -5226,7 +5226,7 @@
       ]
     },
     {
-      "trip_id": "6_17535424",
+      "trip_id": "6_17726949",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "6",
@@ -5387,7 +5387,7 @@
       ]
     },
     {
-      "trip_id": "6_17535425",
+      "trip_id": "6_17726950",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -5530,7 +5530,7 @@
       ]
     },
     {
-      "trip_id": "6_17535428",
+      "trip_id": "6_17726953",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "6",
@@ -5691,7 +5691,7 @@
       ]
     },
     {
-      "trip_id": "6_17535429",
+      "trip_id": "6_17726954",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -5834,7 +5834,7 @@
       ]
     },
     {
-      "trip_id": "6_17535432",
+      "trip_id": "6_17726957",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -5950,7 +5950,7 @@
       ]
     },
     {
-      "trip_id": "6_17535433",
+      "trip_id": "6_17726958",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6057,7 +6057,7 @@
       ]
     },
     {
-      "trip_id": "6_17535450",
+      "trip_id": "6_17726975",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "6",
@@ -6218,7 +6218,7 @@
       ]
     },
     {
-      "trip_id": "6_17535451",
+      "trip_id": "6_17726976",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6361,7 +6361,7 @@
       ]
     },
     {
-      "trip_id": "6_17535477",
+      "trip_id": "6_17727002",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6468,7 +6468,7 @@
       ]
     },
     {
-      "trip_id": "6_17535497",
+      "trip_id": "6_17727022",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "6",
@@ -6629,7 +6629,7 @@
       ]
     },
     {
-      "trip_id": "6_17535498",
+      "trip_id": "6_17727023",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6772,7 +6772,7 @@
       ]
     },
     {
-      "trip_id": "6_17535505",
+      "trip_id": "6_17727030",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -6888,7 +6888,7 @@
       ]
     },
     {
-      "trip_id": "6_17535506",
+      "trip_id": "6_17727031",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6995,7 +6995,7 @@
       ]
     },
     {
-      "trip_id": "6_17535535",
+      "trip_id": "6_17727060",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -7111,7 +7111,7 @@
       ]
     },
     {
-      "trip_id": "8_17535756",
+      "trip_id": "8_17727281",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "8",
@@ -7272,7 +7272,7 @@
       ]
     },
     {
-      "trip_id": "8_17535757",
+      "trip_id": "8_17727282",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -7415,7 +7415,7 @@
       ]
     },
     {
-      "trip_id": "8_17535758",
+      "trip_id": "8_17727283",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -7531,7 +7531,7 @@
       ]
     },
     {
-      "trip_id": "8_17535759",
+      "trip_id": "8_17727284",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -7638,7 +7638,7 @@
       ]
     },
     {
-      "trip_id": "8_17535760",
+      "trip_id": "8_17727285",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -7754,7 +7754,7 @@
       ]
     },
     {
-      "trip_id": "8_17535761",
+      "trip_id": "8_17727286",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -7861,7 +7861,7 @@
       ]
     },
     {
-      "trip_id": "8_17535764",
+      "trip_id": "8_17727289",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -7977,7 +7977,7 @@
       ]
     },
     {
-      "trip_id": "8_17535765",
+      "trip_id": "8_17727290",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8084,7 +8084,7 @@
       ]
     },
     {
-      "trip_id": "8_17535768",
+      "trip_id": "8_17727293",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -8200,7 +8200,7 @@
       ]
     },
     {
-      "trip_id": "8_17535769",
+      "trip_id": "8_17727294",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8307,7 +8307,7 @@
       ]
     },
     {
-      "trip_id": "8_17535770",
+      "trip_id": "8_17727295",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "8",
@@ -8468,7 +8468,7 @@
       ]
     },
     {
-      "trip_id": "8_17535771",
+      "trip_id": "8_17727296",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8611,7 +8611,7 @@
       ]
     },
     {
-      "trip_id": "8_17535774",
+      "trip_id": "8_17727299",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "8",
@@ -8772,7 +8772,7 @@
       ]
     },
     {
-      "trip_id": "8_17535775",
+      "trip_id": "8_17727300",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8915,7 +8915,7 @@
       ]
     },
     {
-      "trip_id": "8_17535778",
+      "trip_id": "8_17727303",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -9031,7 +9031,7 @@
       ]
     },
     {
-      "trip_id": "8_17535779",
+      "trip_id": "8_17727304",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -9138,7 +9138,7 @@
       ]
     },
     {
-      "trip_id": "8_17535796",
+      "trip_id": "8_17727321",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "8",
@@ -9299,7 +9299,7 @@
       ]
     },
     {
-      "trip_id": "8_17535797",
+      "trip_id": "8_17727322",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -9442,7 +9442,7 @@
       ]
     },
     {
-      "trip_id": "8_17535823",
+      "trip_id": "8_17727348",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -9549,7 +9549,7 @@
       ]
     },
     {
-      "trip_id": "8_17535843",
+      "trip_id": "8_17727368",
       "direction_id": "1",
       "headsign": "Małkowice - Główna",
       "service_id": "8",
@@ -9710,7 +9710,7 @@
       ]
     },
     {
-      "trip_id": "8_17535844",
+      "trip_id": "8_17727369",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -9853,7 +9853,7 @@
       ]
     },
     {
-      "trip_id": "8_17535851",
+      "trip_id": "8_17727376",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -9969,7 +9969,7 @@
       ]
     },
     {
-      "trip_id": "8_17535852",
+      "trip_id": "8_17727377",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -10076,7 +10076,7 @@
       ]
     },
     {
-      "trip_id": "8_17535881",
+      "trip_id": "8_17727406",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",

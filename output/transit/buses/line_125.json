@@ -2,7 +2,7 @@
   "line": "125",
   "trips": [
     {
-      "trip_id": "3_17700926",
+      "trip_id": "3_17729102",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "trip_id": "3_17700927",
+      "trip_id": "3_17729103",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -486,7 +486,7 @@
       ]
     },
     {
-      "trip_id": "3_17700928",
+      "trip_id": "3_17729104",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -782,7 +782,7 @@
       ]
     },
     {
-      "trip_id": "3_17700929",
+      "trip_id": "3_17729105",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -1087,7 +1087,7 @@
       ]
     },
     {
-      "trip_id": "3_17700930",
+      "trip_id": "3_17729106",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -1383,7 +1383,7 @@
       ]
     },
     {
-      "trip_id": "3_17700931",
+      "trip_id": "3_17729107",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -1688,7 +1688,7 @@
       ]
     },
     {
-      "trip_id": "3_17700932",
+      "trip_id": "3_17729108",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -1984,7 +1984,7 @@
       ]
     },
     {
-      "trip_id": "3_17700933",
+      "trip_id": "3_17729109",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -2307,7 +2307,7 @@
       ]
     },
     {
-      "trip_id": "3_17700934",
+      "trip_id": "3_17729110",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -2603,7 +2603,7 @@
       ]
     },
     {
-      "trip_id": "3_17700935",
+      "trip_id": "3_17729111",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -2908,7 +2908,7 @@
       ]
     },
     {
-      "trip_id": "3_17700936",
+      "trip_id": "3_17729112",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -3204,7 +3204,7 @@
       ]
     },
     {
-      "trip_id": "3_17700937",
+      "trip_id": "3_17729113",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -3509,7 +3509,7 @@
       ]
     },
     {
-      "trip_id": "3_17700938",
+      "trip_id": "3_17729114",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -3805,7 +3805,7 @@
       ]
     },
     {
-      "trip_id": "3_17700939",
+      "trip_id": "3_17729115",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -4110,7 +4110,7 @@
       ]
     },
     {
-      "trip_id": "3_17700940",
+      "trip_id": "3_17729116",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -4406,7 +4406,7 @@
       ]
     },
     {
-      "trip_id": "3_17700941",
+      "trip_id": "3_17729117",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -4711,7 +4711,7 @@
       ]
     },
     {
-      "trip_id": "3_17700942",
+      "trip_id": "3_17729118",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -5007,7 +5007,7 @@
       ]
     },
     {
-      "trip_id": "3_17700943",
+      "trip_id": "3_17729119",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -5159,7 +5159,7 @@
       ]
     },
     {
-      "trip_id": "3_17700944",
+      "trip_id": "3_17729120",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -5509,7 +5509,7 @@
       ]
     },
     {
-      "trip_id": "3_17700945",
+      "trip_id": "3_17729121",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -5805,7 +5805,7 @@
       ]
     },
     {
-      "trip_id": "3_17700946",
+      "trip_id": "3_17729122",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -6110,7 +6110,7 @@
       ]
     },
     {
-      "trip_id": "3_17700947",
+      "trip_id": "3_17729123",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -6406,7 +6406,7 @@
       ]
     },
     {
-      "trip_id": "3_17700948",
+      "trip_id": "3_17729124",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -6711,7 +6711,7 @@
       ]
     },
     {
-      "trip_id": "3_17700949",
+      "trip_id": "3_17729125",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -7007,7 +7007,7 @@
       ]
     },
     {
-      "trip_id": "3_17700950",
+      "trip_id": "3_17729126",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -7312,7 +7312,7 @@
       ]
     },
     {
-      "trip_id": "3_17700951",
+      "trip_id": "3_17729127",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -7608,7 +7608,7 @@
       ]
     },
     {
-      "trip_id": "3_17700952",
+      "trip_id": "3_17729128",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -7913,7 +7913,7 @@
       ]
     },
     {
-      "trip_id": "3_17700953",
+      "trip_id": "3_17729129",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -8209,7 +8209,7 @@
       ]
     },
     {
-      "trip_id": "3_17700954",
+      "trip_id": "3_17729130",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -8514,7 +8514,7 @@
       ]
     },
     {
-      "trip_id": "3_17700955",
+      "trip_id": "3_17729131",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -8810,7 +8810,7 @@
       ]
     },
     {
-      "trip_id": "3_17700956",
+      "trip_id": "3_17729132",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -8962,7 +8962,7 @@
       ]
     },
     {
-      "trip_id": "3_17700957",
+      "trip_id": "3_17729133",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -9294,7 +9294,7 @@
       ]
     },
     {
-      "trip_id": "3_17700958",
+      "trip_id": "3_17729134",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -9590,7 +9590,7 @@
       ]
     },
     {
-      "trip_id": "3_17700959",
+      "trip_id": "3_17729135",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -9895,7 +9895,7 @@
       ]
     },
     {
-      "trip_id": "3_17700960",
+      "trip_id": "3_17729136",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -10191,7 +10191,7 @@
       ]
     },
     {
-      "trip_id": "3_17700961",
+      "trip_id": "3_17729137",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -10496,7 +10496,7 @@
       ]
     },
     {
-      "trip_id": "3_17700962",
+      "trip_id": "3_17729138",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -10792,7 +10792,7 @@
       ]
     },
     {
-      "trip_id": "3_17700963",
+      "trip_id": "3_17729139",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -11097,7 +11097,7 @@
       ]
     },
     {
-      "trip_id": "3_17700964",
+      "trip_id": "3_17729140",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -11393,7 +11393,7 @@
       ]
     },
     {
-      "trip_id": "3_17700965",
+      "trip_id": "3_17729141",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -11698,7 +11698,7 @@
       ]
     },
     {
-      "trip_id": "3_17700966",
+      "trip_id": "3_17729142",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -11994,7 +11994,7 @@
       ]
     },
     {
-      "trip_id": "3_17700967",
+      "trip_id": "3_17729143",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -12299,7 +12299,7 @@
       ]
     },
     {
-      "trip_id": "3_17700968",
+      "trip_id": "3_17729144",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -12595,7 +12595,7 @@
       ]
     },
     {
-      "trip_id": "3_17700969",
+      "trip_id": "3_17729145",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -12900,7 +12900,7 @@
       ]
     },
     {
-      "trip_id": "3_17700970",
+      "trip_id": "3_17729146",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -13196,7 +13196,7 @@
       ]
     },
     {
-      "trip_id": "3_17700971",
+      "trip_id": "3_17729147",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -13519,7 +13519,7 @@
       ]
     },
     {
-      "trip_id": "3_17700972",
+      "trip_id": "3_17729148",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -13815,7 +13815,7 @@
       ]
     },
     {
-      "trip_id": "3_17700973",
+      "trip_id": "3_17729149",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -13967,7 +13967,7 @@
       ]
     },
     {
-      "trip_id": "3_17700974",
+      "trip_id": "3_17729150",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -14155,7 +14155,7 @@
       ]
     },
     {
-      "trip_id": "3_17700975",
+      "trip_id": "3_17729151",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -14541,7 +14541,7 @@
       ]
     },
     {
-      "trip_id": "3_17700976",
+      "trip_id": "3_17729152",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -14837,7 +14837,7 @@
       ]
     },
     {
-      "trip_id": "3_17700977",
+      "trip_id": "3_17729153",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -15142,7 +15142,7 @@
       ]
     },
     {
-      "trip_id": "3_17700978",
+      "trip_id": "3_17729154",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -15438,7 +15438,7 @@
       ]
     },
     {
-      "trip_id": "3_17700979",
+      "trip_id": "3_17729155",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -15743,7 +15743,7 @@
       ]
     },
     {
-      "trip_id": "3_17700980",
+      "trip_id": "3_17729156",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -16039,7 +16039,7 @@
       ]
     },
     {
-      "trip_id": "3_17700981",
+      "trip_id": "3_17729157",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -16344,7 +16344,7 @@
       ]
     },
     {
-      "trip_id": "3_17700982",
+      "trip_id": "3_17729158",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -16640,7 +16640,7 @@
       ]
     },
     {
-      "trip_id": "3_17700983",
+      "trip_id": "3_17729159",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -16945,7 +16945,7 @@
       ]
     },
     {
-      "trip_id": "3_17700984",
+      "trip_id": "3_17729160",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -17241,7 +17241,7 @@
       ]
     },
     {
-      "trip_id": "3_17700985",
+      "trip_id": "3_17729161",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -17546,7 +17546,7 @@
       ]
     },
     {
-      "trip_id": "3_17700986",
+      "trip_id": "3_17729162",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -17842,7 +17842,7 @@
       ]
     },
     {
-      "trip_id": "3_17700987",
+      "trip_id": "3_17729163",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -18147,7 +18147,7 @@
       ]
     },
     {
-      "trip_id": "3_17700988",
+      "trip_id": "3_17729164",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -18443,7 +18443,7 @@
       ]
     },
     {
-      "trip_id": "3_17700989",
+      "trip_id": "3_17729165",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -18766,7 +18766,7 @@
       ]
     },
     {
-      "trip_id": "3_17700990",
+      "trip_id": "3_17729166",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -19062,7 +19062,7 @@
       ]
     },
     {
-      "trip_id": "3_17700991",
+      "trip_id": "3_17729167",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -19214,7 +19214,7 @@
       ]
     },
     {
-      "trip_id": "3_17700992",
+      "trip_id": "3_17729168",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -19546,7 +19546,7 @@
       ]
     },
     {
-      "trip_id": "3_17700993",
+      "trip_id": "3_17729169",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -19842,7 +19842,7 @@
       ]
     },
     {
-      "trip_id": "3_17700994",
+      "trip_id": "3_17729170",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -20201,7 +20201,7 @@
       ]
     },
     {
-      "trip_id": "3_17700995",
+      "trip_id": "3_17729171",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -20497,7 +20497,7 @@
       ]
     },
     {
-      "trip_id": "3_17700996",
+      "trip_id": "3_17729172",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -20802,7 +20802,7 @@
       ]
     },
     {
-      "trip_id": "3_17700997",
+      "trip_id": "3_17729173",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -21098,7 +21098,7 @@
       ]
     },
     {
-      "trip_id": "3_17700998",
+      "trip_id": "3_17729174",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -21403,7 +21403,7 @@
       ]
     },
     {
-      "trip_id": "3_17700999",
+      "trip_id": "3_17729175",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -21699,7 +21699,7 @@
       ]
     },
     {
-      "trip_id": "3_17701000",
+      "trip_id": "3_17729176",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -22022,7 +22022,7 @@
       ]
     },
     {
-      "trip_id": "3_17701001",
+      "trip_id": "3_17729177",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -22318,7 +22318,7 @@
       ]
     },
     {
-      "trip_id": "3_17701002",
+      "trip_id": "3_17729178",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -22623,7 +22623,7 @@
       ]
     },
     {
-      "trip_id": "3_17701003",
+      "trip_id": "3_17729179",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -22919,7 +22919,7 @@
       ]
     },
     {
-      "trip_id": "3_17701004",
+      "trip_id": "3_17729180",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -23224,7 +23224,7 @@
       ]
     },
     {
-      "trip_id": "3_17701005",
+      "trip_id": "3_17729181",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -23520,7 +23520,7 @@
       ]
     },
     {
-      "trip_id": "3_17701006",
+      "trip_id": "3_17729182",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -23825,7 +23825,7 @@
       ]
     },
     {
-      "trip_id": "3_17701007",
+      "trip_id": "3_17729183",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -24121,7 +24121,7 @@
       ]
     },
     {
-      "trip_id": "3_17701008",
+      "trip_id": "3_17729184",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -24426,7 +24426,7 @@
       ]
     },
     {
-      "trip_id": "3_17701009",
+      "trip_id": "3_17729185",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -24749,7 +24749,7 @@
       ]
     },
     {
-      "trip_id": "3_17701010",
+      "trip_id": "3_17729186",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -24928,7 +24928,7 @@
       ]
     },
     {
-      "trip_id": "3_17703096",
+      "trip_id": "3_17731271",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -25125,7 +25125,7 @@
       ]
     },
     {
-      "trip_id": "3_17703097",
+      "trip_id": "3_17731272",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "3",
@@ -25421,7 +25421,7 @@
       ]
     },
     {
-      "trip_id": "3_17703098",
+      "trip_id": "3_17731273",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "3",
@@ -25726,7 +25726,7 @@
       ]
     },
     {
-      "trip_id": "3_17703099",
+      "trip_id": "3_17731274",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -25797,7 +25797,7 @@
       ]
     },
     {
-      "trip_id": "4_17705398",
+      "trip_id": "4_17733578",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -25958,7 +25958,7 @@
       ]
     },
     {
-      "trip_id": "4_17705399",
+      "trip_id": "4_17733579",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -26281,7 +26281,7 @@
       ]
     },
     {
-      "trip_id": "4_17705400",
+      "trip_id": "4_17733580",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -26577,7 +26577,7 @@
       ]
     },
     {
-      "trip_id": "4_17705401",
+      "trip_id": "4_17733581",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -26882,7 +26882,7 @@
       ]
     },
     {
-      "trip_id": "4_17705402",
+      "trip_id": "4_17733582",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -27178,7 +27178,7 @@
       ]
     },
     {
-      "trip_id": "4_17705403",
+      "trip_id": "4_17733583",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -27483,7 +27483,7 @@
       ]
     },
     {
-      "trip_id": "4_17705404",
+      "trip_id": "4_17733584",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -27779,7 +27779,7 @@
       ]
     },
     {
-      "trip_id": "4_17705405",
+      "trip_id": "4_17733585",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -28102,7 +28102,7 @@
       ]
     },
     {
-      "trip_id": "4_17705406",
+      "trip_id": "4_17733586",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -28398,7 +28398,7 @@
       ]
     },
     {
-      "trip_id": "4_17705407",
+      "trip_id": "4_17733587",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -28703,7 +28703,7 @@
       ]
     },
     {
-      "trip_id": "4_17705408",
+      "trip_id": "4_17733588",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -28999,7 +28999,7 @@
       ]
     },
     {
-      "trip_id": "4_17705409",
+      "trip_id": "4_17733589",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -29304,7 +29304,7 @@
       ]
     },
     {
-      "trip_id": "4_17705410",
+      "trip_id": "4_17733590",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -29600,7 +29600,7 @@
       ]
     },
     {
-      "trip_id": "4_17705411",
+      "trip_id": "4_17733591",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -29905,7 +29905,7 @@
       ]
     },
     {
-      "trip_id": "4_17705412",
+      "trip_id": "4_17733592",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -30201,7 +30201,7 @@
       ]
     },
     {
-      "trip_id": "4_17705413",
+      "trip_id": "4_17733593",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -30506,7 +30506,7 @@
       ]
     },
     {
-      "trip_id": "4_17705414",
+      "trip_id": "4_17733594",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -30802,7 +30802,7 @@
       ]
     },
     {
-      "trip_id": "4_17705415",
+      "trip_id": "4_17733595",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -30954,7 +30954,7 @@
       ]
     },
     {
-      "trip_id": "4_17705416",
+      "trip_id": "4_17733596",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -31286,7 +31286,7 @@
       ]
     },
     {
-      "trip_id": "4_17705417",
+      "trip_id": "4_17733597",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -31582,7 +31582,7 @@
       ]
     },
     {
-      "trip_id": "4_17705418",
+      "trip_id": "4_17733598",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -31887,7 +31887,7 @@
       ]
     },
     {
-      "trip_id": "4_17705419",
+      "trip_id": "4_17733599",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -32183,7 +32183,7 @@
       ]
     },
     {
-      "trip_id": "4_17705420",
+      "trip_id": "4_17733600",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -32488,7 +32488,7 @@
       ]
     },
     {
-      "trip_id": "4_17705421",
+      "trip_id": "4_17733601",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -32784,7 +32784,7 @@
       ]
     },
     {
-      "trip_id": "4_17705422",
+      "trip_id": "4_17733602",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -33089,7 +33089,7 @@
       ]
     },
     {
-      "trip_id": "4_17705423",
+      "trip_id": "4_17733603",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -33385,7 +33385,7 @@
       ]
     },
     {
-      "trip_id": "4_17705424",
+      "trip_id": "4_17733604",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -33690,7 +33690,7 @@
       ]
     },
     {
-      "trip_id": "4_17705425",
+      "trip_id": "4_17733605",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -33986,7 +33986,7 @@
       ]
     },
     {
-      "trip_id": "4_17705426",
+      "trip_id": "4_17733606",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -34291,7 +34291,7 @@
       ]
     },
     {
-      "trip_id": "4_17705427",
+      "trip_id": "4_17733607",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -34587,7 +34587,7 @@
       ]
     },
     {
-      "trip_id": "4_17705428",
+      "trip_id": "4_17733608",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -34739,7 +34739,7 @@
       ]
     },
     {
-      "trip_id": "4_17705429",
+      "trip_id": "4_17733609",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -35071,7 +35071,7 @@
       ]
     },
     {
-      "trip_id": "4_17705430",
+      "trip_id": "4_17733610",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -35367,7 +35367,7 @@
       ]
     },
     {
-      "trip_id": "4_17705431",
+      "trip_id": "4_17733611",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -35672,7 +35672,7 @@
       ]
     },
     {
-      "trip_id": "4_17705432",
+      "trip_id": "4_17733612",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -35968,7 +35968,7 @@
       ]
     },
     {
-      "trip_id": "4_17705433",
+      "trip_id": "4_17733613",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -36273,7 +36273,7 @@
       ]
     },
     {
-      "trip_id": "4_17705434",
+      "trip_id": "4_17733614",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -36569,7 +36569,7 @@
       ]
     },
     {
-      "trip_id": "4_17705435",
+      "trip_id": "4_17733615",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -36874,7 +36874,7 @@
       ]
     },
     {
-      "trip_id": "4_17705436",
+      "trip_id": "4_17733616",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -37170,7 +37170,7 @@
       ]
     },
     {
-      "trip_id": "4_17705437",
+      "trip_id": "4_17733617",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -37475,7 +37475,7 @@
       ]
     },
     {
-      "trip_id": "4_17705438",
+      "trip_id": "4_17733618",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -37771,7 +37771,7 @@
       ]
     },
     {
-      "trip_id": "4_17705439",
+      "trip_id": "4_17733619",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -38076,7 +38076,7 @@
       ]
     },
     {
-      "trip_id": "4_17705440",
+      "trip_id": "4_17733620",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -38372,7 +38372,7 @@
       ]
     },
     {
-      "trip_id": "4_17705441",
+      "trip_id": "4_17733621",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -38677,7 +38677,7 @@
       ]
     },
     {
-      "trip_id": "4_17705442",
+      "trip_id": "4_17733622",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -38973,7 +38973,7 @@
       ]
     },
     {
-      "trip_id": "4_17705443",
+      "trip_id": "4_17733623",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -39296,7 +39296,7 @@
       ]
     },
     {
-      "trip_id": "4_17705444",
+      "trip_id": "4_17733624",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -39592,7 +39592,7 @@
       ]
     },
     {
-      "trip_id": "4_17705445",
+      "trip_id": "4_17733625",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -39744,7 +39744,7 @@
       ]
     },
     {
-      "trip_id": "4_17705446",
+      "trip_id": "4_17733626",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -39932,7 +39932,7 @@
       ]
     },
     {
-      "trip_id": "4_17705447",
+      "trip_id": "4_17733627",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -40264,7 +40264,7 @@
       ]
     },
     {
-      "trip_id": "4_17705448",
+      "trip_id": "4_17733628",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -40560,7 +40560,7 @@
       ]
     },
     {
-      "trip_id": "4_17705449",
+      "trip_id": "4_17733629",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -40865,7 +40865,7 @@
       ]
     },
     {
-      "trip_id": "4_17705450",
+      "trip_id": "4_17733630",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -41161,7 +41161,7 @@
       ]
     },
     {
-      "trip_id": "4_17705451",
+      "trip_id": "4_17733631",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -41466,7 +41466,7 @@
       ]
     },
     {
-      "trip_id": "4_17705452",
+      "trip_id": "4_17733632",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -41762,7 +41762,7 @@
       ]
     },
     {
-      "trip_id": "4_17705453",
+      "trip_id": "4_17733633",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -42067,7 +42067,7 @@
       ]
     },
     {
-      "trip_id": "4_17705454",
+      "trip_id": "4_17733634",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -42363,7 +42363,7 @@
       ]
     },
     {
-      "trip_id": "4_17705455",
+      "trip_id": "4_17733635",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -42668,7 +42668,7 @@
       ]
     },
     {
-      "trip_id": "4_17705456",
+      "trip_id": "4_17733636",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -42964,7 +42964,7 @@
       ]
     },
     {
-      "trip_id": "4_17705457",
+      "trip_id": "4_17733637",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -43269,7 +43269,7 @@
       ]
     },
     {
-      "trip_id": "4_17705458",
+      "trip_id": "4_17733638",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -43565,7 +43565,7 @@
       ]
     },
     {
-      "trip_id": "4_17705459",
+      "trip_id": "4_17733639",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -43870,7 +43870,7 @@
       ]
     },
     {
-      "trip_id": "4_17705460",
+      "trip_id": "4_17733640",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -44166,7 +44166,7 @@
       ]
     },
     {
-      "trip_id": "4_17705461",
+      "trip_id": "4_17733641",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -44489,7 +44489,7 @@
       ]
     },
     {
-      "trip_id": "4_17705462",
+      "trip_id": "4_17733642",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -44785,7 +44785,7 @@
       ]
     },
     {
-      "trip_id": "4_17705463",
+      "trip_id": "4_17733643",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -44937,7 +44937,7 @@
       ]
     },
     {
-      "trip_id": "4_17705464",
+      "trip_id": "4_17733644",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -45269,7 +45269,7 @@
       ]
     },
     {
-      "trip_id": "4_17705465",
+      "trip_id": "4_17733645",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -45565,7 +45565,7 @@
       ]
     },
     {
-      "trip_id": "4_17705466",
+      "trip_id": "4_17733646",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -45888,7 +45888,7 @@
       ]
     },
     {
-      "trip_id": "4_17705467",
+      "trip_id": "4_17733647",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -46184,7 +46184,7 @@
       ]
     },
     {
-      "trip_id": "4_17705468",
+      "trip_id": "4_17733648",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -46489,7 +46489,7 @@
       ]
     },
     {
-      "trip_id": "4_17705469",
+      "trip_id": "4_17733649",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -46785,7 +46785,7 @@
       ]
     },
     {
-      "trip_id": "4_17705470",
+      "trip_id": "4_17733650",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -47090,7 +47090,7 @@
       ]
     },
     {
-      "trip_id": "4_17705471",
+      "trip_id": "4_17733651",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -47386,7 +47386,7 @@
       ]
     },
     {
-      "trip_id": "4_17705472",
+      "trip_id": "4_17733652",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -47709,7 +47709,7 @@
       ]
     },
     {
-      "trip_id": "4_17705473",
+      "trip_id": "4_17733653",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -48005,7 +48005,7 @@
       ]
     },
     {
-      "trip_id": "4_17705474",
+      "trip_id": "4_17733654",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -48310,7 +48310,7 @@
       ]
     },
     {
-      "trip_id": "4_17705475",
+      "trip_id": "4_17733655",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -48606,7 +48606,7 @@
       ]
     },
     {
-      "trip_id": "4_17705476",
+      "trip_id": "4_17733656",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -48911,7 +48911,7 @@
       ]
     },
     {
-      "trip_id": "4_17705477",
+      "trip_id": "4_17733657",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -49207,7 +49207,7 @@
       ]
     },
     {
-      "trip_id": "4_17705478",
+      "trip_id": "4_17733658",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -49512,7 +49512,7 @@
       ]
     },
     {
-      "trip_id": "4_17705479",
+      "trip_id": "4_17733659",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -49808,7 +49808,7 @@
       ]
     },
     {
-      "trip_id": "4_17705480",
+      "trip_id": "4_17733660",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -50113,7 +50113,7 @@
       ]
     },
     {
-      "trip_id": "4_17705481",
+      "trip_id": "4_17733661",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -50436,7 +50436,7 @@
       ]
     },
     {
-      "trip_id": "4_17705482",
+      "trip_id": "4_17733662",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -50615,7 +50615,7 @@
       ]
     },
     {
-      "trip_id": "4_17707507",
+      "trip_id": "4_17735686",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -50812,7 +50812,7 @@
       ]
     },
     {
-      "trip_id": "4_17707508",
+      "trip_id": "4_17735687",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "4",
@@ -51108,7 +51108,7 @@
       ]
     },
     {
-      "trip_id": "4_17707509",
+      "trip_id": "4_17735688",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "4",
@@ -51413,7 +51413,7 @@
       ]
     },
     {
-      "trip_id": "4_17707510",
+      "trip_id": "4_17735689",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -51484,7 +51484,7 @@
       ]
     },
     {
-      "trip_id": "6_17710504",
+      "trip_id": "6_17738686",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -51816,7 +51816,7 @@
       ]
     },
     {
-      "trip_id": "6_17710505",
+      "trip_id": "6_17738687",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -52112,7 +52112,7 @@
       ]
     },
     {
-      "trip_id": "6_17710506",
+      "trip_id": "6_17738688",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -52435,7 +52435,7 @@
       ]
     },
     {
-      "trip_id": "6_17710507",
+      "trip_id": "6_17738689",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -52731,7 +52731,7 @@
       ]
     },
     {
-      "trip_id": "6_17710508",
+      "trip_id": "6_17738690",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -53036,7 +53036,7 @@
       ]
     },
     {
-      "trip_id": "6_17710509",
+      "trip_id": "6_17738691",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -53332,7 +53332,7 @@
       ]
     },
     {
-      "trip_id": "6_17710510",
+      "trip_id": "6_17738692",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -53637,7 +53637,7 @@
       ]
     },
     {
-      "trip_id": "6_17710511",
+      "trip_id": "6_17738693",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -53933,7 +53933,7 @@
       ]
     },
     {
-      "trip_id": "6_17710512",
+      "trip_id": "6_17738694",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -54256,7 +54256,7 @@
       ]
     },
     {
-      "trip_id": "6_17710513",
+      "trip_id": "6_17738695",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -54552,7 +54552,7 @@
       ]
     },
     {
-      "trip_id": "6_17710514",
+      "trip_id": "6_17738696",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -54875,7 +54875,7 @@
       ]
     },
     {
-      "trip_id": "6_17710515",
+      "trip_id": "6_17738697",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -55171,7 +55171,7 @@
       ]
     },
     {
-      "trip_id": "6_17710516",
+      "trip_id": "6_17738698",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -55476,7 +55476,7 @@
       ]
     },
     {
-      "trip_id": "6_17710517",
+      "trip_id": "6_17738699",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -55772,7 +55772,7 @@
       ]
     },
     {
-      "trip_id": "6_17710518",
+      "trip_id": "6_17738700",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -55924,7 +55924,7 @@
       ]
     },
     {
-      "trip_id": "6_17710519",
+      "trip_id": "6_17738701",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -56256,7 +56256,7 @@
       ]
     },
     {
-      "trip_id": "6_17710520",
+      "trip_id": "6_17738702",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -56552,7 +56552,7 @@
       ]
     },
     {
-      "trip_id": "6_17710521",
+      "trip_id": "6_17738703",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -56875,7 +56875,7 @@
       ]
     },
     {
-      "trip_id": "6_17710522",
+      "trip_id": "6_17738704",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -57171,7 +57171,7 @@
       ]
     },
     {
-      "trip_id": "6_17710523",
+      "trip_id": "6_17738705",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -57180,8 +57180,8 @@
           "stop_sequence": 0,
           "stop_id": "3134",
           "stop_name": "BROCHÓW",
-          "arrival_time": "08:39:00",
-          "departure_time": "08:39:00",
+          "arrival_time": "08:40:00",
+          "departure_time": "08:40:00",
           "lat": 51.05897038,
           "lon": 17.08647569
         },
@@ -57189,8 +57189,8 @@
           "stop_sequence": 1,
           "stop_id": "2905",
           "stop_name": "Chińska",
-          "arrival_time": "08:40:00",
-          "departure_time": "08:40:00",
+          "arrival_time": "08:41:00",
+          "departure_time": "08:41:00",
           "lat": 51.06042994,
           "lon": 17.08323143
         },
@@ -57198,8 +57198,8 @@
           "stop_sequence": 2,
           "stop_id": "6075",
           "stop_name": "Brochów (Stacja Kolejowa)",
-          "arrival_time": "08:42:00",
-          "departure_time": "08:42:00",
+          "arrival_time": "08:43:00",
+          "departure_time": "08:43:00",
           "lat": 51.06360482,
           "lon": 17.08374373
         },
@@ -57207,8 +57207,8 @@
           "stop_sequence": 3,
           "stop_id": "466",
           "stop_name": "Topolowa",
-          "arrival_time": "08:44:00",
-          "departure_time": "08:44:00",
+          "arrival_time": "08:45:00",
+          "departure_time": "08:45:00",
           "lat": 51.06946513,
           "lon": 17.08041925
         },
@@ -57216,8 +57216,8 @@
           "stop_sequence": 4,
           "stop_id": "464",
           "stop_name": "Wiaduktowa",
-          "arrival_time": "08:45:00",
-          "departure_time": "08:45:00",
+          "arrival_time": "08:46:00",
+          "departure_time": "08:46:00",
           "lat": 51.07521305,
           "lon": 17.07640349
         },
@@ -57225,8 +57225,8 @@
           "stop_sequence": 5,
           "stop_id": "441",
           "stop_name": "Gazowa",
-          "arrival_time": "08:46:00",
-          "departure_time": "08:46:00",
+          "arrival_time": "08:47:00",
+          "departure_time": "08:47:00",
           "lat": 51.07828273,
           "lon": 17.06885171
         },
@@ -57234,8 +57234,8 @@
           "stop_sequence": 6,
           "stop_id": "5423",
           "stop_name": "TARNOGAJ",
-          "arrival_time": "08:47:00",
-          "departure_time": "08:47:00",
+          "arrival_time": "08:48:00",
+          "departure_time": "08:48:00",
           "lat": 51.07859753,
           "lon": 17.06393826
         },
@@ -57243,8 +57243,8 @@
           "stop_sequence": 7,
           "stop_id": "440",
           "stop_name": "Klimasa",
-          "arrival_time": "08:48:00",
-          "departure_time": "08:48:00",
+          "arrival_time": "08:49:00",
+          "departure_time": "08:49:00",
           "lat": 51.08016157,
           "lon": 17.06247148
         },
@@ -57252,8 +57252,8 @@
           "stop_sequence": 8,
           "stop_id": "5125",
           "stop_name": "Tarnogajska",
-          "arrival_time": "08:51:00",
-          "departure_time": "08:51:00",
+          "arrival_time": "08:52:00",
+          "departure_time": "08:52:00",
           "lat": 51.08374355,
           "lon": 17.05884177
         },
@@ -57261,8 +57261,8 @@
           "stop_sequence": 9,
           "stop_id": "5732",
           "stop_name": "Nyska",
-          "arrival_time": "08:52:00",
-          "departure_time": "08:52:00",
+          "arrival_time": "08:53:00",
+          "departure_time": "08:53:00",
           "lat": 51.083006,
           "lon": 17.053307
         },
@@ -57270,8 +57270,8 @@
           "stop_sequence": 10,
           "stop_id": "3906",
           "stop_name": "Bardzka",
-          "arrival_time": "08:53:00",
-          "departure_time": "08:53:00",
+          "arrival_time": "08:54:00",
+          "departure_time": "08:54:00",
           "lat": 51.08347585,
           "lon": 17.0492901
         },
@@ -57279,8 +57279,8 @@
           "stop_sequence": 11,
           "stop_id": "458",
           "stop_name": "Kamienna",
-          "arrival_time": "08:55:00",
-          "departure_time": "08:55:00",
+          "arrival_time": "08:56:00",
+          "departure_time": "08:56:00",
           "lat": 51.08630249,
           "lon": 17.04682844
         },
@@ -57288,8 +57288,8 @@
           "stop_sequence": 12,
           "stop_id": "860",
           "stop_name": "Prudnicka",
-          "arrival_time": "08:56:00",
-          "departure_time": "08:56:00",
+          "arrival_time": "08:57:00",
+          "departure_time": "08:57:00",
           "lat": 51.09004719,
           "lon": 17.04481596
         },
@@ -57297,8 +57297,8 @@
           "stop_sequence": 13,
           "stop_id": "3860",
           "stop_name": "Hubska (Dawida)",
-          "arrival_time": "08:58:00",
-          "departure_time": "08:58:00",
+          "arrival_time": "08:59:00",
+          "departure_time": "08:59:00",
           "lat": 51.0940222,
           "lon": 17.04279019
         },
@@ -57306,8 +57306,8 @@
           "stop_sequence": 14,
           "stop_id": "3514",
           "stop_name": "DWORZEC AUTOBUSOWY",
-          "arrival_time": "09:01:00",
-          "departure_time": "09:01:00",
+          "arrival_time": "09:02:00",
+          "departure_time": "09:02:00",
           "lat": 51.09720444,
           "lon": 17.03634335
         },
@@ -57315,8 +57315,8 @@
           "stop_sequence": 15,
           "stop_id": "2267",
           "stop_name": "EPI",
-          "arrival_time": "09:05:00",
-          "departure_time": "09:05:00",
+          "arrival_time": "09:06:00",
+          "departure_time": "09:06:00",
           "lat": 51.09788944,
           "lon": 17.02953113
         },
@@ -57324,8 +57324,8 @@
           "stop_sequence": 16,
           "stop_id": "4810",
           "stop_name": "Arena",
-          "arrival_time": "09:06:00",
-          "departure_time": "09:06:00",
+          "arrival_time": "09:07:00",
+          "departure_time": "09:07:00",
           "lat": 51.094134,
           "lon": 17.026404
         },
@@ -57333,8 +57333,8 @@
           "stop_sequence": 17,
           "stop_id": "2268",
           "stop_name": "Komandorska",
-          "arrival_time": "09:09:00",
-          "departure_time": "09:09:00",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
           "lat": 51.09216009,
           "lon": 17.0245164
         },
@@ -57342,8 +57342,8 @@
           "stop_sequence": 18,
           "stop_id": "317",
           "stop_name": "Pl. Hirszfelda",
-          "arrival_time": "09:12:00",
-          "departure_time": "09:12:00",
+          "arrival_time": "09:13:00",
+          "departure_time": "09:13:00",
           "lat": 51.09448977,
           "lon": 17.01633481
         },
@@ -57351,8 +57351,8 @@
           "stop_sequence": 19,
           "stop_id": "308",
           "stop_name": "Krucza",
-          "arrival_time": "09:14:00",
-          "departure_time": "09:14:00",
+          "arrival_time": "09:15:00",
+          "departure_time": "09:15:00",
           "lat": 51.09358878,
           "lon": 17.00993331
         },
@@ -57360,8 +57360,8 @@
           "stop_sequence": 20,
           "stop_id": "3453",
           "stop_name": "Krucza (Mielecka)",
-          "arrival_time": "09:16:00",
-          "departure_time": "09:16:00",
+          "arrival_time": "09:17:00",
+          "departure_time": "09:17:00",
           "lat": 51.09341211,
           "lon": 17.00376531
         },
@@ -57369,8 +57369,8 @@
           "stop_sequence": 21,
           "stop_id": "4027",
           "stop_name": "Kolbuszowska (Stadion)",
-          "arrival_time": "09:17:00",
-          "departure_time": "09:17:00",
+          "arrival_time": "09:18:00",
+          "departure_time": "09:18:00",
           "lat": 51.09402385,
           "lon": 16.99728754
         },
@@ -57378,8 +57378,8 @@
           "stop_sequence": 22,
           "stop_id": "300",
           "stop_name": "Inżynierska",
-          "arrival_time": "09:18:00",
-          "departure_time": "09:18:00",
+          "arrival_time": "09:19:00",
+          "departure_time": "09:19:00",
           "lat": 51.09476882,
           "lon": 16.9911838
         },
@@ -57387,8 +57387,8 @@
           "stop_sequence": 23,
           "stop_id": "284",
           "stop_name": "Aleja Pracy",
-          "arrival_time": "09:21:00",
-          "departure_time": "09:21:00",
+          "arrival_time": "09:22:00",
+          "departure_time": "09:22:00",
           "lat": 51.0918696,
           "lon": 16.98537334
         },
@@ -57396,8 +57396,8 @@
           "stop_sequence": 24,
           "stop_id": "281",
           "stop_name": "FAT",
-          "arrival_time": "09:24:00",
-          "departure_time": "09:24:00",
+          "arrival_time": "09:25:00",
+          "departure_time": "09:25:00",
           "lat": 51.09412632,
           "lon": 16.9783528
         },
@@ -57405,8 +57405,8 @@
           "stop_sequence": 25,
           "stop_id": "1041",
           "stop_name": "GRABISZYŃSKA (Cmentarz)",
-          "arrival_time": "09:26:00",
-          "departure_time": "09:26:00",
+          "arrival_time": "09:27:00",
+          "departure_time": "09:27:00",
           "lat": 51.08990377,
           "lon": 16.97664203
         },
@@ -57414,8 +57414,8 @@
           "stop_sequence": 26,
           "stop_id": "5610",
           "stop_name": "Grabiszyńska (Cmentarz II)",
-          "arrival_time": "09:27:00",
-          "departure_time": "09:27:00",
+          "arrival_time": "09:28:00",
+          "departure_time": "09:28:00",
           "lat": 51.08811421,
           "lon": 16.97565868
         },
@@ -57423,8 +57423,8 @@
           "stop_sequence": 27,
           "stop_id": "812",
           "stop_name": "OPORÓW",
-          "arrival_time": "09:28:00",
-          "departure_time": "09:28:00",
+          "arrival_time": "09:29:00",
+          "departure_time": "09:29:00",
           "lat": 51.083929,
           "lon": 16.97091567
         },
@@ -57432,8 +57432,8 @@
           "stop_sequence": 28,
           "stop_id": "404",
           "stop_name": "Solskiego",
-          "arrival_time": "09:29:00",
-          "departure_time": "09:29:00",
+          "arrival_time": "09:30:00",
+          "departure_time": "09:30:00",
           "lat": 51.08120131,
           "lon": 16.96770377
         },
@@ -57441,8 +57441,8 @@
           "stop_sequence": 29,
           "stop_id": "403",
           "stop_name": "Wiejska",
-          "arrival_time": "09:30:00",
-          "departure_time": "09:30:00",
+          "arrival_time": "09:31:00",
+          "departure_time": "09:31:00",
           "lat": 51.07817456,
           "lon": 16.96410835
         },
@@ -57450,8 +57450,8 @@
           "stop_sequence": 30,
           "stop_id": "2848",
           "stop_name": "Jordanowska",
-          "arrival_time": "09:32:00",
-          "departure_time": "09:32:00",
+          "arrival_time": "09:33:00",
+          "departure_time": "09:33:00",
           "lat": 51.07966649,
           "lon": 16.95747724
         },
@@ -57459,8 +57459,8 @@
           "stop_sequence": 31,
           "stop_id": "3861",
           "stop_name": "Jordanowska",
-          "arrival_time": "09:33:00",
-          "departure_time": "09:33:00",
+          "arrival_time": "09:34:00",
+          "departure_time": "09:34:00",
           "lat": 51.07869195,
           "lon": 16.95641274
         },
@@ -57468,15 +57468,15 @@
           "stop_sequence": 32,
           "stop_id": "6113",
           "stop_name": "TYNIECKA (Pętla)",
-          "arrival_time": "09:34:00",
-          "departure_time": "09:34:00",
+          "arrival_time": "09:35:00",
+          "departure_time": "09:35:00",
           "lat": 51.07596159,
           "lon": 16.95289375
         }
       ]
     },
     {
-      "trip_id": "6_17710524",
+      "trip_id": "6_17738706",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -57772,7 +57772,7 @@
       ]
     },
     {
-      "trip_id": "6_17710525",
+      "trip_id": "6_17738707",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -58113,7 +58113,7 @@
       ]
     },
     {
-      "trip_id": "6_17710526",
+      "trip_id": "6_17738708",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -58409,7 +58409,7 @@
       ]
     },
     {
-      "trip_id": "6_17710527",
+      "trip_id": "6_17738709",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -58732,7 +58732,7 @@
       ]
     },
     {
-      "trip_id": "6_17710528",
+      "trip_id": "6_17738710",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -59028,7 +59028,7 @@
       ]
     },
     {
-      "trip_id": "6_17710529",
+      "trip_id": "6_17738711",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -59351,7 +59351,7 @@
       ]
     },
     {
-      "trip_id": "6_17710530",
+      "trip_id": "6_17738712",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -59647,7 +59647,7 @@
       ]
     },
     {
-      "trip_id": "6_17710531",
+      "trip_id": "6_17738713",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -59952,7 +59952,7 @@
       ]
     },
     {
-      "trip_id": "6_17710532",
+      "trip_id": "6_17738714",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -60248,7 +60248,7 @@
       ]
     },
     {
-      "trip_id": "6_17710533",
+      "trip_id": "6_17738715",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -60400,7 +60400,7 @@
       ]
     },
     {
-      "trip_id": "6_17710534",
+      "trip_id": "6_17738716",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -60588,7 +60588,7 @@
       ]
     },
     {
-      "trip_id": "6_17710535",
+      "trip_id": "6_17738717",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -60938,7 +60938,7 @@
       ]
     },
     {
-      "trip_id": "6_17710536",
+      "trip_id": "6_17738718",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -61234,7 +61234,7 @@
       ]
     },
     {
-      "trip_id": "6_17710537",
+      "trip_id": "6_17738719",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -61557,7 +61557,7 @@
       ]
     },
     {
-      "trip_id": "6_17710538",
+      "trip_id": "6_17738720",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -61853,7 +61853,7 @@
       ]
     },
     {
-      "trip_id": "6_17710539",
+      "trip_id": "6_17738721",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -62005,7 +62005,7 @@
       ]
     },
     {
-      "trip_id": "6_17710540",
+      "trip_id": "6_17738722",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -62166,7 +62166,7 @@
       ]
     },
     {
-      "trip_id": "6_17710541",
+      "trip_id": "6_17738723",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -62489,7 +62489,7 @@
       ]
     },
     {
-      "trip_id": "6_17710542",
+      "trip_id": "6_17738724",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -62785,7 +62785,7 @@
       ]
     },
     {
-      "trip_id": "6_17710543",
+      "trip_id": "6_17738725",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -63090,7 +63090,7 @@
       ]
     },
     {
-      "trip_id": "6_17710544",
+      "trip_id": "6_17738726",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -63386,7 +63386,7 @@
       ]
     },
     {
-      "trip_id": "6_17710545",
+      "trip_id": "6_17738727",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -63727,7 +63727,7 @@
       ]
     },
     {
-      "trip_id": "6_17710546",
+      "trip_id": "6_17738728",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -64023,7 +64023,7 @@
       ]
     },
     {
-      "trip_id": "6_17710547",
+      "trip_id": "6_17738729",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -64346,7 +64346,7 @@
       ]
     },
     {
-      "trip_id": "6_17710548",
+      "trip_id": "6_17738730",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -64642,7 +64642,7 @@
       ]
     },
     {
-      "trip_id": "6_17710549",
+      "trip_id": "6_17738731",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -64947,7 +64947,7 @@
       ]
     },
     {
-      "trip_id": "6_17710550",
+      "trip_id": "6_17738732",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -65243,7 +65243,7 @@
       ]
     },
     {
-      "trip_id": "6_17710551",
+      "trip_id": "6_17738733",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -65548,7 +65548,7 @@
       ]
     },
     {
-      "trip_id": "6_17710552",
+      "trip_id": "6_17738734",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -65844,7 +65844,7 @@
       ]
     },
     {
-      "trip_id": "6_17710553",
+      "trip_id": "6_17738735",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -66167,7 +66167,7 @@
       ]
     },
     {
-      "trip_id": "6_17710554",
+      "trip_id": "6_17738736",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -66463,7 +66463,7 @@
       ]
     },
     {
-      "trip_id": "6_17710555",
+      "trip_id": "6_17738737",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -66615,7 +66615,7 @@
       ]
     },
     {
-      "trip_id": "6_17710556",
+      "trip_id": "6_17738738",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -66965,7 +66965,7 @@
       ]
     },
     {
-      "trip_id": "6_17710557",
+      "trip_id": "6_17738739",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -67261,7 +67261,7 @@
       ]
     },
     {
-      "trip_id": "6_17710558",
+      "trip_id": "6_17738740",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -67584,7 +67584,7 @@
       ]
     },
     {
-      "trip_id": "6_17710559",
+      "trip_id": "6_17738741",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -67880,7 +67880,7 @@
       ]
     },
     {
-      "trip_id": "6_17710560",
+      "trip_id": "6_17738742",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -68032,7 +68032,7 @@
       ]
     },
     {
-      "trip_id": "6_17710561",
+      "trip_id": "6_17738743",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -68193,7 +68193,7 @@
       ]
     },
     {
-      "trip_id": "6_17710562",
+      "trip_id": "6_17738744",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -68516,7 +68516,7 @@
       ]
     },
     {
-      "trip_id": "6_17710563",
+      "trip_id": "6_17738745",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -68812,7 +68812,7 @@
       ]
     },
     {
-      "trip_id": "6_17710564",
+      "trip_id": "6_17738746",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -69135,7 +69135,7 @@
       ]
     },
     {
-      "trip_id": "6_17710565",
+      "trip_id": "6_17738747",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -69431,7 +69431,7 @@
       ]
     },
     {
-      "trip_id": "6_17710566",
+      "trip_id": "6_17738748",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -69736,7 +69736,7 @@
       ]
     },
     {
-      "trip_id": "6_17710567",
+      "trip_id": "6_17738749",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -70032,7 +70032,7 @@
       ]
     },
     {
-      "trip_id": "6_17710568",
+      "trip_id": "6_17738750",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -70337,7 +70337,7 @@
       ]
     },
     {
-      "trip_id": "6_17710569",
+      "trip_id": "6_17738751",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -70633,7 +70633,7 @@
       ]
     },
     {
-      "trip_id": "6_17710570",
+      "trip_id": "6_17738752",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -70956,7 +70956,7 @@
       ]
     },
     {
-      "trip_id": "6_17710571",
+      "trip_id": "6_17738753",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -71252,7 +71252,7 @@
       ]
     },
     {
-      "trip_id": "6_17710572",
+      "trip_id": "6_17738754",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -71557,7 +71557,7 @@
       ]
     },
     {
-      "trip_id": "6_17710573",
+      "trip_id": "6_17738755",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -71853,7 +71853,7 @@
       ]
     },
     {
-      "trip_id": "6_17710574",
+      "trip_id": "6_17738756",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -72158,7 +72158,7 @@
       ]
     },
     {
-      "trip_id": "6_17710575",
+      "trip_id": "6_17738757",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -72454,7 +72454,7 @@
       ]
     },
     {
-      "trip_id": "6_17710576",
+      "trip_id": "6_17738758",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -72759,7 +72759,7 @@
       ]
     },
     {
-      "trip_id": "6_17710577",
+      "trip_id": "6_17738759",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -73055,7 +73055,7 @@
       ]
     },
     {
-      "trip_id": "6_17710578",
+      "trip_id": "6_17738760",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -73207,7 +73207,7 @@
       ]
     },
     {
-      "trip_id": "6_17710579",
+      "trip_id": "6_17738761",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -73539,7 +73539,7 @@
       ]
     },
     {
-      "trip_id": "6_17710580",
+      "trip_id": "6_17738762",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -73835,7 +73835,7 @@
       ]
     },
     {
-      "trip_id": "6_17710581",
+      "trip_id": "6_17738763",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -74158,7 +74158,7 @@
       ]
     },
     {
-      "trip_id": "6_17710582",
+      "trip_id": "6_17738764",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -74454,7 +74454,7 @@
       ]
     },
     {
-      "trip_id": "6_17710583",
+      "trip_id": "6_17738765",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -74759,7 +74759,7 @@
       ]
     },
     {
-      "trip_id": "6_17710584",
+      "trip_id": "6_17738766",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -75073,7 +75073,7 @@
       ]
     },
     {
-      "trip_id": "6_17710585",
+      "trip_id": "6_17738767",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -75234,7 +75234,7 @@
       ]
     },
     {
-      "trip_id": "6_17710586",
+      "trip_id": "6_17738768",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -75557,7 +75557,7 @@
       ]
     },
     {
-      "trip_id": "6_17710587",
+      "trip_id": "6_17738769",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -75853,7 +75853,7 @@
       ]
     },
     {
-      "trip_id": "6_17710588",
+      "trip_id": "6_17738770",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -76005,7 +76005,7 @@
       ]
     },
     {
-      "trip_id": "6_17710589",
+      "trip_id": "6_17738771",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -76166,7 +76166,7 @@
       ]
     },
     {
-      "trip_id": "6_17710590",
+      "trip_id": "6_17738772",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -76489,7 +76489,7 @@
       ]
     },
     {
-      "trip_id": "6_17710591",
+      "trip_id": "6_17738773",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -76785,7 +76785,7 @@
       ]
     },
     {
-      "trip_id": "6_17710592",
+      "trip_id": "6_17738774",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -77090,7 +77090,7 @@
       ]
     },
     {
-      "trip_id": "6_17710593",
+      "trip_id": "6_17738775",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -77386,7 +77386,7 @@
       ]
     },
     {
-      "trip_id": "6_17710594",
+      "trip_id": "6_17738776",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -77691,7 +77691,7 @@
       ]
     },
     {
-      "trip_id": "6_17710595",
+      "trip_id": "6_17738777",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -77987,7 +77987,7 @@
       ]
     },
     {
-      "trip_id": "6_17710596",
+      "trip_id": "6_17738778",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -78310,7 +78310,7 @@
       ]
     },
     {
-      "trip_id": "6_17710597",
+      "trip_id": "6_17738779",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -78606,7 +78606,7 @@
       ]
     },
     {
-      "trip_id": "6_17710598",
+      "trip_id": "6_17738780",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -78911,7 +78911,7 @@
       ]
     },
     {
-      "trip_id": "6_17710599",
+      "trip_id": "6_17738781",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -79207,7 +79207,7 @@
       ]
     },
     {
-      "trip_id": "6_17710600",
+      "trip_id": "6_17738782",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -79548,7 +79548,7 @@
       ]
     },
     {
-      "trip_id": "6_17710601",
+      "trip_id": "6_17738783",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -79844,7 +79844,7 @@
       ]
     },
     {
-      "trip_id": "6_17710602",
+      "trip_id": "6_17738784",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -80167,7 +80167,7 @@
       ]
     },
     {
-      "trip_id": "6_17710603",
+      "trip_id": "6_17738785",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -80463,7 +80463,7 @@
       ]
     },
     {
-      "trip_id": "6_17710604",
+      "trip_id": "6_17738786",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -80615,7 +80615,7 @@
       ]
     },
     {
-      "trip_id": "6_17710605",
+      "trip_id": "6_17738787",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -80776,7 +80776,7 @@
       ]
     },
     {
-      "trip_id": "6_17710606",
+      "trip_id": "6_17738788",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -81099,7 +81099,7 @@
       ]
     },
     {
-      "trip_id": "6_17710607",
+      "trip_id": "6_17738789",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -81395,7 +81395,7 @@
       ]
     },
     {
-      "trip_id": "6_17710608",
+      "trip_id": "6_17738790",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -81718,7 +81718,7 @@
       ]
     },
     {
-      "trip_id": "6_17710609",
+      "trip_id": "6_17738791",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -82014,7 +82014,7 @@
       ]
     },
     {
-      "trip_id": "6_17710610",
+      "trip_id": "6_17738792",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -82166,7 +82166,7 @@
       ]
     },
     {
-      "trip_id": "6_17710611",
+      "trip_id": "6_17738793",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -82498,7 +82498,7 @@
       ]
     },
     {
-      "trip_id": "6_17710612",
+      "trip_id": "6_17738794",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -82794,7 +82794,7 @@
       ]
     },
     {
-      "trip_id": "6_17710613",
+      "trip_id": "6_17738795",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -83117,7 +83117,7 @@
       ]
     },
     {
-      "trip_id": "6_17710614",
+      "trip_id": "6_17738796",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -83413,7 +83413,7 @@
       ]
     },
     {
-      "trip_id": "6_17710615",
+      "trip_id": "6_17738797",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -83718,7 +83718,7 @@
       ]
     },
     {
-      "trip_id": "6_17710616",
+      "trip_id": "6_17738798",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -84014,7 +84014,7 @@
       ]
     },
     {
-      "trip_id": "6_17710617",
+      "trip_id": "6_17738799",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -84319,7 +84319,7 @@
       ]
     },
     {
-      "trip_id": "6_17710618",
+      "trip_id": "6_17738800",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -84615,7 +84615,7 @@
       ]
     },
     {
-      "trip_id": "6_17710619",
+      "trip_id": "6_17738801",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -84920,7 +84920,7 @@
       ]
     },
     {
-      "trip_id": "6_17710620",
+      "trip_id": "6_17738802",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -85288,7 +85288,7 @@
       ]
     },
     {
-      "trip_id": "6_17710621",
+      "trip_id": "6_17738803",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -85467,7 +85467,7 @@
       ]
     },
     {
-      "trip_id": "6_17710622",
+      "trip_id": "6_17738804",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -85628,7 +85628,7 @@
       ]
     },
     {
-      "trip_id": "6_17710623",
+      "trip_id": "6_17738805",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -85951,7 +85951,7 @@
       ]
     },
     {
-      "trip_id": "6_17710624",
+      "trip_id": "6_17738806",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -86247,7 +86247,7 @@
       ]
     },
     {
-      "trip_id": "6_17710625",
+      "trip_id": "6_17738807",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -86552,7 +86552,7 @@
       ]
     },
     {
-      "trip_id": "6_17710626",
+      "trip_id": "6_17738808",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -86848,7 +86848,7 @@
       ]
     },
     {
-      "trip_id": "6_17710627",
+      "trip_id": "6_17738809",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -87000,7 +87000,7 @@
       ]
     },
     {
-      "trip_id": "6_17710628",
+      "trip_id": "6_17738810",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -87161,7 +87161,7 @@
       ]
     },
     {
-      "trip_id": "6_17710629",
+      "trip_id": "6_17738811",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -87484,7 +87484,7 @@
       ]
     },
     {
-      "trip_id": "6_17710630",
+      "trip_id": "6_17738812",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -87780,7 +87780,7 @@
       ]
     },
     {
-      "trip_id": "6_17710631",
+      "trip_id": "6_17738813",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -88085,7 +88085,7 @@
       ]
     },
     {
-      "trip_id": "6_17710632",
+      "trip_id": "6_17738814",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -88381,7 +88381,7 @@
       ]
     },
     {
-      "trip_id": "6_17710633",
+      "trip_id": "6_17738815",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -88533,7 +88533,7 @@
       ]
     },
     {
-      "trip_id": "6_17710634",
+      "trip_id": "6_17738816",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -88694,7 +88694,7 @@
       ]
     },
     {
-      "trip_id": "6_17710635",
+      "trip_id": "6_17738817",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -89017,7 +89017,7 @@
       ]
     },
     {
-      "trip_id": "6_17710636",
+      "trip_id": "6_17738818",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -89313,7 +89313,7 @@
       ]
     },
     {
-      "trip_id": "6_17710637",
+      "trip_id": "6_17738819",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -89618,7 +89618,7 @@
       ]
     },
     {
-      "trip_id": "6_17710638",
+      "trip_id": "6_17738820",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -89914,7 +89914,7 @@
       ]
     },
     {
-      "trip_id": "6_17710639",
+      "trip_id": "6_17738821",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -90066,7 +90066,7 @@
       ]
     },
     {
-      "trip_id": "6_17710640",
+      "trip_id": "6_17738822",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -90227,7 +90227,7 @@
       ]
     },
     {
-      "trip_id": "6_17710641",
+      "trip_id": "6_17738823",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -90550,7 +90550,7 @@
       ]
     },
     {
-      "trip_id": "6_17710642",
+      "trip_id": "6_17738824",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -90846,7 +90846,7 @@
       ]
     },
     {
-      "trip_id": "6_17710643",
+      "trip_id": "6_17738825",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -91151,7 +91151,7 @@
       ]
     },
     {
-      "trip_id": "6_17710644",
+      "trip_id": "6_17738826",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -91447,7 +91447,7 @@
       ]
     },
     {
-      "trip_id": "6_17710645",
+      "trip_id": "6_17738827",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -91752,7 +91752,7 @@
       ]
     },
     {
-      "trip_id": "6_17710646",
+      "trip_id": "6_17738828",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -92066,7 +92066,7 @@
       ]
     },
     {
-      "trip_id": "6_17710647",
+      "trip_id": "6_17738829",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -92398,7 +92398,7 @@
       ]
     },
     {
-      "trip_id": "6_17710648",
+      "trip_id": "6_17738830",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -92694,7 +92694,7 @@
       ]
     },
     {
-      "trip_id": "6_17710649",
+      "trip_id": "6_17738831",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -93017,7 +93017,7 @@
       ]
     },
     {
-      "trip_id": "6_17710650",
+      "trip_id": "6_17738832",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -93313,7 +93313,7 @@
       ]
     },
     {
-      "trip_id": "6_17710651",
+      "trip_id": "6_17738833",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -93618,7 +93618,7 @@
       ]
     },
     {
-      "trip_id": "6_17710652",
+      "trip_id": "6_17738834",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -93932,7 +93932,7 @@
       ]
     },
     {
-      "trip_id": "6_17713699",
+      "trip_id": "6_17741880",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -94129,7 +94129,7 @@
       ]
     },
     {
-      "trip_id": "6_17713700",
+      "trip_id": "6_17741881",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "6",
@@ -94425,7 +94425,7 @@
       ]
     },
     {
-      "trip_id": "6_17713701",
+      "trip_id": "6_17741882",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "6",
@@ -94730,7 +94730,7 @@
       ]
     },
     {
-      "trip_id": "6_17713702",
+      "trip_id": "6_17741883",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -94801,7 +94801,7 @@
       ]
     },
     {
-      "trip_id": "8_17717330",
+      "trip_id": "8_17745515",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -95133,7 +95133,7 @@
       ]
     },
     {
-      "trip_id": "8_17717331",
+      "trip_id": "8_17745516",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -95429,7 +95429,7 @@
       ]
     },
     {
-      "trip_id": "8_17717332",
+      "trip_id": "8_17745517",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -95752,7 +95752,7 @@
       ]
     },
     {
-      "trip_id": "8_17717333",
+      "trip_id": "8_17745518",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -96048,7 +96048,7 @@
       ]
     },
     {
-      "trip_id": "8_17717334",
+      "trip_id": "8_17745519",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -96353,7 +96353,7 @@
       ]
     },
     {
-      "trip_id": "8_17717335",
+      "trip_id": "8_17745520",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -96649,7 +96649,7 @@
       ]
     },
     {
-      "trip_id": "8_17717336",
+      "trip_id": "8_17745521",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -96954,7 +96954,7 @@
       ]
     },
     {
-      "trip_id": "8_17717337",
+      "trip_id": "8_17745522",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -97250,7 +97250,7 @@
       ]
     },
     {
-      "trip_id": "8_17717338",
+      "trip_id": "8_17745523",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -97573,7 +97573,7 @@
       ]
     },
     {
-      "trip_id": "8_17717339",
+      "trip_id": "8_17745524",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -97869,7 +97869,7 @@
       ]
     },
     {
-      "trip_id": "8_17717340",
+      "trip_id": "8_17745525",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -98192,7 +98192,7 @@
       ]
     },
     {
-      "trip_id": "8_17717341",
+      "trip_id": "8_17745526",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -98488,7 +98488,7 @@
       ]
     },
     {
-      "trip_id": "8_17717342",
+      "trip_id": "8_17745527",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -98793,7 +98793,7 @@
       ]
     },
     {
-      "trip_id": "8_17717343",
+      "trip_id": "8_17745528",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -99089,7 +99089,7 @@
       ]
     },
     {
-      "trip_id": "8_17717344",
+      "trip_id": "8_17745529",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -99241,7 +99241,7 @@
       ]
     },
     {
-      "trip_id": "8_17717345",
+      "trip_id": "8_17745530",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -99573,7 +99573,7 @@
       ]
     },
     {
-      "trip_id": "8_17717346",
+      "trip_id": "8_17745531",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -99869,7 +99869,7 @@
       ]
     },
     {
-      "trip_id": "8_17717347",
+      "trip_id": "8_17745532",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -100192,7 +100192,7 @@
       ]
     },
     {
-      "trip_id": "8_17717348",
+      "trip_id": "8_17745533",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -100488,7 +100488,7 @@
       ]
     },
     {
-      "trip_id": "8_17717349",
+      "trip_id": "8_17745534",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -100497,8 +100497,8 @@
           "stop_sequence": 0,
           "stop_id": "3134",
           "stop_name": "BROCHÓW",
-          "arrival_time": "08:39:00",
-          "departure_time": "08:39:00",
+          "arrival_time": "08:40:00",
+          "departure_time": "08:40:00",
           "lat": 51.05897038,
           "lon": 17.08647569
         },
@@ -100506,8 +100506,8 @@
           "stop_sequence": 1,
           "stop_id": "2905",
           "stop_name": "Chińska",
-          "arrival_time": "08:40:00",
-          "departure_time": "08:40:00",
+          "arrival_time": "08:41:00",
+          "departure_time": "08:41:00",
           "lat": 51.06042994,
           "lon": 17.08323143
         },
@@ -100515,8 +100515,8 @@
           "stop_sequence": 2,
           "stop_id": "6075",
           "stop_name": "Brochów (Stacja Kolejowa)",
-          "arrival_time": "08:42:00",
-          "departure_time": "08:42:00",
+          "arrival_time": "08:43:00",
+          "departure_time": "08:43:00",
           "lat": 51.06360482,
           "lon": 17.08374373
         },
@@ -100524,8 +100524,8 @@
           "stop_sequence": 3,
           "stop_id": "466",
           "stop_name": "Topolowa",
-          "arrival_time": "08:44:00",
-          "departure_time": "08:44:00",
+          "arrival_time": "08:45:00",
+          "departure_time": "08:45:00",
           "lat": 51.06946513,
           "lon": 17.08041925
         },
@@ -100533,8 +100533,8 @@
           "stop_sequence": 4,
           "stop_id": "464",
           "stop_name": "Wiaduktowa",
-          "arrival_time": "08:45:00",
-          "departure_time": "08:45:00",
+          "arrival_time": "08:46:00",
+          "departure_time": "08:46:00",
           "lat": 51.07521305,
           "lon": 17.07640349
         },
@@ -100542,8 +100542,8 @@
           "stop_sequence": 5,
           "stop_id": "441",
           "stop_name": "Gazowa",
-          "arrival_time": "08:46:00",
-          "departure_time": "08:46:00",
+          "arrival_time": "08:47:00",
+          "departure_time": "08:47:00",
           "lat": 51.07828273,
           "lon": 17.06885171
         },
@@ -100551,8 +100551,8 @@
           "stop_sequence": 6,
           "stop_id": "5423",
           "stop_name": "TARNOGAJ",
-          "arrival_time": "08:47:00",
-          "departure_time": "08:47:00",
+          "arrival_time": "08:48:00",
+          "departure_time": "08:48:00",
           "lat": 51.07859753,
           "lon": 17.06393826
         },
@@ -100560,8 +100560,8 @@
           "stop_sequence": 7,
           "stop_id": "440",
           "stop_name": "Klimasa",
-          "arrival_time": "08:48:00",
-          "departure_time": "08:48:00",
+          "arrival_time": "08:49:00",
+          "departure_time": "08:49:00",
           "lat": 51.08016157,
           "lon": 17.06247148
         },
@@ -100569,8 +100569,8 @@
           "stop_sequence": 8,
           "stop_id": "5125",
           "stop_name": "Tarnogajska",
-          "arrival_time": "08:51:00",
-          "departure_time": "08:51:00",
+          "arrival_time": "08:52:00",
+          "departure_time": "08:52:00",
           "lat": 51.08374355,
           "lon": 17.05884177
         },
@@ -100578,8 +100578,8 @@
           "stop_sequence": 9,
           "stop_id": "5732",
           "stop_name": "Nyska",
-          "arrival_time": "08:52:00",
-          "departure_time": "08:52:00",
+          "arrival_time": "08:53:00",
+          "departure_time": "08:53:00",
           "lat": 51.083006,
           "lon": 17.053307
         },
@@ -100587,8 +100587,8 @@
           "stop_sequence": 10,
           "stop_id": "3906",
           "stop_name": "Bardzka",
-          "arrival_time": "08:53:00",
-          "departure_time": "08:53:00",
+          "arrival_time": "08:54:00",
+          "departure_time": "08:54:00",
           "lat": 51.08347585,
           "lon": 17.0492901
         },
@@ -100596,8 +100596,8 @@
           "stop_sequence": 11,
           "stop_id": "458",
           "stop_name": "Kamienna",
-          "arrival_time": "08:55:00",
-          "departure_time": "08:55:00",
+          "arrival_time": "08:56:00",
+          "departure_time": "08:56:00",
           "lat": 51.08630249,
           "lon": 17.04682844
         },
@@ -100605,8 +100605,8 @@
           "stop_sequence": 12,
           "stop_id": "860",
           "stop_name": "Prudnicka",
-          "arrival_time": "08:56:00",
-          "departure_time": "08:56:00",
+          "arrival_time": "08:57:00",
+          "departure_time": "08:57:00",
           "lat": 51.09004719,
           "lon": 17.04481596
         },
@@ -100614,8 +100614,8 @@
           "stop_sequence": 13,
           "stop_id": "3860",
           "stop_name": "Hubska (Dawida)",
-          "arrival_time": "08:58:00",
-          "departure_time": "08:58:00",
+          "arrival_time": "08:59:00",
+          "departure_time": "08:59:00",
           "lat": 51.0940222,
           "lon": 17.04279019
         },
@@ -100623,8 +100623,8 @@
           "stop_sequence": 14,
           "stop_id": "3514",
           "stop_name": "DWORZEC AUTOBUSOWY",
-          "arrival_time": "09:01:00",
-          "departure_time": "09:01:00",
+          "arrival_time": "09:02:00",
+          "departure_time": "09:02:00",
           "lat": 51.09720444,
           "lon": 17.03634335
         },
@@ -100632,8 +100632,8 @@
           "stop_sequence": 15,
           "stop_id": "2267",
           "stop_name": "EPI",
-          "arrival_time": "09:05:00",
-          "departure_time": "09:05:00",
+          "arrival_time": "09:06:00",
+          "departure_time": "09:06:00",
           "lat": 51.09788944,
           "lon": 17.02953113
         },
@@ -100641,8 +100641,8 @@
           "stop_sequence": 16,
           "stop_id": "4810",
           "stop_name": "Arena",
-          "arrival_time": "09:06:00",
-          "departure_time": "09:06:00",
+          "arrival_time": "09:07:00",
+          "departure_time": "09:07:00",
           "lat": 51.094134,
           "lon": 17.026404
         },
@@ -100650,8 +100650,8 @@
           "stop_sequence": 17,
           "stop_id": "2268",
           "stop_name": "Komandorska",
-          "arrival_time": "09:09:00",
-          "departure_time": "09:09:00",
+          "arrival_time": "09:10:00",
+          "departure_time": "09:10:00",
           "lat": 51.09216009,
           "lon": 17.0245164
         },
@@ -100659,8 +100659,8 @@
           "stop_sequence": 18,
           "stop_id": "317",
           "stop_name": "Pl. Hirszfelda",
-          "arrival_time": "09:12:00",
-          "departure_time": "09:12:00",
+          "arrival_time": "09:13:00",
+          "departure_time": "09:13:00",
           "lat": 51.09448977,
           "lon": 17.01633481
         },
@@ -100668,8 +100668,8 @@
           "stop_sequence": 19,
           "stop_id": "308",
           "stop_name": "Krucza",
-          "arrival_time": "09:14:00",
-          "departure_time": "09:14:00",
+          "arrival_time": "09:15:00",
+          "departure_time": "09:15:00",
           "lat": 51.09358878,
           "lon": 17.00993331
         },
@@ -100677,8 +100677,8 @@
           "stop_sequence": 20,
           "stop_id": "3453",
           "stop_name": "Krucza (Mielecka)",
-          "arrival_time": "09:16:00",
-          "departure_time": "09:16:00",
+          "arrival_time": "09:17:00",
+          "departure_time": "09:17:00",
           "lat": 51.09341211,
           "lon": 17.00376531
         },
@@ -100686,8 +100686,8 @@
           "stop_sequence": 21,
           "stop_id": "4027",
           "stop_name": "Kolbuszowska (Stadion)",
-          "arrival_time": "09:17:00",
-          "departure_time": "09:17:00",
+          "arrival_time": "09:18:00",
+          "departure_time": "09:18:00",
           "lat": 51.09402385,
           "lon": 16.99728754
         },
@@ -100695,8 +100695,8 @@
           "stop_sequence": 22,
           "stop_id": "300",
           "stop_name": "Inżynierska",
-          "arrival_time": "09:18:00",
-          "departure_time": "09:18:00",
+          "arrival_time": "09:19:00",
+          "departure_time": "09:19:00",
           "lat": 51.09476882,
           "lon": 16.9911838
         },
@@ -100704,8 +100704,8 @@
           "stop_sequence": 23,
           "stop_id": "284",
           "stop_name": "Aleja Pracy",
-          "arrival_time": "09:21:00",
-          "departure_time": "09:21:00",
+          "arrival_time": "09:22:00",
+          "departure_time": "09:22:00",
           "lat": 51.0918696,
           "lon": 16.98537334
         },
@@ -100713,8 +100713,8 @@
           "stop_sequence": 24,
           "stop_id": "281",
           "stop_name": "FAT",
-          "arrival_time": "09:24:00",
-          "departure_time": "09:24:00",
+          "arrival_time": "09:25:00",
+          "departure_time": "09:25:00",
           "lat": 51.09412632,
           "lon": 16.9783528
         },
@@ -100722,8 +100722,8 @@
           "stop_sequence": 25,
           "stop_id": "1041",
           "stop_name": "GRABISZYŃSKA (Cmentarz)",
-          "arrival_time": "09:26:00",
-          "departure_time": "09:26:00",
+          "arrival_time": "09:27:00",
+          "departure_time": "09:27:00",
           "lat": 51.08990377,
           "lon": 16.97664203
         },
@@ -100731,8 +100731,8 @@
           "stop_sequence": 26,
           "stop_id": "5610",
           "stop_name": "Grabiszyńska (Cmentarz II)",
-          "arrival_time": "09:27:00",
-          "departure_time": "09:27:00",
+          "arrival_time": "09:28:00",
+          "departure_time": "09:28:00",
           "lat": 51.08811421,
           "lon": 16.97565868
         },
@@ -100740,8 +100740,8 @@
           "stop_sequence": 27,
           "stop_id": "812",
           "stop_name": "OPORÓW",
-          "arrival_time": "09:28:00",
-          "departure_time": "09:28:00",
+          "arrival_time": "09:29:00",
+          "departure_time": "09:29:00",
           "lat": 51.083929,
           "lon": 16.97091567
         },
@@ -100749,8 +100749,8 @@
           "stop_sequence": 28,
           "stop_id": "404",
           "stop_name": "Solskiego",
-          "arrival_time": "09:29:00",
-          "departure_time": "09:29:00",
+          "arrival_time": "09:30:00",
+          "departure_time": "09:30:00",
           "lat": 51.08120131,
           "lon": 16.96770377
         },
@@ -100758,8 +100758,8 @@
           "stop_sequence": 29,
           "stop_id": "403",
           "stop_name": "Wiejska",
-          "arrival_time": "09:30:00",
-          "departure_time": "09:30:00",
+          "arrival_time": "09:31:00",
+          "departure_time": "09:31:00",
           "lat": 51.07817456,
           "lon": 16.96410835
         },
@@ -100767,8 +100767,8 @@
           "stop_sequence": 30,
           "stop_id": "2848",
           "stop_name": "Jordanowska",
-          "arrival_time": "09:32:00",
-          "departure_time": "09:32:00",
+          "arrival_time": "09:33:00",
+          "departure_time": "09:33:00",
           "lat": 51.07966649,
           "lon": 16.95747724
         },
@@ -100776,8 +100776,8 @@
           "stop_sequence": 31,
           "stop_id": "3861",
           "stop_name": "Jordanowska",
-          "arrival_time": "09:33:00",
-          "departure_time": "09:33:00",
+          "arrival_time": "09:34:00",
+          "departure_time": "09:34:00",
           "lat": 51.07869195,
           "lon": 16.95641274
         },
@@ -100785,15 +100785,15 @@
           "stop_sequence": 32,
           "stop_id": "6113",
           "stop_name": "TYNIECKA (Pętla)",
-          "arrival_time": "09:34:00",
-          "departure_time": "09:34:00",
+          "arrival_time": "09:35:00",
+          "departure_time": "09:35:00",
           "lat": 51.07596159,
           "lon": 16.95289375
         }
       ]
     },
     {
-      "trip_id": "8_17717350",
+      "trip_id": "8_17745535",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -101089,7 +101089,7 @@
       ]
     },
     {
-      "trip_id": "8_17717351",
+      "trip_id": "8_17745536",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -101430,7 +101430,7 @@
       ]
     },
     {
-      "trip_id": "8_17717352",
+      "trip_id": "8_17745537",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -101726,7 +101726,7 @@
       ]
     },
     {
-      "trip_id": "8_17717353",
+      "trip_id": "8_17745538",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -102049,7 +102049,7 @@
       ]
     },
     {
-      "trip_id": "8_17717354",
+      "trip_id": "8_17745539",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -102345,7 +102345,7 @@
       ]
     },
     {
-      "trip_id": "8_17717355",
+      "trip_id": "8_17745540",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -102668,7 +102668,7 @@
       ]
     },
     {
-      "trip_id": "8_17717356",
+      "trip_id": "8_17745541",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -102964,7 +102964,7 @@
       ]
     },
     {
-      "trip_id": "8_17717357",
+      "trip_id": "8_17745542",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -103269,7 +103269,7 @@
       ]
     },
     {
-      "trip_id": "8_17717358",
+      "trip_id": "8_17745543",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -103565,7 +103565,7 @@
       ]
     },
     {
-      "trip_id": "8_17717359",
+      "trip_id": "8_17745544",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -103717,7 +103717,7 @@
       ]
     },
     {
-      "trip_id": "8_17717360",
+      "trip_id": "8_17745545",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -103905,7 +103905,7 @@
       ]
     },
     {
-      "trip_id": "8_17717361",
+      "trip_id": "8_17745546",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -104255,7 +104255,7 @@
       ]
     },
     {
-      "trip_id": "8_17717362",
+      "trip_id": "8_17745547",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -104551,7 +104551,7 @@
       ]
     },
     {
-      "trip_id": "8_17717363",
+      "trip_id": "8_17745548",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -104874,7 +104874,7 @@
       ]
     },
     {
-      "trip_id": "8_17717364",
+      "trip_id": "8_17745549",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -105170,7 +105170,7 @@
       ]
     },
     {
-      "trip_id": "8_17717365",
+      "trip_id": "8_17745550",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -105322,7 +105322,7 @@
       ]
     },
     {
-      "trip_id": "8_17717366",
+      "trip_id": "8_17745551",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -105483,7 +105483,7 @@
       ]
     },
     {
-      "trip_id": "8_17717367",
+      "trip_id": "8_17745552",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -105806,7 +105806,7 @@
       ]
     },
     {
-      "trip_id": "8_17717368",
+      "trip_id": "8_17745553",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -106102,7 +106102,7 @@
       ]
     },
     {
-      "trip_id": "8_17717369",
+      "trip_id": "8_17745554",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -106407,7 +106407,7 @@
       ]
     },
     {
-      "trip_id": "8_17717370",
+      "trip_id": "8_17745555",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -106703,7 +106703,7 @@
       ]
     },
     {
-      "trip_id": "8_17717371",
+      "trip_id": "8_17745556",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -107044,7 +107044,7 @@
       ]
     },
     {
-      "trip_id": "8_17717372",
+      "trip_id": "8_17745557",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -107340,7 +107340,7 @@
       ]
     },
     {
-      "trip_id": "8_17717373",
+      "trip_id": "8_17745558",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -107663,7 +107663,7 @@
       ]
     },
     {
-      "trip_id": "8_17717374",
+      "trip_id": "8_17745559",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -107959,7 +107959,7 @@
       ]
     },
     {
-      "trip_id": "8_17717375",
+      "trip_id": "8_17745560",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -108264,7 +108264,7 @@
       ]
     },
     {
-      "trip_id": "8_17717376",
+      "trip_id": "8_17745561",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -108560,7 +108560,7 @@
       ]
     },
     {
-      "trip_id": "8_17717377",
+      "trip_id": "8_17745562",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -108865,7 +108865,7 @@
       ]
     },
     {
-      "trip_id": "8_17717378",
+      "trip_id": "8_17745563",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -109161,7 +109161,7 @@
       ]
     },
     {
-      "trip_id": "8_17717379",
+      "trip_id": "8_17745564",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -109484,7 +109484,7 @@
       ]
     },
     {
-      "trip_id": "8_17717380",
+      "trip_id": "8_17745565",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -109780,7 +109780,7 @@
       ]
     },
     {
-      "trip_id": "8_17717381",
+      "trip_id": "8_17745566",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -109932,7 +109932,7 @@
       ]
     },
     {
-      "trip_id": "8_17717382",
+      "trip_id": "8_17745567",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -110282,7 +110282,7 @@
       ]
     },
     {
-      "trip_id": "8_17717383",
+      "trip_id": "8_17745568",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -110578,7 +110578,7 @@
       ]
     },
     {
-      "trip_id": "8_17717384",
+      "trip_id": "8_17745569",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -110901,7 +110901,7 @@
       ]
     },
     {
-      "trip_id": "8_17717385",
+      "trip_id": "8_17745570",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -111197,7 +111197,7 @@
       ]
     },
     {
-      "trip_id": "8_17717386",
+      "trip_id": "8_17745571",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -111349,7 +111349,7 @@
       ]
     },
     {
-      "trip_id": "8_17717387",
+      "trip_id": "8_17745572",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -111510,7 +111510,7 @@
       ]
     },
     {
-      "trip_id": "8_17717388",
+      "trip_id": "8_17745573",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -111833,7 +111833,7 @@
       ]
     },
     {
-      "trip_id": "8_17717389",
+      "trip_id": "8_17745574",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -112129,7 +112129,7 @@
       ]
     },
     {
-      "trip_id": "8_17717390",
+      "trip_id": "8_17745575",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -112452,7 +112452,7 @@
       ]
     },
     {
-      "trip_id": "8_17717391",
+      "trip_id": "8_17745576",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -112748,7 +112748,7 @@
       ]
     },
     {
-      "trip_id": "8_17717392",
+      "trip_id": "8_17745577",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -113053,7 +113053,7 @@
       ]
     },
     {
-      "trip_id": "8_17717393",
+      "trip_id": "8_17745578",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -113349,7 +113349,7 @@
       ]
     },
     {
-      "trip_id": "8_17717394",
+      "trip_id": "8_17745579",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -113654,7 +113654,7 @@
       ]
     },
     {
-      "trip_id": "8_17717395",
+      "trip_id": "8_17745580",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -113950,7 +113950,7 @@
       ]
     },
     {
-      "trip_id": "8_17717396",
+      "trip_id": "8_17745581",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -114273,7 +114273,7 @@
       ]
     },
     {
-      "trip_id": "8_17717397",
+      "trip_id": "8_17745582",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -114569,7 +114569,7 @@
       ]
     },
     {
-      "trip_id": "8_17717398",
+      "trip_id": "8_17745583",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -114874,7 +114874,7 @@
       ]
     },
     {
-      "trip_id": "8_17717399",
+      "trip_id": "8_17745584",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -115170,7 +115170,7 @@
       ]
     },
     {
-      "trip_id": "8_17717400",
+      "trip_id": "8_17745585",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -115475,7 +115475,7 @@
       ]
     },
     {
-      "trip_id": "8_17717401",
+      "trip_id": "8_17745586",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -115771,7 +115771,7 @@
       ]
     },
     {
-      "trip_id": "8_17717402",
+      "trip_id": "8_17745587",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -116076,7 +116076,7 @@
       ]
     },
     {
-      "trip_id": "8_17717403",
+      "trip_id": "8_17745588",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -116372,7 +116372,7 @@
       ]
     },
     {
-      "trip_id": "8_17717404",
+      "trip_id": "8_17745589",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -116524,7 +116524,7 @@
       ]
     },
     {
-      "trip_id": "8_17717405",
+      "trip_id": "8_17745590",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -116856,7 +116856,7 @@
       ]
     },
     {
-      "trip_id": "8_17717406",
+      "trip_id": "8_17745591",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -117152,7 +117152,7 @@
       ]
     },
     {
-      "trip_id": "8_17717407",
+      "trip_id": "8_17745592",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -117475,7 +117475,7 @@
       ]
     },
     {
-      "trip_id": "8_17717408",
+      "trip_id": "8_17745593",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -117771,7 +117771,7 @@
       ]
     },
     {
-      "trip_id": "8_17717409",
+      "trip_id": "8_17745594",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -118076,7 +118076,7 @@
       ]
     },
     {
-      "trip_id": "8_17717410",
+      "trip_id": "8_17745595",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -118390,7 +118390,7 @@
       ]
     },
     {
-      "trip_id": "8_17717411",
+      "trip_id": "8_17745596",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -118551,7 +118551,7 @@
       ]
     },
     {
-      "trip_id": "8_17717412",
+      "trip_id": "8_17745597",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -118874,7 +118874,7 @@
       ]
     },
     {
-      "trip_id": "8_17717413",
+      "trip_id": "8_17745598",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -119170,7 +119170,7 @@
       ]
     },
     {
-      "trip_id": "8_17717414",
+      "trip_id": "8_17745599",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -119322,7 +119322,7 @@
       ]
     },
     {
-      "trip_id": "8_17717415",
+      "trip_id": "8_17745600",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -119483,7 +119483,7 @@
       ]
     },
     {
-      "trip_id": "8_17717416",
+      "trip_id": "8_17745601",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -119806,7 +119806,7 @@
       ]
     },
     {
-      "trip_id": "8_17717417",
+      "trip_id": "8_17745602",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -120102,7 +120102,7 @@
       ]
     },
     {
-      "trip_id": "8_17717418",
+      "trip_id": "8_17745603",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -120407,7 +120407,7 @@
       ]
     },
     {
-      "trip_id": "8_17717419",
+      "trip_id": "8_17745604",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -120703,7 +120703,7 @@
       ]
     },
     {
-      "trip_id": "8_17717420",
+      "trip_id": "8_17745605",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -121008,7 +121008,7 @@
       ]
     },
     {
-      "trip_id": "8_17717421",
+      "trip_id": "8_17745606",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -121304,7 +121304,7 @@
       ]
     },
     {
-      "trip_id": "8_17717422",
+      "trip_id": "8_17745607",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -121627,7 +121627,7 @@
       ]
     },
     {
-      "trip_id": "8_17717423",
+      "trip_id": "8_17745608",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -121923,7 +121923,7 @@
       ]
     },
     {
-      "trip_id": "8_17717424",
+      "trip_id": "8_17745609",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -122228,7 +122228,7 @@
       ]
     },
     {
-      "trip_id": "8_17717425",
+      "trip_id": "8_17745610",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -122524,7 +122524,7 @@
       ]
     },
     {
-      "trip_id": "8_17717426",
+      "trip_id": "8_17745611",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -122865,7 +122865,7 @@
       ]
     },
     {
-      "trip_id": "8_17717427",
+      "trip_id": "8_17745612",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -123161,7 +123161,7 @@
       ]
     },
     {
-      "trip_id": "8_17717428",
+      "trip_id": "8_17745613",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -123484,7 +123484,7 @@
       ]
     },
     {
-      "trip_id": "8_17717429",
+      "trip_id": "8_17745614",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -123780,7 +123780,7 @@
       ]
     },
     {
-      "trip_id": "8_17717430",
+      "trip_id": "8_17745615",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -123932,7 +123932,7 @@
       ]
     },
     {
-      "trip_id": "8_17717431",
+      "trip_id": "8_17745616",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -124093,7 +124093,7 @@
       ]
     },
     {
-      "trip_id": "8_17717432",
+      "trip_id": "8_17745617",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -124416,7 +124416,7 @@
       ]
     },
     {
-      "trip_id": "8_17717433",
+      "trip_id": "8_17745618",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -124712,7 +124712,7 @@
       ]
     },
     {
-      "trip_id": "8_17717434",
+      "trip_id": "8_17745619",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -125035,7 +125035,7 @@
       ]
     },
     {
-      "trip_id": "8_17717435",
+      "trip_id": "8_17745620",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -125331,7 +125331,7 @@
       ]
     },
     {
-      "trip_id": "8_17717436",
+      "trip_id": "8_17745621",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -125483,7 +125483,7 @@
       ]
     },
     {
-      "trip_id": "8_17717437",
+      "trip_id": "8_17745622",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -125815,7 +125815,7 @@
       ]
     },
     {
-      "trip_id": "8_17717438",
+      "trip_id": "8_17745623",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -126111,7 +126111,7 @@
       ]
     },
     {
-      "trip_id": "8_17717439",
+      "trip_id": "8_17745624",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -126434,7 +126434,7 @@
       ]
     },
     {
-      "trip_id": "8_17717440",
+      "trip_id": "8_17745625",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -126730,7 +126730,7 @@
       ]
     },
     {
-      "trip_id": "8_17717441",
+      "trip_id": "8_17745626",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -127035,7 +127035,7 @@
       ]
     },
     {
-      "trip_id": "8_17717442",
+      "trip_id": "8_17745627",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -127331,7 +127331,7 @@
       ]
     },
     {
-      "trip_id": "8_17717443",
+      "trip_id": "8_17745628",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -127636,7 +127636,7 @@
       ]
     },
     {
-      "trip_id": "8_17717444",
+      "trip_id": "8_17745629",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -127932,7 +127932,7 @@
       ]
     },
     {
-      "trip_id": "8_17717445",
+      "trip_id": "8_17745630",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -128237,7 +128237,7 @@
       ]
     },
     {
-      "trip_id": "8_17717446",
+      "trip_id": "8_17745631",
       "direction_id": "1",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -128605,7 +128605,7 @@
       ]
     },
     {
-      "trip_id": "8_17717447",
+      "trip_id": "8_17745632",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -128784,7 +128784,7 @@
       ]
     },
     {
-      "trip_id": "8_17717448",
+      "trip_id": "8_17745633",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -128945,7 +128945,7 @@
       ]
     },
     {
-      "trip_id": "8_17717449",
+      "trip_id": "8_17745634",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -129268,7 +129268,7 @@
       ]
     },
     {
-      "trip_id": "8_17717450",
+      "trip_id": "8_17745635",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -129564,7 +129564,7 @@
       ]
     },
     {
-      "trip_id": "8_17717451",
+      "trip_id": "8_17745636",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -129869,7 +129869,7 @@
       ]
     },
     {
-      "trip_id": "8_17717452",
+      "trip_id": "8_17745637",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -130165,7 +130165,7 @@
       ]
     },
     {
-      "trip_id": "8_17717453",
+      "trip_id": "8_17745638",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -130317,7 +130317,7 @@
       ]
     },
     {
-      "trip_id": "8_17717454",
+      "trip_id": "8_17745639",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -130478,7 +130478,7 @@
       ]
     },
     {
-      "trip_id": "8_17717455",
+      "trip_id": "8_17745640",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -130801,7 +130801,7 @@
       ]
     },
     {
-      "trip_id": "8_17717456",
+      "trip_id": "8_17745641",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -131097,7 +131097,7 @@
       ]
     },
     {
-      "trip_id": "8_17717457",
+      "trip_id": "8_17745642",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -131402,7 +131402,7 @@
       ]
     },
     {
-      "trip_id": "8_17717458",
+      "trip_id": "8_17745643",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -131698,7 +131698,7 @@
       ]
     },
     {
-      "trip_id": "8_17717459",
+      "trip_id": "8_17745644",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -131850,7 +131850,7 @@
       ]
     },
     {
-      "trip_id": "8_17717460",
+      "trip_id": "8_17745645",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -132011,7 +132011,7 @@
       ]
     },
     {
-      "trip_id": "8_17717461",
+      "trip_id": "8_17745646",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -132334,7 +132334,7 @@
       ]
     },
     {
-      "trip_id": "8_17717462",
+      "trip_id": "8_17745647",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -132630,7 +132630,7 @@
       ]
     },
     {
-      "trip_id": "8_17717463",
+      "trip_id": "8_17745648",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -132935,7 +132935,7 @@
       ]
     },
     {
-      "trip_id": "8_17717464",
+      "trip_id": "8_17745649",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -133231,7 +133231,7 @@
       ]
     },
     {
-      "trip_id": "8_17717465",
+      "trip_id": "8_17745650",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -133383,7 +133383,7 @@
       ]
     },
     {
-      "trip_id": "8_17717466",
+      "trip_id": "8_17745651",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -133544,7 +133544,7 @@
       ]
     },
     {
-      "trip_id": "8_17717467",
+      "trip_id": "8_17745652",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -133867,7 +133867,7 @@
       ]
     },
     {
-      "trip_id": "8_17717468",
+      "trip_id": "8_17745653",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -134163,7 +134163,7 @@
       ]
     },
     {
-      "trip_id": "8_17717469",
+      "trip_id": "8_17745654",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -134468,7 +134468,7 @@
       ]
     },
     {
-      "trip_id": "8_17717470",
+      "trip_id": "8_17745655",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -134764,7 +134764,7 @@
       ]
     },
     {
-      "trip_id": "8_17717471",
+      "trip_id": "8_17745656",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -135069,7 +135069,7 @@
       ]
     },
     {
-      "trip_id": "8_17717472",
+      "trip_id": "8_17745657",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -135383,7 +135383,7 @@
       ]
     },
     {
-      "trip_id": "8_17717473",
+      "trip_id": "8_17745658",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -135715,7 +135715,7 @@
       ]
     },
     {
-      "trip_id": "8_17717474",
+      "trip_id": "8_17745659",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -136011,7 +136011,7 @@
       ]
     },
     {
-      "trip_id": "8_17717475",
+      "trip_id": "8_17745660",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -136334,7 +136334,7 @@
       ]
     },
     {
-      "trip_id": "8_17717476",
+      "trip_id": "8_17745661",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -136630,7 +136630,7 @@
       ]
     },
     {
-      "trip_id": "8_17717477",
+      "trip_id": "8_17745662",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -136935,7 +136935,7 @@
       ]
     },
     {
-      "trip_id": "8_17717478",
+      "trip_id": "8_17745663",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -137249,7 +137249,7 @@
       ]
     },
     {
-      "trip_id": "8_17720526",
+      "trip_id": "8_17748710",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -137446,7 +137446,7 @@
       ]
     },
     {
-      "trip_id": "8_17720527",
+      "trip_id": "8_17748711",
       "direction_id": "1",
       "headsign": "BROCHÓW",
       "service_id": "8",
@@ -137742,7 +137742,7 @@
       ]
     },
     {
-      "trip_id": "8_17720528",
+      "trip_id": "8_17748712",
       "direction_id": "0",
       "headsign": "TYNIECKA (Pętla)",
       "service_id": "8",
@@ -138047,7 +138047,7 @@
       ]
     },
     {
-      "trip_id": "8_17720529",
+      "trip_id": "8_17748713",
       "direction_id": "1",
       "headsign": "RACŁAWICKA",
       "service_id": "8",

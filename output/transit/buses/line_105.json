@@ -2,7 +2,7 @@
   "line": "105",
   "trips": [
     {
-      "trip_id": "3_17699663",
+      "trip_id": "3_17727839",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "trip_id": "3_17699664",
+      "trip_id": "3_17727840",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -324,7 +324,7 @@
       ]
     },
     {
-      "trip_id": "3_17699665",
+      "trip_id": "3_17727841",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -539,7 +539,7 @@
       ]
     },
     {
-      "trip_id": "3_17699666",
+      "trip_id": "3_17727842",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -736,7 +736,7 @@
       ]
     },
     {
-      "trip_id": "3_17699667",
+      "trip_id": "3_17727843",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -951,7 +951,7 @@
       ]
     },
     {
-      "trip_id": "3_17699668",
+      "trip_id": "3_17727844",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -1148,7 +1148,7 @@
       ]
     },
     {
-      "trip_id": "3_17699669",
+      "trip_id": "3_17727845",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -1363,7 +1363,7 @@
       ]
     },
     {
-      "trip_id": "3_17699670",
+      "trip_id": "3_17727846",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -1560,7 +1560,7 @@
       ]
     },
     {
-      "trip_id": "3_17699671",
+      "trip_id": "3_17727847",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -1775,7 +1775,7 @@
       ]
     },
     {
-      "trip_id": "3_17699672",
+      "trip_id": "3_17727848",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -1972,7 +1972,7 @@
       ]
     },
     {
-      "trip_id": "3_17699673",
+      "trip_id": "3_17727849",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -2187,7 +2187,7 @@
       ]
     },
     {
-      "trip_id": "3_17699674",
+      "trip_id": "3_17727850",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -2384,7 +2384,7 @@
       ]
     },
     {
-      "trip_id": "3_17699675",
+      "trip_id": "3_17727851",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -2599,7 +2599,7 @@
       ]
     },
     {
-      "trip_id": "3_17699676",
+      "trip_id": "3_17727852",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -2796,7 +2796,7 @@
       ]
     },
     {
-      "trip_id": "3_17699677",
+      "trip_id": "3_17727853",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -3011,7 +3011,7 @@
       ]
     },
     {
-      "trip_id": "3_17699678",
+      "trip_id": "3_17727854",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -3208,7 +3208,7 @@
       ]
     },
     {
-      "trip_id": "3_17699679",
+      "trip_id": "3_17727855",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -3423,7 +3423,7 @@
       ]
     },
     {
-      "trip_id": "3_17699680",
+      "trip_id": "3_17727856",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -3620,7 +3620,7 @@
       ]
     },
     {
-      "trip_id": "3_17699681",
+      "trip_id": "3_17727857",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -3835,7 +3835,7 @@
       ]
     },
     {
-      "trip_id": "3_17699682",
+      "trip_id": "3_17727858",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -4032,7 +4032,7 @@
       ]
     },
     {
-      "trip_id": "3_17699683",
+      "trip_id": "3_17727859",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -4247,7 +4247,7 @@
       ]
     },
     {
-      "trip_id": "3_17699684",
+      "trip_id": "3_17727860",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -4444,7 +4444,7 @@
       ]
     },
     {
-      "trip_id": "3_17699685",
+      "trip_id": "3_17727861",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -4659,7 +4659,7 @@
       ]
     },
     {
-      "trip_id": "3_17699686",
+      "trip_id": "3_17727862",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -4775,7 +4775,7 @@
       ]
     },
     {
-      "trip_id": "3_17699687",
+      "trip_id": "3_17727863",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -4882,7 +4882,7 @@
       ]
     },
     {
-      "trip_id": "3_17699688",
+      "trip_id": "3_17727864",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -5097,7 +5097,7 @@
       ]
     },
     {
-      "trip_id": "3_17699689",
+      "trip_id": "3_17727865",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -5294,7 +5294,7 @@
       ]
     },
     {
-      "trip_id": "3_17699690",
+      "trip_id": "3_17727866",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -5509,7 +5509,7 @@
       ]
     },
     {
-      "trip_id": "3_17699691",
+      "trip_id": "3_17727867",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -5706,7 +5706,7 @@
       ]
     },
     {
-      "trip_id": "3_17699692",
+      "trip_id": "3_17727868",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -5921,7 +5921,7 @@
       ]
     },
     {
-      "trip_id": "3_17699693",
+      "trip_id": "3_17727869",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -6118,7 +6118,7 @@
       ]
     },
     {
-      "trip_id": "3_17699694",
+      "trip_id": "3_17727870",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -6333,7 +6333,7 @@
       ]
     },
     {
-      "trip_id": "3_17699695",
+      "trip_id": "3_17727871",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -6530,7 +6530,7 @@
       ]
     },
     {
-      "trip_id": "3_17699696",
+      "trip_id": "3_17727872",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -6745,7 +6745,7 @@
       ]
     },
     {
-      "trip_id": "3_17699697",
+      "trip_id": "3_17727873",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -6942,7 +6942,7 @@
       ]
     },
     {
-      "trip_id": "3_17699698",
+      "trip_id": "3_17727874",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -7157,7 +7157,7 @@
       ]
     },
     {
-      "trip_id": "3_17699699",
+      "trip_id": "3_17727875",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -7354,7 +7354,7 @@
       ]
     },
     {
-      "trip_id": "3_17699700",
+      "trip_id": "3_17727876",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -7569,7 +7569,7 @@
       ]
     },
     {
-      "trip_id": "3_17699701",
+      "trip_id": "3_17727877",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -7766,7 +7766,7 @@
       ]
     },
     {
-      "trip_id": "3_17699702",
+      "trip_id": "3_17727878",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -7981,7 +7981,7 @@
       ]
     },
     {
-      "trip_id": "3_17699703",
+      "trip_id": "3_17727879",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -8178,7 +8178,7 @@
       ]
     },
     {
-      "trip_id": "3_17699704",
+      "trip_id": "3_17727880",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -8393,7 +8393,7 @@
       ]
     },
     {
-      "trip_id": "3_17699705",
+      "trip_id": "3_17727881",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -8590,7 +8590,7 @@
       ]
     },
     {
-      "trip_id": "3_17699706",
+      "trip_id": "3_17727882",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -8805,7 +8805,7 @@
       ]
     },
     {
-      "trip_id": "3_17699707",
+      "trip_id": "3_17727883",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -9002,7 +9002,7 @@
       ]
     },
     {
-      "trip_id": "3_17699708",
+      "trip_id": "3_17727884",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -9217,7 +9217,7 @@
       ]
     },
     {
-      "trip_id": "3_17699709",
+      "trip_id": "3_17727885",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -9414,7 +9414,7 @@
       ]
     },
     {
-      "trip_id": "3_17699710",
+      "trip_id": "3_17727886",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -9629,7 +9629,7 @@
       ]
     },
     {
-      "trip_id": "3_17699711",
+      "trip_id": "3_17727887",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -9826,7 +9826,7 @@
       ]
     },
     {
-      "trip_id": "3_17699712",
+      "trip_id": "3_17727888",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -9942,7 +9942,7 @@
       ]
     },
     {
-      "trip_id": "3_17699713",
+      "trip_id": "3_17727889",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -10049,7 +10049,7 @@
       ]
     },
     {
-      "trip_id": "3_17699714",
+      "trip_id": "3_17727890",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -10264,7 +10264,7 @@
       ]
     },
     {
-      "trip_id": "3_17699715",
+      "trip_id": "3_17727891",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -10461,7 +10461,7 @@
       ]
     },
     {
-      "trip_id": "3_17699716",
+      "trip_id": "3_17727892",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -10676,7 +10676,7 @@
       ]
     },
     {
-      "trip_id": "3_17699717",
+      "trip_id": "3_17727893",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -10873,7 +10873,7 @@
       ]
     },
     {
-      "trip_id": "3_17699718",
+      "trip_id": "3_17727894",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -11088,7 +11088,7 @@
       ]
     },
     {
-      "trip_id": "3_17699719",
+      "trip_id": "3_17727895",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -11285,7 +11285,7 @@
       ]
     },
     {
-      "trip_id": "3_17699720",
+      "trip_id": "3_17727896",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -11500,7 +11500,7 @@
       ]
     },
     {
-      "trip_id": "3_17699721",
+      "trip_id": "3_17727897",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -11697,7 +11697,7 @@
       ]
     },
     {
-      "trip_id": "3_17699722",
+      "trip_id": "3_17727898",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -11912,7 +11912,7 @@
       ]
     },
     {
-      "trip_id": "3_17699723",
+      "trip_id": "3_17727899",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -12109,7 +12109,7 @@
       ]
     },
     {
-      "trip_id": "3_17699724",
+      "trip_id": "3_17727900",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -12324,7 +12324,7 @@
       ]
     },
     {
-      "trip_id": "3_17699725",
+      "trip_id": "3_17727901",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -12521,7 +12521,7 @@
       ]
     },
     {
-      "trip_id": "3_17699726",
+      "trip_id": "3_17727902",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -12736,7 +12736,7 @@
       ]
     },
     {
-      "trip_id": "3_17699727",
+      "trip_id": "3_17727903",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -12933,7 +12933,7 @@
       ]
     },
     {
-      "trip_id": "3_17699728",
+      "trip_id": "3_17727904",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -13148,7 +13148,7 @@
       ]
     },
     {
-      "trip_id": "3_17699729",
+      "trip_id": "3_17727905",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -13345,7 +13345,7 @@
       ]
     },
     {
-      "trip_id": "3_17699730",
+      "trip_id": "3_17727906",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -13461,7 +13461,7 @@
       ]
     },
     {
-      "trip_id": "3_17699731",
+      "trip_id": "3_17727907",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -13586,7 +13586,7 @@
       ]
     },
     {
-      "trip_id": "3_17699732",
+      "trip_id": "3_17727908",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -13783,7 +13783,7 @@
       ]
     },
     {
-      "trip_id": "3_17699733",
+      "trip_id": "3_17727909",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -13998,7 +13998,7 @@
       ]
     },
     {
-      "trip_id": "3_17699734",
+      "trip_id": "3_17727910",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -14195,7 +14195,7 @@
       ]
     },
     {
-      "trip_id": "3_17699735",
+      "trip_id": "3_17727911",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -14410,7 +14410,7 @@
       ]
     },
     {
-      "trip_id": "3_17699736",
+      "trip_id": "3_17727912",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -14607,7 +14607,7 @@
       ]
     },
     {
-      "trip_id": "3_17699737",
+      "trip_id": "3_17727913",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -14822,7 +14822,7 @@
       ]
     },
     {
-      "trip_id": "3_17699738",
+      "trip_id": "3_17727914",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -15019,7 +15019,7 @@
       ]
     },
     {
-      "trip_id": "3_17699739",
+      "trip_id": "3_17727915",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -15234,7 +15234,7 @@
       ]
     },
     {
-      "trip_id": "3_17699740",
+      "trip_id": "3_17727916",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -15431,7 +15431,7 @@
       ]
     },
     {
-      "trip_id": "3_17699741",
+      "trip_id": "3_17727917",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -15646,7 +15646,7 @@
       ]
     },
     {
-      "trip_id": "3_17699742",
+      "trip_id": "3_17727918",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -15843,7 +15843,7 @@
       ]
     },
     {
-      "trip_id": "3_17699743",
+      "trip_id": "3_17727919",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -16058,7 +16058,7 @@
       ]
     },
     {
-      "trip_id": "3_17699744",
+      "trip_id": "3_17727920",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -16255,7 +16255,7 @@
       ]
     },
     {
-      "trip_id": "3_17699745",
+      "trip_id": "3_17727921",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "3",
@@ -16470,7 +16470,7 @@
       ]
     },
     {
-      "trip_id": "3_17699746",
+      "trip_id": "3_17727922",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "3",
@@ -16667,7 +16667,7 @@
       ]
     },
     {
-      "trip_id": "4_17704220",
+      "trip_id": "4_17732400",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -16792,7 +16792,7 @@
       ]
     },
     {
-      "trip_id": "4_17704221",
+      "trip_id": "4_17732401",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -16989,7 +16989,7 @@
       ]
     },
     {
-      "trip_id": "4_17704222",
+      "trip_id": "4_17732402",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -17204,7 +17204,7 @@
       ]
     },
     {
-      "trip_id": "4_17704223",
+      "trip_id": "4_17732403",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -17401,7 +17401,7 @@
       ]
     },
     {
-      "trip_id": "4_17704224",
+      "trip_id": "4_17732404",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -17616,7 +17616,7 @@
       ]
     },
     {
-      "trip_id": "4_17704225",
+      "trip_id": "4_17732405",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -17813,7 +17813,7 @@
       ]
     },
     {
-      "trip_id": "4_17704226",
+      "trip_id": "4_17732406",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -18028,7 +18028,7 @@
       ]
     },
     {
-      "trip_id": "4_17704227",
+      "trip_id": "4_17732407",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -18225,7 +18225,7 @@
       ]
     },
     {
-      "trip_id": "4_17704228",
+      "trip_id": "4_17732408",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -18440,7 +18440,7 @@
       ]
     },
     {
-      "trip_id": "4_17704229",
+      "trip_id": "4_17732409",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -18637,7 +18637,7 @@
       ]
     },
     {
-      "trip_id": "4_17704230",
+      "trip_id": "4_17732410",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -18852,7 +18852,7 @@
       ]
     },
     {
-      "trip_id": "4_17704231",
+      "trip_id": "4_17732411",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -19049,7 +19049,7 @@
       ]
     },
     {
-      "trip_id": "4_17704232",
+      "trip_id": "4_17732412",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -19264,7 +19264,7 @@
       ]
     },
     {
-      "trip_id": "4_17704233",
+      "trip_id": "4_17732413",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -19461,7 +19461,7 @@
       ]
     },
     {
-      "trip_id": "4_17704234",
+      "trip_id": "4_17732414",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -19676,7 +19676,7 @@
       ]
     },
     {
-      "trip_id": "4_17704235",
+      "trip_id": "4_17732415",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -19873,7 +19873,7 @@
       ]
     },
     {
-      "trip_id": "4_17704236",
+      "trip_id": "4_17732416",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -20088,7 +20088,7 @@
       ]
     },
     {
-      "trip_id": "4_17704237",
+      "trip_id": "4_17732417",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -20285,7 +20285,7 @@
       ]
     },
     {
-      "trip_id": "4_17704238",
+      "trip_id": "4_17732418",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -20500,7 +20500,7 @@
       ]
     },
     {
-      "trip_id": "4_17704239",
+      "trip_id": "4_17732419",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -20697,7 +20697,7 @@
       ]
     },
     {
-      "trip_id": "4_17704240",
+      "trip_id": "4_17732420",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -20912,7 +20912,7 @@
       ]
     },
     {
-      "trip_id": "4_17704241",
+      "trip_id": "4_17732421",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -21109,7 +21109,7 @@
       ]
     },
     {
-      "trip_id": "4_17704242",
+      "trip_id": "4_17732422",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -21324,7 +21324,7 @@
       ]
     },
     {
-      "trip_id": "4_17704243",
+      "trip_id": "4_17732423",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -21440,7 +21440,7 @@
       ]
     },
     {
-      "trip_id": "4_17704244",
+      "trip_id": "4_17732424",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -21547,7 +21547,7 @@
       ]
     },
     {
-      "trip_id": "4_17704245",
+      "trip_id": "4_17732425",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -21762,7 +21762,7 @@
       ]
     },
     {
-      "trip_id": "4_17704246",
+      "trip_id": "4_17732426",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -21959,7 +21959,7 @@
       ]
     },
     {
-      "trip_id": "4_17704247",
+      "trip_id": "4_17732427",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -22174,7 +22174,7 @@
       ]
     },
     {
-      "trip_id": "4_17704248",
+      "trip_id": "4_17732428",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -22371,7 +22371,7 @@
       ]
     },
     {
-      "trip_id": "4_17704249",
+      "trip_id": "4_17732429",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -22586,7 +22586,7 @@
       ]
     },
     {
-      "trip_id": "4_17704250",
+      "trip_id": "4_17732430",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -22783,7 +22783,7 @@
       ]
     },
     {
-      "trip_id": "4_17704251",
+      "trip_id": "4_17732431",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -22998,7 +22998,7 @@
       ]
     },
     {
-      "trip_id": "4_17704252",
+      "trip_id": "4_17732432",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -23195,7 +23195,7 @@
       ]
     },
     {
-      "trip_id": "4_17704253",
+      "trip_id": "4_17732433",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -23410,7 +23410,7 @@
       ]
     },
     {
-      "trip_id": "4_17704254",
+      "trip_id": "4_17732434",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -23607,7 +23607,7 @@
       ]
     },
     {
-      "trip_id": "4_17704255",
+      "trip_id": "4_17732435",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -23822,7 +23822,7 @@
       ]
     },
     {
-      "trip_id": "4_17704256",
+      "trip_id": "4_17732436",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -24019,7 +24019,7 @@
       ]
     },
     {
-      "trip_id": "4_17704257",
+      "trip_id": "4_17732437",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -24234,7 +24234,7 @@
       ]
     },
     {
-      "trip_id": "4_17704258",
+      "trip_id": "4_17732438",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -24431,7 +24431,7 @@
       ]
     },
     {
-      "trip_id": "4_17704259",
+      "trip_id": "4_17732439",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -24646,7 +24646,7 @@
       ]
     },
     {
-      "trip_id": "4_17704260",
+      "trip_id": "4_17732440",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -24843,7 +24843,7 @@
       ]
     },
     {
-      "trip_id": "4_17704261",
+      "trip_id": "4_17732441",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -25058,7 +25058,7 @@
       ]
     },
     {
-      "trip_id": "4_17704262",
+      "trip_id": "4_17732442",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -25255,7 +25255,7 @@
       ]
     },
     {
-      "trip_id": "4_17704263",
+      "trip_id": "4_17732443",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -25470,7 +25470,7 @@
       ]
     },
     {
-      "trip_id": "4_17704264",
+      "trip_id": "4_17732444",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -25667,7 +25667,7 @@
       ]
     },
     {
-      "trip_id": "4_17704265",
+      "trip_id": "4_17732445",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -25882,7 +25882,7 @@
       ]
     },
     {
-      "trip_id": "4_17704266",
+      "trip_id": "4_17732446",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -26079,7 +26079,7 @@
       ]
     },
     {
-      "trip_id": "4_17704267",
+      "trip_id": "4_17732447",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -26294,7 +26294,7 @@
       ]
     },
     {
-      "trip_id": "4_17704268",
+      "trip_id": "4_17732448",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -26491,7 +26491,7 @@
       ]
     },
     {
-      "trip_id": "4_17704269",
+      "trip_id": "4_17732449",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -26607,7 +26607,7 @@
       ]
     },
     {
-      "trip_id": "4_17704270",
+      "trip_id": "4_17732450",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -26714,7 +26714,7 @@
       ]
     },
     {
-      "trip_id": "4_17704271",
+      "trip_id": "4_17732451",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -26929,7 +26929,7 @@
       ]
     },
     {
-      "trip_id": "4_17704272",
+      "trip_id": "4_17732452",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -27126,7 +27126,7 @@
       ]
     },
     {
-      "trip_id": "4_17704273",
+      "trip_id": "4_17732453",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -27341,7 +27341,7 @@
       ]
     },
     {
-      "trip_id": "4_17704274",
+      "trip_id": "4_17732454",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -27538,7 +27538,7 @@
       ]
     },
     {
-      "trip_id": "4_17704275",
+      "trip_id": "4_17732455",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -27753,7 +27753,7 @@
       ]
     },
     {
-      "trip_id": "4_17704276",
+      "trip_id": "4_17732456",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -27950,7 +27950,7 @@
       ]
     },
     {
-      "trip_id": "4_17704277",
+      "trip_id": "4_17732457",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -28165,7 +28165,7 @@
       ]
     },
     {
-      "trip_id": "4_17704278",
+      "trip_id": "4_17732458",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -28362,7 +28362,7 @@
       ]
     },
     {
-      "trip_id": "4_17704279",
+      "trip_id": "4_17732459",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -28577,7 +28577,7 @@
       ]
     },
     {
-      "trip_id": "4_17704280",
+      "trip_id": "4_17732460",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -28774,7 +28774,7 @@
       ]
     },
     {
-      "trip_id": "4_17704281",
+      "trip_id": "4_17732461",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -28989,7 +28989,7 @@
       ]
     },
     {
-      "trip_id": "4_17704282",
+      "trip_id": "4_17732462",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -29186,7 +29186,7 @@
       ]
     },
     {
-      "trip_id": "4_17704283",
+      "trip_id": "4_17732463",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -29401,7 +29401,7 @@
       ]
     },
     {
-      "trip_id": "4_17704284",
+      "trip_id": "4_17732464",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -29598,7 +29598,7 @@
       ]
     },
     {
-      "trip_id": "4_17704285",
+      "trip_id": "4_17732465",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -29813,7 +29813,7 @@
       ]
     },
     {
-      "trip_id": "4_17704286",
+      "trip_id": "4_17732466",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -30010,7 +30010,7 @@
       ]
     },
     {
-      "trip_id": "4_17704287",
+      "trip_id": "4_17732467",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -30126,7 +30126,7 @@
       ]
     },
     {
-      "trip_id": "4_17704288",
+      "trip_id": "4_17732468",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -30251,7 +30251,7 @@
       ]
     },
     {
-      "trip_id": "4_17704289",
+      "trip_id": "4_17732469",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -30448,7 +30448,7 @@
       ]
     },
     {
-      "trip_id": "4_17704290",
+      "trip_id": "4_17732470",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -30663,7 +30663,7 @@
       ]
     },
     {
-      "trip_id": "4_17704291",
+      "trip_id": "4_17732471",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -30860,7 +30860,7 @@
       ]
     },
     {
-      "trip_id": "4_17704292",
+      "trip_id": "4_17732472",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -31075,7 +31075,7 @@
       ]
     },
     {
-      "trip_id": "4_17704293",
+      "trip_id": "4_17732473",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -31272,7 +31272,7 @@
       ]
     },
     {
-      "trip_id": "4_17704294",
+      "trip_id": "4_17732474",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -31487,7 +31487,7 @@
       ]
     },
     {
-      "trip_id": "4_17704295",
+      "trip_id": "4_17732475",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -31684,7 +31684,7 @@
       ]
     },
     {
-      "trip_id": "4_17704296",
+      "trip_id": "4_17732476",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -31899,7 +31899,7 @@
       ]
     },
     {
-      "trip_id": "4_17704297",
+      "trip_id": "4_17732477",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -32096,7 +32096,7 @@
       ]
     },
     {
-      "trip_id": "4_17704298",
+      "trip_id": "4_17732478",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -32311,7 +32311,7 @@
       ]
     },
     {
-      "trip_id": "4_17704299",
+      "trip_id": "4_17732479",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -32508,7 +32508,7 @@
       ]
     },
     {
-      "trip_id": "4_17704300",
+      "trip_id": "4_17732480",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -32723,7 +32723,7 @@
       ]
     },
     {
-      "trip_id": "4_17704301",
+      "trip_id": "4_17732481",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -32920,7 +32920,7 @@
       ]
     },
     {
-      "trip_id": "4_17704302",
+      "trip_id": "4_17732482",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "4",
@@ -33135,7 +33135,7 @@
       ]
     },
     {
-      "trip_id": "4_17704303",
+      "trip_id": "4_17732483",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "4",
@@ -33332,7 +33332,7 @@
       ]
     },
     {
-      "trip_id": "6_17708743",
+      "trip_id": "6_17736925",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -33439,7 +33439,7 @@
       ]
     },
     {
-      "trip_id": "6_17708744",
+      "trip_id": "6_17736926",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -33654,7 +33654,7 @@
       ]
     },
     {
-      "trip_id": "6_17708745",
+      "trip_id": "6_17736927",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -33851,7 +33851,7 @@
       ]
     },
     {
-      "trip_id": "6_17708746",
+      "trip_id": "6_17736928",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -34066,7 +34066,7 @@
       ]
     },
     {
-      "trip_id": "6_17708747",
+      "trip_id": "6_17736929",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -34263,7 +34263,7 @@
       ]
     },
     {
-      "trip_id": "6_17708748",
+      "trip_id": "6_17736930",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -34541,7 +34541,7 @@
       ]
     },
     {
-      "trip_id": "6_17708749",
+      "trip_id": "6_17736931",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -34738,7 +34738,7 @@
       ]
     },
     {
-      "trip_id": "6_17708750",
+      "trip_id": "6_17736932",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -34953,7 +34953,7 @@
       ]
     },
     {
-      "trip_id": "6_17708751",
+      "trip_id": "6_17736933",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -35150,7 +35150,7 @@
       ]
     },
     {
-      "trip_id": "6_17708752",
+      "trip_id": "6_17736934",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -35365,7 +35365,7 @@
       ]
     },
     {
-      "trip_id": "6_17708753",
+      "trip_id": "6_17736935",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -35562,7 +35562,7 @@
       ]
     },
     {
-      "trip_id": "6_17708754",
+      "trip_id": "6_17736936",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -35777,7 +35777,7 @@
       ]
     },
     {
-      "trip_id": "6_17708755",
+      "trip_id": "6_17736937",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -35974,7 +35974,7 @@
       ]
     },
     {
-      "trip_id": "6_17708756",
+      "trip_id": "6_17736938",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -36189,7 +36189,7 @@
       ]
     },
     {
-      "trip_id": "6_17708757",
+      "trip_id": "6_17736939",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -36386,7 +36386,7 @@
       ]
     },
     {
-      "trip_id": "6_17708758",
+      "trip_id": "6_17736940",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -36601,7 +36601,7 @@
       ]
     },
     {
-      "trip_id": "6_17708759",
+      "trip_id": "6_17736941",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -36798,7 +36798,7 @@
       ]
     },
     {
-      "trip_id": "6_17708760",
+      "trip_id": "6_17736942",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -37013,7 +37013,7 @@
       ]
     },
     {
-      "trip_id": "6_17708761",
+      "trip_id": "6_17736943",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -37129,7 +37129,7 @@
       ]
     },
     {
-      "trip_id": "6_17708762",
+      "trip_id": "6_17736944",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -37236,7 +37236,7 @@
       ]
     },
     {
-      "trip_id": "6_17708763",
+      "trip_id": "6_17736945",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -37451,7 +37451,7 @@
       ]
     },
     {
-      "trip_id": "6_17708764",
+      "trip_id": "6_17736946",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -37648,7 +37648,7 @@
       ]
     },
     {
-      "trip_id": "6_17708765",
+      "trip_id": "6_17736947",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -37863,7 +37863,7 @@
       ]
     },
     {
-      "trip_id": "6_17708766",
+      "trip_id": "6_17736948",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -38060,7 +38060,7 @@
       ]
     },
     {
-      "trip_id": "6_17708767",
+      "trip_id": "6_17736949",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -38338,7 +38338,7 @@
       ]
     },
     {
-      "trip_id": "6_17708768",
+      "trip_id": "6_17736950",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -38535,7 +38535,7 @@
       ]
     },
     {
-      "trip_id": "6_17708769",
+      "trip_id": "6_17736951",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -38750,7 +38750,7 @@
       ]
     },
     {
-      "trip_id": "6_17708770",
+      "trip_id": "6_17736952",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -38947,7 +38947,7 @@
       ]
     },
     {
-      "trip_id": "6_17708771",
+      "trip_id": "6_17736953",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -39225,7 +39225,7 @@
       ]
     },
     {
-      "trip_id": "6_17708772",
+      "trip_id": "6_17736954",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -39422,7 +39422,7 @@
       ]
     },
     {
-      "trip_id": "6_17708773",
+      "trip_id": "6_17736955",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -39637,7 +39637,7 @@
       ]
     },
     {
-      "trip_id": "6_17708774",
+      "trip_id": "6_17736956",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -39834,7 +39834,7 @@
       ]
     },
     {
-      "trip_id": "6_17708775",
+      "trip_id": "6_17736957",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -40049,7 +40049,7 @@
       ]
     },
     {
-      "trip_id": "6_17708776",
+      "trip_id": "6_17736958",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -40309,7 +40309,7 @@
       ]
     },
     {
-      "trip_id": "6_17708777",
+      "trip_id": "6_17736959",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -40524,7 +40524,7 @@
       ]
     },
     {
-      "trip_id": "6_17708778",
+      "trip_id": "6_17736960",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -40721,7 +40721,7 @@
       ]
     },
     {
-      "trip_id": "6_17708779",
+      "trip_id": "6_17736961",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -40936,7 +40936,7 @@
       ]
     },
     {
-      "trip_id": "6_17708780",
+      "trip_id": "6_17736962",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -41133,7 +41133,7 @@
       ]
     },
     {
-      "trip_id": "6_17708781",
+      "trip_id": "6_17736963",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -41348,7 +41348,7 @@
       ]
     },
     {
-      "trip_id": "6_17708782",
+      "trip_id": "6_17736964",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -41545,7 +41545,7 @@
       ]
     },
     {
-      "trip_id": "6_17708783",
+      "trip_id": "6_17736965",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -41760,7 +41760,7 @@
       ]
     },
     {
-      "trip_id": "6_17708784",
+      "trip_id": "6_17736966",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -41957,7 +41957,7 @@
       ]
     },
     {
-      "trip_id": "6_17708785",
+      "trip_id": "6_17736967",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -42172,7 +42172,7 @@
       ]
     },
     {
-      "trip_id": "6_17708786",
+      "trip_id": "6_17736968",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -42369,7 +42369,7 @@
       ]
     },
     {
-      "trip_id": "6_17708787",
+      "trip_id": "6_17736969",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -42485,7 +42485,7 @@
       ]
     },
     {
-      "trip_id": "6_17708788",
+      "trip_id": "6_17736970",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -42592,7 +42592,7 @@
       ]
     },
     {
-      "trip_id": "6_17708789",
+      "trip_id": "6_17736971",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -42807,7 +42807,7 @@
       ]
     },
     {
-      "trip_id": "6_17708790",
+      "trip_id": "6_17736972",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -43004,7 +43004,7 @@
       ]
     },
     {
-      "trip_id": "6_17708791",
+      "trip_id": "6_17736973",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -43219,7 +43219,7 @@
       ]
     },
     {
-      "trip_id": "6_17708792",
+      "trip_id": "6_17736974",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -43416,7 +43416,7 @@
       ]
     },
     {
-      "trip_id": "6_17708793",
+      "trip_id": "6_17736975",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -43631,7 +43631,7 @@
       ]
     },
     {
-      "trip_id": "6_17708794",
+      "trip_id": "6_17736976",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -43828,7 +43828,7 @@
       ]
     },
     {
-      "trip_id": "6_17708795",
+      "trip_id": "6_17736977",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -44043,7 +44043,7 @@
       ]
     },
     {
-      "trip_id": "6_17708796",
+      "trip_id": "6_17736978",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -44240,7 +44240,7 @@
       ]
     },
     {
-      "trip_id": "6_17708797",
+      "trip_id": "6_17736979",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -44455,7 +44455,7 @@
       ]
     },
     {
-      "trip_id": "6_17708798",
+      "trip_id": "6_17736980",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -44715,7 +44715,7 @@
       ]
     },
     {
-      "trip_id": "6_17708799",
+      "trip_id": "6_17736981",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -44930,7 +44930,7 @@
       ]
     },
     {
-      "trip_id": "6_17708800",
+      "trip_id": "6_17736982",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -45190,7 +45190,7 @@
       ]
     },
     {
-      "trip_id": "6_17708801",
+      "trip_id": "6_17736983",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -45405,7 +45405,7 @@
       ]
     },
     {
-      "trip_id": "6_17708802",
+      "trip_id": "6_17736984",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -45602,7 +45602,7 @@
       ]
     },
     {
-      "trip_id": "6_17708803",
+      "trip_id": "6_17736985",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -45817,7 +45817,7 @@
       ]
     },
     {
-      "trip_id": "6_17708804",
+      "trip_id": "6_17736986",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -46014,7 +46014,7 @@
       ]
     },
     {
-      "trip_id": "6_17708805",
+      "trip_id": "6_17736987",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -46229,7 +46229,7 @@
       ]
     },
     {
-      "trip_id": "6_17708806",
+      "trip_id": "6_17736988",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -46426,7 +46426,7 @@
       ]
     },
     {
-      "trip_id": "6_17708807",
+      "trip_id": "6_17736989",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -46641,7 +46641,7 @@
       ]
     },
     {
-      "trip_id": "6_17708808",
+      "trip_id": "6_17736990",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -46838,7 +46838,7 @@
       ]
     },
     {
-      "trip_id": "6_17708809",
+      "trip_id": "6_17736991",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -47053,7 +47053,7 @@
       ]
     },
     {
-      "trip_id": "6_17708810",
+      "trip_id": "6_17736992",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -47169,7 +47169,7 @@
       ]
     },
     {
-      "trip_id": "6_17708811",
+      "trip_id": "6_17736993",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -47276,7 +47276,7 @@
       ]
     },
     {
-      "trip_id": "6_17708812",
+      "trip_id": "6_17736994",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -47491,7 +47491,7 @@
       ]
     },
     {
-      "trip_id": "6_17708813",
+      "trip_id": "6_17736995",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -47688,7 +47688,7 @@
       ]
     },
     {
-      "trip_id": "6_17708814",
+      "trip_id": "6_17736996",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -47903,7 +47903,7 @@
       ]
     },
     {
-      "trip_id": "6_17708815",
+      "trip_id": "6_17736997",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -48100,7 +48100,7 @@
       ]
     },
     {
-      "trip_id": "6_17708816",
+      "trip_id": "6_17736998",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -48315,7 +48315,7 @@
       ]
     },
     {
-      "trip_id": "6_17708817",
+      "trip_id": "6_17736999",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -48512,7 +48512,7 @@
       ]
     },
     {
-      "trip_id": "6_17708818",
+      "trip_id": "6_17737000",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -48727,7 +48727,7 @@
       ]
     },
     {
-      "trip_id": "6_17708819",
+      "trip_id": "6_17737001",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -48924,7 +48924,7 @@
       ]
     },
     {
-      "trip_id": "6_17708820",
+      "trip_id": "6_17737002",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -49139,7 +49139,7 @@
       ]
     },
     {
-      "trip_id": "6_17708821",
+      "trip_id": "6_17737003",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -49399,7 +49399,7 @@
       ]
     },
     {
-      "trip_id": "6_17708822",
+      "trip_id": "6_17737004",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -49614,7 +49614,7 @@
       ]
     },
     {
-      "trip_id": "6_17708823",
+      "trip_id": "6_17737005",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -49811,7 +49811,7 @@
       ]
     },
     {
-      "trip_id": "6_17708824",
+      "trip_id": "6_17737006",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -50026,7 +50026,7 @@
       ]
     },
     {
-      "trip_id": "6_17708825",
+      "trip_id": "6_17737007",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -50223,7 +50223,7 @@
       ]
     },
     {
-      "trip_id": "6_17708826",
+      "trip_id": "6_17737008",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -50438,7 +50438,7 @@
       ]
     },
     {
-      "trip_id": "6_17708827",
+      "trip_id": "6_17737009",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -50554,7 +50554,7 @@
       ]
     },
     {
-      "trip_id": "6_17710170",
+      "trip_id": "6_17738352",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -50751,7 +50751,7 @@
       ]
     },
     {
-      "trip_id": "6_17710171",
+      "trip_id": "6_17738353",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -50966,7 +50966,7 @@
       ]
     },
     {
-      "trip_id": "6_17710172",
+      "trip_id": "6_17738354",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -51163,7 +51163,7 @@
       ]
     },
     {
-      "trip_id": "6_17710173",
+      "trip_id": "6_17738355",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "6",
@@ -51378,7 +51378,7 @@
       ]
     },
     {
-      "trip_id": "6_17710174",
+      "trip_id": "6_17738356",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "6",
@@ -51575,7 +51575,7 @@
       ]
     },
     {
-      "trip_id": "8_17715569",
+      "trip_id": "8_17743754",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -51682,7 +51682,7 @@
       ]
     },
     {
-      "trip_id": "8_17715570",
+      "trip_id": "8_17743755",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -51897,7 +51897,7 @@
       ]
     },
     {
-      "trip_id": "8_17715571",
+      "trip_id": "8_17743756",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -52094,7 +52094,7 @@
       ]
     },
     {
-      "trip_id": "8_17715572",
+      "trip_id": "8_17743757",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -52309,7 +52309,7 @@
       ]
     },
     {
-      "trip_id": "8_17715573",
+      "trip_id": "8_17743758",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -52506,7 +52506,7 @@
       ]
     },
     {
-      "trip_id": "8_17715574",
+      "trip_id": "8_17743759",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -52784,7 +52784,7 @@
       ]
     },
     {
-      "trip_id": "8_17715575",
+      "trip_id": "8_17743760",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -52981,7 +52981,7 @@
       ]
     },
     {
-      "trip_id": "8_17715576",
+      "trip_id": "8_17743761",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -53196,7 +53196,7 @@
       ]
     },
     {
-      "trip_id": "8_17715577",
+      "trip_id": "8_17743762",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -53393,7 +53393,7 @@
       ]
     },
     {
-      "trip_id": "8_17715578",
+      "trip_id": "8_17743763",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -53608,7 +53608,7 @@
       ]
     },
     {
-      "trip_id": "8_17715579",
+      "trip_id": "8_17743764",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -53805,7 +53805,7 @@
       ]
     },
     {
-      "trip_id": "8_17715580",
+      "trip_id": "8_17743765",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -54020,7 +54020,7 @@
       ]
     },
     {
-      "trip_id": "8_17715581",
+      "trip_id": "8_17743766",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -54217,7 +54217,7 @@
       ]
     },
     {
-      "trip_id": "8_17715582",
+      "trip_id": "8_17743767",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -54432,7 +54432,7 @@
       ]
     },
     {
-      "trip_id": "8_17715583",
+      "trip_id": "8_17743768",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -54629,7 +54629,7 @@
       ]
     },
     {
-      "trip_id": "8_17715584",
+      "trip_id": "8_17743769",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -54844,7 +54844,7 @@
       ]
     },
     {
-      "trip_id": "8_17715585",
+      "trip_id": "8_17743770",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -55041,7 +55041,7 @@
       ]
     },
     {
-      "trip_id": "8_17715586",
+      "trip_id": "8_17743771",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -55256,7 +55256,7 @@
       ]
     },
     {
-      "trip_id": "8_17715587",
+      "trip_id": "8_17743772",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -55372,7 +55372,7 @@
       ]
     },
     {
-      "trip_id": "8_17715588",
+      "trip_id": "8_17743773",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -55479,7 +55479,7 @@
       ]
     },
     {
-      "trip_id": "8_17715589",
+      "trip_id": "8_17743774",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -55694,7 +55694,7 @@
       ]
     },
     {
-      "trip_id": "8_17715590",
+      "trip_id": "8_17743775",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -55891,7 +55891,7 @@
       ]
     },
     {
-      "trip_id": "8_17715591",
+      "trip_id": "8_17743776",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -56106,7 +56106,7 @@
       ]
     },
     {
-      "trip_id": "8_17715592",
+      "trip_id": "8_17743777",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -56303,7 +56303,7 @@
       ]
     },
     {
-      "trip_id": "8_17715593",
+      "trip_id": "8_17743778",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -56581,7 +56581,7 @@
       ]
     },
     {
-      "trip_id": "8_17715594",
+      "trip_id": "8_17743779",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -56778,7 +56778,7 @@
       ]
     },
     {
-      "trip_id": "8_17715595",
+      "trip_id": "8_17743780",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -56993,7 +56993,7 @@
       ]
     },
     {
-      "trip_id": "8_17715596",
+      "trip_id": "8_17743781",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -57190,7 +57190,7 @@
       ]
     },
     {
-      "trip_id": "8_17715597",
+      "trip_id": "8_17743782",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -57468,7 +57468,7 @@
       ]
     },
     {
-      "trip_id": "8_17715598",
+      "trip_id": "8_17743783",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -57665,7 +57665,7 @@
       ]
     },
     {
-      "trip_id": "8_17715599",
+      "trip_id": "8_17743784",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -57880,7 +57880,7 @@
       ]
     },
     {
-      "trip_id": "8_17715600",
+      "trip_id": "8_17743785",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -58077,7 +58077,7 @@
       ]
     },
     {
-      "trip_id": "8_17715601",
+      "trip_id": "8_17743786",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -58292,7 +58292,7 @@
       ]
     },
     {
-      "trip_id": "8_17715602",
+      "trip_id": "8_17743787",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -58552,7 +58552,7 @@
       ]
     },
     {
-      "trip_id": "8_17715603",
+      "trip_id": "8_17743788",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -58767,7 +58767,7 @@
       ]
     },
     {
-      "trip_id": "8_17715604",
+      "trip_id": "8_17743789",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -58964,7 +58964,7 @@
       ]
     },
     {
-      "trip_id": "8_17715605",
+      "trip_id": "8_17743790",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -59179,7 +59179,7 @@
       ]
     },
     {
-      "trip_id": "8_17715606",
+      "trip_id": "8_17743791",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -59376,7 +59376,7 @@
       ]
     },
     {
-      "trip_id": "8_17715607",
+      "trip_id": "8_17743792",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -59591,7 +59591,7 @@
       ]
     },
     {
-      "trip_id": "8_17715608",
+      "trip_id": "8_17743793",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -59788,7 +59788,7 @@
       ]
     },
     {
-      "trip_id": "8_17715609",
+      "trip_id": "8_17743794",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -60003,7 +60003,7 @@
       ]
     },
     {
-      "trip_id": "8_17715610",
+      "trip_id": "8_17743795",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -60200,7 +60200,7 @@
       ]
     },
     {
-      "trip_id": "8_17715611",
+      "trip_id": "8_17743796",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -60415,7 +60415,7 @@
       ]
     },
     {
-      "trip_id": "8_17715612",
+      "trip_id": "8_17743797",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -60612,7 +60612,7 @@
       ]
     },
     {
-      "trip_id": "8_17715613",
+      "trip_id": "8_17743798",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -60728,7 +60728,7 @@
       ]
     },
     {
-      "trip_id": "8_17715614",
+      "trip_id": "8_17743799",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -60835,7 +60835,7 @@
       ]
     },
     {
-      "trip_id": "8_17715615",
+      "trip_id": "8_17743800",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -61050,7 +61050,7 @@
       ]
     },
     {
-      "trip_id": "8_17715616",
+      "trip_id": "8_17743801",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -61247,7 +61247,7 @@
       ]
     },
     {
-      "trip_id": "8_17715617",
+      "trip_id": "8_17743802",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -61462,7 +61462,7 @@
       ]
     },
     {
-      "trip_id": "8_17715618",
+      "trip_id": "8_17743803",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -61659,7 +61659,7 @@
       ]
     },
     {
-      "trip_id": "8_17715619",
+      "trip_id": "8_17743804",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -61874,7 +61874,7 @@
       ]
     },
     {
-      "trip_id": "8_17715620",
+      "trip_id": "8_17743805",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -62071,7 +62071,7 @@
       ]
     },
     {
-      "trip_id": "8_17715621",
+      "trip_id": "8_17743806",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -62286,7 +62286,7 @@
       ]
     },
     {
-      "trip_id": "8_17715622",
+      "trip_id": "8_17743807",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -62483,7 +62483,7 @@
       ]
     },
     {
-      "trip_id": "8_17715623",
+      "trip_id": "8_17743808",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -62698,7 +62698,7 @@
       ]
     },
     {
-      "trip_id": "8_17715624",
+      "trip_id": "8_17743809",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -62958,7 +62958,7 @@
       ]
     },
     {
-      "trip_id": "8_17715625",
+      "trip_id": "8_17743810",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -63173,7 +63173,7 @@
       ]
     },
     {
-      "trip_id": "8_17715626",
+      "trip_id": "8_17743811",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -63433,7 +63433,7 @@
       ]
     },
     {
-      "trip_id": "8_17715627",
+      "trip_id": "8_17743812",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -63648,7 +63648,7 @@
       ]
     },
     {
-      "trip_id": "8_17715628",
+      "trip_id": "8_17743813",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -63845,7 +63845,7 @@
       ]
     },
     {
-      "trip_id": "8_17715629",
+      "trip_id": "8_17743814",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -64060,7 +64060,7 @@
       ]
     },
     {
-      "trip_id": "8_17715630",
+      "trip_id": "8_17743815",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -64257,7 +64257,7 @@
       ]
     },
     {
-      "trip_id": "8_17715631",
+      "trip_id": "8_17743816",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -64472,7 +64472,7 @@
       ]
     },
     {
-      "trip_id": "8_17715632",
+      "trip_id": "8_17743817",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -64669,7 +64669,7 @@
       ]
     },
     {
-      "trip_id": "8_17715633",
+      "trip_id": "8_17743818",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -64884,7 +64884,7 @@
       ]
     },
     {
-      "trip_id": "8_17715634",
+      "trip_id": "8_17743819",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -65081,7 +65081,7 @@
       ]
     },
     {
-      "trip_id": "8_17715635",
+      "trip_id": "8_17743820",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -65296,7 +65296,7 @@
       ]
     },
     {
-      "trip_id": "8_17715636",
+      "trip_id": "8_17743821",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -65412,7 +65412,7 @@
       ]
     },
     {
-      "trip_id": "8_17715637",
+      "trip_id": "8_17743822",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -65519,7 +65519,7 @@
       ]
     },
     {
-      "trip_id": "8_17715638",
+      "trip_id": "8_17743823",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -65734,7 +65734,7 @@
       ]
     },
     {
-      "trip_id": "8_17715639",
+      "trip_id": "8_17743824",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -65931,7 +65931,7 @@
       ]
     },
     {
-      "trip_id": "8_17715640",
+      "trip_id": "8_17743825",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -66146,7 +66146,7 @@
       ]
     },
     {
-      "trip_id": "8_17715641",
+      "trip_id": "8_17743826",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -66343,7 +66343,7 @@
       ]
     },
     {
-      "trip_id": "8_17715642",
+      "trip_id": "8_17743827",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -66558,7 +66558,7 @@
       ]
     },
     {
-      "trip_id": "8_17715643",
+      "trip_id": "8_17743828",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -66755,7 +66755,7 @@
       ]
     },
     {
-      "trip_id": "8_17715644",
+      "trip_id": "8_17743829",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -66970,7 +66970,7 @@
       ]
     },
     {
-      "trip_id": "8_17715645",
+      "trip_id": "8_17743830",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -67167,7 +67167,7 @@
       ]
     },
     {
-      "trip_id": "8_17715646",
+      "trip_id": "8_17743831",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -67382,7 +67382,7 @@
       ]
     },
     {
-      "trip_id": "8_17715647",
+      "trip_id": "8_17743832",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -67642,7 +67642,7 @@
       ]
     },
     {
-      "trip_id": "8_17715648",
+      "trip_id": "8_17743833",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -67857,7 +67857,7 @@
       ]
     },
     {
-      "trip_id": "8_17715649",
+      "trip_id": "8_17743834",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -68054,7 +68054,7 @@
       ]
     },
     {
-      "trip_id": "8_17715650",
+      "trip_id": "8_17743835",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -68269,7 +68269,7 @@
       ]
     },
     {
-      "trip_id": "8_17715651",
+      "trip_id": "8_17743836",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -68466,7 +68466,7 @@
       ]
     },
     {
-      "trip_id": "8_17715652",
+      "trip_id": "8_17743837",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -68681,7 +68681,7 @@
       ]
     },
     {
-      "trip_id": "8_17715653",
+      "trip_id": "8_17743838",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -68797,7 +68797,7 @@
       ]
     },
     {
-      "trip_id": "8_17716996",
+      "trip_id": "8_17745181",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -68994,7 +68994,7 @@
       ]
     },
     {
-      "trip_id": "8_17716997",
+      "trip_id": "8_17745182",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -69209,7 +69209,7 @@
       ]
     },
     {
-      "trip_id": "8_17716998",
+      "trip_id": "8_17745183",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",
@@ -69406,7 +69406,7 @@
       ]
     },
     {
-      "trip_id": "8_17716999",
+      "trip_id": "8_17745184",
       "direction_id": "0",
       "headsign": "KROMERA",
       "service_id": "8",
@@ -69621,7 +69621,7 @@
       ]
     },
     {
-      "trip_id": "8_17717000",
+      "trip_id": "8_17745185",
       "direction_id": "1",
       "headsign": "ŚWINIARY",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "255",
   "trips": [
     {
-      "trip_id": "3_17703195",
+      "trip_id": "3_17731369",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "trip_id": "3_17703196",
+      "trip_id": "3_17731370",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -414,7 +414,7 @@
       ]
     },
     {
-      "trip_id": "3_17703197",
+      "trip_id": "3_17731371",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -773,7 +773,7 @@
       ]
     },
     {
-      "trip_id": "3_17703198",
+      "trip_id": "3_17731372",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -1078,7 +1078,7 @@
       ]
     },
     {
-      "trip_id": "3_17703204",
+      "trip_id": "3_17731378",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -1221,7 +1221,7 @@
       ]
     },
     {
-      "trip_id": "3_17703205",
+      "trip_id": "3_17731379",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -1580,7 +1580,7 @@
       ]
     },
     {
-      "trip_id": "3_17703206",
+      "trip_id": "3_17731380",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -1885,7 +1885,7 @@
       ]
     },
     {
-      "trip_id": "3_17703207",
+      "trip_id": "3_17731381",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -2244,7 +2244,7 @@
       ]
     },
     {
-      "trip_id": "3_17703208",
+      "trip_id": "3_17731382",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2540,7 +2540,7 @@
       ]
     },
     {
-      "trip_id": "3_17703211",
+      "trip_id": "3_17731385",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -2827,7 +2827,7 @@
       ]
     },
     {
-      "trip_id": "3_17703212",
+      "trip_id": "3_17731386",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -3186,7 +3186,7 @@
       ]
     },
     {
-      "trip_id": "3_17703213",
+      "trip_id": "3_17731387",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -3491,7 +3491,7 @@
       ]
     },
     {
-      "trip_id": "3_17703214",
+      "trip_id": "3_17731388",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -3715,7 +3715,7 @@
       ]
     },
     {
-      "trip_id": "3_17703215",
+      "trip_id": "3_17731389",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -3966,7 +3966,7 @@
       ]
     },
     {
-      "trip_id": "4_17707602",
+      "trip_id": "4_17735780",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -4073,7 +4073,7 @@
       ]
     },
     {
-      "trip_id": "4_17707603",
+      "trip_id": "4_17735781",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -4378,7 +4378,7 @@
       ]
     },
     {
-      "trip_id": "4_17707604",
+      "trip_id": "4_17735782",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -4737,7 +4737,7 @@
       ]
     },
     {
-      "trip_id": "4_17707605",
+      "trip_id": "4_17735783",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -5042,7 +5042,7 @@
       ]
     },
     {
-      "trip_id": "4_17707611",
+      "trip_id": "4_17735789",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -5185,7 +5185,7 @@
       ]
     },
     {
-      "trip_id": "4_17707612",
+      "trip_id": "4_17735790",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -5544,7 +5544,7 @@
       ]
     },
     {
-      "trip_id": "4_17707613",
+      "trip_id": "4_17735791",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -5849,7 +5849,7 @@
       ]
     },
     {
-      "trip_id": "4_17707614",
+      "trip_id": "4_17735792",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -6208,7 +6208,7 @@
       ]
     },
     {
-      "trip_id": "4_17707615",
+      "trip_id": "4_17735793",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -6504,7 +6504,7 @@
       ]
     },
     {
-      "trip_id": "4_17707618",
+      "trip_id": "4_17735796",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -6791,7 +6791,7 @@
       ]
     },
     {
-      "trip_id": "4_17707619",
+      "trip_id": "4_17735797",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -7150,7 +7150,7 @@
       ]
     },
     {
-      "trip_id": "4_17707620",
+      "trip_id": "4_17735798",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -7455,7 +7455,7 @@
       ]
     },
     {
-      "trip_id": "4_17707621",
+      "trip_id": "4_17735799",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -7679,7 +7679,7 @@
       ]
     },
     {
-      "trip_id": "4_17707622",
+      "trip_id": "4_17735800",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -7930,7 +7930,7 @@
       ]
     },
     {
-      "trip_id": "6_17713792",
+      "trip_id": "6_17741972",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -8037,7 +8037,7 @@
       ]
     },
     {
-      "trip_id": "6_17713793",
+      "trip_id": "6_17741973",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -8342,7 +8342,7 @@
       ]
     },
     {
-      "trip_id": "6_17713794",
+      "trip_id": "6_17741974",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -8701,7 +8701,7 @@
       ]
     },
     {
-      "trip_id": "6_17713795",
+      "trip_id": "6_17741975",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -9006,7 +9006,7 @@
       ]
     },
     {
-      "trip_id": "6_17713801",
+      "trip_id": "6_17741981",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -9149,7 +9149,7 @@
       ]
     },
     {
-      "trip_id": "6_17713802",
+      "trip_id": "6_17741982",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -9508,7 +9508,7 @@
       ]
     },
     {
-      "trip_id": "6_17713803",
+      "trip_id": "6_17741983",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -9813,7 +9813,7 @@
       ]
     },
     {
-      "trip_id": "6_17713804",
+      "trip_id": "6_17741984",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -10172,7 +10172,7 @@
       ]
     },
     {
-      "trip_id": "6_17713805",
+      "trip_id": "6_17741985",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -10468,7 +10468,7 @@
       ]
     },
     {
-      "trip_id": "6_17713808",
+      "trip_id": "6_17741988",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -10755,7 +10755,7 @@
       ]
     },
     {
-      "trip_id": "6_17713809",
+      "trip_id": "6_17741989",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -11114,7 +11114,7 @@
       ]
     },
     {
-      "trip_id": "6_17713810",
+      "trip_id": "6_17741990",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -11419,7 +11419,7 @@
       ]
     },
     {
-      "trip_id": "6_17713811",
+      "trip_id": "6_17741991",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -11643,7 +11643,7 @@
       ]
     },
     {
-      "trip_id": "6_17713812",
+      "trip_id": "6_17741992",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -11894,7 +11894,7 @@
       ]
     },
     {
-      "trip_id": "8_17720623",
+      "trip_id": "8_17748806",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -12001,7 +12001,7 @@
       ]
     },
     {
-      "trip_id": "8_17720624",
+      "trip_id": "8_17748807",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -12306,7 +12306,7 @@
       ]
     },
     {
-      "trip_id": "8_17720625",
+      "trip_id": "8_17748808",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -12665,7 +12665,7 @@
       ]
     },
     {
-      "trip_id": "8_17720626",
+      "trip_id": "8_17748809",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -12970,7 +12970,7 @@
       ]
     },
     {
-      "trip_id": "8_17720632",
+      "trip_id": "8_17748815",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -13113,7 +13113,7 @@
       ]
     },
     {
-      "trip_id": "8_17720633",
+      "trip_id": "8_17748816",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -13472,7 +13472,7 @@
       ]
     },
     {
-      "trip_id": "8_17720634",
+      "trip_id": "8_17748817",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -13777,7 +13777,7 @@
       ]
     },
     {
-      "trip_id": "8_17720635",
+      "trip_id": "8_17748818",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -14136,7 +14136,7 @@
       ]
     },
     {
-      "trip_id": "8_17720636",
+      "trip_id": "8_17748819",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -14432,7 +14432,7 @@
       ]
     },
     {
-      "trip_id": "8_17720639",
+      "trip_id": "8_17748822",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -14719,7 +14719,7 @@
       ]
     },
     {
-      "trip_id": "8_17720640",
+      "trip_id": "8_17748823",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -15078,7 +15078,7 @@
       ]
     },
     {
-      "trip_id": "8_17720641",
+      "trip_id": "8_17748824",
       "direction_id": "0",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -15383,7 +15383,7 @@
       ]
     },
     {
-      "trip_id": "8_17720642",
+      "trip_id": "8_17748825",
       "direction_id": "1",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",
@@ -15607,7 +15607,7 @@
       ]
     },
     {
-      "trip_id": "8_17720643",
+      "trip_id": "8_17748826",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",

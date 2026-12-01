@@ -2,7 +2,7 @@
   "line": "129",
   "trips": [
     {
-      "trip_id": "3_17701309",
+      "trip_id": "3_17729485",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "trip_id": "3_17701310",
+      "trip_id": "3_17729486",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -486,7 +486,7 @@
       ]
     },
     {
-      "trip_id": "3_17701311",
+      "trip_id": "3_17729487",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -854,7 +854,7 @@
       ]
     },
     {
-      "trip_id": "3_17701312",
+      "trip_id": "3_17729488",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -1213,7 +1213,7 @@
       ]
     },
     {
-      "trip_id": "3_17701313",
+      "trip_id": "3_17729489",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -1581,7 +1581,7 @@
       ]
     },
     {
-      "trip_id": "3_17701314",
+      "trip_id": "3_17729490",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -1940,7 +1940,7 @@
       ]
     },
     {
-      "trip_id": "3_17701315",
+      "trip_id": "3_17729491",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -2308,7 +2308,7 @@
       ]
     },
     {
-      "trip_id": "3_17701316",
+      "trip_id": "3_17729492",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -2667,7 +2667,7 @@
       ]
     },
     {
-      "trip_id": "3_17701317",
+      "trip_id": "3_17729493",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -3035,7 +3035,7 @@
       ]
     },
     {
-      "trip_id": "3_17701318",
+      "trip_id": "3_17729494",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -3394,7 +3394,7 @@
       ]
     },
     {
-      "trip_id": "3_17701319",
+      "trip_id": "3_17729495",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -3762,7 +3762,7 @@
       ]
     },
     {
-      "trip_id": "3_17701320",
+      "trip_id": "3_17729496",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -4121,7 +4121,7 @@
       ]
     },
     {
-      "trip_id": "3_17701321",
+      "trip_id": "3_17729497",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -4489,7 +4489,7 @@
       ]
     },
     {
-      "trip_id": "3_17701322",
+      "trip_id": "3_17729498",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -4848,7 +4848,7 @@
       ]
     },
     {
-      "trip_id": "3_17701323",
+      "trip_id": "3_17729499",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -5216,7 +5216,7 @@
       ]
     },
     {
-      "trip_id": "3_17701324",
+      "trip_id": "3_17729500",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5332,7 +5332,7 @@
       ]
     },
     {
-      "trip_id": "3_17701325",
+      "trip_id": "3_17729501",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -5673,7 +5673,7 @@
       ]
     },
     {
-      "trip_id": "3_17701326",
+      "trip_id": "3_17729502",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -6041,7 +6041,7 @@
       ]
     },
     {
-      "trip_id": "3_17701327",
+      "trip_id": "3_17729503",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -6400,7 +6400,7 @@
       ]
     },
     {
-      "trip_id": "3_17701328",
+      "trip_id": "3_17729504",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -6768,7 +6768,7 @@
       ]
     },
     {
-      "trip_id": "3_17701329",
+      "trip_id": "3_17729505",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -7127,7 +7127,7 @@
       ]
     },
     {
-      "trip_id": "3_17701330",
+      "trip_id": "3_17729506",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -7495,7 +7495,7 @@
       ]
     },
     {
-      "trip_id": "3_17701331",
+      "trip_id": "3_17729507",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -7854,7 +7854,7 @@
       ]
     },
     {
-      "trip_id": "3_17701332",
+      "trip_id": "3_17729508",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -8222,7 +8222,7 @@
       ]
     },
     {
-      "trip_id": "3_17701333",
+      "trip_id": "3_17729509",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -8581,7 +8581,7 @@
       ]
     },
     {
-      "trip_id": "3_17701334",
+      "trip_id": "3_17729510",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -8949,7 +8949,7 @@
       ]
     },
     {
-      "trip_id": "3_17701335",
+      "trip_id": "3_17729511",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -9308,7 +9308,7 @@
       ]
     },
     {
-      "trip_id": "3_17701336",
+      "trip_id": "3_17729512",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -9676,7 +9676,7 @@
       ]
     },
     {
-      "trip_id": "3_17701337",
+      "trip_id": "3_17729513",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -10035,7 +10035,7 @@
       ]
     },
     {
-      "trip_id": "3_17701338",
+      "trip_id": "3_17729514",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -10403,7 +10403,7 @@
       ]
     },
     {
-      "trip_id": "3_17701339",
+      "trip_id": "3_17729515",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -10762,7 +10762,7 @@
       ]
     },
     {
-      "trip_id": "3_17701340",
+      "trip_id": "3_17729516",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -11130,7 +11130,7 @@
       ]
     },
     {
-      "trip_id": "3_17701341",
+      "trip_id": "3_17729517",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -11246,7 +11246,7 @@
       ]
     },
     {
-      "trip_id": "3_17701342",
+      "trip_id": "3_17729518",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -11587,7 +11587,7 @@
       ]
     },
     {
-      "trip_id": "3_17701343",
+      "trip_id": "3_17729519",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -11955,7 +11955,7 @@
       ]
     },
     {
-      "trip_id": "3_17701344",
+      "trip_id": "3_17729520",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -12314,7 +12314,7 @@
       ]
     },
     {
-      "trip_id": "3_17701345",
+      "trip_id": "3_17729521",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -12682,7 +12682,7 @@
       ]
     },
     {
-      "trip_id": "3_17701346",
+      "trip_id": "3_17729522",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -13041,7 +13041,7 @@
       ]
     },
     {
-      "trip_id": "3_17701347",
+      "trip_id": "3_17729523",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -13409,7 +13409,7 @@
       ]
     },
     {
-      "trip_id": "3_17701348",
+      "trip_id": "3_17729524",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -13768,7 +13768,7 @@
       ]
     },
     {
-      "trip_id": "3_17701349",
+      "trip_id": "3_17729525",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -14136,7 +14136,7 @@
       ]
     },
     {
-      "trip_id": "3_17701350",
+      "trip_id": "3_17729526",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -14495,7 +14495,7 @@
       ]
     },
     {
-      "trip_id": "3_17701351",
+      "trip_id": "3_17729527",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -14863,7 +14863,7 @@
       ]
     },
     {
-      "trip_id": "3_17701352",
+      "trip_id": "3_17729528",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -15222,7 +15222,7 @@
       ]
     },
     {
-      "trip_id": "3_17701353",
+      "trip_id": "3_17729529",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -15590,7 +15590,7 @@
       ]
     },
     {
-      "trip_id": "3_17701354",
+      "trip_id": "3_17729530",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -15949,7 +15949,7 @@
       ]
     },
     {
-      "trip_id": "3_17701355",
+      "trip_id": "3_17729531",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -16317,7 +16317,7 @@
       ]
     },
     {
-      "trip_id": "3_17701356",
+      "trip_id": "3_17729532",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -16676,7 +16676,7 @@
       ]
     },
     {
-      "trip_id": "3_17701357",
+      "trip_id": "3_17729533",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -17026,7 +17026,7 @@
       ]
     },
     {
-      "trip_id": "3_17701358",
+      "trip_id": "3_17729534",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -17151,7 +17151,7 @@
       ]
     },
     {
-      "trip_id": "3_17701359",
+      "trip_id": "3_17729535",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -17510,7 +17510,7 @@
       ]
     },
     {
-      "trip_id": "3_17701360",
+      "trip_id": "3_17729536",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -17878,7 +17878,7 @@
       ]
     },
     {
-      "trip_id": "3_17701361",
+      "trip_id": "3_17729537",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -18237,7 +18237,7 @@
       ]
     },
     {
-      "trip_id": "3_17701362",
+      "trip_id": "3_17729538",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -18605,7 +18605,7 @@
       ]
     },
     {
-      "trip_id": "3_17701363",
+      "trip_id": "3_17729539",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -18964,7 +18964,7 @@
       ]
     },
     {
-      "trip_id": "3_17701364",
+      "trip_id": "3_17729540",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -19332,7 +19332,7 @@
       ]
     },
     {
-      "trip_id": "3_17701365",
+      "trip_id": "3_17729541",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -19691,7 +19691,7 @@
       ]
     },
     {
-      "trip_id": "3_17701366",
+      "trip_id": "3_17729542",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -20059,7 +20059,7 @@
       ]
     },
     {
-      "trip_id": "3_17701367",
+      "trip_id": "3_17729543",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -20418,7 +20418,7 @@
       ]
     },
     {
-      "trip_id": "3_17701368",
+      "trip_id": "3_17729544",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -20786,7 +20786,7 @@
       ]
     },
     {
-      "trip_id": "3_17701369",
+      "trip_id": "3_17729545",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -21145,7 +21145,7 @@
       ]
     },
     {
-      "trip_id": "3_17701370",
+      "trip_id": "3_17729546",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -21513,7 +21513,7 @@
       ]
     },
     {
-      "trip_id": "3_17701371",
+      "trip_id": "3_17729547",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -21872,7 +21872,7 @@
       ]
     },
     {
-      "trip_id": "3_17701372",
+      "trip_id": "3_17729548",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -22240,7 +22240,7 @@
       ]
     },
     {
-      "trip_id": "3_17701373",
+      "trip_id": "3_17729549",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -22356,7 +22356,7 @@
       ]
     },
     {
-      "trip_id": "3_17701374",
+      "trip_id": "3_17729550",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -22697,7 +22697,7 @@
       ]
     },
     {
-      "trip_id": "3_17701375",
+      "trip_id": "3_17729551",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -23065,7 +23065,7 @@
       ]
     },
     {
-      "trip_id": "3_17701376",
+      "trip_id": "3_17729552",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -23424,7 +23424,7 @@
       ]
     },
     {
-      "trip_id": "3_17701377",
+      "trip_id": "3_17729553",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -23792,7 +23792,7 @@
       ]
     },
     {
-      "trip_id": "3_17701378",
+      "trip_id": "3_17729554",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -24151,7 +24151,7 @@
       ]
     },
     {
-      "trip_id": "3_17701379",
+      "trip_id": "3_17729555",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -24519,7 +24519,7 @@
       ]
     },
     {
-      "trip_id": "3_17701380",
+      "trip_id": "3_17729556",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -24878,7 +24878,7 @@
       ]
     },
     {
-      "trip_id": "3_17701381",
+      "trip_id": "3_17729557",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -25246,7 +25246,7 @@
       ]
     },
     {
-      "trip_id": "3_17701382",
+      "trip_id": "3_17729558",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -25605,7 +25605,7 @@
       ]
     },
     {
-      "trip_id": "3_17701383",
+      "trip_id": "3_17729559",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -25973,7 +25973,7 @@
       ]
     },
     {
-      "trip_id": "3_17701384",
+      "trip_id": "3_17729560",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -26332,7 +26332,7 @@
       ]
     },
     {
-      "trip_id": "3_17701385",
+      "trip_id": "3_17729561",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -26700,7 +26700,7 @@
       ]
     },
     {
-      "trip_id": "3_17701386",
+      "trip_id": "3_17729562",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -27059,7 +27059,7 @@
       ]
     },
     {
-      "trip_id": "3_17701387",
+      "trip_id": "3_17729563",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -27427,7 +27427,7 @@
       ]
     },
     {
-      "trip_id": "3_17701388",
+      "trip_id": "3_17729564",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "3",
@@ -27786,7 +27786,7 @@
       ]
     },
     {
-      "trip_id": "3_17701389",
+      "trip_id": "3_17729565",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "3",
@@ -28154,7 +28154,7 @@
       ]
     },
     {
-      "trip_id": "3_17701390",
+      "trip_id": "3_17729566",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -28270,7 +28270,7 @@
       ]
     },
     {
-      "trip_id": "4_17705779",
+      "trip_id": "4_17733959",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -28395,7 +28395,7 @@
       ]
     },
     {
-      "trip_id": "4_17705780",
+      "trip_id": "4_17733960",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -28754,7 +28754,7 @@
       ]
     },
     {
-      "trip_id": "4_17705781",
+      "trip_id": "4_17733961",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -29122,7 +29122,7 @@
       ]
     },
     {
-      "trip_id": "4_17705782",
+      "trip_id": "4_17733962",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -29481,7 +29481,7 @@
       ]
     },
     {
-      "trip_id": "4_17705783",
+      "trip_id": "4_17733963",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -29849,7 +29849,7 @@
       ]
     },
     {
-      "trip_id": "4_17705784",
+      "trip_id": "4_17733964",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -30208,7 +30208,7 @@
       ]
     },
     {
-      "trip_id": "4_17705785",
+      "trip_id": "4_17733965",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -30576,7 +30576,7 @@
       ]
     },
     {
-      "trip_id": "4_17705786",
+      "trip_id": "4_17733966",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -30935,7 +30935,7 @@
       ]
     },
     {
-      "trip_id": "4_17705787",
+      "trip_id": "4_17733967",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -31303,7 +31303,7 @@
       ]
     },
     {
-      "trip_id": "4_17705788",
+      "trip_id": "4_17733968",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -31662,7 +31662,7 @@
       ]
     },
     {
-      "trip_id": "4_17705789",
+      "trip_id": "4_17733969",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -32030,7 +32030,7 @@
       ]
     },
     {
-      "trip_id": "4_17705790",
+      "trip_id": "4_17733970",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -32389,7 +32389,7 @@
       ]
     },
     {
-      "trip_id": "4_17705791",
+      "trip_id": "4_17733971",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -32757,7 +32757,7 @@
       ]
     },
     {
-      "trip_id": "4_17705792",
+      "trip_id": "4_17733972",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -33116,7 +33116,7 @@
       ]
     },
     {
-      "trip_id": "4_17705793",
+      "trip_id": "4_17733973",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -33484,7 +33484,7 @@
       ]
     },
     {
-      "trip_id": "4_17705794",
+      "trip_id": "4_17733974",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -33600,7 +33600,7 @@
       ]
     },
     {
-      "trip_id": "4_17705795",
+      "trip_id": "4_17733975",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -33941,7 +33941,7 @@
       ]
     },
     {
-      "trip_id": "4_17705796",
+      "trip_id": "4_17733976",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -34309,7 +34309,7 @@
       ]
     },
     {
-      "trip_id": "4_17705797",
+      "trip_id": "4_17733977",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -34668,7 +34668,7 @@
       ]
     },
     {
-      "trip_id": "4_17705798",
+      "trip_id": "4_17733978",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -35036,7 +35036,7 @@
       ]
     },
     {
-      "trip_id": "4_17705799",
+      "trip_id": "4_17733979",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -35395,7 +35395,7 @@
       ]
     },
     {
-      "trip_id": "4_17705800",
+      "trip_id": "4_17733980",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -35763,7 +35763,7 @@
       ]
     },
     {
-      "trip_id": "4_17705801",
+      "trip_id": "4_17733981",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -36122,7 +36122,7 @@
       ]
     },
     {
-      "trip_id": "4_17705802",
+      "trip_id": "4_17733982",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -36490,7 +36490,7 @@
       ]
     },
     {
-      "trip_id": "4_17705803",
+      "trip_id": "4_17733983",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -36849,7 +36849,7 @@
       ]
     },
     {
-      "trip_id": "4_17705804",
+      "trip_id": "4_17733984",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -37217,7 +37217,7 @@
       ]
     },
     {
-      "trip_id": "4_17705805",
+      "trip_id": "4_17733985",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -37576,7 +37576,7 @@
       ]
     },
     {
-      "trip_id": "4_17705806",
+      "trip_id": "4_17733986",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -37944,7 +37944,7 @@
       ]
     },
     {
-      "trip_id": "4_17705807",
+      "trip_id": "4_17733987",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -38303,7 +38303,7 @@
       ]
     },
     {
-      "trip_id": "4_17705808",
+      "trip_id": "4_17733988",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -38671,7 +38671,7 @@
       ]
     },
     {
-      "trip_id": "4_17705809",
+      "trip_id": "4_17733989",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -39030,7 +39030,7 @@
       ]
     },
     {
-      "trip_id": "4_17705810",
+      "trip_id": "4_17733990",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -39398,7 +39398,7 @@
       ]
     },
     {
-      "trip_id": "4_17705811",
+      "trip_id": "4_17733991",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -39514,7 +39514,7 @@
       ]
     },
     {
-      "trip_id": "4_17705812",
+      "trip_id": "4_17733992",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -39855,7 +39855,7 @@
       ]
     },
     {
-      "trip_id": "4_17705813",
+      "trip_id": "4_17733993",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -40223,7 +40223,7 @@
       ]
     },
     {
-      "trip_id": "4_17705814",
+      "trip_id": "4_17733994",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -40582,7 +40582,7 @@
       ]
     },
     {
-      "trip_id": "4_17705815",
+      "trip_id": "4_17733995",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -40950,7 +40950,7 @@
       ]
     },
     {
-      "trip_id": "4_17705816",
+      "trip_id": "4_17733996",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -41309,7 +41309,7 @@
       ]
     },
     {
-      "trip_id": "4_17705817",
+      "trip_id": "4_17733997",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -41677,7 +41677,7 @@
       ]
     },
     {
-      "trip_id": "4_17705818",
+      "trip_id": "4_17733998",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -42036,7 +42036,7 @@
       ]
     },
     {
-      "trip_id": "4_17705819",
+      "trip_id": "4_17733999",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -42404,7 +42404,7 @@
       ]
     },
     {
-      "trip_id": "4_17705820",
+      "trip_id": "4_17734000",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -42763,7 +42763,7 @@
       ]
     },
     {
-      "trip_id": "4_17705821",
+      "trip_id": "4_17734001",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -43131,7 +43131,7 @@
       ]
     },
     {
-      "trip_id": "4_17705822",
+      "trip_id": "4_17734002",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -43490,7 +43490,7 @@
       ]
     },
     {
-      "trip_id": "4_17705823",
+      "trip_id": "4_17734003",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -43858,7 +43858,7 @@
       ]
     },
     {
-      "trip_id": "4_17705824",
+      "trip_id": "4_17734004",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -44217,7 +44217,7 @@
       ]
     },
     {
-      "trip_id": "4_17705825",
+      "trip_id": "4_17734005",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -44585,7 +44585,7 @@
       ]
     },
     {
-      "trip_id": "4_17705826",
+      "trip_id": "4_17734006",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -44944,7 +44944,7 @@
       ]
     },
     {
-      "trip_id": "4_17705827",
+      "trip_id": "4_17734007",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -45294,7 +45294,7 @@
       ]
     },
     {
-      "trip_id": "4_17705828",
+      "trip_id": "4_17734008",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -45419,7 +45419,7 @@
       ]
     },
     {
-      "trip_id": "4_17705829",
+      "trip_id": "4_17734009",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -45778,7 +45778,7 @@
       ]
     },
     {
-      "trip_id": "4_17705830",
+      "trip_id": "4_17734010",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -46146,7 +46146,7 @@
       ]
     },
     {
-      "trip_id": "4_17705831",
+      "trip_id": "4_17734011",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -46505,7 +46505,7 @@
       ]
     },
     {
-      "trip_id": "4_17705832",
+      "trip_id": "4_17734012",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -46873,7 +46873,7 @@
       ]
     },
     {
-      "trip_id": "4_17705833",
+      "trip_id": "4_17734013",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -47232,7 +47232,7 @@
       ]
     },
     {
-      "trip_id": "4_17705834",
+      "trip_id": "4_17734014",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -47600,7 +47600,7 @@
       ]
     },
     {
-      "trip_id": "4_17705835",
+      "trip_id": "4_17734015",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -47959,7 +47959,7 @@
       ]
     },
     {
-      "trip_id": "4_17705836",
+      "trip_id": "4_17734016",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -48327,7 +48327,7 @@
       ]
     },
     {
-      "trip_id": "4_17705837",
+      "trip_id": "4_17734017",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -48686,7 +48686,7 @@
       ]
     },
     {
-      "trip_id": "4_17705838",
+      "trip_id": "4_17734018",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -49054,7 +49054,7 @@
       ]
     },
     {
-      "trip_id": "4_17705839",
+      "trip_id": "4_17734019",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -49413,7 +49413,7 @@
       ]
     },
     {
-      "trip_id": "4_17705840",
+      "trip_id": "4_17734020",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -49781,7 +49781,7 @@
       ]
     },
     {
-      "trip_id": "4_17705841",
+      "trip_id": "4_17734021",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -50140,7 +50140,7 @@
       ]
     },
     {
-      "trip_id": "4_17705842",
+      "trip_id": "4_17734022",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -50508,7 +50508,7 @@
       ]
     },
     {
-      "trip_id": "4_17705843",
+      "trip_id": "4_17734023",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -50624,7 +50624,7 @@
       ]
     },
     {
-      "trip_id": "4_17705844",
+      "trip_id": "4_17734024",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -50965,7 +50965,7 @@
       ]
     },
     {
-      "trip_id": "4_17705845",
+      "trip_id": "4_17734025",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -51333,7 +51333,7 @@
       ]
     },
     {
-      "trip_id": "4_17705846",
+      "trip_id": "4_17734026",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -51692,7 +51692,7 @@
       ]
     },
     {
-      "trip_id": "4_17705847",
+      "trip_id": "4_17734027",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -52060,7 +52060,7 @@
       ]
     },
     {
-      "trip_id": "4_17705848",
+      "trip_id": "4_17734028",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -52419,7 +52419,7 @@
       ]
     },
     {
-      "trip_id": "4_17705849",
+      "trip_id": "4_17734029",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -52787,7 +52787,7 @@
       ]
     },
     {
-      "trip_id": "4_17705850",
+      "trip_id": "4_17734030",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -53146,7 +53146,7 @@
       ]
     },
     {
-      "trip_id": "4_17705851",
+      "trip_id": "4_17734031",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -53514,7 +53514,7 @@
       ]
     },
     {
-      "trip_id": "4_17705852",
+      "trip_id": "4_17734032",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -53873,7 +53873,7 @@
       ]
     },
     {
-      "trip_id": "4_17705853",
+      "trip_id": "4_17734033",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -54241,7 +54241,7 @@
       ]
     },
     {
-      "trip_id": "4_17705854",
+      "trip_id": "4_17734034",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -54600,7 +54600,7 @@
       ]
     },
     {
-      "trip_id": "4_17705855",
+      "trip_id": "4_17734035",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -54968,7 +54968,7 @@
       ]
     },
     {
-      "trip_id": "4_17705856",
+      "trip_id": "4_17734036",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -55327,7 +55327,7 @@
       ]
     },
     {
-      "trip_id": "4_17705857",
+      "trip_id": "4_17734037",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -55695,7 +55695,7 @@
       ]
     },
     {
-      "trip_id": "4_17705858",
+      "trip_id": "4_17734038",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "4",
@@ -56054,7 +56054,7 @@
       ]
     },
     {
-      "trip_id": "4_17705859",
+      "trip_id": "4_17734039",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "4",
@@ -56422,7 +56422,7 @@
       ]
     },
     {
-      "trip_id": "4_17705860",
+      "trip_id": "4_17734040",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -56538,7 +56538,7 @@
       ]
     },
     {
-      "trip_id": "6_17711105",
+      "trip_id": "6_17739287",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -56879,7 +56879,7 @@
       ]
     },
     {
-      "trip_id": "6_17711106",
+      "trip_id": "6_17739288",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -57247,7 +57247,7 @@
       ]
     },
     {
-      "trip_id": "6_17711107",
+      "trip_id": "6_17739289",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -57606,7 +57606,7 @@
       ]
     },
     {
-      "trip_id": "6_17711108",
+      "trip_id": "6_17739290",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -57956,7 +57956,7 @@
       ]
     },
     {
-      "trip_id": "6_17711109",
+      "trip_id": "6_17739291",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -58081,7 +58081,7 @@
       ]
     },
     {
-      "trip_id": "6_17711110",
+      "trip_id": "6_17739292",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -58440,7 +58440,7 @@
       ]
     },
     {
-      "trip_id": "6_17711111",
+      "trip_id": "6_17739293",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -58808,7 +58808,7 @@
       ]
     },
     {
-      "trip_id": "6_17711112",
+      "trip_id": "6_17739294",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -59167,7 +59167,7 @@
       ]
     },
     {
-      "trip_id": "6_17711113",
+      "trip_id": "6_17739295",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -59535,7 +59535,7 @@
       ]
     },
     {
-      "trip_id": "6_17711114",
+      "trip_id": "6_17739296",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -59894,7 +59894,7 @@
       ]
     },
     {
-      "trip_id": "6_17711115",
+      "trip_id": "6_17739297",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -60262,7 +60262,7 @@
       ]
     },
     {
-      "trip_id": "6_17711116",
+      "trip_id": "6_17739298",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -60621,7 +60621,7 @@
       ]
     },
     {
-      "trip_id": "6_17711117",
+      "trip_id": "6_17739299",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -60989,7 +60989,7 @@
       ]
     },
     {
-      "trip_id": "6_17711118",
+      "trip_id": "6_17739300",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -61348,7 +61348,7 @@
       ]
     },
     {
-      "trip_id": "6_17711119",
+      "trip_id": "6_17739301",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -61716,7 +61716,7 @@
       ]
     },
     {
-      "trip_id": "6_17711120",
+      "trip_id": "6_17739302",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -62075,7 +62075,7 @@
       ]
     },
     {
-      "trip_id": "6_17711121",
+      "trip_id": "6_17739303",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -62443,7 +62443,7 @@
       ]
     },
     {
-      "trip_id": "6_17711122",
+      "trip_id": "6_17739304",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -62802,7 +62802,7 @@
       ]
     },
     {
-      "trip_id": "6_17711123",
+      "trip_id": "6_17739305",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -63170,7 +63170,7 @@
       ]
     },
     {
-      "trip_id": "6_17711124",
+      "trip_id": "6_17739306",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -63286,7 +63286,7 @@
       ]
     },
     {
-      "trip_id": "6_17711125",
+      "trip_id": "6_17739307",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -63627,7 +63627,7 @@
       ]
     },
     {
-      "trip_id": "6_17711126",
+      "trip_id": "6_17739308",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -63995,7 +63995,7 @@
       ]
     },
     {
-      "trip_id": "6_17711127",
+      "trip_id": "6_17739309",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -64354,7 +64354,7 @@
       ]
     },
     {
-      "trip_id": "6_17711128",
+      "trip_id": "6_17739310",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -64722,7 +64722,7 @@
       ]
     },
     {
-      "trip_id": "6_17711129",
+      "trip_id": "6_17739311",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -64838,7 +64838,7 @@
       ]
     },
     {
-      "trip_id": "6_17711130",
+      "trip_id": "6_17739312",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -65179,7 +65179,7 @@
       ]
     },
     {
-      "trip_id": "6_17711131",
+      "trip_id": "6_17739313",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -65547,7 +65547,7 @@
       ]
     },
     {
-      "trip_id": "6_17711132",
+      "trip_id": "6_17739314",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -65906,7 +65906,7 @@
       ]
     },
     {
-      "trip_id": "6_17711133",
+      "trip_id": "6_17739315",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -66256,7 +66256,7 @@
       ]
     },
     {
-      "trip_id": "6_17711134",
+      "trip_id": "6_17739316",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -66381,7 +66381,7 @@
       ]
     },
     {
-      "trip_id": "6_17711135",
+      "trip_id": "6_17739317",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -66740,7 +66740,7 @@
       ]
     },
     {
-      "trip_id": "6_17711136",
+      "trip_id": "6_17739318",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -67108,7 +67108,7 @@
       ]
     },
     {
-      "trip_id": "6_17711137",
+      "trip_id": "6_17739319",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -67467,7 +67467,7 @@
       ]
     },
     {
-      "trip_id": "6_17711138",
+      "trip_id": "6_17739320",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -67835,7 +67835,7 @@
       ]
     },
     {
-      "trip_id": "6_17711139",
+      "trip_id": "6_17739321",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -68194,7 +68194,7 @@
       ]
     },
     {
-      "trip_id": "6_17711140",
+      "trip_id": "6_17739322",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -68562,7 +68562,7 @@
       ]
     },
     {
-      "trip_id": "6_17711141",
+      "trip_id": "6_17739323",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -68921,7 +68921,7 @@
       ]
     },
     {
-      "trip_id": "6_17711142",
+      "trip_id": "6_17739324",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -69289,7 +69289,7 @@
       ]
     },
     {
-      "trip_id": "6_17711143",
+      "trip_id": "6_17739325",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -69648,7 +69648,7 @@
       ]
     },
     {
-      "trip_id": "6_17711144",
+      "trip_id": "6_17739326",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -70016,7 +70016,7 @@
       ]
     },
     {
-      "trip_id": "6_17711145",
+      "trip_id": "6_17739327",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -70375,7 +70375,7 @@
       ]
     },
     {
-      "trip_id": "6_17711146",
+      "trip_id": "6_17739328",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -70725,7 +70725,7 @@
       ]
     },
     {
-      "trip_id": "6_17711147",
+      "trip_id": "6_17739329",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -70850,7 +70850,7 @@
       ]
     },
     {
-      "trip_id": "6_17711148",
+      "trip_id": "6_17739330",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -71209,7 +71209,7 @@
       ]
     },
     {
-      "trip_id": "6_17711149",
+      "trip_id": "6_17739331",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -71577,7 +71577,7 @@
       ]
     },
     {
-      "trip_id": "6_17711150",
+      "trip_id": "6_17739332",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -71936,7 +71936,7 @@
       ]
     },
     {
-      "trip_id": "6_17711151",
+      "trip_id": "6_17739333",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -72304,7 +72304,7 @@
       ]
     },
     {
-      "trip_id": "6_17711152",
+      "trip_id": "6_17739334",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -72663,7 +72663,7 @@
       ]
     },
     {
-      "trip_id": "6_17711153",
+      "trip_id": "6_17739335",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -73031,7 +73031,7 @@
       ]
     },
     {
-      "trip_id": "6_17711154",
+      "trip_id": "6_17739336",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -73390,7 +73390,7 @@
       ]
     },
     {
-      "trip_id": "6_17711155",
+      "trip_id": "6_17739337",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -73758,7 +73758,7 @@
       ]
     },
     {
-      "trip_id": "6_17711156",
+      "trip_id": "6_17739338",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -74117,7 +74117,7 @@
       ]
     },
     {
-      "trip_id": "6_17711157",
+      "trip_id": "6_17739339",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -74485,7 +74485,7 @@
       ]
     },
     {
-      "trip_id": "6_17711158",
+      "trip_id": "6_17739340",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -74844,7 +74844,7 @@
       ]
     },
     {
-      "trip_id": "6_17711159",
+      "trip_id": "6_17739341",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -75194,7 +75194,7 @@
       ]
     },
     {
-      "trip_id": "6_17711160",
+      "trip_id": "6_17739342",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -75319,7 +75319,7 @@
       ]
     },
     {
-      "trip_id": "6_17711161",
+      "trip_id": "6_17739343",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -75678,7 +75678,7 @@
       ]
     },
     {
-      "trip_id": "6_17711162",
+      "trip_id": "6_17739344",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -76046,7 +76046,7 @@
       ]
     },
     {
-      "trip_id": "6_17711163",
+      "trip_id": "6_17739345",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -76162,7 +76162,7 @@
       ]
     },
     {
-      "trip_id": "6_17711164",
+      "trip_id": "6_17739346",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -76503,7 +76503,7 @@
       ]
     },
     {
-      "trip_id": "6_17711165",
+      "trip_id": "6_17739347",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -76871,7 +76871,7 @@
       ]
     },
     {
-      "trip_id": "6_17711166",
+      "trip_id": "6_17739348",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -77230,7 +77230,7 @@
       ]
     },
     {
-      "trip_id": "6_17711167",
+      "trip_id": "6_17739349",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -77598,7 +77598,7 @@
       ]
     },
     {
-      "trip_id": "6_17711168",
+      "trip_id": "6_17739350",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -77714,7 +77714,7 @@
       ]
     },
     {
-      "trip_id": "6_17711169",
+      "trip_id": "6_17739351",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -78055,7 +78055,7 @@
       ]
     },
     {
-      "trip_id": "6_17711170",
+      "trip_id": "6_17739352",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -78423,7 +78423,7 @@
       ]
     },
     {
-      "trip_id": "6_17711171",
+      "trip_id": "6_17739353",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -78782,7 +78782,7 @@
       ]
     },
     {
-      "trip_id": "6_17711172",
+      "trip_id": "6_17739354",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -79150,7 +79150,7 @@
       ]
     },
     {
-      "trip_id": "6_17711173",
+      "trip_id": "6_17739355",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -79509,7 +79509,7 @@
       ]
     },
     {
-      "trip_id": "6_17711174",
+      "trip_id": "6_17739356",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -79877,7 +79877,7 @@
       ]
     },
     {
-      "trip_id": "6_17711175",
+      "trip_id": "6_17739357",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -80236,7 +80236,7 @@
       ]
     },
     {
-      "trip_id": "6_17711176",
+      "trip_id": "6_17739358",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -80604,7 +80604,7 @@
       ]
     },
     {
-      "trip_id": "6_17711177",
+      "trip_id": "6_17739359",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -80963,7 +80963,7 @@
       ]
     },
     {
-      "trip_id": "6_17711178",
+      "trip_id": "6_17739360",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -81331,7 +81331,7 @@
       ]
     },
     {
-      "trip_id": "6_17711179",
+      "trip_id": "6_17739361",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -81690,7 +81690,7 @@
       ]
     },
     {
-      "trip_id": "6_17711180",
+      "trip_id": "6_17739362",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -82058,7 +82058,7 @@
       ]
     },
     {
-      "trip_id": "6_17711181",
+      "trip_id": "6_17739363",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -82417,7 +82417,7 @@
       ]
     },
     {
-      "trip_id": "6_17711182",
+      "trip_id": "6_17739364",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -82767,7 +82767,7 @@
       ]
     },
     {
-      "trip_id": "6_17711183",
+      "trip_id": "6_17739365",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -83108,7 +83108,7 @@
       ]
     },
     {
-      "trip_id": "6_17711184",
+      "trip_id": "6_17739366",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -83476,7 +83476,7 @@
       ]
     },
     {
-      "trip_id": "6_17711185",
+      "trip_id": "6_17739367",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -83835,7 +83835,7 @@
       ]
     },
     {
-      "trip_id": "6_17711186",
+      "trip_id": "6_17739368",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -84203,7 +84203,7 @@
       ]
     },
     {
-      "trip_id": "6_17711187",
+      "trip_id": "6_17739369",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -84562,7 +84562,7 @@
       ]
     },
     {
-      "trip_id": "6_17711188",
+      "trip_id": "6_17739370",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -84930,7 +84930,7 @@
       ]
     },
     {
-      "trip_id": "6_17711189",
+      "trip_id": "6_17739371",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -85289,7 +85289,7 @@
       ]
     },
     {
-      "trip_id": "6_17711190",
+      "trip_id": "6_17739372",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -85657,7 +85657,7 @@
       ]
     },
     {
-      "trip_id": "6_17711191",
+      "trip_id": "6_17739373",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -86016,7 +86016,7 @@
       ]
     },
     {
-      "trip_id": "6_17711192",
+      "trip_id": "6_17739374",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -86384,7 +86384,7 @@
       ]
     },
     {
-      "trip_id": "6_17711193",
+      "trip_id": "6_17739375",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -86743,7 +86743,7 @@
       ]
     },
     {
-      "trip_id": "6_17711194",
+      "trip_id": "6_17739376",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -87111,7 +87111,7 @@
       ]
     },
     {
-      "trip_id": "6_17711195",
+      "trip_id": "6_17739377",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -87470,7 +87470,7 @@
       ]
     },
     {
-      "trip_id": "6_17711196",
+      "trip_id": "6_17739378",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -87838,7 +87838,7 @@
       ]
     },
     {
-      "trip_id": "6_17711197",
+      "trip_id": "6_17739379",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -87954,7 +87954,7 @@
       ]
     },
     {
-      "trip_id": "6_17711198",
+      "trip_id": "6_17739380",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -88079,7 +88079,7 @@
       ]
     },
     {
-      "trip_id": "6_17711199",
+      "trip_id": "6_17739381",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -88438,7 +88438,7 @@
       ]
     },
     {
-      "trip_id": "6_17711200",
+      "trip_id": "6_17739382",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -88806,7 +88806,7 @@
       ]
     },
     {
-      "trip_id": "6_17711201",
+      "trip_id": "6_17739383",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -89165,7 +89165,7 @@
       ]
     },
     {
-      "trip_id": "6_17711202",
+      "trip_id": "6_17739384",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -89533,7 +89533,7 @@
       ]
     },
     {
-      "trip_id": "6_17711203",
+      "trip_id": "6_17739385",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -89892,7 +89892,7 @@
       ]
     },
     {
-      "trip_id": "6_17711204",
+      "trip_id": "6_17739386",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -90260,7 +90260,7 @@
       ]
     },
     {
-      "trip_id": "6_17711205",
+      "trip_id": "6_17739387",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -90619,7 +90619,7 @@
       ]
     },
     {
-      "trip_id": "6_17711206",
+      "trip_id": "6_17739388",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -90987,7 +90987,7 @@
       ]
     },
     {
-      "trip_id": "6_17711207",
+      "trip_id": "6_17739389",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -91103,7 +91103,7 @@
       ]
     },
     {
-      "trip_id": "6_17711208",
+      "trip_id": "6_17739390",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -91228,7 +91228,7 @@
       ]
     },
     {
-      "trip_id": "6_17711209",
+      "trip_id": "6_17739391",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -91587,7 +91587,7 @@
       ]
     },
     {
-      "trip_id": "6_17711210",
+      "trip_id": "6_17739392",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -91955,7 +91955,7 @@
       ]
     },
     {
-      "trip_id": "6_17711211",
+      "trip_id": "6_17739393",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -92314,7 +92314,7 @@
       ]
     },
     {
-      "trip_id": "6_17711212",
+      "trip_id": "6_17739394",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -92664,7 +92664,7 @@
       ]
     },
     {
-      "trip_id": "6_17711213",
+      "trip_id": "6_17739395",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -93005,7 +93005,7 @@
       ]
     },
     {
-      "trip_id": "6_17711214",
+      "trip_id": "6_17739396",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -93373,7 +93373,7 @@
       ]
     },
     {
-      "trip_id": "6_17711215",
+      "trip_id": "6_17739397",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -93732,7 +93732,7 @@
       ]
     },
     {
-      "trip_id": "6_17711216",
+      "trip_id": "6_17739398",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -94100,7 +94100,7 @@
       ]
     },
     {
-      "trip_id": "6_17711217",
+      "trip_id": "6_17739399",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -94459,7 +94459,7 @@
       ]
     },
     {
-      "trip_id": "6_17711218",
+      "trip_id": "6_17739400",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -94827,7 +94827,7 @@
       ]
     },
     {
-      "trip_id": "6_17711219",
+      "trip_id": "6_17739401",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -94943,7 +94943,7 @@
       ]
     },
     {
-      "trip_id": "6_17711220",
+      "trip_id": "6_17739402",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -95284,7 +95284,7 @@
       ]
     },
     {
-      "trip_id": "6_17711221",
+      "trip_id": "6_17739403",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -95652,7 +95652,7 @@
       ]
     },
     {
-      "trip_id": "6_17711222",
+      "trip_id": "6_17739404",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -96011,7 +96011,7 @@
       ]
     },
     {
-      "trip_id": "6_17711223",
+      "trip_id": "6_17739405",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -96379,7 +96379,7 @@
       ]
     },
     {
-      "trip_id": "6_17711224",
+      "trip_id": "6_17739406",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -96738,7 +96738,7 @@
       ]
     },
     {
-      "trip_id": "6_17711225",
+      "trip_id": "6_17739407",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -97106,7 +97106,7 @@
       ]
     },
     {
-      "trip_id": "6_17711226",
+      "trip_id": "6_17739408",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -97465,7 +97465,7 @@
       ]
     },
     {
-      "trip_id": "6_17711227",
+      "trip_id": "6_17739409",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -97833,7 +97833,7 @@
       ]
     },
     {
-      "trip_id": "6_17711228",
+      "trip_id": "6_17739410",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -98192,7 +98192,7 @@
       ]
     },
     {
-      "trip_id": "6_17711229",
+      "trip_id": "6_17739411",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -98542,7 +98542,7 @@
       ]
     },
     {
-      "trip_id": "6_17711230",
+      "trip_id": "6_17739412",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -98883,7 +98883,7 @@
       ]
     },
     {
-      "trip_id": "6_17711231",
+      "trip_id": "6_17739413",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -99251,7 +99251,7 @@
       ]
     },
     {
-      "trip_id": "6_17711232",
+      "trip_id": "6_17739414",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -99610,7 +99610,7 @@
       ]
     },
     {
-      "trip_id": "6_17711233",
+      "trip_id": "6_17739415",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -99978,7 +99978,7 @@
       ]
     },
     {
-      "trip_id": "6_17711234",
+      "trip_id": "6_17739416",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -100337,7 +100337,7 @@
       ]
     },
     {
-      "trip_id": "6_17711235",
+      "trip_id": "6_17739417",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -100705,7 +100705,7 @@
       ]
     },
     {
-      "trip_id": "6_17711236",
+      "trip_id": "6_17739418",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -101064,7 +101064,7 @@
       ]
     },
     {
-      "trip_id": "6_17711237",
+      "trip_id": "6_17739419",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -101432,7 +101432,7 @@
       ]
     },
     {
-      "trip_id": "6_17711238",
+      "trip_id": "6_17739420",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -101548,7 +101548,7 @@
       ]
     },
     {
-      "trip_id": "6_17711239",
+      "trip_id": "6_17739421",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -101889,7 +101889,7 @@
       ]
     },
     {
-      "trip_id": "6_17711240",
+      "trip_id": "6_17739422",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -102257,7 +102257,7 @@
       ]
     },
     {
-      "trip_id": "6_17711241",
+      "trip_id": "6_17739423",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "6",
@@ -102616,7 +102616,7 @@
       ]
     },
     {
-      "trip_id": "6_17711242",
+      "trip_id": "6_17739424",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "6",
@@ -102984,7 +102984,7 @@
       ]
     },
     {
-      "trip_id": "6_17711243",
+      "trip_id": "6_17739425",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -103100,7 +103100,7 @@
       ]
     },
     {
-      "trip_id": "8_17717931",
+      "trip_id": "8_17746116",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -103441,7 +103441,7 @@
       ]
     },
     {
-      "trip_id": "8_17717932",
+      "trip_id": "8_17746117",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -103809,7 +103809,7 @@
       ]
     },
     {
-      "trip_id": "8_17717933",
+      "trip_id": "8_17746118",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -104168,7 +104168,7 @@
       ]
     },
     {
-      "trip_id": "8_17717934",
+      "trip_id": "8_17746119",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -104518,7 +104518,7 @@
       ]
     },
     {
-      "trip_id": "8_17717935",
+      "trip_id": "8_17746120",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -104643,7 +104643,7 @@
       ]
     },
     {
-      "trip_id": "8_17717936",
+      "trip_id": "8_17746121",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -105002,7 +105002,7 @@
       ]
     },
     {
-      "trip_id": "8_17717937",
+      "trip_id": "8_17746122",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -105370,7 +105370,7 @@
       ]
     },
     {
-      "trip_id": "8_17717938",
+      "trip_id": "8_17746123",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -105729,7 +105729,7 @@
       ]
     },
     {
-      "trip_id": "8_17717939",
+      "trip_id": "8_17746124",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -106097,7 +106097,7 @@
       ]
     },
     {
-      "trip_id": "8_17717940",
+      "trip_id": "8_17746125",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -106456,7 +106456,7 @@
       ]
     },
     {
-      "trip_id": "8_17717941",
+      "trip_id": "8_17746126",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -106824,7 +106824,7 @@
       ]
     },
     {
-      "trip_id": "8_17717942",
+      "trip_id": "8_17746127",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -107183,7 +107183,7 @@
       ]
     },
     {
-      "trip_id": "8_17717943",
+      "trip_id": "8_17746128",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -107551,7 +107551,7 @@
       ]
     },
     {
-      "trip_id": "8_17717944",
+      "trip_id": "8_17746129",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -107910,7 +107910,7 @@
       ]
     },
     {
-      "trip_id": "8_17717945",
+      "trip_id": "8_17746130",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -108278,7 +108278,7 @@
       ]
     },
     {
-      "trip_id": "8_17717946",
+      "trip_id": "8_17746131",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -108637,7 +108637,7 @@
       ]
     },
     {
-      "trip_id": "8_17717947",
+      "trip_id": "8_17746132",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -109005,7 +109005,7 @@
       ]
     },
     {
-      "trip_id": "8_17717948",
+      "trip_id": "8_17746133",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -109364,7 +109364,7 @@
       ]
     },
     {
-      "trip_id": "8_17717949",
+      "trip_id": "8_17746134",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -109732,7 +109732,7 @@
       ]
     },
     {
-      "trip_id": "8_17717950",
+      "trip_id": "8_17746135",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -109848,7 +109848,7 @@
       ]
     },
     {
-      "trip_id": "8_17717951",
+      "trip_id": "8_17746136",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -110189,7 +110189,7 @@
       ]
     },
     {
-      "trip_id": "8_17717952",
+      "trip_id": "8_17746137",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -110557,7 +110557,7 @@
       ]
     },
     {
-      "trip_id": "8_17717953",
+      "trip_id": "8_17746138",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -110916,7 +110916,7 @@
       ]
     },
     {
-      "trip_id": "8_17717954",
+      "trip_id": "8_17746139",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -111284,7 +111284,7 @@
       ]
     },
     {
-      "trip_id": "8_17717955",
+      "trip_id": "8_17746140",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -111400,7 +111400,7 @@
       ]
     },
     {
-      "trip_id": "8_17717956",
+      "trip_id": "8_17746141",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -111741,7 +111741,7 @@
       ]
     },
     {
-      "trip_id": "8_17717957",
+      "trip_id": "8_17746142",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -112109,7 +112109,7 @@
       ]
     },
     {
-      "trip_id": "8_17717958",
+      "trip_id": "8_17746143",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -112468,7 +112468,7 @@
       ]
     },
     {
-      "trip_id": "8_17717959",
+      "trip_id": "8_17746144",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -112818,7 +112818,7 @@
       ]
     },
     {
-      "trip_id": "8_17717960",
+      "trip_id": "8_17746145",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -112943,7 +112943,7 @@
       ]
     },
     {
-      "trip_id": "8_17717961",
+      "trip_id": "8_17746146",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -113302,7 +113302,7 @@
       ]
     },
     {
-      "trip_id": "8_17717962",
+      "trip_id": "8_17746147",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -113670,7 +113670,7 @@
       ]
     },
     {
-      "trip_id": "8_17717963",
+      "trip_id": "8_17746148",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -114029,7 +114029,7 @@
       ]
     },
     {
-      "trip_id": "8_17717964",
+      "trip_id": "8_17746149",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -114397,7 +114397,7 @@
       ]
     },
     {
-      "trip_id": "8_17717965",
+      "trip_id": "8_17746150",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -114756,7 +114756,7 @@
       ]
     },
     {
-      "trip_id": "8_17717966",
+      "trip_id": "8_17746151",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -115124,7 +115124,7 @@
       ]
     },
     {
-      "trip_id": "8_17717967",
+      "trip_id": "8_17746152",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -115483,7 +115483,7 @@
       ]
     },
     {
-      "trip_id": "8_17717968",
+      "trip_id": "8_17746153",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -115851,7 +115851,7 @@
       ]
     },
     {
-      "trip_id": "8_17717969",
+      "trip_id": "8_17746154",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -116210,7 +116210,7 @@
       ]
     },
     {
-      "trip_id": "8_17717970",
+      "trip_id": "8_17746155",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -116578,7 +116578,7 @@
       ]
     },
     {
-      "trip_id": "8_17717971",
+      "trip_id": "8_17746156",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -116937,7 +116937,7 @@
       ]
     },
     {
-      "trip_id": "8_17717972",
+      "trip_id": "8_17746157",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -117287,7 +117287,7 @@
       ]
     },
     {
-      "trip_id": "8_17717973",
+      "trip_id": "8_17746158",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -117412,7 +117412,7 @@
       ]
     },
     {
-      "trip_id": "8_17717974",
+      "trip_id": "8_17746159",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -117771,7 +117771,7 @@
       ]
     },
     {
-      "trip_id": "8_17717975",
+      "trip_id": "8_17746160",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -118139,7 +118139,7 @@
       ]
     },
     {
-      "trip_id": "8_17717976",
+      "trip_id": "8_17746161",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -118498,7 +118498,7 @@
       ]
     },
     {
-      "trip_id": "8_17717977",
+      "trip_id": "8_17746162",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -118866,7 +118866,7 @@
       ]
     },
     {
-      "trip_id": "8_17717978",
+      "trip_id": "8_17746163",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -119225,7 +119225,7 @@
       ]
     },
     {
-      "trip_id": "8_17717979",
+      "trip_id": "8_17746164",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -119593,7 +119593,7 @@
       ]
     },
     {
-      "trip_id": "8_17717980",
+      "trip_id": "8_17746165",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -119952,7 +119952,7 @@
       ]
     },
     {
-      "trip_id": "8_17717981",
+      "trip_id": "8_17746166",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -120320,7 +120320,7 @@
       ]
     },
     {
-      "trip_id": "8_17717982",
+      "trip_id": "8_17746167",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -120679,7 +120679,7 @@
       ]
     },
     {
-      "trip_id": "8_17717983",
+      "trip_id": "8_17746168",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -121047,7 +121047,7 @@
       ]
     },
     {
-      "trip_id": "8_17717984",
+      "trip_id": "8_17746169",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -121406,7 +121406,7 @@
       ]
     },
     {
-      "trip_id": "8_17717985",
+      "trip_id": "8_17746170",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -121756,7 +121756,7 @@
       ]
     },
     {
-      "trip_id": "8_17717986",
+      "trip_id": "8_17746171",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -121881,7 +121881,7 @@
       ]
     },
     {
-      "trip_id": "8_17717987",
+      "trip_id": "8_17746172",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -122240,7 +122240,7 @@
       ]
     },
     {
-      "trip_id": "8_17717988",
+      "trip_id": "8_17746173",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -122608,7 +122608,7 @@
       ]
     },
     {
-      "trip_id": "8_17717989",
+      "trip_id": "8_17746174",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -122724,7 +122724,7 @@
       ]
     },
     {
-      "trip_id": "8_17717990",
+      "trip_id": "8_17746175",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -123065,7 +123065,7 @@
       ]
     },
     {
-      "trip_id": "8_17717991",
+      "trip_id": "8_17746176",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -123433,7 +123433,7 @@
       ]
     },
     {
-      "trip_id": "8_17717992",
+      "trip_id": "8_17746177",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -123792,7 +123792,7 @@
       ]
     },
     {
-      "trip_id": "8_17717993",
+      "trip_id": "8_17746178",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -124160,7 +124160,7 @@
       ]
     },
     {
-      "trip_id": "8_17717994",
+      "trip_id": "8_17746179",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -124276,7 +124276,7 @@
       ]
     },
     {
-      "trip_id": "8_17717995",
+      "trip_id": "8_17746180",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -124617,7 +124617,7 @@
       ]
     },
     {
-      "trip_id": "8_17717996",
+      "trip_id": "8_17746181",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -124985,7 +124985,7 @@
       ]
     },
     {
-      "trip_id": "8_17717997",
+      "trip_id": "8_17746182",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -125344,7 +125344,7 @@
       ]
     },
     {
-      "trip_id": "8_17717998",
+      "trip_id": "8_17746183",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -125712,7 +125712,7 @@
       ]
     },
     {
-      "trip_id": "8_17717999",
+      "trip_id": "8_17746184",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -126071,7 +126071,7 @@
       ]
     },
     {
-      "trip_id": "8_17718000",
+      "trip_id": "8_17746185",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -126439,7 +126439,7 @@
       ]
     },
     {
-      "trip_id": "8_17718001",
+      "trip_id": "8_17746186",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -126798,7 +126798,7 @@
       ]
     },
     {
-      "trip_id": "8_17718002",
+      "trip_id": "8_17746187",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -127166,7 +127166,7 @@
       ]
     },
     {
-      "trip_id": "8_17718003",
+      "trip_id": "8_17746188",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -127525,7 +127525,7 @@
       ]
     },
     {
-      "trip_id": "8_17718004",
+      "trip_id": "8_17746189",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -127893,7 +127893,7 @@
       ]
     },
     {
-      "trip_id": "8_17718005",
+      "trip_id": "8_17746190",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -128252,7 +128252,7 @@
       ]
     },
     {
-      "trip_id": "8_17718006",
+      "trip_id": "8_17746191",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -128620,7 +128620,7 @@
       ]
     },
     {
-      "trip_id": "8_17718007",
+      "trip_id": "8_17746192",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -128979,7 +128979,7 @@
       ]
     },
     {
-      "trip_id": "8_17718008",
+      "trip_id": "8_17746193",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -129329,7 +129329,7 @@
       ]
     },
     {
-      "trip_id": "8_17718009",
+      "trip_id": "8_17746194",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -129670,7 +129670,7 @@
       ]
     },
     {
-      "trip_id": "8_17718010",
+      "trip_id": "8_17746195",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -130038,7 +130038,7 @@
       ]
     },
     {
-      "trip_id": "8_17718011",
+      "trip_id": "8_17746196",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -130397,7 +130397,7 @@
       ]
     },
     {
-      "trip_id": "8_17718012",
+      "trip_id": "8_17746197",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -130765,7 +130765,7 @@
       ]
     },
     {
-      "trip_id": "8_17718013",
+      "trip_id": "8_17746198",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -131124,7 +131124,7 @@
       ]
     },
     {
-      "trip_id": "8_17718014",
+      "trip_id": "8_17746199",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -131492,7 +131492,7 @@
       ]
     },
     {
-      "trip_id": "8_17718015",
+      "trip_id": "8_17746200",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -131851,7 +131851,7 @@
       ]
     },
     {
-      "trip_id": "8_17718016",
+      "trip_id": "8_17746201",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -132219,7 +132219,7 @@
       ]
     },
     {
-      "trip_id": "8_17718017",
+      "trip_id": "8_17746202",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -132578,7 +132578,7 @@
       ]
     },
     {
-      "trip_id": "8_17718018",
+      "trip_id": "8_17746203",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -132946,7 +132946,7 @@
       ]
     },
     {
-      "trip_id": "8_17718019",
+      "trip_id": "8_17746204",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -133305,7 +133305,7 @@
       ]
     },
     {
-      "trip_id": "8_17718020",
+      "trip_id": "8_17746205",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -133673,7 +133673,7 @@
       ]
     },
     {
-      "trip_id": "8_17718021",
+      "trip_id": "8_17746206",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -134032,7 +134032,7 @@
       ]
     },
     {
-      "trip_id": "8_17718022",
+      "trip_id": "8_17746207",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -134400,7 +134400,7 @@
       ]
     },
     {
-      "trip_id": "8_17718023",
+      "trip_id": "8_17746208",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -134516,7 +134516,7 @@
       ]
     },
     {
-      "trip_id": "8_17718024",
+      "trip_id": "8_17746209",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -134641,7 +134641,7 @@
       ]
     },
     {
-      "trip_id": "8_17718025",
+      "trip_id": "8_17746210",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -135000,7 +135000,7 @@
       ]
     },
     {
-      "trip_id": "8_17718026",
+      "trip_id": "8_17746211",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -135368,7 +135368,7 @@
       ]
     },
     {
-      "trip_id": "8_17718027",
+      "trip_id": "8_17746212",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -135727,7 +135727,7 @@
       ]
     },
     {
-      "trip_id": "8_17718028",
+      "trip_id": "8_17746213",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -136095,7 +136095,7 @@
       ]
     },
     {
-      "trip_id": "8_17718029",
+      "trip_id": "8_17746214",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -136454,7 +136454,7 @@
       ]
     },
     {
-      "trip_id": "8_17718030",
+      "trip_id": "8_17746215",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -136822,7 +136822,7 @@
       ]
     },
     {
-      "trip_id": "8_17718031",
+      "trip_id": "8_17746216",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -137181,7 +137181,7 @@
       ]
     },
     {
-      "trip_id": "8_17718032",
+      "trip_id": "8_17746217",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -137549,7 +137549,7 @@
       ]
     },
     {
-      "trip_id": "8_17718033",
+      "trip_id": "8_17746218",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -137665,7 +137665,7 @@
       ]
     },
     {
-      "trip_id": "8_17718034",
+      "trip_id": "8_17746219",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -137790,7 +137790,7 @@
       ]
     },
     {
-      "trip_id": "8_17718035",
+      "trip_id": "8_17746220",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -138149,7 +138149,7 @@
       ]
     },
     {
-      "trip_id": "8_17718036",
+      "trip_id": "8_17746221",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -138517,7 +138517,7 @@
       ]
     },
     {
-      "trip_id": "8_17718037",
+      "trip_id": "8_17746222",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -138876,7 +138876,7 @@
       ]
     },
     {
-      "trip_id": "8_17718038",
+      "trip_id": "8_17746223",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -139226,7 +139226,7 @@
       ]
     },
     {
-      "trip_id": "8_17718039",
+      "trip_id": "8_17746224",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -139567,7 +139567,7 @@
       ]
     },
     {
-      "trip_id": "8_17718040",
+      "trip_id": "8_17746225",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -139935,7 +139935,7 @@
       ]
     },
     {
-      "trip_id": "8_17718041",
+      "trip_id": "8_17746226",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -140294,7 +140294,7 @@
       ]
     },
     {
-      "trip_id": "8_17718042",
+      "trip_id": "8_17746227",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -140662,7 +140662,7 @@
       ]
     },
     {
-      "trip_id": "8_17718043",
+      "trip_id": "8_17746228",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -141021,7 +141021,7 @@
       ]
     },
     {
-      "trip_id": "8_17718044",
+      "trip_id": "8_17746229",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -141389,7 +141389,7 @@
       ]
     },
     {
-      "trip_id": "8_17718045",
+      "trip_id": "8_17746230",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -141505,7 +141505,7 @@
       ]
     },
     {
-      "trip_id": "8_17718046",
+      "trip_id": "8_17746231",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -141846,7 +141846,7 @@
       ]
     },
     {
-      "trip_id": "8_17718047",
+      "trip_id": "8_17746232",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -142214,7 +142214,7 @@
       ]
     },
     {
-      "trip_id": "8_17718048",
+      "trip_id": "8_17746233",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -142573,7 +142573,7 @@
       ]
     },
     {
-      "trip_id": "8_17718049",
+      "trip_id": "8_17746234",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -142941,7 +142941,7 @@
       ]
     },
     {
-      "trip_id": "8_17718050",
+      "trip_id": "8_17746235",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -143300,7 +143300,7 @@
       ]
     },
     {
-      "trip_id": "8_17718051",
+      "trip_id": "8_17746236",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -143668,7 +143668,7 @@
       ]
     },
     {
-      "trip_id": "8_17718052",
+      "trip_id": "8_17746237",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -144027,7 +144027,7 @@
       ]
     },
     {
-      "trip_id": "8_17718053",
+      "trip_id": "8_17746238",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -144395,7 +144395,7 @@
       ]
     },
     {
-      "trip_id": "8_17718054",
+      "trip_id": "8_17746239",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -144754,7 +144754,7 @@
       ]
     },
     {
-      "trip_id": "8_17718055",
+      "trip_id": "8_17746240",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -145104,7 +145104,7 @@
       ]
     },
     {
-      "trip_id": "8_17718056",
+      "trip_id": "8_17746241",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -145445,7 +145445,7 @@
       ]
     },
     {
-      "trip_id": "8_17718057",
+      "trip_id": "8_17746242",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -145813,7 +145813,7 @@
       ]
     },
     {
-      "trip_id": "8_17718058",
+      "trip_id": "8_17746243",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -146172,7 +146172,7 @@
       ]
     },
     {
-      "trip_id": "8_17718059",
+      "trip_id": "8_17746244",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -146540,7 +146540,7 @@
       ]
     },
     {
-      "trip_id": "8_17718060",
+      "trip_id": "8_17746245",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -146899,7 +146899,7 @@
       ]
     },
     {
-      "trip_id": "8_17718061",
+      "trip_id": "8_17746246",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -147267,7 +147267,7 @@
       ]
     },
     {
-      "trip_id": "8_17718062",
+      "trip_id": "8_17746247",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -147626,7 +147626,7 @@
       ]
     },
     {
-      "trip_id": "8_17718063",
+      "trip_id": "8_17746248",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -147994,7 +147994,7 @@
       ]
     },
     {
-      "trip_id": "8_17718064",
+      "trip_id": "8_17746249",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -148110,7 +148110,7 @@
       ]
     },
     {
-      "trip_id": "8_17718065",
+      "trip_id": "8_17746250",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -148451,7 +148451,7 @@
       ]
     },
     {
-      "trip_id": "8_17718066",
+      "trip_id": "8_17746251",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -148819,7 +148819,7 @@
       ]
     },
     {
-      "trip_id": "8_17718067",
+      "trip_id": "8_17746252",
       "direction_id": "1",
       "headsign": "PORT LOTNICZY",
       "service_id": "8",
@@ -149178,7 +149178,7 @@
       ]
     },
     {
-      "trip_id": "8_17718068",
+      "trip_id": "8_17746253",
       "direction_id": "0",
       "headsign": "POŚWIĘCKA (Ośrodek Zdrowia)",
       "service_id": "8",
@@ -149546,7 +149546,7 @@
       ]
     },
     {
-      "trip_id": "8_17718069",
+      "trip_id": "8_17746254",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

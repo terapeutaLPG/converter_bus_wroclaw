@@ -2,7 +2,7 @@
   "line": "A",
   "trips": [
     {
-      "trip_id": "3_17700576",
+      "trip_id": "3_17728752",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -316,7 +316,7 @@
       ]
     },
     {
-      "trip_id": "3_17700577",
+      "trip_id": "3_17728753",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -621,7 +621,7 @@
       ]
     },
     {
-      "trip_id": "3_17700580",
+      "trip_id": "3_17728756",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -935,7 +935,7 @@
       ]
     },
     {
-      "trip_id": "3_17700581",
+      "trip_id": "3_17728757",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -1240,7 +1240,7 @@
       ]
     },
     {
-      "trip_id": "3_17700584",
+      "trip_id": "3_17728760",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -1554,7 +1554,7 @@
       ]
     },
     {
-      "trip_id": "3_17700585",
+      "trip_id": "3_17728761",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -1859,7 +1859,7 @@
       ]
     },
     {
-      "trip_id": "3_17700588",
+      "trip_id": "3_17728764",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -2173,7 +2173,7 @@
       ]
     },
     {
-      "trip_id": "3_17700589",
+      "trip_id": "3_17728765",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -2478,7 +2478,7 @@
       ]
     },
     {
-      "trip_id": "3_17700600",
+      "trip_id": "3_17728776",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -2792,7 +2792,7 @@
       ]
     },
     {
-      "trip_id": "3_17700601",
+      "trip_id": "3_17728777",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -3097,7 +3097,7 @@
       ]
     },
     {
-      "trip_id": "3_17700604",
+      "trip_id": "3_17728780",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -3411,7 +3411,7 @@
       ]
     },
     {
-      "trip_id": "3_17700605",
+      "trip_id": "3_17728781",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -3716,7 +3716,7 @@
       ]
     },
     {
-      "trip_id": "3_17700608",
+      "trip_id": "3_17728784",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -4030,7 +4030,7 @@
       ]
     },
     {
-      "trip_id": "3_17700609",
+      "trip_id": "3_17728785",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -4335,7 +4335,7 @@
       ]
     },
     {
-      "trip_id": "3_17700612",
+      "trip_id": "3_17728788",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -4649,7 +4649,7 @@
       ]
     },
     {
-      "trip_id": "3_17700613",
+      "trip_id": "3_17728789",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -4954,7 +4954,7 @@
       ]
     },
     {
-      "trip_id": "3_17700622",
+      "trip_id": "3_17728798",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -5268,7 +5268,7 @@
       ]
     },
     {
-      "trip_id": "3_17700623",
+      "trip_id": "3_17728799",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -5573,7 +5573,7 @@
       ]
     },
     {
-      "trip_id": "3_17700626",
+      "trip_id": "3_17728802",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -5887,7 +5887,7 @@
       ]
     },
     {
-      "trip_id": "3_17700627",
+      "trip_id": "3_17728803",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -6192,7 +6192,7 @@
       ]
     },
     {
-      "trip_id": "3_17700630",
+      "trip_id": "3_17728806",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -6506,7 +6506,7 @@
       ]
     },
     {
-      "trip_id": "3_17700631",
+      "trip_id": "3_17728807",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -6811,7 +6811,7 @@
       ]
     },
     {
-      "trip_id": "3_17700634",
+      "trip_id": "3_17728810",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -7125,7 +7125,7 @@
       ]
     },
     {
-      "trip_id": "3_17700635",
+      "trip_id": "3_17728811",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -7430,7 +7430,7 @@
       ]
     },
     {
-      "trip_id": "3_17700636",
+      "trip_id": "3_17728812",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -7744,7 +7744,7 @@
       ]
     },
     {
-      "trip_id": "3_17700637",
+      "trip_id": "3_17728813",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -8058,7 +8058,7 @@
       ]
     },
     {
-      "trip_id": "3_17703053",
+      "trip_id": "3_17731228",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -8219,7 +8219,7 @@
       ]
     },
     {
-      "trip_id": "3_17703054",
+      "trip_id": "3_17731229",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -8533,7 +8533,7 @@
       ]
     },
     {
-      "trip_id": "3_17703055",
+      "trip_id": "3_17731230",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -8838,7 +8838,7 @@
       ]
     },
     {
-      "trip_id": "3_17703112",
+      "trip_id": "3_17731287",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -8999,7 +8999,7 @@
       ]
     },
     {
-      "trip_id": "3_17703113",
+      "trip_id": "3_17731288",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -9358,7 +9358,7 @@
       ]
     },
     {
-      "trip_id": "3_17703159",
+      "trip_id": "3_17731333",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -9519,7 +9519,7 @@
       ]
     },
     {
-      "trip_id": "3_17703160",
+      "trip_id": "3_17731334",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -9833,7 +9833,7 @@
       ]
     },
     {
-      "trip_id": "3_17703161",
+      "trip_id": "3_17731335",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -10138,7 +10138,7 @@
       ]
     },
     {
-      "trip_id": "3_17703383",
+      "trip_id": "3_17731560",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -10461,7 +10461,7 @@
       ]
     },
     {
-      "trip_id": "3_17703384",
+      "trip_id": "3_17731561",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -10766,7 +10766,7 @@
       ]
     },
     {
-      "trip_id": "3_17703387",
+      "trip_id": "3_17731564",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -11080,7 +11080,7 @@
       ]
     },
     {
-      "trip_id": "3_17703388",
+      "trip_id": "3_17731565",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -11385,7 +11385,7 @@
       ]
     },
     {
-      "trip_id": "3_17703391",
+      "trip_id": "3_17731568",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -11699,7 +11699,7 @@
       ]
     },
     {
-      "trip_id": "3_17703392",
+      "trip_id": "3_17731569",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -12004,7 +12004,7 @@
       ]
     },
     {
-      "trip_id": "3_17703395",
+      "trip_id": "3_17731572",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -12318,7 +12318,7 @@
       ]
     },
     {
-      "trip_id": "3_17703396",
+      "trip_id": "3_17731573",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -12623,7 +12623,7 @@
       ]
     },
     {
-      "trip_id": "3_17703397",
+      "trip_id": "3_17731574",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -12937,7 +12937,7 @@
       ]
     },
     {
-      "trip_id": "3_17703398",
+      "trip_id": "3_17731575",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -13242,7 +13242,7 @@
       ]
     },
     {
-      "trip_id": "3_17703399",
+      "trip_id": "3_17731576",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -13601,7 +13601,7 @@
       ]
     },
     {
-      "trip_id": "3_17703402",
+      "trip_id": "3_17731579",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -13762,7 +13762,7 @@
       ]
     },
     {
-      "trip_id": "3_17703403",
+      "trip_id": "3_17731580",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -14076,7 +14076,7 @@
       ]
     },
     {
-      "trip_id": "3_17703404",
+      "trip_id": "3_17731581",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -14381,7 +14381,7 @@
       ]
     },
     {
-      "trip_id": "3_17703407",
+      "trip_id": "3_17731584",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -14695,7 +14695,7 @@
       ]
     },
     {
-      "trip_id": "3_17703408",
+      "trip_id": "3_17731585",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -15000,7 +15000,7 @@
       ]
     },
     {
-      "trip_id": "3_17703411",
+      "trip_id": "3_17731588",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -15314,7 +15314,7 @@
       ]
     },
     {
-      "trip_id": "3_17703412",
+      "trip_id": "3_17731589",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -15619,7 +15619,7 @@
       ]
     },
     {
-      "trip_id": "3_17703415",
+      "trip_id": "3_17731592",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -15933,7 +15933,7 @@
       ]
     },
     {
-      "trip_id": "3_17703416",
+      "trip_id": "3_17731593",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -16238,7 +16238,7 @@
       ]
     },
     {
-      "trip_id": "3_17703417",
+      "trip_id": "3_17731594",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -16552,7 +16552,7 @@
       ]
     },
     {
-      "trip_id": "3_17703418",
+      "trip_id": "3_17731595",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -16857,7 +16857,7 @@
       ]
     },
     {
-      "trip_id": "3_17703419",
+      "trip_id": "3_17731596",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -17018,7 +17018,7 @@
       ]
     },
     {
-      "trip_id": "3_17703420",
+      "trip_id": "3_17731597",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -17341,7 +17341,7 @@
       ]
     },
     {
-      "trip_id": "3_17703421",
+      "trip_id": "3_17731598",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -17646,7 +17646,7 @@
       ]
     },
     {
-      "trip_id": "3_17703424",
+      "trip_id": "3_17731601",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -17960,7 +17960,7 @@
       ]
     },
     {
-      "trip_id": "3_17703425",
+      "trip_id": "3_17731602",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -18265,7 +18265,7 @@
       ]
     },
     {
-      "trip_id": "3_17703428",
+      "trip_id": "3_17731605",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -18579,7 +18579,7 @@
       ]
     },
     {
-      "trip_id": "3_17703429",
+      "trip_id": "3_17731606",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -18884,7 +18884,7 @@
       ]
     },
     {
-      "trip_id": "3_17703432",
+      "trip_id": "3_17731609",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -19198,7 +19198,7 @@
       ]
     },
     {
-      "trip_id": "3_17703433",
+      "trip_id": "3_17731610",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -19503,7 +19503,7 @@
       ]
     },
     {
-      "trip_id": "3_17703439",
+      "trip_id": "3_17731616",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -19826,7 +19826,7 @@
       ]
     },
     {
-      "trip_id": "3_17703440",
+      "trip_id": "3_17731617",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -20131,7 +20131,7 @@
       ]
     },
     {
-      "trip_id": "3_17703443",
+      "trip_id": "3_17731620",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -20445,7 +20445,7 @@
       ]
     },
     {
-      "trip_id": "3_17703444",
+      "trip_id": "3_17731621",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -20750,7 +20750,7 @@
       ]
     },
     {
-      "trip_id": "3_17703447",
+      "trip_id": "3_17731624",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -21064,7 +21064,7 @@
       ]
     },
     {
-      "trip_id": "3_17703448",
+      "trip_id": "3_17731625",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -21369,7 +21369,7 @@
       ]
     },
     {
-      "trip_id": "3_17703451",
+      "trip_id": "3_17731628",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -21683,7 +21683,7 @@
       ]
     },
     {
-      "trip_id": "3_17703452",
+      "trip_id": "3_17731629",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -21988,7 +21988,7 @@
       ]
     },
     {
-      "trip_id": "3_17703458",
+      "trip_id": "3_17731635",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -22311,7 +22311,7 @@
       ]
     },
     {
-      "trip_id": "3_17703459",
+      "trip_id": "3_17731636",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -22616,7 +22616,7 @@
       ]
     },
     {
-      "trip_id": "3_17703462",
+      "trip_id": "3_17731639",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -22930,7 +22930,7 @@
       ]
     },
     {
-      "trip_id": "3_17703463",
+      "trip_id": "3_17731640",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -23235,7 +23235,7 @@
       ]
     },
     {
-      "trip_id": "3_17703466",
+      "trip_id": "3_17731643",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -23549,7 +23549,7 @@
       ]
     },
     {
-      "trip_id": "3_17703467",
+      "trip_id": "3_17731644",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -23854,7 +23854,7 @@
       ]
     },
     {
-      "trip_id": "3_17703470",
+      "trip_id": "3_17731647",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "3",
@@ -24168,7 +24168,7 @@
       ]
     },
     {
-      "trip_id": "3_17703471",
+      "trip_id": "3_17731648",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "3",
@@ -24473,7 +24473,7 @@
       ]
     },
     {
-      "trip_id": "4_17705082",
+      "trip_id": "4_17733262",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -24787,7 +24787,7 @@
       ]
     },
     {
-      "trip_id": "4_17705083",
+      "trip_id": "4_17733263",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -25092,7 +25092,7 @@
       ]
     },
     {
-      "trip_id": "4_17705086",
+      "trip_id": "4_17733266",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -25406,7 +25406,7 @@
       ]
     },
     {
-      "trip_id": "4_17705087",
+      "trip_id": "4_17733267",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -25711,7 +25711,7 @@
       ]
     },
     {
-      "trip_id": "4_17705090",
+      "trip_id": "4_17733270",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -26025,7 +26025,7 @@
       ]
     },
     {
-      "trip_id": "4_17705091",
+      "trip_id": "4_17733271",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -26330,7 +26330,7 @@
       ]
     },
     {
-      "trip_id": "4_17705094",
+      "trip_id": "4_17733274",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -26644,7 +26644,7 @@
       ]
     },
     {
-      "trip_id": "4_17705095",
+      "trip_id": "4_17733275",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -26949,7 +26949,7 @@
       ]
     },
     {
-      "trip_id": "4_17705106",
+      "trip_id": "4_17733286",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -27263,7 +27263,7 @@
       ]
     },
     {
-      "trip_id": "4_17705107",
+      "trip_id": "4_17733287",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -27568,7 +27568,7 @@
       ]
     },
     {
-      "trip_id": "4_17705110",
+      "trip_id": "4_17733290",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -27882,7 +27882,7 @@
       ]
     },
     {
-      "trip_id": "4_17705111",
+      "trip_id": "4_17733291",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -28187,7 +28187,7 @@
       ]
     },
     {
-      "trip_id": "4_17705114",
+      "trip_id": "4_17733294",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -28501,7 +28501,7 @@
       ]
     },
     {
-      "trip_id": "4_17705115",
+      "trip_id": "4_17733295",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -28806,7 +28806,7 @@
       ]
     },
     {
-      "trip_id": "4_17705118",
+      "trip_id": "4_17733298",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -29120,7 +29120,7 @@
       ]
     },
     {
-      "trip_id": "4_17705119",
+      "trip_id": "4_17733299",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -29425,7 +29425,7 @@
       ]
     },
     {
-      "trip_id": "4_17705128",
+      "trip_id": "4_17733308",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -29739,7 +29739,7 @@
       ]
     },
     {
-      "trip_id": "4_17705129",
+      "trip_id": "4_17733309",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -30044,7 +30044,7 @@
       ]
     },
     {
-      "trip_id": "4_17705132",
+      "trip_id": "4_17733312",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -30358,7 +30358,7 @@
       ]
     },
     {
-      "trip_id": "4_17705133",
+      "trip_id": "4_17733313",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -30663,7 +30663,7 @@
       ]
     },
     {
-      "trip_id": "4_17705136",
+      "trip_id": "4_17733316",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -30977,7 +30977,7 @@
       ]
     },
     {
-      "trip_id": "4_17705137",
+      "trip_id": "4_17733317",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -31282,7 +31282,7 @@
       ]
     },
     {
-      "trip_id": "4_17705140",
+      "trip_id": "4_17733320",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -31596,7 +31596,7 @@
       ]
     },
     {
-      "trip_id": "4_17705141",
+      "trip_id": "4_17733321",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -31901,7 +31901,7 @@
       ]
     },
     {
-      "trip_id": "4_17705142",
+      "trip_id": "4_17733322",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -32215,7 +32215,7 @@
       ]
     },
     {
-      "trip_id": "4_17705143",
+      "trip_id": "4_17733323",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -32529,7 +32529,7 @@
       ]
     },
     {
-      "trip_id": "4_17707465",
+      "trip_id": "4_17735644",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -32690,7 +32690,7 @@
       ]
     },
     {
-      "trip_id": "4_17707466",
+      "trip_id": "4_17735645",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -33004,7 +33004,7 @@
       ]
     },
     {
-      "trip_id": "4_17707467",
+      "trip_id": "4_17735646",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -33309,7 +33309,7 @@
       ]
     },
     {
-      "trip_id": "4_17707521",
+      "trip_id": "4_17735700",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -33470,7 +33470,7 @@
       ]
     },
     {
-      "trip_id": "4_17707522",
+      "trip_id": "4_17735701",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -33829,7 +33829,7 @@
       ]
     },
     {
-      "trip_id": "4_17707567",
+      "trip_id": "4_17735745",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -33990,7 +33990,7 @@
       ]
     },
     {
-      "trip_id": "4_17707568",
+      "trip_id": "4_17735746",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -34304,7 +34304,7 @@
       ]
     },
     {
-      "trip_id": "4_17707569",
+      "trip_id": "4_17735747",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -34609,7 +34609,7 @@
       ]
     },
     {
-      "trip_id": "4_17707792",
+      "trip_id": "4_17735973",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -34932,7 +34932,7 @@
       ]
     },
     {
-      "trip_id": "4_17707793",
+      "trip_id": "4_17735974",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -35237,7 +35237,7 @@
       ]
     },
     {
-      "trip_id": "4_17707796",
+      "trip_id": "4_17735977",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -35551,7 +35551,7 @@
       ]
     },
     {
-      "trip_id": "4_17707797",
+      "trip_id": "4_17735978",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -35856,7 +35856,7 @@
       ]
     },
     {
-      "trip_id": "4_17707800",
+      "trip_id": "4_17735981",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -36170,7 +36170,7 @@
       ]
     },
     {
-      "trip_id": "4_17707801",
+      "trip_id": "4_17735982",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -36475,7 +36475,7 @@
       ]
     },
     {
-      "trip_id": "4_17707804",
+      "trip_id": "4_17735985",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -36789,7 +36789,7 @@
       ]
     },
     {
-      "trip_id": "4_17707805",
+      "trip_id": "4_17735986",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -37094,7 +37094,7 @@
       ]
     },
     {
-      "trip_id": "4_17707806",
+      "trip_id": "4_17735987",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -37408,7 +37408,7 @@
       ]
     },
     {
-      "trip_id": "4_17707807",
+      "trip_id": "4_17735988",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -37713,7 +37713,7 @@
       ]
     },
     {
-      "trip_id": "4_17707808",
+      "trip_id": "4_17735989",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -38072,7 +38072,7 @@
       ]
     },
     {
-      "trip_id": "4_17707811",
+      "trip_id": "4_17735992",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -38233,7 +38233,7 @@
       ]
     },
     {
-      "trip_id": "4_17707812",
+      "trip_id": "4_17735993",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -38547,7 +38547,7 @@
       ]
     },
     {
-      "trip_id": "4_17707813",
+      "trip_id": "4_17735994",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -38852,7 +38852,7 @@
       ]
     },
     {
-      "trip_id": "4_17707816",
+      "trip_id": "4_17735997",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -39166,7 +39166,7 @@
       ]
     },
     {
-      "trip_id": "4_17707817",
+      "trip_id": "4_17735998",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -39471,7 +39471,7 @@
       ]
     },
     {
-      "trip_id": "4_17707820",
+      "trip_id": "4_17736001",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -39785,7 +39785,7 @@
       ]
     },
     {
-      "trip_id": "4_17707821",
+      "trip_id": "4_17736002",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -40090,7 +40090,7 @@
       ]
     },
     {
-      "trip_id": "4_17707824",
+      "trip_id": "4_17736005",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -40404,7 +40404,7 @@
       ]
     },
     {
-      "trip_id": "4_17707825",
+      "trip_id": "4_17736006",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -40709,7 +40709,7 @@
       ]
     },
     {
-      "trip_id": "4_17707826",
+      "trip_id": "4_17736007",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -41023,7 +41023,7 @@
       ]
     },
     {
-      "trip_id": "4_17707827",
+      "trip_id": "4_17736008",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -41328,7 +41328,7 @@
       ]
     },
     {
-      "trip_id": "4_17707828",
+      "trip_id": "4_17736009",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -41489,7 +41489,7 @@
       ]
     },
     {
-      "trip_id": "4_17707829",
+      "trip_id": "4_17736010",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -41812,7 +41812,7 @@
       ]
     },
     {
-      "trip_id": "4_17707830",
+      "trip_id": "4_17736011",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -42117,7 +42117,7 @@
       ]
     },
     {
-      "trip_id": "4_17707833",
+      "trip_id": "4_17736014",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -42431,7 +42431,7 @@
       ]
     },
     {
-      "trip_id": "4_17707834",
+      "trip_id": "4_17736015",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -42736,7 +42736,7 @@
       ]
     },
     {
-      "trip_id": "4_17707837",
+      "trip_id": "4_17736018",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -43050,7 +43050,7 @@
       ]
     },
     {
-      "trip_id": "4_17707838",
+      "trip_id": "4_17736019",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -43355,7 +43355,7 @@
       ]
     },
     {
-      "trip_id": "4_17707841",
+      "trip_id": "4_17736022",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -43669,7 +43669,7 @@
       ]
     },
     {
-      "trip_id": "4_17707842",
+      "trip_id": "4_17736023",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -43974,7 +43974,7 @@
       ]
     },
     {
-      "trip_id": "4_17707848",
+      "trip_id": "4_17736029",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -44297,7 +44297,7 @@
       ]
     },
     {
-      "trip_id": "4_17707849",
+      "trip_id": "4_17736030",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -44602,7 +44602,7 @@
       ]
     },
     {
-      "trip_id": "4_17707852",
+      "trip_id": "4_17736033",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -44916,7 +44916,7 @@
       ]
     },
     {
-      "trip_id": "4_17707853",
+      "trip_id": "4_17736034",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -45221,7 +45221,7 @@
       ]
     },
     {
-      "trip_id": "4_17707856",
+      "trip_id": "4_17736037",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -45535,7 +45535,7 @@
       ]
     },
     {
-      "trip_id": "4_17707857",
+      "trip_id": "4_17736038",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -45840,7 +45840,7 @@
       ]
     },
     {
-      "trip_id": "4_17707860",
+      "trip_id": "4_17736041",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -46154,7 +46154,7 @@
       ]
     },
     {
-      "trip_id": "4_17707861",
+      "trip_id": "4_17736042",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -46459,7 +46459,7 @@
       ]
     },
     {
-      "trip_id": "4_17707867",
+      "trip_id": "4_17736048",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -46782,7 +46782,7 @@
       ]
     },
     {
-      "trip_id": "4_17707868",
+      "trip_id": "4_17736049",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -47087,7 +47087,7 @@
       ]
     },
     {
-      "trip_id": "4_17707871",
+      "trip_id": "4_17736052",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -47401,7 +47401,7 @@
       ]
     },
     {
-      "trip_id": "4_17707872",
+      "trip_id": "4_17736053",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -47706,7 +47706,7 @@
       ]
     },
     {
-      "trip_id": "4_17707875",
+      "trip_id": "4_17736056",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -48020,7 +48020,7 @@
       ]
     },
     {
-      "trip_id": "4_17707876",
+      "trip_id": "4_17736057",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -48325,7 +48325,7 @@
       ]
     },
     {
-      "trip_id": "4_17707879",
+      "trip_id": "4_17736060",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "4",
@@ -48639,7 +48639,7 @@
       ]
     },
     {
-      "trip_id": "4_17707880",
+      "trip_id": "4_17736061",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "4",
@@ -48944,7 +48944,7 @@
       ]
     },
     {
-      "trip_id": "6_17713657",
+      "trip_id": "6_17741838",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -49105,7 +49105,7 @@
       ]
     },
     {
-      "trip_id": "6_17713658",
+      "trip_id": "6_17741839",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -49419,7 +49419,7 @@
       ]
     },
     {
-      "trip_id": "6_17713659",
+      "trip_id": "6_17741840",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -49724,7 +49724,7 @@
       ]
     },
     {
-      "trip_id": "6_17713713",
+      "trip_id": "6_17741894",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -49885,7 +49885,7 @@
       ]
     },
     {
-      "trip_id": "6_17713714",
+      "trip_id": "6_17741895",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -50244,7 +50244,7 @@
       ]
     },
     {
-      "trip_id": "6_17713757",
+      "trip_id": "6_17741937",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -50405,7 +50405,7 @@
       ]
     },
     {
-      "trip_id": "6_17713758",
+      "trip_id": "6_17741938",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -50719,7 +50719,7 @@
       ]
     },
     {
-      "trip_id": "6_17713759",
+      "trip_id": "6_17741939",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -51024,7 +51024,7 @@
       ]
     },
     {
-      "trip_id": "6_17714451",
+      "trip_id": "6_17742636",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -51347,7 +51347,7 @@
       ]
     },
     {
-      "trip_id": "6_17714452",
+      "trip_id": "6_17742637",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -51652,7 +51652,7 @@
       ]
     },
     {
-      "trip_id": "6_17714453",
+      "trip_id": "6_17742638",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -51966,7 +51966,7 @@
       ]
     },
     {
-      "trip_id": "6_17714454",
+      "trip_id": "6_17742639",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -52271,7 +52271,7 @@
       ]
     },
     {
-      "trip_id": "6_17714455",
+      "trip_id": "6_17742640",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -52585,7 +52585,7 @@
       ]
     },
     {
-      "trip_id": "6_17714456",
+      "trip_id": "6_17742641",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -52890,7 +52890,7 @@
       ]
     },
     {
-      "trip_id": "6_17714457",
+      "trip_id": "6_17742642",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -53204,7 +53204,7 @@
       ]
     },
     {
-      "trip_id": "6_17714458",
+      "trip_id": "6_17742643",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -53509,7 +53509,7 @@
       ]
     },
     {
-      "trip_id": "6_17714459",
+      "trip_id": "6_17742644",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -53823,7 +53823,7 @@
       ]
     },
     {
-      "trip_id": "6_17714460",
+      "trip_id": "6_17742645",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -54128,7 +54128,7 @@
       ]
     },
     {
-      "trip_id": "6_17714461",
+      "trip_id": "6_17742646",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -54289,7 +54289,7 @@
       ]
     },
     {
-      "trip_id": "6_17714462",
+      "trip_id": "6_17742647",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -54450,7 +54450,7 @@
       ]
     },
     {
-      "trip_id": "6_17714463",
+      "trip_id": "6_17742648",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -54764,7 +54764,7 @@
       ]
     },
     {
-      "trip_id": "6_17714464",
+      "trip_id": "6_17742649",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -55069,7 +55069,7 @@
       ]
     },
     {
-      "trip_id": "6_17714465",
+      "trip_id": "6_17742650",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -55383,7 +55383,7 @@
       ]
     },
     {
-      "trip_id": "6_17714466",
+      "trip_id": "6_17742651",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -55688,7 +55688,7 @@
       ]
     },
     {
-      "trip_id": "6_17714467",
+      "trip_id": "6_17742652",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -56002,7 +56002,7 @@
       ]
     },
     {
-      "trip_id": "6_17714468",
+      "trip_id": "6_17742653",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -56307,7 +56307,7 @@
       ]
     },
     {
-      "trip_id": "6_17714469",
+      "trip_id": "6_17742654",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -56621,7 +56621,7 @@
       ]
     },
     {
-      "trip_id": "6_17714470",
+      "trip_id": "6_17742655",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -56926,7 +56926,7 @@
       ]
     },
     {
-      "trip_id": "6_17714471",
+      "trip_id": "6_17742656",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -57240,7 +57240,7 @@
       ]
     },
     {
-      "trip_id": "6_17714472",
+      "trip_id": "6_17742657",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -57545,7 +57545,7 @@
       ]
     },
     {
-      "trip_id": "6_17714473",
+      "trip_id": "6_17742658",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -57706,7 +57706,7 @@
       ]
     },
     {
-      "trip_id": "6_17714474",
+      "trip_id": "6_17742659",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -58029,7 +58029,7 @@
       ]
     },
     {
-      "trip_id": "6_17714475",
+      "trip_id": "6_17742660",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -58334,7 +58334,7 @@
       ]
     },
     {
-      "trip_id": "6_17714476",
+      "trip_id": "6_17742661",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -58648,7 +58648,7 @@
       ]
     },
     {
-      "trip_id": "6_17714477",
+      "trip_id": "6_17742662",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -58953,7 +58953,7 @@
       ]
     },
     {
-      "trip_id": "6_17714478",
+      "trip_id": "6_17742663",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -59267,7 +59267,7 @@
       ]
     },
     {
-      "trip_id": "6_17714479",
+      "trip_id": "6_17742664",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -59572,7 +59572,7 @@
       ]
     },
     {
-      "trip_id": "6_17714480",
+      "trip_id": "6_17742665",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -59886,7 +59886,7 @@
       ]
     },
     {
-      "trip_id": "6_17714481",
+      "trip_id": "6_17742666",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -60191,7 +60191,7 @@
       ]
     },
     {
-      "trip_id": "6_17714482",
+      "trip_id": "6_17742667",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -60505,7 +60505,7 @@
       ]
     },
     {
-      "trip_id": "6_17714483",
+      "trip_id": "6_17742668",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -60810,7 +60810,7 @@
       ]
     },
     {
-      "trip_id": "6_17714484",
+      "trip_id": "6_17742669",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -61124,7 +61124,7 @@
       ]
     },
     {
-      "trip_id": "6_17714485",
+      "trip_id": "6_17742670",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -61429,7 +61429,7 @@
       ]
     },
     {
-      "trip_id": "6_17714486",
+      "trip_id": "6_17742671",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -61590,7 +61590,7 @@
       ]
     },
     {
-      "trip_id": "6_17714487",
+      "trip_id": "6_17742672",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -61913,7 +61913,7 @@
       ]
     },
     {
-      "trip_id": "6_17714488",
+      "trip_id": "6_17742673",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -62218,7 +62218,7 @@
       ]
     },
     {
-      "trip_id": "6_17714489",
+      "trip_id": "6_17742674",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -62532,7 +62532,7 @@
       ]
     },
     {
-      "trip_id": "6_17714490",
+      "trip_id": "6_17742675",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -62837,7 +62837,7 @@
       ]
     },
     {
-      "trip_id": "6_17714491",
+      "trip_id": "6_17742676",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -63151,7 +63151,7 @@
       ]
     },
     {
-      "trip_id": "6_17714492",
+      "trip_id": "6_17742677",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -63456,7 +63456,7 @@
       ]
     },
     {
-      "trip_id": "6_17714493",
+      "trip_id": "6_17742678",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -63770,7 +63770,7 @@
       ]
     },
     {
-      "trip_id": "6_17714494",
+      "trip_id": "6_17742679",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -64075,7 +64075,7 @@
       ]
     },
     {
-      "trip_id": "6_17714495",
+      "trip_id": "6_17742680",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -64389,7 +64389,7 @@
       ]
     },
     {
-      "trip_id": "6_17714496",
+      "trip_id": "6_17742681",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -64694,7 +64694,7 @@
       ]
     },
     {
-      "trip_id": "6_17714497",
+      "trip_id": "6_17742682",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -65008,7 +65008,7 @@
       ]
     },
     {
-      "trip_id": "6_17714498",
+      "trip_id": "6_17742683",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -65313,7 +65313,7 @@
       ]
     },
     {
-      "trip_id": "6_17714499",
+      "trip_id": "6_17742684",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -65627,7 +65627,7 @@
       ]
     },
     {
-      "trip_id": "6_17714500",
+      "trip_id": "6_17742685",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -65932,7 +65932,7 @@
       ]
     },
     {
-      "trip_id": "6_17714501",
+      "trip_id": "6_17742686",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -66291,7 +66291,7 @@
       ]
     },
     {
-      "trip_id": "6_17714504",
+      "trip_id": "6_17742689",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -66614,7 +66614,7 @@
       ]
     },
     {
-      "trip_id": "6_17714505",
+      "trip_id": "6_17742690",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -66919,7 +66919,7 @@
       ]
     },
     {
-      "trip_id": "6_17714506",
+      "trip_id": "6_17742691",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -67233,7 +67233,7 @@
       ]
     },
     {
-      "trip_id": "6_17714507",
+      "trip_id": "6_17742692",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -67538,7 +67538,7 @@
       ]
     },
     {
-      "trip_id": "6_17714508",
+      "trip_id": "6_17742693",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -67852,7 +67852,7 @@
       ]
     },
     {
-      "trip_id": "6_17714509",
+      "trip_id": "6_17742694",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -68157,7 +68157,7 @@
       ]
     },
     {
-      "trip_id": "6_17714510",
+      "trip_id": "6_17742695",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -68471,7 +68471,7 @@
       ]
     },
     {
-      "trip_id": "6_17714511",
+      "trip_id": "6_17742696",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -68776,7 +68776,7 @@
       ]
     },
     {
-      "trip_id": "6_17714512",
+      "trip_id": "6_17742697",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -69090,7 +69090,7 @@
       ]
     },
     {
-      "trip_id": "6_17714513",
+      "trip_id": "6_17742698",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -69395,7 +69395,7 @@
       ]
     },
     {
-      "trip_id": "6_17714514",
+      "trip_id": "6_17742699",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -69556,7 +69556,7 @@
       ]
     },
     {
-      "trip_id": "6_17714515",
+      "trip_id": "6_17742700",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -69879,7 +69879,7 @@
       ]
     },
     {
-      "trip_id": "6_17714516",
+      "trip_id": "6_17742701",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -70184,7 +70184,7 @@
       ]
     },
     {
-      "trip_id": "6_17714517",
+      "trip_id": "6_17742702",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -70498,7 +70498,7 @@
       ]
     },
     {
-      "trip_id": "6_17714518",
+      "trip_id": "6_17742703",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -70803,7 +70803,7 @@
       ]
     },
     {
-      "trip_id": "6_17714519",
+      "trip_id": "6_17742704",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -71117,7 +71117,7 @@
       ]
     },
     {
-      "trip_id": "6_17714520",
+      "trip_id": "6_17742705",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -71422,7 +71422,7 @@
       ]
     },
     {
-      "trip_id": "6_17714521",
+      "trip_id": "6_17742706",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -71736,7 +71736,7 @@
       ]
     },
     {
-      "trip_id": "6_17714522",
+      "trip_id": "6_17742707",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -72041,7 +72041,7 @@
       ]
     },
     {
-      "trip_id": "6_17714523",
+      "trip_id": "6_17742708",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -72355,7 +72355,7 @@
       ]
     },
     {
-      "trip_id": "6_17714524",
+      "trip_id": "6_17742709",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -72660,7 +72660,7 @@
       ]
     },
     {
-      "trip_id": "6_17714525",
+      "trip_id": "6_17742710",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -72974,7 +72974,7 @@
       ]
     },
     {
-      "trip_id": "6_17714526",
+      "trip_id": "6_17742711",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -73279,7 +73279,7 @@
       ]
     },
     {
-      "trip_id": "6_17714527",
+      "trip_id": "6_17742712",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -73440,7 +73440,7 @@
       ]
     },
     {
-      "trip_id": "6_17714528",
+      "trip_id": "6_17742713",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -73763,7 +73763,7 @@
       ]
     },
     {
-      "trip_id": "6_17714529",
+      "trip_id": "6_17742714",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -74068,7 +74068,7 @@
       ]
     },
     {
-      "trip_id": "6_17714530",
+      "trip_id": "6_17742715",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -74382,7 +74382,7 @@
       ]
     },
     {
-      "trip_id": "6_17714531",
+      "trip_id": "6_17742716",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -74687,7 +74687,7 @@
       ]
     },
     {
-      "trip_id": "6_17714532",
+      "trip_id": "6_17742717",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -75001,7 +75001,7 @@
       ]
     },
     {
-      "trip_id": "6_17714533",
+      "trip_id": "6_17742718",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -75306,7 +75306,7 @@
       ]
     },
     {
-      "trip_id": "6_17714534",
+      "trip_id": "6_17742719",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -75620,7 +75620,7 @@
       ]
     },
     {
-      "trip_id": "6_17714535",
+      "trip_id": "6_17742720",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -75925,7 +75925,7 @@
       ]
     },
     {
-      "trip_id": "6_17714536",
+      "trip_id": "6_17742721",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -76239,7 +76239,7 @@
       ]
     },
     {
-      "trip_id": "6_17714537",
+      "trip_id": "6_17742722",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -76544,7 +76544,7 @@
       ]
     },
     {
-      "trip_id": "6_17714538",
+      "trip_id": "6_17742723",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -76858,7 +76858,7 @@
       ]
     },
     {
-      "trip_id": "6_17714539",
+      "trip_id": "6_17742724",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -77163,7 +77163,7 @@
       ]
     },
     {
-      "trip_id": "6_17714540",
+      "trip_id": "6_17742725",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -77324,7 +77324,7 @@
       ]
     },
     {
-      "trip_id": "6_17714541",
+      "trip_id": "6_17742726",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -77485,7 +77485,7 @@
       ]
     },
     {
-      "trip_id": "6_17714542",
+      "trip_id": "6_17742727",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -77799,7 +77799,7 @@
       ]
     },
     {
-      "trip_id": "6_17714543",
+      "trip_id": "6_17742728",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -78104,7 +78104,7 @@
       ]
     },
     {
-      "trip_id": "6_17714544",
+      "trip_id": "6_17742729",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -78418,7 +78418,7 @@
       ]
     },
     {
-      "trip_id": "6_17714545",
+      "trip_id": "6_17742730",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -78723,7 +78723,7 @@
       ]
     },
     {
-      "trip_id": "6_17714546",
+      "trip_id": "6_17742731",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -79037,7 +79037,7 @@
       ]
     },
     {
-      "trip_id": "6_17714547",
+      "trip_id": "6_17742732",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -79342,7 +79342,7 @@
       ]
     },
     {
-      "trip_id": "6_17714548",
+      "trip_id": "6_17742733",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -79656,7 +79656,7 @@
       ]
     },
     {
-      "trip_id": "6_17714549",
+      "trip_id": "6_17742734",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -79961,7 +79961,7 @@
       ]
     },
     {
-      "trip_id": "6_17714550",
+      "trip_id": "6_17742735",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -80275,7 +80275,7 @@
       ]
     },
     {
-      "trip_id": "6_17714551",
+      "trip_id": "6_17742736",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -80580,7 +80580,7 @@
       ]
     },
     {
-      "trip_id": "6_17714552",
+      "trip_id": "6_17742737",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -80894,7 +80894,7 @@
       ]
     },
     {
-      "trip_id": "6_17714553",
+      "trip_id": "6_17742738",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -81199,7 +81199,7 @@
       ]
     },
     {
-      "trip_id": "6_17714554",
+      "trip_id": "6_17742739",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -81360,7 +81360,7 @@
       ]
     },
     {
-      "trip_id": "6_17714555",
+      "trip_id": "6_17742740",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -81521,7 +81521,7 @@
       ]
     },
     {
-      "trip_id": "6_17714556",
+      "trip_id": "6_17742741",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -81835,7 +81835,7 @@
       ]
     },
     {
-      "trip_id": "6_17714557",
+      "trip_id": "6_17742742",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -82140,7 +82140,7 @@
       ]
     },
     {
-      "trip_id": "6_17714558",
+      "trip_id": "6_17742743",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -82454,7 +82454,7 @@
       ]
     },
     {
-      "trip_id": "6_17714559",
+      "trip_id": "6_17742744",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -82759,7 +82759,7 @@
       ]
     },
     {
-      "trip_id": "6_17714560",
+      "trip_id": "6_17742745",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -83073,7 +83073,7 @@
       ]
     },
     {
-      "trip_id": "6_17714561",
+      "trip_id": "6_17742746",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -83378,7 +83378,7 @@
       ]
     },
     {
-      "trip_id": "6_17714562",
+      "trip_id": "6_17742747",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -83692,7 +83692,7 @@
       ]
     },
     {
-      "trip_id": "6_17714563",
+      "trip_id": "6_17742748",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -83997,7 +83997,7 @@
       ]
     },
     {
-      "trip_id": "6_17714564",
+      "trip_id": "6_17742749",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -84311,7 +84311,7 @@
       ]
     },
     {
-      "trip_id": "6_17714565",
+      "trip_id": "6_17742750",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -84616,7 +84616,7 @@
       ]
     },
     {
-      "trip_id": "6_17714566",
+      "trip_id": "6_17742751",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -84930,7 +84930,7 @@
       ]
     },
     {
-      "trip_id": "6_17714567",
+      "trip_id": "6_17742752",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -85235,7 +85235,7 @@
       ]
     },
     {
-      "trip_id": "6_17714568",
+      "trip_id": "6_17742753",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -85396,7 +85396,7 @@
       ]
     },
     {
-      "trip_id": "6_17714569",
+      "trip_id": "6_17742754",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -85719,7 +85719,7 @@
       ]
     },
     {
-      "trip_id": "6_17714570",
+      "trip_id": "6_17742755",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -86024,7 +86024,7 @@
       ]
     },
     {
-      "trip_id": "6_17714571",
+      "trip_id": "6_17742756",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -86338,7 +86338,7 @@
       ]
     },
     {
-      "trip_id": "6_17714572",
+      "trip_id": "6_17742757",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -86643,7 +86643,7 @@
       ]
     },
     {
-      "trip_id": "6_17714573",
+      "trip_id": "6_17742758",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -86957,7 +86957,7 @@
       ]
     },
     {
-      "trip_id": "6_17714574",
+      "trip_id": "6_17742759",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -87262,7 +87262,7 @@
       ]
     },
     {
-      "trip_id": "6_17714575",
+      "trip_id": "6_17742760",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -87576,7 +87576,7 @@
       ]
     },
     {
-      "trip_id": "6_17714576",
+      "trip_id": "6_17742761",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -87881,7 +87881,7 @@
       ]
     },
     {
-      "trip_id": "6_17714577",
+      "trip_id": "6_17742762",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -88195,7 +88195,7 @@
       ]
     },
     {
-      "trip_id": "6_17714578",
+      "trip_id": "6_17742763",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -88500,7 +88500,7 @@
       ]
     },
     {
-      "trip_id": "6_17714579",
+      "trip_id": "6_17742764",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -88814,7 +88814,7 @@
       ]
     },
     {
-      "trip_id": "6_17714580",
+      "trip_id": "6_17742765",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -89119,7 +89119,7 @@
       ]
     },
     {
-      "trip_id": "6_17714581",
+      "trip_id": "6_17742766",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -89433,7 +89433,7 @@
       ]
     },
     {
-      "trip_id": "6_17714582",
+      "trip_id": "6_17742767",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -89747,7 +89747,7 @@
       ]
     },
     {
-      "trip_id": "6_17714588",
+      "trip_id": "6_17742773",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -90061,7 +90061,7 @@
       ]
     },
     {
-      "trip_id": "6_17714589",
+      "trip_id": "6_17742774",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -90366,7 +90366,7 @@
       ]
     },
     {
-      "trip_id": "6_17714590",
+      "trip_id": "6_17742775",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -90680,7 +90680,7 @@
       ]
     },
     {
-      "trip_id": "6_17714591",
+      "trip_id": "6_17742776",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -90985,7 +90985,7 @@
       ]
     },
     {
-      "trip_id": "6_17714592",
+      "trip_id": "6_17742777",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -91299,7 +91299,7 @@
       ]
     },
     {
-      "trip_id": "6_17714593",
+      "trip_id": "6_17742778",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -91604,7 +91604,7 @@
       ]
     },
     {
-      "trip_id": "6_17714594",
+      "trip_id": "6_17742779",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "6",
@@ -91918,7 +91918,7 @@
       ]
     },
     {
-      "trip_id": "6_17714595",
+      "trip_id": "6_17742780",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "6",
@@ -92223,7 +92223,7 @@
       ]
     },
     {
-      "trip_id": "6_17714596",
+      "trip_id": "6_17742781",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -92384,7 +92384,7 @@
       ]
     },
     {
-      "trip_id": "8_17720483",
+      "trip_id": "8_17748667",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -92545,7 +92545,7 @@
       ]
     },
     {
-      "trip_id": "8_17720484",
+      "trip_id": "8_17748668",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -92859,7 +92859,7 @@
       ]
     },
     {
-      "trip_id": "8_17720485",
+      "trip_id": "8_17748669",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -93164,7 +93164,7 @@
       ]
     },
     {
-      "trip_id": "8_17720542",
+      "trip_id": "8_17748726",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -93325,7 +93325,7 @@
       ]
     },
     {
-      "trip_id": "8_17720543",
+      "trip_id": "8_17748727",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -93684,7 +93684,7 @@
       ]
     },
     {
-      "trip_id": "8_17720587",
+      "trip_id": "8_17748770",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -93845,7 +93845,7 @@
       ]
     },
     {
-      "trip_id": "8_17720588",
+      "trip_id": "8_17748771",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -94159,7 +94159,7 @@
       ]
     },
     {
-      "trip_id": "8_17720589",
+      "trip_id": "8_17748772",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -94464,7 +94464,7 @@
       ]
     },
     {
-      "trip_id": "8_17721280",
+      "trip_id": "8_17749468",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -94787,7 +94787,7 @@
       ]
     },
     {
-      "trip_id": "8_17721281",
+      "trip_id": "8_17749469",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -95092,7 +95092,7 @@
       ]
     },
     {
-      "trip_id": "8_17721282",
+      "trip_id": "8_17749470",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -95406,7 +95406,7 @@
       ]
     },
     {
-      "trip_id": "8_17721283",
+      "trip_id": "8_17749471",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -95711,7 +95711,7 @@
       ]
     },
     {
-      "trip_id": "8_17721284",
+      "trip_id": "8_17749472",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -96025,7 +96025,7 @@
       ]
     },
     {
-      "trip_id": "8_17721285",
+      "trip_id": "8_17749473",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -96330,7 +96330,7 @@
       ]
     },
     {
-      "trip_id": "8_17721286",
+      "trip_id": "8_17749474",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -96644,7 +96644,7 @@
       ]
     },
     {
-      "trip_id": "8_17721287",
+      "trip_id": "8_17749475",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -96949,7 +96949,7 @@
       ]
     },
     {
-      "trip_id": "8_17721288",
+      "trip_id": "8_17749476",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -97263,7 +97263,7 @@
       ]
     },
     {
-      "trip_id": "8_17721289",
+      "trip_id": "8_17749477",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -97568,7 +97568,7 @@
       ]
     },
     {
-      "trip_id": "8_17721290",
+      "trip_id": "8_17749478",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -97729,7 +97729,7 @@
       ]
     },
     {
-      "trip_id": "8_17721291",
+      "trip_id": "8_17749479",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -97890,7 +97890,7 @@
       ]
     },
     {
-      "trip_id": "8_17721292",
+      "trip_id": "8_17749480",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -98204,7 +98204,7 @@
       ]
     },
     {
-      "trip_id": "8_17721293",
+      "trip_id": "8_17749481",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -98509,7 +98509,7 @@
       ]
     },
     {
-      "trip_id": "8_17721294",
+      "trip_id": "8_17749482",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -98823,7 +98823,7 @@
       ]
     },
     {
-      "trip_id": "8_17721295",
+      "trip_id": "8_17749483",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -99128,7 +99128,7 @@
       ]
     },
     {
-      "trip_id": "8_17721296",
+      "trip_id": "8_17749484",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -99442,7 +99442,7 @@
       ]
     },
     {
-      "trip_id": "8_17721297",
+      "trip_id": "8_17749485",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -99747,7 +99747,7 @@
       ]
     },
     {
-      "trip_id": "8_17721298",
+      "trip_id": "8_17749486",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -100061,7 +100061,7 @@
       ]
     },
     {
-      "trip_id": "8_17721299",
+      "trip_id": "8_17749487",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -100366,7 +100366,7 @@
       ]
     },
     {
-      "trip_id": "8_17721300",
+      "trip_id": "8_17749488",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -100680,7 +100680,7 @@
       ]
     },
     {
-      "trip_id": "8_17721301",
+      "trip_id": "8_17749489",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -100985,7 +100985,7 @@
       ]
     },
     {
-      "trip_id": "8_17721302",
+      "trip_id": "8_17749490",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -101146,7 +101146,7 @@
       ]
     },
     {
-      "trip_id": "8_17721303",
+      "trip_id": "8_17749491",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -101469,7 +101469,7 @@
       ]
     },
     {
-      "trip_id": "8_17721304",
+      "trip_id": "8_17749492",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -101774,7 +101774,7 @@
       ]
     },
     {
-      "trip_id": "8_17721305",
+      "trip_id": "8_17749493",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -102088,7 +102088,7 @@
       ]
     },
     {
-      "trip_id": "8_17721306",
+      "trip_id": "8_17749494",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -102393,7 +102393,7 @@
       ]
     },
     {
-      "trip_id": "8_17721307",
+      "trip_id": "8_17749495",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -102707,7 +102707,7 @@
       ]
     },
     {
-      "trip_id": "8_17721308",
+      "trip_id": "8_17749496",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -103012,7 +103012,7 @@
       ]
     },
     {
-      "trip_id": "8_17721309",
+      "trip_id": "8_17749497",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -103326,7 +103326,7 @@
       ]
     },
     {
-      "trip_id": "8_17721310",
+      "trip_id": "8_17749498",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -103631,7 +103631,7 @@
       ]
     },
     {
-      "trip_id": "8_17721311",
+      "trip_id": "8_17749499",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -103945,7 +103945,7 @@
       ]
     },
     {
-      "trip_id": "8_17721312",
+      "trip_id": "8_17749500",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -104250,7 +104250,7 @@
       ]
     },
     {
-      "trip_id": "8_17721313",
+      "trip_id": "8_17749501",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -104564,7 +104564,7 @@
       ]
     },
     {
-      "trip_id": "8_17721314",
+      "trip_id": "8_17749502",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -104869,7 +104869,7 @@
       ]
     },
     {
-      "trip_id": "8_17721315",
+      "trip_id": "8_17749503",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -105030,7 +105030,7 @@
       ]
     },
     {
-      "trip_id": "8_17721316",
+      "trip_id": "8_17749504",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -105353,7 +105353,7 @@
       ]
     },
     {
-      "trip_id": "8_17721317",
+      "trip_id": "8_17749505",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -105658,7 +105658,7 @@
       ]
     },
     {
-      "trip_id": "8_17721318",
+      "trip_id": "8_17749506",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -105972,7 +105972,7 @@
       ]
     },
     {
-      "trip_id": "8_17721319",
+      "trip_id": "8_17749507",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -106277,7 +106277,7 @@
       ]
     },
     {
-      "trip_id": "8_17721320",
+      "trip_id": "8_17749508",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -106591,7 +106591,7 @@
       ]
     },
     {
-      "trip_id": "8_17721321",
+      "trip_id": "8_17749509",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -106896,7 +106896,7 @@
       ]
     },
     {
-      "trip_id": "8_17721322",
+      "trip_id": "8_17749510",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -107210,7 +107210,7 @@
       ]
     },
     {
-      "trip_id": "8_17721323",
+      "trip_id": "8_17749511",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -107515,7 +107515,7 @@
       ]
     },
     {
-      "trip_id": "8_17721324",
+      "trip_id": "8_17749512",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -107829,7 +107829,7 @@
       ]
     },
     {
-      "trip_id": "8_17721325",
+      "trip_id": "8_17749513",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -108134,7 +108134,7 @@
       ]
     },
     {
-      "trip_id": "8_17721326",
+      "trip_id": "8_17749514",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -108448,7 +108448,7 @@
       ]
     },
     {
-      "trip_id": "8_17721327",
+      "trip_id": "8_17749515",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -108753,7 +108753,7 @@
       ]
     },
     {
-      "trip_id": "8_17721328",
+      "trip_id": "8_17749516",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -109067,7 +109067,7 @@
       ]
     },
     {
-      "trip_id": "8_17721329",
+      "trip_id": "8_17749517",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -109372,7 +109372,7 @@
       ]
     },
     {
-      "trip_id": "8_17721330",
+      "trip_id": "8_17749518",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -109731,7 +109731,7 @@
       ]
     },
     {
-      "trip_id": "8_17721333",
+      "trip_id": "8_17749521",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -110054,7 +110054,7 @@
       ]
     },
     {
-      "trip_id": "8_17721334",
+      "trip_id": "8_17749522",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -110359,7 +110359,7 @@
       ]
     },
     {
-      "trip_id": "8_17721335",
+      "trip_id": "8_17749523",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -110673,7 +110673,7 @@
       ]
     },
     {
-      "trip_id": "8_17721336",
+      "trip_id": "8_17749524",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -110978,7 +110978,7 @@
       ]
     },
     {
-      "trip_id": "8_17721337",
+      "trip_id": "8_17749525",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -111292,7 +111292,7 @@
       ]
     },
     {
-      "trip_id": "8_17721338",
+      "trip_id": "8_17749526",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -111597,7 +111597,7 @@
       ]
     },
     {
-      "trip_id": "8_17721339",
+      "trip_id": "8_17749527",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -111911,7 +111911,7 @@
       ]
     },
     {
-      "trip_id": "8_17721340",
+      "trip_id": "8_17749528",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -112216,7 +112216,7 @@
       ]
     },
     {
-      "trip_id": "8_17721341",
+      "trip_id": "8_17749529",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -112530,7 +112530,7 @@
       ]
     },
     {
-      "trip_id": "8_17721342",
+      "trip_id": "8_17749530",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -112835,7 +112835,7 @@
       ]
     },
     {
-      "trip_id": "8_17721343",
+      "trip_id": "8_17749531",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -112996,7 +112996,7 @@
       ]
     },
     {
-      "trip_id": "8_17721344",
+      "trip_id": "8_17749532",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -113319,7 +113319,7 @@
       ]
     },
     {
-      "trip_id": "8_17721345",
+      "trip_id": "8_17749533",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -113624,7 +113624,7 @@
       ]
     },
     {
-      "trip_id": "8_17721346",
+      "trip_id": "8_17749534",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -113938,7 +113938,7 @@
       ]
     },
     {
-      "trip_id": "8_17721347",
+      "trip_id": "8_17749535",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -114243,7 +114243,7 @@
       ]
     },
     {
-      "trip_id": "8_17721348",
+      "trip_id": "8_17749536",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -114557,7 +114557,7 @@
       ]
     },
     {
-      "trip_id": "8_17721349",
+      "trip_id": "8_17749537",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -114862,7 +114862,7 @@
       ]
     },
     {
-      "trip_id": "8_17721350",
+      "trip_id": "8_17749538",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -115176,7 +115176,7 @@
       ]
     },
     {
-      "trip_id": "8_17721351",
+      "trip_id": "8_17749539",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -115481,7 +115481,7 @@
       ]
     },
     {
-      "trip_id": "8_17721352",
+      "trip_id": "8_17749540",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -115795,7 +115795,7 @@
       ]
     },
     {
-      "trip_id": "8_17721353",
+      "trip_id": "8_17749541",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -116100,7 +116100,7 @@
       ]
     },
     {
-      "trip_id": "8_17721354",
+      "trip_id": "8_17749542",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -116414,7 +116414,7 @@
       ]
     },
     {
-      "trip_id": "8_17721355",
+      "trip_id": "8_17749543",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -116719,7 +116719,7 @@
       ]
     },
     {
-      "trip_id": "8_17721356",
+      "trip_id": "8_17749544",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -116880,7 +116880,7 @@
       ]
     },
     {
-      "trip_id": "8_17721357",
+      "trip_id": "8_17749545",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -117203,7 +117203,7 @@
       ]
     },
     {
-      "trip_id": "8_17721358",
+      "trip_id": "8_17749546",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -117508,7 +117508,7 @@
       ]
     },
     {
-      "trip_id": "8_17721359",
+      "trip_id": "8_17749547",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -117822,7 +117822,7 @@
       ]
     },
     {
-      "trip_id": "8_17721360",
+      "trip_id": "8_17749548",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -118127,7 +118127,7 @@
       ]
     },
     {
-      "trip_id": "8_17721361",
+      "trip_id": "8_17749549",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -118441,7 +118441,7 @@
       ]
     },
     {
-      "trip_id": "8_17721362",
+      "trip_id": "8_17749550",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -118746,7 +118746,7 @@
       ]
     },
     {
-      "trip_id": "8_17721363",
+      "trip_id": "8_17749551",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -119060,7 +119060,7 @@
       ]
     },
     {
-      "trip_id": "8_17721364",
+      "trip_id": "8_17749552",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -119365,7 +119365,7 @@
       ]
     },
     {
-      "trip_id": "8_17721365",
+      "trip_id": "8_17749553",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -119679,7 +119679,7 @@
       ]
     },
     {
-      "trip_id": "8_17721366",
+      "trip_id": "8_17749554",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -119984,7 +119984,7 @@
       ]
     },
     {
-      "trip_id": "8_17721367",
+      "trip_id": "8_17749555",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -120298,7 +120298,7 @@
       ]
     },
     {
-      "trip_id": "8_17721368",
+      "trip_id": "8_17749556",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -120603,7 +120603,7 @@
       ]
     },
     {
-      "trip_id": "8_17721369",
+      "trip_id": "8_17749557",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -120764,7 +120764,7 @@
       ]
     },
     {
-      "trip_id": "8_17721370",
+      "trip_id": "8_17749558",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -120925,7 +120925,7 @@
       ]
     },
     {
-      "trip_id": "8_17721371",
+      "trip_id": "8_17749559",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -121239,7 +121239,7 @@
       ]
     },
     {
-      "trip_id": "8_17721372",
+      "trip_id": "8_17749560",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -121544,7 +121544,7 @@
       ]
     },
     {
-      "trip_id": "8_17721373",
+      "trip_id": "8_17749561",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -121858,7 +121858,7 @@
       ]
     },
     {
-      "trip_id": "8_17721374",
+      "trip_id": "8_17749562",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -122163,7 +122163,7 @@
       ]
     },
     {
-      "trip_id": "8_17721375",
+      "trip_id": "8_17749563",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -122477,7 +122477,7 @@
       ]
     },
     {
-      "trip_id": "8_17721376",
+      "trip_id": "8_17749564",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -122782,7 +122782,7 @@
       ]
     },
     {
-      "trip_id": "8_17721377",
+      "trip_id": "8_17749565",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -123096,7 +123096,7 @@
       ]
     },
     {
-      "trip_id": "8_17721378",
+      "trip_id": "8_17749566",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -123401,7 +123401,7 @@
       ]
     },
     {
-      "trip_id": "8_17721379",
+      "trip_id": "8_17749567",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -123715,7 +123715,7 @@
       ]
     },
     {
-      "trip_id": "8_17721380",
+      "trip_id": "8_17749568",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -124020,7 +124020,7 @@
       ]
     },
     {
-      "trip_id": "8_17721381",
+      "trip_id": "8_17749569",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -124334,7 +124334,7 @@
       ]
     },
     {
-      "trip_id": "8_17721382",
+      "trip_id": "8_17749570",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -124639,7 +124639,7 @@
       ]
     },
     {
-      "trip_id": "8_17721383",
+      "trip_id": "8_17749571",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -124800,7 +124800,7 @@
       ]
     },
     {
-      "trip_id": "8_17721384",
+      "trip_id": "8_17749572",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -124961,7 +124961,7 @@
       ]
     },
     {
-      "trip_id": "8_17721385",
+      "trip_id": "8_17749573",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -125275,7 +125275,7 @@
       ]
     },
     {
-      "trip_id": "8_17721386",
+      "trip_id": "8_17749574",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -125580,7 +125580,7 @@
       ]
     },
     {
-      "trip_id": "8_17721387",
+      "trip_id": "8_17749575",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -125894,7 +125894,7 @@
       ]
     },
     {
-      "trip_id": "8_17721388",
+      "trip_id": "8_17749576",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -126199,7 +126199,7 @@
       ]
     },
     {
-      "trip_id": "8_17721389",
+      "trip_id": "8_17749577",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -126513,7 +126513,7 @@
       ]
     },
     {
-      "trip_id": "8_17721390",
+      "trip_id": "8_17749578",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -126818,7 +126818,7 @@
       ]
     },
     {
-      "trip_id": "8_17721391",
+      "trip_id": "8_17749579",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -127132,7 +127132,7 @@
       ]
     },
     {
-      "trip_id": "8_17721392",
+      "trip_id": "8_17749580",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -127437,7 +127437,7 @@
       ]
     },
     {
-      "trip_id": "8_17721393",
+      "trip_id": "8_17749581",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -127751,7 +127751,7 @@
       ]
     },
     {
-      "trip_id": "8_17721394",
+      "trip_id": "8_17749582",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -128056,7 +128056,7 @@
       ]
     },
     {
-      "trip_id": "8_17721395",
+      "trip_id": "8_17749583",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -128370,7 +128370,7 @@
       ]
     },
     {
-      "trip_id": "8_17721396",
+      "trip_id": "8_17749584",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -128675,7 +128675,7 @@
       ]
     },
     {
-      "trip_id": "8_17721397",
+      "trip_id": "8_17749585",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -128836,7 +128836,7 @@
       ]
     },
     {
-      "trip_id": "8_17721398",
+      "trip_id": "8_17749586",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -129159,7 +129159,7 @@
       ]
     },
     {
-      "trip_id": "8_17721399",
+      "trip_id": "8_17749587",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -129464,7 +129464,7 @@
       ]
     },
     {
-      "trip_id": "8_17721400",
+      "trip_id": "8_17749588",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -129778,7 +129778,7 @@
       ]
     },
     {
-      "trip_id": "8_17721401",
+      "trip_id": "8_17749589",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -130083,7 +130083,7 @@
       ]
     },
     {
-      "trip_id": "8_17721402",
+      "trip_id": "8_17749590",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -130397,7 +130397,7 @@
       ]
     },
     {
-      "trip_id": "8_17721403",
+      "trip_id": "8_17749591",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -130702,7 +130702,7 @@
       ]
     },
     {
-      "trip_id": "8_17721404",
+      "trip_id": "8_17749592",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -131016,7 +131016,7 @@
       ]
     },
     {
-      "trip_id": "8_17721405",
+      "trip_id": "8_17749593",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -131321,7 +131321,7 @@
       ]
     },
     {
-      "trip_id": "8_17721406",
+      "trip_id": "8_17749594",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -131635,7 +131635,7 @@
       ]
     },
     {
-      "trip_id": "8_17721407",
+      "trip_id": "8_17749595",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -131940,7 +131940,7 @@
       ]
     },
     {
-      "trip_id": "8_17721408",
+      "trip_id": "8_17749596",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -132254,7 +132254,7 @@
       ]
     },
     {
-      "trip_id": "8_17721409",
+      "trip_id": "8_17749597",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -132559,7 +132559,7 @@
       ]
     },
     {
-      "trip_id": "8_17721410",
+      "trip_id": "8_17749598",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -132873,7 +132873,7 @@
       ]
     },
     {
-      "trip_id": "8_17721411",
+      "trip_id": "8_17749599",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -133187,7 +133187,7 @@
       ]
     },
     {
-      "trip_id": "8_17721417",
+      "trip_id": "8_17749605",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -133501,7 +133501,7 @@
       ]
     },
     {
-      "trip_id": "8_17721418",
+      "trip_id": "8_17749606",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -133806,7 +133806,7 @@
       ]
     },
     {
-      "trip_id": "8_17721419",
+      "trip_id": "8_17749607",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -134120,7 +134120,7 @@
       ]
     },
     {
-      "trip_id": "8_17721420",
+      "trip_id": "8_17749608",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -134425,7 +134425,7 @@
       ]
     },
     {
-      "trip_id": "8_17721421",
+      "trip_id": "8_17749609",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -134739,7 +134739,7 @@
       ]
     },
     {
-      "trip_id": "8_17721422",
+      "trip_id": "8_17749610",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -135044,7 +135044,7 @@
       ]
     },
     {
-      "trip_id": "8_17721423",
+      "trip_id": "8_17749611",
       "direction_id": "0",
       "headsign": "RACŁAWICKA",
       "service_id": "8",
@@ -135358,7 +135358,7 @@
       ]
     },
     {
-      "trip_id": "8_17721424",
+      "trip_id": "8_17749612",
       "direction_id": "1",
       "headsign": "SOŁTYSOWICE",
       "service_id": "8",
@@ -135663,7 +135663,7 @@
       ]
     },
     {
-      "trip_id": "8_17721425",
+      "trip_id": "8_17749613",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

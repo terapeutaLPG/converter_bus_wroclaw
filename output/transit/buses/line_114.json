@@ -2,7 +2,7 @@
   "line": "114",
   "trips": [
     {
-      "trip_id": "3_17700329",
+      "trip_id": "3_17728505",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "trip_id": "3_17700330",
+      "trip_id": "3_17728506",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -351,7 +351,7 @@
       ]
     },
     {
-      "trip_id": "3_17700331",
+      "trip_id": "3_17728507",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -557,7 +557,7 @@
       ]
     },
     {
-      "trip_id": "3_17700332",
+      "trip_id": "3_17728508",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -745,7 +745,7 @@
       ]
     },
     {
-      "trip_id": "3_17700333",
+      "trip_id": "3_17728509",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -951,7 +951,7 @@
       ]
     },
     {
-      "trip_id": "3_17700334",
+      "trip_id": "3_17728510",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -1139,7 +1139,7 @@
       ]
     },
     {
-      "trip_id": "3_17700335",
+      "trip_id": "3_17728511",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -1345,7 +1345,7 @@
       ]
     },
     {
-      "trip_id": "3_17700336",
+      "trip_id": "3_17728512",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -1533,7 +1533,7 @@
       ]
     },
     {
-      "trip_id": "3_17700337",
+      "trip_id": "3_17728513",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -1739,7 +1739,7 @@
       ]
     },
     {
-      "trip_id": "3_17700338",
+      "trip_id": "3_17728514",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -1927,7 +1927,7 @@
       ]
     },
     {
-      "trip_id": "3_17700339",
+      "trip_id": "3_17728515",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -2133,7 +2133,7 @@
       ]
     },
     {
-      "trip_id": "3_17700340",
+      "trip_id": "3_17728516",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -2321,7 +2321,7 @@
       ]
     },
     {
-      "trip_id": "3_17700341",
+      "trip_id": "3_17728517",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -2527,7 +2527,7 @@
       ]
     },
     {
-      "trip_id": "3_17700342",
+      "trip_id": "3_17728518",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -2715,7 +2715,7 @@
       ]
     },
     {
-      "trip_id": "3_17700343",
+      "trip_id": "3_17728519",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -2921,7 +2921,7 @@
       ]
     },
     {
-      "trip_id": "3_17700344",
+      "trip_id": "3_17728520",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -3109,7 +3109,7 @@
       ]
     },
     {
-      "trip_id": "3_17700345",
+      "trip_id": "3_17728521",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -3315,7 +3315,7 @@
       ]
     },
     {
-      "trip_id": "3_17700346",
+      "trip_id": "3_17728522",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -3503,7 +3503,7 @@
       ]
     },
     {
-      "trip_id": "3_17700347",
+      "trip_id": "3_17728523",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -3709,7 +3709,7 @@
       ]
     },
     {
-      "trip_id": "3_17700348",
+      "trip_id": "3_17728524",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -3897,7 +3897,7 @@
       ]
     },
     {
-      "trip_id": "3_17700349",
+      "trip_id": "3_17728525",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -4076,7 +4076,7 @@
       ]
     },
     {
-      "trip_id": "3_17700350",
+      "trip_id": "3_17728526",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -4237,7 +4237,7 @@
       ]
     },
     {
-      "trip_id": "3_17700351",
+      "trip_id": "3_17728527",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -4425,7 +4425,7 @@
       ]
     },
     {
-      "trip_id": "3_17700352",
+      "trip_id": "3_17728528",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -4631,7 +4631,7 @@
       ]
     },
     {
-      "trip_id": "3_17700353",
+      "trip_id": "3_17728529",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -4819,7 +4819,7 @@
       ]
     },
     {
-      "trip_id": "3_17700354",
+      "trip_id": "3_17728530",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -5025,7 +5025,7 @@
       ]
     },
     {
-      "trip_id": "3_17700355",
+      "trip_id": "3_17728531",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -5213,7 +5213,7 @@
       ]
     },
     {
-      "trip_id": "3_17700356",
+      "trip_id": "3_17728532",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -5419,7 +5419,7 @@
       ]
     },
     {
-      "trip_id": "3_17700357",
+      "trip_id": "3_17728533",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -5607,7 +5607,7 @@
       ]
     },
     {
-      "trip_id": "3_17700358",
+      "trip_id": "3_17728534",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -5813,7 +5813,7 @@
       ]
     },
     {
-      "trip_id": "3_17700359",
+      "trip_id": "3_17728535",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -6001,7 +6001,7 @@
       ]
     },
     {
-      "trip_id": "3_17700360",
+      "trip_id": "3_17728536",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -6207,7 +6207,7 @@
       ]
     },
     {
-      "trip_id": "3_17700361",
+      "trip_id": "3_17728537",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -6395,7 +6395,7 @@
       ]
     },
     {
-      "trip_id": "3_17700362",
+      "trip_id": "3_17728538",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -6601,7 +6601,7 @@
       ]
     },
     {
-      "trip_id": "3_17700363",
+      "trip_id": "3_17728539",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -6789,7 +6789,7 @@
       ]
     },
     {
-      "trip_id": "3_17700364",
+      "trip_id": "3_17728540",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -6995,7 +6995,7 @@
       ]
     },
     {
-      "trip_id": "3_17700365",
+      "trip_id": "3_17728541",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -7183,7 +7183,7 @@
       ]
     },
     {
-      "trip_id": "3_17700366",
+      "trip_id": "3_17728542",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -7389,7 +7389,7 @@
       ]
     },
     {
-      "trip_id": "3_17700367",
+      "trip_id": "3_17728543",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -7577,7 +7577,7 @@
       ]
     },
     {
-      "trip_id": "3_17700368",
+      "trip_id": "3_17728544",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -7783,7 +7783,7 @@
       ]
     },
     {
-      "trip_id": "3_17700369",
+      "trip_id": "3_17728545",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -7971,7 +7971,7 @@
       ]
     },
     {
-      "trip_id": "3_17700370",
+      "trip_id": "3_17728546",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -8150,7 +8150,7 @@
       ]
     },
     {
-      "trip_id": "3_17700371",
+      "trip_id": "3_17728547",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -8311,7 +8311,7 @@
       ]
     },
     {
-      "trip_id": "3_17700372",
+      "trip_id": "3_17728548",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -8499,7 +8499,7 @@
       ]
     },
     {
-      "trip_id": "3_17700373",
+      "trip_id": "3_17728549",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -8705,7 +8705,7 @@
       ]
     },
     {
-      "trip_id": "3_17700374",
+      "trip_id": "3_17728550",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -8893,7 +8893,7 @@
       ]
     },
     {
-      "trip_id": "3_17700375",
+      "trip_id": "3_17728551",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -9099,7 +9099,7 @@
       ]
     },
     {
-      "trip_id": "3_17700376",
+      "trip_id": "3_17728552",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -9287,7 +9287,7 @@
       ]
     },
     {
-      "trip_id": "3_17700377",
+      "trip_id": "3_17728553",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -9493,7 +9493,7 @@
       ]
     },
     {
-      "trip_id": "3_17700378",
+      "trip_id": "3_17728554",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -9681,7 +9681,7 @@
       ]
     },
     {
-      "trip_id": "3_17700379",
+      "trip_id": "3_17728555",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -9887,7 +9887,7 @@
       ]
     },
     {
-      "trip_id": "3_17700380",
+      "trip_id": "3_17728556",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -10075,7 +10075,7 @@
       ]
     },
     {
-      "trip_id": "3_17700381",
+      "trip_id": "3_17728557",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -10281,7 +10281,7 @@
       ]
     },
     {
-      "trip_id": "3_17700382",
+      "trip_id": "3_17728558",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -10469,7 +10469,7 @@
       ]
     },
     {
-      "trip_id": "3_17700383",
+      "trip_id": "3_17728559",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -10675,7 +10675,7 @@
       ]
     },
     {
-      "trip_id": "3_17700384",
+      "trip_id": "3_17728560",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -10863,7 +10863,7 @@
       ]
     },
     {
-      "trip_id": "3_17700385",
+      "trip_id": "3_17728561",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -11069,7 +11069,7 @@
       ]
     },
     {
-      "trip_id": "3_17700386",
+      "trip_id": "3_17728562",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -11257,7 +11257,7 @@
       ]
     },
     {
-      "trip_id": "3_17700387",
+      "trip_id": "3_17728563",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -11463,7 +11463,7 @@
       ]
     },
     {
-      "trip_id": "3_17700388",
+      "trip_id": "3_17728564",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -11651,7 +11651,7 @@
       ]
     },
     {
-      "trip_id": "3_17700389",
+      "trip_id": "3_17728565",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -11857,7 +11857,7 @@
       ]
     },
     {
-      "trip_id": "3_17700390",
+      "trip_id": "3_17728566",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -12045,7 +12045,7 @@
       ]
     },
     {
-      "trip_id": "3_17700391",
+      "trip_id": "3_17728567",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -12251,7 +12251,7 @@
       ]
     },
     {
-      "trip_id": "3_17700392",
+      "trip_id": "3_17728568",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -12439,7 +12439,7 @@
       ]
     },
     {
-      "trip_id": "3_17700393",
+      "trip_id": "3_17728569",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -12645,7 +12645,7 @@
       ]
     },
     {
-      "trip_id": "3_17700394",
+      "trip_id": "3_17728570",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -12797,7 +12797,7 @@
       ]
     },
     {
-      "trip_id": "3_17700395",
+      "trip_id": "3_17728571",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -12958,7 +12958,7 @@
       ]
     },
     {
-      "trip_id": "3_17700396",
+      "trip_id": "3_17728572",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -13146,7 +13146,7 @@
       ]
     },
     {
-      "trip_id": "3_17700397",
+      "trip_id": "3_17728573",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -13352,7 +13352,7 @@
       ]
     },
     {
-      "trip_id": "3_17700398",
+      "trip_id": "3_17728574",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -13540,7 +13540,7 @@
       ]
     },
     {
-      "trip_id": "3_17700399",
+      "trip_id": "3_17728575",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -13746,7 +13746,7 @@
       ]
     },
     {
-      "trip_id": "3_17700400",
+      "trip_id": "3_17728576",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -13934,7 +13934,7 @@
       ]
     },
     {
-      "trip_id": "3_17700401",
+      "trip_id": "3_17728577",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -14140,7 +14140,7 @@
       ]
     },
     {
-      "trip_id": "3_17700402",
+      "trip_id": "3_17728578",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -14328,7 +14328,7 @@
       ]
     },
     {
-      "trip_id": "3_17700403",
+      "trip_id": "3_17728579",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -14534,7 +14534,7 @@
       ]
     },
     {
-      "trip_id": "3_17700404",
+      "trip_id": "3_17728580",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -14722,7 +14722,7 @@
       ]
     },
     {
-      "trip_id": "3_17700405",
+      "trip_id": "3_17728581",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -14928,7 +14928,7 @@
       ]
     },
     {
-      "trip_id": "3_17700406",
+      "trip_id": "3_17728582",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -15116,7 +15116,7 @@
       ]
     },
     {
-      "trip_id": "3_17700407",
+      "trip_id": "3_17728583",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -15322,7 +15322,7 @@
       ]
     },
     {
-      "trip_id": "3_17700408",
+      "trip_id": "3_17728584",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -15510,7 +15510,7 @@
       ]
     },
     {
-      "trip_id": "3_17700409",
+      "trip_id": "3_17728585",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -15716,7 +15716,7 @@
       ]
     },
     {
-      "trip_id": "3_17700410",
+      "trip_id": "3_17728586",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -15904,7 +15904,7 @@
       ]
     },
     {
-      "trip_id": "3_17700411",
+      "trip_id": "3_17728587",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -16083,7 +16083,7 @@
       ]
     },
     {
-      "trip_id": "3_17700412",
+      "trip_id": "3_17728588",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -16244,7 +16244,7 @@
       ]
     },
     {
-      "trip_id": "3_17700413",
+      "trip_id": "3_17728589",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -16432,7 +16432,7 @@
       ]
     },
     {
-      "trip_id": "3_17700414",
+      "trip_id": "3_17728590",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -16638,7 +16638,7 @@
       ]
     },
     {
-      "trip_id": "3_17700415",
+      "trip_id": "3_17728591",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -16826,7 +16826,7 @@
       ]
     },
     {
-      "trip_id": "3_17700416",
+      "trip_id": "3_17728592",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -17032,7 +17032,7 @@
       ]
     },
     {
-      "trip_id": "3_17700417",
+      "trip_id": "3_17728593",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -17220,7 +17220,7 @@
       ]
     },
     {
-      "trip_id": "3_17700418",
+      "trip_id": "3_17728594",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -17426,7 +17426,7 @@
       ]
     },
     {
-      "trip_id": "3_17700419",
+      "trip_id": "3_17728595",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -17614,7 +17614,7 @@
       ]
     },
     {
-      "trip_id": "3_17700420",
+      "trip_id": "3_17728596",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -17820,7 +17820,7 @@
       ]
     },
     {
-      "trip_id": "3_17700421",
+      "trip_id": "3_17728597",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -18008,7 +18008,7 @@
       ]
     },
     {
-      "trip_id": "3_17700422",
+      "trip_id": "3_17728598",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -18214,7 +18214,7 @@
       ]
     },
     {
-      "trip_id": "3_17700423",
+      "trip_id": "3_17728599",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -18402,7 +18402,7 @@
       ]
     },
     {
-      "trip_id": "3_17700424",
+      "trip_id": "3_17728600",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -18608,7 +18608,7 @@
       ]
     },
     {
-      "trip_id": "3_17700425",
+      "trip_id": "3_17728601",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -18796,7 +18796,7 @@
       ]
     },
     {
-      "trip_id": "3_17700426",
+      "trip_id": "3_17728602",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -19002,7 +19002,7 @@
       ]
     },
     {
-      "trip_id": "3_17700427",
+      "trip_id": "3_17728603",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -19190,7 +19190,7 @@
       ]
     },
     {
-      "trip_id": "3_17700428",
+      "trip_id": "3_17728604",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -19396,7 +19396,7 @@
       ]
     },
     {
-      "trip_id": "3_17700429",
+      "trip_id": "3_17728605",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -19584,7 +19584,7 @@
       ]
     },
     {
-      "trip_id": "3_17700430",
+      "trip_id": "3_17728606",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -19790,7 +19790,7 @@
       ]
     },
     {
-      "trip_id": "3_17700431",
+      "trip_id": "3_17728607",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -19978,7 +19978,7 @@
       ]
     },
     {
-      "trip_id": "3_17700432",
+      "trip_id": "3_17728608",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -20157,7 +20157,7 @@
       ]
     },
     {
-      "trip_id": "3_17700433",
+      "trip_id": "3_17728609",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -20345,7 +20345,7 @@
       ]
     },
     {
-      "trip_id": "3_17700434",
+      "trip_id": "3_17728610",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -20551,7 +20551,7 @@
       ]
     },
     {
-      "trip_id": "3_17700435",
+      "trip_id": "3_17728611",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -20739,7 +20739,7 @@
       ]
     },
     {
-      "trip_id": "3_17700436",
+      "trip_id": "3_17728612",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -20945,7 +20945,7 @@
       ]
     },
     {
-      "trip_id": "3_17700437",
+      "trip_id": "3_17728613",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -21133,7 +21133,7 @@
       ]
     },
     {
-      "trip_id": "3_17700438",
+      "trip_id": "3_17728614",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -21339,7 +21339,7 @@
       ]
     },
     {
-      "trip_id": "3_17700439",
+      "trip_id": "3_17728615",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -21527,7 +21527,7 @@
       ]
     },
     {
-      "trip_id": "3_17700440",
+      "trip_id": "3_17728616",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -21733,7 +21733,7 @@
       ]
     },
     {
-      "trip_id": "3_17700441",
+      "trip_id": "3_17728617",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -21921,7 +21921,7 @@
       ]
     },
     {
-      "trip_id": "3_17700442",
+      "trip_id": "3_17728618",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -22127,7 +22127,7 @@
       ]
     },
     {
-      "trip_id": "3_17700443",
+      "trip_id": "3_17728619",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -22315,7 +22315,7 @@
       ]
     },
     {
-      "trip_id": "3_17700444",
+      "trip_id": "3_17728620",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -22521,7 +22521,7 @@
       ]
     },
     {
-      "trip_id": "3_17700445",
+      "trip_id": "3_17728621",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -22709,7 +22709,7 @@
       ]
     },
     {
-      "trip_id": "3_17700446",
+      "trip_id": "3_17728622",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -22915,7 +22915,7 @@
       ]
     },
     {
-      "trip_id": "3_17700447",
+      "trip_id": "3_17728623",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -23103,7 +23103,7 @@
       ]
     },
     {
-      "trip_id": "3_17700448",
+      "trip_id": "3_17728624",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -23309,7 +23309,7 @@
       ]
     },
     {
-      "trip_id": "3_17700449",
+      "trip_id": "3_17728625",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -23497,7 +23497,7 @@
       ]
     },
     {
-      "trip_id": "3_17700450",
+      "trip_id": "3_17728626",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -23703,7 +23703,7 @@
       ]
     },
     {
-      "trip_id": "3_17700451",
+      "trip_id": "3_17728627",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "3",
@@ -23891,7 +23891,7 @@
       ]
     },
     {
-      "trip_id": "3_17700452",
+      "trip_id": "3_17728628",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -24097,7 +24097,7 @@
       ]
     },
     {
-      "trip_id": "3_17700453",
+      "trip_id": "3_17728629",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -24249,7 +24249,7 @@
       ]
     },
     {
-      "trip_id": "4_17704835",
+      "trip_id": "4_17733015",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -24410,7 +24410,7 @@
       ]
     },
     {
-      "trip_id": "4_17704836",
+      "trip_id": "4_17733016",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -24598,7 +24598,7 @@
       ]
     },
     {
-      "trip_id": "4_17704837",
+      "trip_id": "4_17733017",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -24804,7 +24804,7 @@
       ]
     },
     {
-      "trip_id": "4_17704838",
+      "trip_id": "4_17733018",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -24992,7 +24992,7 @@
       ]
     },
     {
-      "trip_id": "4_17704839",
+      "trip_id": "4_17733019",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -25198,7 +25198,7 @@
       ]
     },
     {
-      "trip_id": "4_17704840",
+      "trip_id": "4_17733020",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -25386,7 +25386,7 @@
       ]
     },
     {
-      "trip_id": "4_17704841",
+      "trip_id": "4_17733021",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -25592,7 +25592,7 @@
       ]
     },
     {
-      "trip_id": "4_17704842",
+      "trip_id": "4_17733022",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -25780,7 +25780,7 @@
       ]
     },
     {
-      "trip_id": "4_17704843",
+      "trip_id": "4_17733023",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -25986,7 +25986,7 @@
       ]
     },
     {
-      "trip_id": "4_17704844",
+      "trip_id": "4_17733024",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -26174,7 +26174,7 @@
       ]
     },
     {
-      "trip_id": "4_17704845",
+      "trip_id": "4_17733025",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -26380,7 +26380,7 @@
       ]
     },
     {
-      "trip_id": "4_17704846",
+      "trip_id": "4_17733026",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -26568,7 +26568,7 @@
       ]
     },
     {
-      "trip_id": "4_17704847",
+      "trip_id": "4_17733027",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -26774,7 +26774,7 @@
       ]
     },
     {
-      "trip_id": "4_17704848",
+      "trip_id": "4_17733028",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -26962,7 +26962,7 @@
       ]
     },
     {
-      "trip_id": "4_17704849",
+      "trip_id": "4_17733029",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -27168,7 +27168,7 @@
       ]
     },
     {
-      "trip_id": "4_17704850",
+      "trip_id": "4_17733030",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -27356,7 +27356,7 @@
       ]
     },
     {
-      "trip_id": "4_17704851",
+      "trip_id": "4_17733031",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -27562,7 +27562,7 @@
       ]
     },
     {
-      "trip_id": "4_17704852",
+      "trip_id": "4_17733032",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -27750,7 +27750,7 @@
       ]
     },
     {
-      "trip_id": "4_17704853",
+      "trip_id": "4_17733033",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -27956,7 +27956,7 @@
       ]
     },
     {
-      "trip_id": "4_17704854",
+      "trip_id": "4_17733034",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -28144,7 +28144,7 @@
       ]
     },
     {
-      "trip_id": "4_17704855",
+      "trip_id": "4_17733035",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -28323,7 +28323,7 @@
       ]
     },
     {
-      "trip_id": "4_17704856",
+      "trip_id": "4_17733036",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -28484,7 +28484,7 @@
       ]
     },
     {
-      "trip_id": "4_17704857",
+      "trip_id": "4_17733037",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -28672,7 +28672,7 @@
       ]
     },
     {
-      "trip_id": "4_17704858",
+      "trip_id": "4_17733038",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -28878,7 +28878,7 @@
       ]
     },
     {
-      "trip_id": "4_17704859",
+      "trip_id": "4_17733039",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -29066,7 +29066,7 @@
       ]
     },
     {
-      "trip_id": "4_17704860",
+      "trip_id": "4_17733040",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -29272,7 +29272,7 @@
       ]
     },
     {
-      "trip_id": "4_17704861",
+      "trip_id": "4_17733041",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -29460,7 +29460,7 @@
       ]
     },
     {
-      "trip_id": "4_17704862",
+      "trip_id": "4_17733042",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -29666,7 +29666,7 @@
       ]
     },
     {
-      "trip_id": "4_17704863",
+      "trip_id": "4_17733043",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -29854,7 +29854,7 @@
       ]
     },
     {
-      "trip_id": "4_17704864",
+      "trip_id": "4_17733044",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -30060,7 +30060,7 @@
       ]
     },
     {
-      "trip_id": "4_17704865",
+      "trip_id": "4_17733045",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -30248,7 +30248,7 @@
       ]
     },
     {
-      "trip_id": "4_17704866",
+      "trip_id": "4_17733046",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -30454,7 +30454,7 @@
       ]
     },
     {
-      "trip_id": "4_17704867",
+      "trip_id": "4_17733047",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -30642,7 +30642,7 @@
       ]
     },
     {
-      "trip_id": "4_17704868",
+      "trip_id": "4_17733048",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -30848,7 +30848,7 @@
       ]
     },
     {
-      "trip_id": "4_17704869",
+      "trip_id": "4_17733049",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -31036,7 +31036,7 @@
       ]
     },
     {
-      "trip_id": "4_17704870",
+      "trip_id": "4_17733050",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -31242,7 +31242,7 @@
       ]
     },
     {
-      "trip_id": "4_17704871",
+      "trip_id": "4_17733051",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -31430,7 +31430,7 @@
       ]
     },
     {
-      "trip_id": "4_17704872",
+      "trip_id": "4_17733052",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -31636,7 +31636,7 @@
       ]
     },
     {
-      "trip_id": "4_17704873",
+      "trip_id": "4_17733053",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -31824,7 +31824,7 @@
       ]
     },
     {
-      "trip_id": "4_17704874",
+      "trip_id": "4_17733054",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -32030,7 +32030,7 @@
       ]
     },
     {
-      "trip_id": "4_17704875",
+      "trip_id": "4_17733055",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -32218,7 +32218,7 @@
       ]
     },
     {
-      "trip_id": "4_17704876",
+      "trip_id": "4_17733056",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -32397,7 +32397,7 @@
       ]
     },
     {
-      "trip_id": "4_17704877",
+      "trip_id": "4_17733057",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -32558,7 +32558,7 @@
       ]
     },
     {
-      "trip_id": "4_17704878",
+      "trip_id": "4_17733058",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -32746,7 +32746,7 @@
       ]
     },
     {
-      "trip_id": "4_17704879",
+      "trip_id": "4_17733059",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -32952,7 +32952,7 @@
       ]
     },
     {
-      "trip_id": "4_17704880",
+      "trip_id": "4_17733060",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -33140,7 +33140,7 @@
       ]
     },
     {
-      "trip_id": "4_17704881",
+      "trip_id": "4_17733061",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -33346,7 +33346,7 @@
       ]
     },
     {
-      "trip_id": "4_17704882",
+      "trip_id": "4_17733062",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -33534,7 +33534,7 @@
       ]
     },
     {
-      "trip_id": "4_17704883",
+      "trip_id": "4_17733063",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -33740,7 +33740,7 @@
       ]
     },
     {
-      "trip_id": "4_17704884",
+      "trip_id": "4_17733064",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -33928,7 +33928,7 @@
       ]
     },
     {
-      "trip_id": "4_17704885",
+      "trip_id": "4_17733065",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -34134,7 +34134,7 @@
       ]
     },
     {
-      "trip_id": "4_17704886",
+      "trip_id": "4_17733066",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -34322,7 +34322,7 @@
       ]
     },
     {
-      "trip_id": "4_17704887",
+      "trip_id": "4_17733067",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -34528,7 +34528,7 @@
       ]
     },
     {
-      "trip_id": "4_17704888",
+      "trip_id": "4_17733068",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -34716,7 +34716,7 @@
       ]
     },
     {
-      "trip_id": "4_17704889",
+      "trip_id": "4_17733069",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -34922,7 +34922,7 @@
       ]
     },
     {
-      "trip_id": "4_17704890",
+      "trip_id": "4_17733070",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -35110,7 +35110,7 @@
       ]
     },
     {
-      "trip_id": "4_17704891",
+      "trip_id": "4_17733071",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -35316,7 +35316,7 @@
       ]
     },
     {
-      "trip_id": "4_17704892",
+      "trip_id": "4_17733072",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -35504,7 +35504,7 @@
       ]
     },
     {
-      "trip_id": "4_17704893",
+      "trip_id": "4_17733073",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -35710,7 +35710,7 @@
       ]
     },
     {
-      "trip_id": "4_17704894",
+      "trip_id": "4_17733074",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -35898,7 +35898,7 @@
       ]
     },
     {
-      "trip_id": "4_17704895",
+      "trip_id": "4_17733075",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -36104,7 +36104,7 @@
       ]
     },
     {
-      "trip_id": "4_17704896",
+      "trip_id": "4_17733076",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -36292,7 +36292,7 @@
       ]
     },
     {
-      "trip_id": "4_17704897",
+      "trip_id": "4_17733077",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -36498,7 +36498,7 @@
       ]
     },
     {
-      "trip_id": "4_17704898",
+      "trip_id": "4_17733078",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -36686,7 +36686,7 @@
       ]
     },
     {
-      "trip_id": "4_17704899",
+      "trip_id": "4_17733079",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -36892,7 +36892,7 @@
       ]
     },
     {
-      "trip_id": "4_17704900",
+      "trip_id": "4_17733080",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -37044,7 +37044,7 @@
       ]
     },
     {
-      "trip_id": "4_17704901",
+      "trip_id": "4_17733081",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -37205,7 +37205,7 @@
       ]
     },
     {
-      "trip_id": "4_17704902",
+      "trip_id": "4_17733082",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -37393,7 +37393,7 @@
       ]
     },
     {
-      "trip_id": "4_17704903",
+      "trip_id": "4_17733083",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -37599,7 +37599,7 @@
       ]
     },
     {
-      "trip_id": "4_17704904",
+      "trip_id": "4_17733084",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -37787,7 +37787,7 @@
       ]
     },
     {
-      "trip_id": "4_17704905",
+      "trip_id": "4_17733085",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -37993,7 +37993,7 @@
       ]
     },
     {
-      "trip_id": "4_17704906",
+      "trip_id": "4_17733086",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -38181,7 +38181,7 @@
       ]
     },
     {
-      "trip_id": "4_17704907",
+      "trip_id": "4_17733087",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -38387,7 +38387,7 @@
       ]
     },
     {
-      "trip_id": "4_17704908",
+      "trip_id": "4_17733088",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -38575,7 +38575,7 @@
       ]
     },
     {
-      "trip_id": "4_17704909",
+      "trip_id": "4_17733089",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -38781,7 +38781,7 @@
       ]
     },
     {
-      "trip_id": "4_17704910",
+      "trip_id": "4_17733090",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -38969,7 +38969,7 @@
       ]
     },
     {
-      "trip_id": "4_17704911",
+      "trip_id": "4_17733091",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -39175,7 +39175,7 @@
       ]
     },
     {
-      "trip_id": "4_17704912",
+      "trip_id": "4_17733092",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -39363,7 +39363,7 @@
       ]
     },
     {
-      "trip_id": "4_17704913",
+      "trip_id": "4_17733093",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -39569,7 +39569,7 @@
       ]
     },
     {
-      "trip_id": "4_17704914",
+      "trip_id": "4_17733094",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -39757,7 +39757,7 @@
       ]
     },
     {
-      "trip_id": "4_17704915",
+      "trip_id": "4_17733095",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -39963,7 +39963,7 @@
       ]
     },
     {
-      "trip_id": "4_17704916",
+      "trip_id": "4_17733096",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -40151,7 +40151,7 @@
       ]
     },
     {
-      "trip_id": "4_17704917",
+      "trip_id": "4_17733097",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -40330,7 +40330,7 @@
       ]
     },
     {
-      "trip_id": "4_17704918",
+      "trip_id": "4_17733098",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -40491,7 +40491,7 @@
       ]
     },
     {
-      "trip_id": "4_17704919",
+      "trip_id": "4_17733099",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -40679,7 +40679,7 @@
       ]
     },
     {
-      "trip_id": "4_17704920",
+      "trip_id": "4_17733100",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -40885,7 +40885,7 @@
       ]
     },
     {
-      "trip_id": "4_17704921",
+      "trip_id": "4_17733101",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -41073,7 +41073,7 @@
       ]
     },
     {
-      "trip_id": "4_17704922",
+      "trip_id": "4_17733102",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -41279,7 +41279,7 @@
       ]
     },
     {
-      "trip_id": "4_17704923",
+      "trip_id": "4_17733103",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -41467,7 +41467,7 @@
       ]
     },
     {
-      "trip_id": "4_17704924",
+      "trip_id": "4_17733104",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -41673,7 +41673,7 @@
       ]
     },
     {
-      "trip_id": "4_17704925",
+      "trip_id": "4_17733105",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -41861,7 +41861,7 @@
       ]
     },
     {
-      "trip_id": "4_17704926",
+      "trip_id": "4_17733106",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -42067,7 +42067,7 @@
       ]
     },
     {
-      "trip_id": "4_17704927",
+      "trip_id": "4_17733107",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -42255,7 +42255,7 @@
       ]
     },
     {
-      "trip_id": "4_17704928",
+      "trip_id": "4_17733108",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -42461,7 +42461,7 @@
       ]
     },
     {
-      "trip_id": "4_17704929",
+      "trip_id": "4_17733109",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -42649,7 +42649,7 @@
       ]
     },
     {
-      "trip_id": "4_17704930",
+      "trip_id": "4_17733110",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -42855,7 +42855,7 @@
       ]
     },
     {
-      "trip_id": "4_17704931",
+      "trip_id": "4_17733111",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -43043,7 +43043,7 @@
       ]
     },
     {
-      "trip_id": "4_17704932",
+      "trip_id": "4_17733112",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -43249,7 +43249,7 @@
       ]
     },
     {
-      "trip_id": "4_17704933",
+      "trip_id": "4_17733113",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -43437,7 +43437,7 @@
       ]
     },
     {
-      "trip_id": "4_17704934",
+      "trip_id": "4_17733114",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -43643,7 +43643,7 @@
       ]
     },
     {
-      "trip_id": "4_17704935",
+      "trip_id": "4_17733115",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -43831,7 +43831,7 @@
       ]
     },
     {
-      "trip_id": "4_17704936",
+      "trip_id": "4_17733116",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -44037,7 +44037,7 @@
       ]
     },
     {
-      "trip_id": "4_17704937",
+      "trip_id": "4_17733117",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -44225,7 +44225,7 @@
       ]
     },
     {
-      "trip_id": "4_17704938",
+      "trip_id": "4_17733118",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -44404,7 +44404,7 @@
       ]
     },
     {
-      "trip_id": "4_17704939",
+      "trip_id": "4_17733119",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -44592,7 +44592,7 @@
       ]
     },
     {
-      "trip_id": "4_17704940",
+      "trip_id": "4_17733120",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -44798,7 +44798,7 @@
       ]
     },
     {
-      "trip_id": "4_17704941",
+      "trip_id": "4_17733121",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -44986,7 +44986,7 @@
       ]
     },
     {
-      "trip_id": "4_17704942",
+      "trip_id": "4_17733122",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -45192,7 +45192,7 @@
       ]
     },
     {
-      "trip_id": "4_17704943",
+      "trip_id": "4_17733123",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -45380,7 +45380,7 @@
       ]
     },
     {
-      "trip_id": "4_17704944",
+      "trip_id": "4_17733124",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -45586,7 +45586,7 @@
       ]
     },
     {
-      "trip_id": "4_17704945",
+      "trip_id": "4_17733125",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -45774,7 +45774,7 @@
       ]
     },
     {
-      "trip_id": "4_17704946",
+      "trip_id": "4_17733126",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -45980,7 +45980,7 @@
       ]
     },
     {
-      "trip_id": "4_17704947",
+      "trip_id": "4_17733127",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -46168,7 +46168,7 @@
       ]
     },
     {
-      "trip_id": "4_17704948",
+      "trip_id": "4_17733128",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -46374,7 +46374,7 @@
       ]
     },
     {
-      "trip_id": "4_17704949",
+      "trip_id": "4_17733129",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -46562,7 +46562,7 @@
       ]
     },
     {
-      "trip_id": "4_17704950",
+      "trip_id": "4_17733130",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -46768,7 +46768,7 @@
       ]
     },
     {
-      "trip_id": "4_17704951",
+      "trip_id": "4_17733131",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -46956,7 +46956,7 @@
       ]
     },
     {
-      "trip_id": "4_17704952",
+      "trip_id": "4_17733132",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -47162,7 +47162,7 @@
       ]
     },
     {
-      "trip_id": "4_17704953",
+      "trip_id": "4_17733133",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -47350,7 +47350,7 @@
       ]
     },
     {
-      "trip_id": "4_17704954",
+      "trip_id": "4_17733134",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -47556,7 +47556,7 @@
       ]
     },
     {
-      "trip_id": "4_17704955",
+      "trip_id": "4_17733135",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -47744,7 +47744,7 @@
       ]
     },
     {
-      "trip_id": "4_17704956",
+      "trip_id": "4_17733136",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -47950,7 +47950,7 @@
       ]
     },
     {
-      "trip_id": "4_17704957",
+      "trip_id": "4_17733137",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "4",
@@ -48138,7 +48138,7 @@
       ]
     },
     {
-      "trip_id": "4_17704958",
+      "trip_id": "4_17733138",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -48344,7 +48344,7 @@
       ]
     },
     {
-      "trip_id": "4_17704959",
+      "trip_id": "4_17733139",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -48496,7 +48496,7 @@
       ]
     },
     {
-      "trip_id": "6_17709645",
+      "trip_id": "6_17737827",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -48657,7 +48657,7 @@
       ]
     },
     {
-      "trip_id": "6_17709646",
+      "trip_id": "6_17737828",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -48845,7 +48845,7 @@
       ]
     },
     {
-      "trip_id": "6_17709647",
+      "trip_id": "6_17737829",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -49051,7 +49051,7 @@
       ]
     },
     {
-      "trip_id": "6_17709648",
+      "trip_id": "6_17737830",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -49239,7 +49239,7 @@
       ]
     },
     {
-      "trip_id": "6_17709649",
+      "trip_id": "6_17737831",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -49445,7 +49445,7 @@
       ]
     },
     {
-      "trip_id": "6_17709650",
+      "trip_id": "6_17737832",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -49633,7 +49633,7 @@
       ]
     },
     {
-      "trip_id": "6_17709651",
+      "trip_id": "6_17737833",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -49839,7 +49839,7 @@
       ]
     },
     {
-      "trip_id": "6_17709652",
+      "trip_id": "6_17737834",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -50027,7 +50027,7 @@
       ]
     },
     {
-      "trip_id": "6_17709653",
+      "trip_id": "6_17737835",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -50233,7 +50233,7 @@
       ]
     },
     {
-      "trip_id": "6_17709654",
+      "trip_id": "6_17737836",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -50421,7 +50421,7 @@
       ]
     },
     {
-      "trip_id": "6_17709655",
+      "trip_id": "6_17737837",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -50627,7 +50627,7 @@
       ]
     },
     {
-      "trip_id": "6_17709656",
+      "trip_id": "6_17737838",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -50815,7 +50815,7 @@
       ]
     },
     {
-      "trip_id": "6_17709657",
+      "trip_id": "6_17737839",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -51021,7 +51021,7 @@
       ]
     },
     {
-      "trip_id": "6_17709658",
+      "trip_id": "6_17737840",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -51209,7 +51209,7 @@
       ]
     },
     {
-      "trip_id": "6_17709659",
+      "trip_id": "6_17737841",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -51415,7 +51415,7 @@
       ]
     },
     {
-      "trip_id": "6_17709660",
+      "trip_id": "6_17737842",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -51603,7 +51603,7 @@
       ]
     },
     {
-      "trip_id": "6_17709661",
+      "trip_id": "6_17737843",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -51809,7 +51809,7 @@
       ]
     },
     {
-      "trip_id": "6_17709662",
+      "trip_id": "6_17737844",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -51997,7 +51997,7 @@
       ]
     },
     {
-      "trip_id": "6_17709663",
+      "trip_id": "6_17737845",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -52203,7 +52203,7 @@
       ]
     },
     {
-      "trip_id": "6_17709664",
+      "trip_id": "6_17737846",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -52391,7 +52391,7 @@
       ]
     },
     {
-      "trip_id": "6_17709665",
+      "trip_id": "6_17737847",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -52597,7 +52597,7 @@
       ]
     },
     {
-      "trip_id": "6_17709666",
+      "trip_id": "6_17737848",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -52785,7 +52785,7 @@
       ]
     },
     {
-      "trip_id": "6_17709667",
+      "trip_id": "6_17737849",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -52991,7 +52991,7 @@
       ]
     },
     {
-      "trip_id": "6_17709668",
+      "trip_id": "6_17737850",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -53179,7 +53179,7 @@
       ]
     },
     {
-      "trip_id": "6_17709669",
+      "trip_id": "6_17737851",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -53358,7 +53358,7 @@
       ]
     },
     {
-      "trip_id": "6_17709670",
+      "trip_id": "6_17737852",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -53519,7 +53519,7 @@
       ]
     },
     {
-      "trip_id": "6_17709671",
+      "trip_id": "6_17737853",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -53707,7 +53707,7 @@
       ]
     },
     {
-      "trip_id": "6_17709672",
+      "trip_id": "6_17737854",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -53913,7 +53913,7 @@
       ]
     },
     {
-      "trip_id": "6_17709673",
+      "trip_id": "6_17737855",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -54101,7 +54101,7 @@
       ]
     },
     {
-      "trip_id": "6_17709674",
+      "trip_id": "6_17737856",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -54307,7 +54307,7 @@
       ]
     },
     {
-      "trip_id": "6_17709675",
+      "trip_id": "6_17737857",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -54495,7 +54495,7 @@
       ]
     },
     {
-      "trip_id": "6_17709676",
+      "trip_id": "6_17737858",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -54701,7 +54701,7 @@
       ]
     },
     {
-      "trip_id": "6_17709677",
+      "trip_id": "6_17737859",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -54853,7 +54853,7 @@
       ]
     },
     {
-      "trip_id": "6_17709678",
+      "trip_id": "6_17737860",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -55014,7 +55014,7 @@
       ]
     },
     {
-      "trip_id": "6_17709679",
+      "trip_id": "6_17737861",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -55202,7 +55202,7 @@
       ]
     },
     {
-      "trip_id": "6_17709680",
+      "trip_id": "6_17737862",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -55408,7 +55408,7 @@
       ]
     },
     {
-      "trip_id": "6_17709681",
+      "trip_id": "6_17737863",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -55596,7 +55596,7 @@
       ]
     },
     {
-      "trip_id": "6_17709682",
+      "trip_id": "6_17737864",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -55802,7 +55802,7 @@
       ]
     },
     {
-      "trip_id": "6_17709683",
+      "trip_id": "6_17737865",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -55990,7 +55990,7 @@
       ]
     },
     {
-      "trip_id": "6_17709684",
+      "trip_id": "6_17737866",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -56196,7 +56196,7 @@
       ]
     },
     {
-      "trip_id": "6_17709685",
+      "trip_id": "6_17737867",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -56384,7 +56384,7 @@
       ]
     },
     {
-      "trip_id": "6_17709686",
+      "trip_id": "6_17737868",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -56590,7 +56590,7 @@
       ]
     },
     {
-      "trip_id": "6_17709687",
+      "trip_id": "6_17737869",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -56778,7 +56778,7 @@
       ]
     },
     {
-      "trip_id": "6_17709688",
+      "trip_id": "6_17737870",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -56984,7 +56984,7 @@
       ]
     },
     {
-      "trip_id": "6_17709689",
+      "trip_id": "6_17737871",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -57172,7 +57172,7 @@
       ]
     },
     {
-      "trip_id": "6_17709690",
+      "trip_id": "6_17737872",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -57378,7 +57378,7 @@
       ]
     },
     {
-      "trip_id": "6_17709691",
+      "trip_id": "6_17737873",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -57566,7 +57566,7 @@
       ]
     },
     {
-      "trip_id": "6_17709692",
+      "trip_id": "6_17737874",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -57772,7 +57772,7 @@
       ]
     },
     {
-      "trip_id": "6_17709693",
+      "trip_id": "6_17737875",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -57960,7 +57960,7 @@
       ]
     },
     {
-      "trip_id": "6_17709694",
+      "trip_id": "6_17737876",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -58166,7 +58166,7 @@
       ]
     },
     {
-      "trip_id": "6_17709695",
+      "trip_id": "6_17737877",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -58354,7 +58354,7 @@
       ]
     },
     {
-      "trip_id": "6_17709696",
+      "trip_id": "6_17737878",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -58560,7 +58560,7 @@
       ]
     },
     {
-      "trip_id": "6_17709697",
+      "trip_id": "6_17737879",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -58748,7 +58748,7 @@
       ]
     },
     {
-      "trip_id": "6_17709698",
+      "trip_id": "6_17737880",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -58954,7 +58954,7 @@
       ]
     },
     {
-      "trip_id": "6_17709699",
+      "trip_id": "6_17737881",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -59142,7 +59142,7 @@
       ]
     },
     {
-      "trip_id": "6_17709700",
+      "trip_id": "6_17737882",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -59348,7 +59348,7 @@
       ]
     },
     {
-      "trip_id": "6_17709701",
+      "trip_id": "6_17737883",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -59536,7 +59536,7 @@
       ]
     },
     {
-      "trip_id": "6_17709702",
+      "trip_id": "6_17737884",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -59742,7 +59742,7 @@
       ]
     },
     {
-      "trip_id": "6_17709703",
+      "trip_id": "6_17737885",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -59930,7 +59930,7 @@
       ]
     },
     {
-      "trip_id": "6_17709704",
+      "trip_id": "6_17737886",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -60136,7 +60136,7 @@
       ]
     },
     {
-      "trip_id": "6_17709705",
+      "trip_id": "6_17737887",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -60288,7 +60288,7 @@
       ]
     },
     {
-      "trip_id": "6_17709706",
+      "trip_id": "6_17737888",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -60476,7 +60476,7 @@
       ]
     },
     {
-      "trip_id": "6_17709707",
+      "trip_id": "6_17737889",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -60682,7 +60682,7 @@
       ]
     },
     {
-      "trip_id": "6_17709708",
+      "trip_id": "6_17737890",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -60870,7 +60870,7 @@
       ]
     },
     {
-      "trip_id": "6_17709709",
+      "trip_id": "6_17737891",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -61076,7 +61076,7 @@
       ]
     },
     {
-      "trip_id": "6_17709710",
+      "trip_id": "6_17737892",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -61264,7 +61264,7 @@
       ]
     },
     {
-      "trip_id": "6_17709711",
+      "trip_id": "6_17737893",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -61470,7 +61470,7 @@
       ]
     },
     {
-      "trip_id": "6_17709712",
+      "trip_id": "6_17737894",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -61658,7 +61658,7 @@
       ]
     },
     {
-      "trip_id": "6_17709713",
+      "trip_id": "6_17737895",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -61864,7 +61864,7 @@
       ]
     },
     {
-      "trip_id": "6_17709714",
+      "trip_id": "6_17737896",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -62052,7 +62052,7 @@
       ]
     },
     {
-      "trip_id": "6_17709715",
+      "trip_id": "6_17737897",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -62258,7 +62258,7 @@
       ]
     },
     {
-      "trip_id": "6_17709716",
+      "trip_id": "6_17737898",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -62446,7 +62446,7 @@
       ]
     },
     {
-      "trip_id": "6_17709717",
+      "trip_id": "6_17737899",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -62652,7 +62652,7 @@
       ]
     },
     {
-      "trip_id": "6_17709718",
+      "trip_id": "6_17737900",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -62840,7 +62840,7 @@
       ]
     },
     {
-      "trip_id": "6_17709719",
+      "trip_id": "6_17737901",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -63046,7 +63046,7 @@
       ]
     },
     {
-      "trip_id": "6_17709720",
+      "trip_id": "6_17737902",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -63234,7 +63234,7 @@
       ]
     },
     {
-      "trip_id": "6_17709721",
+      "trip_id": "6_17737903",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -63440,7 +63440,7 @@
       ]
     },
     {
-      "trip_id": "6_17709722",
+      "trip_id": "6_17737904",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -63628,7 +63628,7 @@
       ]
     },
     {
-      "trip_id": "6_17709723",
+      "trip_id": "6_17737905",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -63834,7 +63834,7 @@
       ]
     },
     {
-      "trip_id": "6_17709724",
+      "trip_id": "6_17737906",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -64022,7 +64022,7 @@
       ]
     },
     {
-      "trip_id": "6_17709725",
+      "trip_id": "6_17737907",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -64228,7 +64228,7 @@
       ]
     },
     {
-      "trip_id": "6_17709726",
+      "trip_id": "6_17737908",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -64416,7 +64416,7 @@
       ]
     },
     {
-      "trip_id": "6_17709727",
+      "trip_id": "6_17737909",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -64622,7 +64622,7 @@
       ]
     },
     {
-      "trip_id": "6_17709728",
+      "trip_id": "6_17737910",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -64810,7 +64810,7 @@
       ]
     },
     {
-      "trip_id": "6_17709729",
+      "trip_id": "6_17737911",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -64989,7 +64989,7 @@
       ]
     },
     {
-      "trip_id": "6_17709730",
+      "trip_id": "6_17737912",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -65177,7 +65177,7 @@
       ]
     },
     {
-      "trip_id": "6_17709731",
+      "trip_id": "6_17737913",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -65383,7 +65383,7 @@
       ]
     },
     {
-      "trip_id": "6_17709732",
+      "trip_id": "6_17737914",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -65571,7 +65571,7 @@
       ]
     },
     {
-      "trip_id": "6_17709733",
+      "trip_id": "6_17737915",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -65777,7 +65777,7 @@
       ]
     },
     {
-      "trip_id": "6_17709734",
+      "trip_id": "6_17737916",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -65965,7 +65965,7 @@
       ]
     },
     {
-      "trip_id": "6_17709735",
+      "trip_id": "6_17737917",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -66171,7 +66171,7 @@
       ]
     },
     {
-      "trip_id": "6_17709736",
+      "trip_id": "6_17737918",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -66359,7 +66359,7 @@
       ]
     },
     {
-      "trip_id": "6_17709737",
+      "trip_id": "6_17737919",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -66565,7 +66565,7 @@
       ]
     },
     {
-      "trip_id": "6_17709738",
+      "trip_id": "6_17737920",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -66753,7 +66753,7 @@
       ]
     },
     {
-      "trip_id": "6_17709739",
+      "trip_id": "6_17737921",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -66959,7 +66959,7 @@
       ]
     },
     {
-      "trip_id": "6_17709740",
+      "trip_id": "6_17737922",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -67147,7 +67147,7 @@
       ]
     },
     {
-      "trip_id": "6_17709741",
+      "trip_id": "6_17737923",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -67353,7 +67353,7 @@
       ]
     },
     {
-      "trip_id": "6_17709742",
+      "trip_id": "6_17737924",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -67541,7 +67541,7 @@
       ]
     },
     {
-      "trip_id": "6_17709743",
+      "trip_id": "6_17737925",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -67747,7 +67747,7 @@
       ]
     },
     {
-      "trip_id": "6_17709744",
+      "trip_id": "6_17737926",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -67935,7 +67935,7 @@
       ]
     },
     {
-      "trip_id": "6_17709745",
+      "trip_id": "6_17737927",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -68141,7 +68141,7 @@
       ]
     },
     {
-      "trip_id": "6_17709746",
+      "trip_id": "6_17737928",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -68329,7 +68329,7 @@
       ]
     },
     {
-      "trip_id": "6_17709747",
+      "trip_id": "6_17737929",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -68535,7 +68535,7 @@
       ]
     },
     {
-      "trip_id": "6_17709748",
+      "trip_id": "6_17737930",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -68723,7 +68723,7 @@
       ]
     },
     {
-      "trip_id": "6_17709749",
+      "trip_id": "6_17737931",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -68929,7 +68929,7 @@
       ]
     },
     {
-      "trip_id": "6_17709750",
+      "trip_id": "6_17737932",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -69117,7 +69117,7 @@
       ]
     },
     {
-      "trip_id": "6_17709751",
+      "trip_id": "6_17737933",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -69296,7 +69296,7 @@
       ]
     },
     {
-      "trip_id": "6_17709752",
+      "trip_id": "6_17737934",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -69484,7 +69484,7 @@
       ]
     },
     {
-      "trip_id": "6_17709753",
+      "trip_id": "6_17737935",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -69690,7 +69690,7 @@
       ]
     },
     {
-      "trip_id": "6_17709754",
+      "trip_id": "6_17737936",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -69878,7 +69878,7 @@
       ]
     },
     {
-      "trip_id": "6_17709755",
+      "trip_id": "6_17737937",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -70084,7 +70084,7 @@
       ]
     },
     {
-      "trip_id": "6_17709756",
+      "trip_id": "6_17737938",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -70272,7 +70272,7 @@
       ]
     },
     {
-      "trip_id": "6_17709757",
+      "trip_id": "6_17737939",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -70478,7 +70478,7 @@
       ]
     },
     {
-      "trip_id": "6_17709758",
+      "trip_id": "6_17737940",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -70666,7 +70666,7 @@
       ]
     },
     {
-      "trip_id": "6_17709759",
+      "trip_id": "6_17737941",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -70872,7 +70872,7 @@
       ]
     },
     {
-      "trip_id": "6_17709760",
+      "trip_id": "6_17737942",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -71060,7 +71060,7 @@
       ]
     },
     {
-      "trip_id": "6_17709761",
+      "trip_id": "6_17737943",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -71266,7 +71266,7 @@
       ]
     },
     {
-      "trip_id": "6_17709762",
+      "trip_id": "6_17737944",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -71454,7 +71454,7 @@
       ]
     },
     {
-      "trip_id": "6_17709763",
+      "trip_id": "6_17737945",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -71660,7 +71660,7 @@
       ]
     },
     {
-      "trip_id": "6_17709764",
+      "trip_id": "6_17737946",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -71848,7 +71848,7 @@
       ]
     },
     {
-      "trip_id": "6_17709765",
+      "trip_id": "6_17737947",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -72054,7 +72054,7 @@
       ]
     },
     {
-      "trip_id": "6_17709766",
+      "trip_id": "6_17737948",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -72242,7 +72242,7 @@
       ]
     },
     {
-      "trip_id": "6_17709767",
+      "trip_id": "6_17737949",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -72448,7 +72448,7 @@
       ]
     },
     {
-      "trip_id": "6_17709768",
+      "trip_id": "6_17737950",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -72636,7 +72636,7 @@
       ]
     },
     {
-      "trip_id": "6_17709769",
+      "trip_id": "6_17737951",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -72842,7 +72842,7 @@
       ]
     },
     {
-      "trip_id": "6_17709770",
+      "trip_id": "6_17737952",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -73030,7 +73030,7 @@
       ]
     },
     {
-      "trip_id": "6_17709771",
+      "trip_id": "6_17737953",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -73236,7 +73236,7 @@
       ]
     },
     {
-      "trip_id": "6_17709772",
+      "trip_id": "6_17737954",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -73424,7 +73424,7 @@
       ]
     },
     {
-      "trip_id": "6_17709773",
+      "trip_id": "6_17737955",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -73603,7 +73603,7 @@
       ]
     },
     {
-      "trip_id": "6_17709774",
+      "trip_id": "6_17737956",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -73764,7 +73764,7 @@
       ]
     },
     {
-      "trip_id": "6_17709775",
+      "trip_id": "6_17737957",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -73952,7 +73952,7 @@
       ]
     },
     {
-      "trip_id": "6_17709776",
+      "trip_id": "6_17737958",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -74158,7 +74158,7 @@
       ]
     },
     {
-      "trip_id": "6_17709777",
+      "trip_id": "6_17737959",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -74346,7 +74346,7 @@
       ]
     },
     {
-      "trip_id": "6_17709778",
+      "trip_id": "6_17737960",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -74552,7 +74552,7 @@
       ]
     },
     {
-      "trip_id": "6_17709779",
+      "trip_id": "6_17737961",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -74740,7 +74740,7 @@
       ]
     },
     {
-      "trip_id": "6_17709780",
+      "trip_id": "6_17737962",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -74946,7 +74946,7 @@
       ]
     },
     {
-      "trip_id": "6_17709781",
+      "trip_id": "6_17737963",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -75134,7 +75134,7 @@
       ]
     },
     {
-      "trip_id": "6_17709782",
+      "trip_id": "6_17737964",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -75340,7 +75340,7 @@
       ]
     },
     {
-      "trip_id": "6_17709783",
+      "trip_id": "6_17737965",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -75528,7 +75528,7 @@
       ]
     },
     {
-      "trip_id": "6_17709784",
+      "trip_id": "6_17737966",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -75734,7 +75734,7 @@
       ]
     },
     {
-      "trip_id": "6_17709785",
+      "trip_id": "6_17737967",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -75922,7 +75922,7 @@
       ]
     },
     {
-      "trip_id": "6_17709786",
+      "trip_id": "6_17737968",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -76128,7 +76128,7 @@
       ]
     },
     {
-      "trip_id": "6_17709787",
+      "trip_id": "6_17737969",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -76316,7 +76316,7 @@
       ]
     },
     {
-      "trip_id": "6_17709788",
+      "trip_id": "6_17737970",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -76522,7 +76522,7 @@
       ]
     },
     {
-      "trip_id": "6_17709789",
+      "trip_id": "6_17737971",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -76710,7 +76710,7 @@
       ]
     },
     {
-      "trip_id": "6_17709790",
+      "trip_id": "6_17737972",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -76916,7 +76916,7 @@
       ]
     },
     {
-      "trip_id": "6_17709791",
+      "trip_id": "6_17737973",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -77104,7 +77104,7 @@
       ]
     },
     {
-      "trip_id": "6_17709792",
+      "trip_id": "6_17737974",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -77310,7 +77310,7 @@
       ]
     },
     {
-      "trip_id": "6_17709793",
+      "trip_id": "6_17737975",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -77498,7 +77498,7 @@
       ]
     },
     {
-      "trip_id": "6_17709794",
+      "trip_id": "6_17737976",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -77704,7 +77704,7 @@
       ]
     },
     {
-      "trip_id": "6_17709795",
+      "trip_id": "6_17737977",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -77892,7 +77892,7 @@
       ]
     },
     {
-      "trip_id": "6_17709796",
+      "trip_id": "6_17737978",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -78098,7 +78098,7 @@
       ]
     },
     {
-      "trip_id": "6_17709797",
+      "trip_id": "6_17737979",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -78286,7 +78286,7 @@
       ]
     },
     {
-      "trip_id": "6_17709798",
+      "trip_id": "6_17737980",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -78492,7 +78492,7 @@
       ]
     },
     {
-      "trip_id": "6_17709799",
+      "trip_id": "6_17737981",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -78680,7 +78680,7 @@
       ]
     },
     {
-      "trip_id": "6_17709800",
+      "trip_id": "6_17737982",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -78886,7 +78886,7 @@
       ]
     },
     {
-      "trip_id": "6_17709801",
+      "trip_id": "6_17737983",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -79038,7 +79038,7 @@
       ]
     },
     {
-      "trip_id": "6_17709802",
+      "trip_id": "6_17737984",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -79199,7 +79199,7 @@
       ]
     },
     {
-      "trip_id": "6_17709803",
+      "trip_id": "6_17737985",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -79387,7 +79387,7 @@
       ]
     },
     {
-      "trip_id": "6_17709804",
+      "trip_id": "6_17737986",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -79593,7 +79593,7 @@
       ]
     },
     {
-      "trip_id": "6_17709805",
+      "trip_id": "6_17737987",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -79781,7 +79781,7 @@
       ]
     },
     {
-      "trip_id": "6_17709806",
+      "trip_id": "6_17737988",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -79987,7 +79987,7 @@
       ]
     },
     {
-      "trip_id": "6_17709807",
+      "trip_id": "6_17737989",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -80175,7 +80175,7 @@
       ]
     },
     {
-      "trip_id": "6_17709808",
+      "trip_id": "6_17737990",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -80381,7 +80381,7 @@
       ]
     },
     {
-      "trip_id": "6_17709809",
+      "trip_id": "6_17737991",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -80569,7 +80569,7 @@
       ]
     },
     {
-      "trip_id": "6_17709810",
+      "trip_id": "6_17737992",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -80775,7 +80775,7 @@
       ]
     },
     {
-      "trip_id": "6_17709811",
+      "trip_id": "6_17737993",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -80963,7 +80963,7 @@
       ]
     },
     {
-      "trip_id": "6_17709812",
+      "trip_id": "6_17737994",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -81169,7 +81169,7 @@
       ]
     },
     {
-      "trip_id": "6_17709813",
+      "trip_id": "6_17737995",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -81357,7 +81357,7 @@
       ]
     },
     {
-      "trip_id": "6_17709814",
+      "trip_id": "6_17737996",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -81563,7 +81563,7 @@
       ]
     },
     {
-      "trip_id": "6_17709815",
+      "trip_id": "6_17737997",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -81751,7 +81751,7 @@
       ]
     },
     {
-      "trip_id": "6_17709816",
+      "trip_id": "6_17737998",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -81957,7 +81957,7 @@
       ]
     },
     {
-      "trip_id": "6_17709817",
+      "trip_id": "6_17737999",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "6",
@@ -82145,7 +82145,7 @@
       ]
     },
     {
-      "trip_id": "6_17709818",
+      "trip_id": "6_17738000",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -82324,7 +82324,7 @@
       ]
     },
     {
-      "trip_id": "8_17716471",
+      "trip_id": "8_17744656",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -82485,7 +82485,7 @@
       ]
     },
     {
-      "trip_id": "8_17716472",
+      "trip_id": "8_17744657",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -82673,7 +82673,7 @@
       ]
     },
     {
-      "trip_id": "8_17716473",
+      "trip_id": "8_17744658",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -82879,7 +82879,7 @@
       ]
     },
     {
-      "trip_id": "8_17716474",
+      "trip_id": "8_17744659",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -83067,7 +83067,7 @@
       ]
     },
     {
-      "trip_id": "8_17716475",
+      "trip_id": "8_17744660",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -83273,7 +83273,7 @@
       ]
     },
     {
-      "trip_id": "8_17716476",
+      "trip_id": "8_17744661",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -83461,7 +83461,7 @@
       ]
     },
     {
-      "trip_id": "8_17716477",
+      "trip_id": "8_17744662",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -83667,7 +83667,7 @@
       ]
     },
     {
-      "trip_id": "8_17716478",
+      "trip_id": "8_17744663",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -83855,7 +83855,7 @@
       ]
     },
     {
-      "trip_id": "8_17716479",
+      "trip_id": "8_17744664",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -84061,7 +84061,7 @@
       ]
     },
     {
-      "trip_id": "8_17716480",
+      "trip_id": "8_17744665",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -84249,7 +84249,7 @@
       ]
     },
     {
-      "trip_id": "8_17716481",
+      "trip_id": "8_17744666",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -84455,7 +84455,7 @@
       ]
     },
     {
-      "trip_id": "8_17716482",
+      "trip_id": "8_17744667",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -84643,7 +84643,7 @@
       ]
     },
     {
-      "trip_id": "8_17716483",
+      "trip_id": "8_17744668",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -84849,7 +84849,7 @@
       ]
     },
     {
-      "trip_id": "8_17716484",
+      "trip_id": "8_17744669",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -85037,7 +85037,7 @@
       ]
     },
     {
-      "trip_id": "8_17716485",
+      "trip_id": "8_17744670",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -85243,7 +85243,7 @@
       ]
     },
     {
-      "trip_id": "8_17716486",
+      "trip_id": "8_17744671",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -85431,7 +85431,7 @@
       ]
     },
     {
-      "trip_id": "8_17716487",
+      "trip_id": "8_17744672",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -85637,7 +85637,7 @@
       ]
     },
     {
-      "trip_id": "8_17716488",
+      "trip_id": "8_17744673",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -85825,7 +85825,7 @@
       ]
     },
     {
-      "trip_id": "8_17716489",
+      "trip_id": "8_17744674",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -86031,7 +86031,7 @@
       ]
     },
     {
-      "trip_id": "8_17716490",
+      "trip_id": "8_17744675",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -86219,7 +86219,7 @@
       ]
     },
     {
-      "trip_id": "8_17716491",
+      "trip_id": "8_17744676",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -86425,7 +86425,7 @@
       ]
     },
     {
-      "trip_id": "8_17716492",
+      "trip_id": "8_17744677",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -86613,7 +86613,7 @@
       ]
     },
     {
-      "trip_id": "8_17716493",
+      "trip_id": "8_17744678",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -86819,7 +86819,7 @@
       ]
     },
     {
-      "trip_id": "8_17716494",
+      "trip_id": "8_17744679",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -87007,7 +87007,7 @@
       ]
     },
     {
-      "trip_id": "8_17716495",
+      "trip_id": "8_17744680",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -87186,7 +87186,7 @@
       ]
     },
     {
-      "trip_id": "8_17716496",
+      "trip_id": "8_17744681",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -87347,7 +87347,7 @@
       ]
     },
     {
-      "trip_id": "8_17716497",
+      "trip_id": "8_17744682",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -87535,7 +87535,7 @@
       ]
     },
     {
-      "trip_id": "8_17716498",
+      "trip_id": "8_17744683",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -87741,7 +87741,7 @@
       ]
     },
     {
-      "trip_id": "8_17716499",
+      "trip_id": "8_17744684",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -87929,7 +87929,7 @@
       ]
     },
     {
-      "trip_id": "8_17716500",
+      "trip_id": "8_17744685",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -88135,7 +88135,7 @@
       ]
     },
     {
-      "trip_id": "8_17716501",
+      "trip_id": "8_17744686",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -88323,7 +88323,7 @@
       ]
     },
     {
-      "trip_id": "8_17716502",
+      "trip_id": "8_17744687",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -88529,7 +88529,7 @@
       ]
     },
     {
-      "trip_id": "8_17716503",
+      "trip_id": "8_17744688",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -88681,7 +88681,7 @@
       ]
     },
     {
-      "trip_id": "8_17716504",
+      "trip_id": "8_17744689",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -88842,7 +88842,7 @@
       ]
     },
     {
-      "trip_id": "8_17716505",
+      "trip_id": "8_17744690",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -89030,7 +89030,7 @@
       ]
     },
     {
-      "trip_id": "8_17716506",
+      "trip_id": "8_17744691",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -89236,7 +89236,7 @@
       ]
     },
     {
-      "trip_id": "8_17716507",
+      "trip_id": "8_17744692",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -89424,7 +89424,7 @@
       ]
     },
     {
-      "trip_id": "8_17716508",
+      "trip_id": "8_17744693",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -89630,7 +89630,7 @@
       ]
     },
     {
-      "trip_id": "8_17716509",
+      "trip_id": "8_17744694",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -89818,7 +89818,7 @@
       ]
     },
     {
-      "trip_id": "8_17716510",
+      "trip_id": "8_17744695",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -90024,7 +90024,7 @@
       ]
     },
     {
-      "trip_id": "8_17716511",
+      "trip_id": "8_17744696",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -90212,7 +90212,7 @@
       ]
     },
     {
-      "trip_id": "8_17716512",
+      "trip_id": "8_17744697",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -90418,7 +90418,7 @@
       ]
     },
     {
-      "trip_id": "8_17716513",
+      "trip_id": "8_17744698",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -90606,7 +90606,7 @@
       ]
     },
     {
-      "trip_id": "8_17716514",
+      "trip_id": "8_17744699",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -90812,7 +90812,7 @@
       ]
     },
     {
-      "trip_id": "8_17716515",
+      "trip_id": "8_17744700",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -91000,7 +91000,7 @@
       ]
     },
     {
-      "trip_id": "8_17716516",
+      "trip_id": "8_17744701",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -91206,7 +91206,7 @@
       ]
     },
     {
-      "trip_id": "8_17716517",
+      "trip_id": "8_17744702",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -91394,7 +91394,7 @@
       ]
     },
     {
-      "trip_id": "8_17716518",
+      "trip_id": "8_17744703",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -91600,7 +91600,7 @@
       ]
     },
     {
-      "trip_id": "8_17716519",
+      "trip_id": "8_17744704",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -91788,7 +91788,7 @@
       ]
     },
     {
-      "trip_id": "8_17716520",
+      "trip_id": "8_17744705",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -91994,7 +91994,7 @@
       ]
     },
     {
-      "trip_id": "8_17716521",
+      "trip_id": "8_17744706",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -92182,7 +92182,7 @@
       ]
     },
     {
-      "trip_id": "8_17716522",
+      "trip_id": "8_17744707",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -92388,7 +92388,7 @@
       ]
     },
     {
-      "trip_id": "8_17716523",
+      "trip_id": "8_17744708",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -92576,7 +92576,7 @@
       ]
     },
     {
-      "trip_id": "8_17716524",
+      "trip_id": "8_17744709",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -92782,7 +92782,7 @@
       ]
     },
     {
-      "trip_id": "8_17716525",
+      "trip_id": "8_17744710",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -92970,7 +92970,7 @@
       ]
     },
     {
-      "trip_id": "8_17716526",
+      "trip_id": "8_17744711",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -93176,7 +93176,7 @@
       ]
     },
     {
-      "trip_id": "8_17716527",
+      "trip_id": "8_17744712",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -93364,7 +93364,7 @@
       ]
     },
     {
-      "trip_id": "8_17716528",
+      "trip_id": "8_17744713",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -93570,7 +93570,7 @@
       ]
     },
     {
-      "trip_id": "8_17716529",
+      "trip_id": "8_17744714",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -93758,7 +93758,7 @@
       ]
     },
     {
-      "trip_id": "8_17716530",
+      "trip_id": "8_17744715",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -93964,7 +93964,7 @@
       ]
     },
     {
-      "trip_id": "8_17716531",
+      "trip_id": "8_17744716",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -94116,7 +94116,7 @@
       ]
     },
     {
-      "trip_id": "8_17716532",
+      "trip_id": "8_17744717",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -94304,7 +94304,7 @@
       ]
     },
     {
-      "trip_id": "8_17716533",
+      "trip_id": "8_17744718",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -94510,7 +94510,7 @@
       ]
     },
     {
-      "trip_id": "8_17716534",
+      "trip_id": "8_17744719",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -94698,7 +94698,7 @@
       ]
     },
     {
-      "trip_id": "8_17716535",
+      "trip_id": "8_17744720",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -94904,7 +94904,7 @@
       ]
     },
     {
-      "trip_id": "8_17716536",
+      "trip_id": "8_17744721",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -95092,7 +95092,7 @@
       ]
     },
     {
-      "trip_id": "8_17716537",
+      "trip_id": "8_17744722",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -95298,7 +95298,7 @@
       ]
     },
     {
-      "trip_id": "8_17716538",
+      "trip_id": "8_17744723",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -95486,7 +95486,7 @@
       ]
     },
     {
-      "trip_id": "8_17716539",
+      "trip_id": "8_17744724",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -95692,7 +95692,7 @@
       ]
     },
     {
-      "trip_id": "8_17716540",
+      "trip_id": "8_17744725",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -95880,7 +95880,7 @@
       ]
     },
     {
-      "trip_id": "8_17716541",
+      "trip_id": "8_17744726",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -96086,7 +96086,7 @@
       ]
     },
     {
-      "trip_id": "8_17716542",
+      "trip_id": "8_17744727",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -96274,7 +96274,7 @@
       ]
     },
     {
-      "trip_id": "8_17716543",
+      "trip_id": "8_17744728",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -96480,7 +96480,7 @@
       ]
     },
     {
-      "trip_id": "8_17716544",
+      "trip_id": "8_17744729",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -96668,7 +96668,7 @@
       ]
     },
     {
-      "trip_id": "8_17716545",
+      "trip_id": "8_17744730",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -96874,7 +96874,7 @@
       ]
     },
     {
-      "trip_id": "8_17716546",
+      "trip_id": "8_17744731",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -97062,7 +97062,7 @@
       ]
     },
     {
-      "trip_id": "8_17716547",
+      "trip_id": "8_17744732",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -97268,7 +97268,7 @@
       ]
     },
     {
-      "trip_id": "8_17716548",
+      "trip_id": "8_17744733",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -97456,7 +97456,7 @@
       ]
     },
     {
-      "trip_id": "8_17716549",
+      "trip_id": "8_17744734",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -97662,7 +97662,7 @@
       ]
     },
     {
-      "trip_id": "8_17716550",
+      "trip_id": "8_17744735",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -97850,7 +97850,7 @@
       ]
     },
     {
-      "trip_id": "8_17716551",
+      "trip_id": "8_17744736",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -98056,7 +98056,7 @@
       ]
     },
     {
-      "trip_id": "8_17716552",
+      "trip_id": "8_17744737",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -98244,7 +98244,7 @@
       ]
     },
     {
-      "trip_id": "8_17716553",
+      "trip_id": "8_17744738",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -98450,7 +98450,7 @@
       ]
     },
     {
-      "trip_id": "8_17716554",
+      "trip_id": "8_17744739",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -98638,7 +98638,7 @@
       ]
     },
     {
-      "trip_id": "8_17716555",
+      "trip_id": "8_17744740",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -98817,7 +98817,7 @@
       ]
     },
     {
-      "trip_id": "8_17716556",
+      "trip_id": "8_17744741",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -99005,7 +99005,7 @@
       ]
     },
     {
-      "trip_id": "8_17716557",
+      "trip_id": "8_17744742",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -99211,7 +99211,7 @@
       ]
     },
     {
-      "trip_id": "8_17716558",
+      "trip_id": "8_17744743",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -99399,7 +99399,7 @@
       ]
     },
     {
-      "trip_id": "8_17716559",
+      "trip_id": "8_17744744",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -99605,7 +99605,7 @@
       ]
     },
     {
-      "trip_id": "8_17716560",
+      "trip_id": "8_17744745",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -99793,7 +99793,7 @@
       ]
     },
     {
-      "trip_id": "8_17716561",
+      "trip_id": "8_17744746",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -99999,7 +99999,7 @@
       ]
     },
     {
-      "trip_id": "8_17716562",
+      "trip_id": "8_17744747",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -100187,7 +100187,7 @@
       ]
     },
     {
-      "trip_id": "8_17716563",
+      "trip_id": "8_17744748",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -100393,7 +100393,7 @@
       ]
     },
     {
-      "trip_id": "8_17716564",
+      "trip_id": "8_17744749",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -100581,7 +100581,7 @@
       ]
     },
     {
-      "trip_id": "8_17716565",
+      "trip_id": "8_17744750",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -100787,7 +100787,7 @@
       ]
     },
     {
-      "trip_id": "8_17716566",
+      "trip_id": "8_17744751",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -100975,7 +100975,7 @@
       ]
     },
     {
-      "trip_id": "8_17716567",
+      "trip_id": "8_17744752",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -101181,7 +101181,7 @@
       ]
     },
     {
-      "trip_id": "8_17716568",
+      "trip_id": "8_17744753",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -101369,7 +101369,7 @@
       ]
     },
     {
-      "trip_id": "8_17716569",
+      "trip_id": "8_17744754",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -101575,7 +101575,7 @@
       ]
     },
     {
-      "trip_id": "8_17716570",
+      "trip_id": "8_17744755",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -101763,7 +101763,7 @@
       ]
     },
     {
-      "trip_id": "8_17716571",
+      "trip_id": "8_17744756",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -101969,7 +101969,7 @@
       ]
     },
     {
-      "trip_id": "8_17716572",
+      "trip_id": "8_17744757",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -102157,7 +102157,7 @@
       ]
     },
     {
-      "trip_id": "8_17716573",
+      "trip_id": "8_17744758",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -102363,7 +102363,7 @@
       ]
     },
     {
-      "trip_id": "8_17716574",
+      "trip_id": "8_17744759",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -102551,7 +102551,7 @@
       ]
     },
     {
-      "trip_id": "8_17716575",
+      "trip_id": "8_17744760",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -102757,7 +102757,7 @@
       ]
     },
     {
-      "trip_id": "8_17716576",
+      "trip_id": "8_17744761",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -102945,7 +102945,7 @@
       ]
     },
     {
-      "trip_id": "8_17716577",
+      "trip_id": "8_17744762",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -103124,7 +103124,7 @@
       ]
     },
     {
-      "trip_id": "8_17716578",
+      "trip_id": "8_17744763",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -103312,7 +103312,7 @@
       ]
     },
     {
-      "trip_id": "8_17716579",
+      "trip_id": "8_17744764",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -103518,7 +103518,7 @@
       ]
     },
     {
-      "trip_id": "8_17716580",
+      "trip_id": "8_17744765",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -103706,7 +103706,7 @@
       ]
     },
     {
-      "trip_id": "8_17716581",
+      "trip_id": "8_17744766",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -103912,7 +103912,7 @@
       ]
     },
     {
-      "trip_id": "8_17716582",
+      "trip_id": "8_17744767",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -104100,7 +104100,7 @@
       ]
     },
     {
-      "trip_id": "8_17716583",
+      "trip_id": "8_17744768",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -104306,7 +104306,7 @@
       ]
     },
     {
-      "trip_id": "8_17716584",
+      "trip_id": "8_17744769",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -104494,7 +104494,7 @@
       ]
     },
     {
-      "trip_id": "8_17716585",
+      "trip_id": "8_17744770",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -104700,7 +104700,7 @@
       ]
     },
     {
-      "trip_id": "8_17716586",
+      "trip_id": "8_17744771",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -104888,7 +104888,7 @@
       ]
     },
     {
-      "trip_id": "8_17716587",
+      "trip_id": "8_17744772",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -105094,7 +105094,7 @@
       ]
     },
     {
-      "trip_id": "8_17716588",
+      "trip_id": "8_17744773",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -105282,7 +105282,7 @@
       ]
     },
     {
-      "trip_id": "8_17716589",
+      "trip_id": "8_17744774",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -105488,7 +105488,7 @@
       ]
     },
     {
-      "trip_id": "8_17716590",
+      "trip_id": "8_17744775",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -105676,7 +105676,7 @@
       ]
     },
     {
-      "trip_id": "8_17716591",
+      "trip_id": "8_17744776",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -105882,7 +105882,7 @@
       ]
     },
     {
-      "trip_id": "8_17716592",
+      "trip_id": "8_17744777",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -106070,7 +106070,7 @@
       ]
     },
     {
-      "trip_id": "8_17716593",
+      "trip_id": "8_17744778",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -106276,7 +106276,7 @@
       ]
     },
     {
-      "trip_id": "8_17716594",
+      "trip_id": "8_17744779",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -106464,7 +106464,7 @@
       ]
     },
     {
-      "trip_id": "8_17716595",
+      "trip_id": "8_17744780",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -106670,7 +106670,7 @@
       ]
     },
     {
-      "trip_id": "8_17716596",
+      "trip_id": "8_17744781",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -106858,7 +106858,7 @@
       ]
     },
     {
-      "trip_id": "8_17716597",
+      "trip_id": "8_17744782",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -107064,7 +107064,7 @@
       ]
     },
     {
-      "trip_id": "8_17716598",
+      "trip_id": "8_17744783",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -107252,7 +107252,7 @@
       ]
     },
     {
-      "trip_id": "8_17716599",
+      "trip_id": "8_17744784",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -107431,7 +107431,7 @@
       ]
     },
     {
-      "trip_id": "8_17716600",
+      "trip_id": "8_17744785",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -107592,7 +107592,7 @@
       ]
     },
     {
-      "trip_id": "8_17716601",
+      "trip_id": "8_17744786",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -107780,7 +107780,7 @@
       ]
     },
     {
-      "trip_id": "8_17716602",
+      "trip_id": "8_17744787",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -107986,7 +107986,7 @@
       ]
     },
     {
-      "trip_id": "8_17716603",
+      "trip_id": "8_17744788",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -108174,7 +108174,7 @@
       ]
     },
     {
-      "trip_id": "8_17716604",
+      "trip_id": "8_17744789",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -108380,7 +108380,7 @@
       ]
     },
     {
-      "trip_id": "8_17716605",
+      "trip_id": "8_17744790",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -108568,7 +108568,7 @@
       ]
     },
     {
-      "trip_id": "8_17716606",
+      "trip_id": "8_17744791",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -108774,7 +108774,7 @@
       ]
     },
     {
-      "trip_id": "8_17716607",
+      "trip_id": "8_17744792",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -108962,7 +108962,7 @@
       ]
     },
     {
-      "trip_id": "8_17716608",
+      "trip_id": "8_17744793",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -109168,7 +109168,7 @@
       ]
     },
     {
-      "trip_id": "8_17716609",
+      "trip_id": "8_17744794",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -109356,7 +109356,7 @@
       ]
     },
     {
-      "trip_id": "8_17716610",
+      "trip_id": "8_17744795",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -109562,7 +109562,7 @@
       ]
     },
     {
-      "trip_id": "8_17716611",
+      "trip_id": "8_17744796",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -109750,7 +109750,7 @@
       ]
     },
     {
-      "trip_id": "8_17716612",
+      "trip_id": "8_17744797",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -109956,7 +109956,7 @@
       ]
     },
     {
-      "trip_id": "8_17716613",
+      "trip_id": "8_17744798",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -110144,7 +110144,7 @@
       ]
     },
     {
-      "trip_id": "8_17716614",
+      "trip_id": "8_17744799",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -110350,7 +110350,7 @@
       ]
     },
     {
-      "trip_id": "8_17716615",
+      "trip_id": "8_17744800",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -110538,7 +110538,7 @@
       ]
     },
     {
-      "trip_id": "8_17716616",
+      "trip_id": "8_17744801",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -110744,7 +110744,7 @@
       ]
     },
     {
-      "trip_id": "8_17716617",
+      "trip_id": "8_17744802",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -110932,7 +110932,7 @@
       ]
     },
     {
-      "trip_id": "8_17716618",
+      "trip_id": "8_17744803",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -111138,7 +111138,7 @@
       ]
     },
     {
-      "trip_id": "8_17716619",
+      "trip_id": "8_17744804",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -111326,7 +111326,7 @@
       ]
     },
     {
-      "trip_id": "8_17716620",
+      "trip_id": "8_17744805",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -111532,7 +111532,7 @@
       ]
     },
     {
-      "trip_id": "8_17716621",
+      "trip_id": "8_17744806",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -111720,7 +111720,7 @@
       ]
     },
     {
-      "trip_id": "8_17716622",
+      "trip_id": "8_17744807",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -111926,7 +111926,7 @@
       ]
     },
     {
-      "trip_id": "8_17716623",
+      "trip_id": "8_17744808",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -112114,7 +112114,7 @@
       ]
     },
     {
-      "trip_id": "8_17716624",
+      "trip_id": "8_17744809",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -112320,7 +112320,7 @@
       ]
     },
     {
-      "trip_id": "8_17716625",
+      "trip_id": "8_17744810",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -112508,7 +112508,7 @@
       ]
     },
     {
-      "trip_id": "8_17716626",
+      "trip_id": "8_17744811",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -112714,7 +112714,7 @@
       ]
     },
     {
-      "trip_id": "8_17716627",
+      "trip_id": "8_17744812",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -112866,7 +112866,7 @@
       ]
     },
     {
-      "trip_id": "8_17716628",
+      "trip_id": "8_17744813",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -113027,7 +113027,7 @@
       ]
     },
     {
-      "trip_id": "8_17716629",
+      "trip_id": "8_17744814",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -113215,7 +113215,7 @@
       ]
     },
     {
-      "trip_id": "8_17716630",
+      "trip_id": "8_17744815",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -113421,7 +113421,7 @@
       ]
     },
     {
-      "trip_id": "8_17716631",
+      "trip_id": "8_17744816",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -113609,7 +113609,7 @@
       ]
     },
     {
-      "trip_id": "8_17716632",
+      "trip_id": "8_17744817",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -113815,7 +113815,7 @@
       ]
     },
     {
-      "trip_id": "8_17716633",
+      "trip_id": "8_17744818",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -114003,7 +114003,7 @@
       ]
     },
     {
-      "trip_id": "8_17716634",
+      "trip_id": "8_17744819",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -114209,7 +114209,7 @@
       ]
     },
     {
-      "trip_id": "8_17716635",
+      "trip_id": "8_17744820",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -114397,7 +114397,7 @@
       ]
     },
     {
-      "trip_id": "8_17716636",
+      "trip_id": "8_17744821",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -114603,7 +114603,7 @@
       ]
     },
     {
-      "trip_id": "8_17716637",
+      "trip_id": "8_17744822",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -114791,7 +114791,7 @@
       ]
     },
     {
-      "trip_id": "8_17716638",
+      "trip_id": "8_17744823",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -114997,7 +114997,7 @@
       ]
     },
     {
-      "trip_id": "8_17716639",
+      "trip_id": "8_17744824",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -115185,7 +115185,7 @@
       ]
     },
     {
-      "trip_id": "8_17716640",
+      "trip_id": "8_17744825",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -115391,7 +115391,7 @@
       ]
     },
     {
-      "trip_id": "8_17716641",
+      "trip_id": "8_17744826",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -115579,7 +115579,7 @@
       ]
     },
     {
-      "trip_id": "8_17716642",
+      "trip_id": "8_17744827",
       "direction_id": "1",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -115785,7 +115785,7 @@
       ]
     },
     {
-      "trip_id": "8_17716643",
+      "trip_id": "8_17744828",
       "direction_id": "0",
       "headsign": "BIEŃKOWICE",
       "service_id": "8",
@@ -115973,7 +115973,7 @@
       ]
     },
     {
-      "trip_id": "8_17716644",
+      "trip_id": "8_17744829",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",

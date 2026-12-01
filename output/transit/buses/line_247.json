@@ -2,7 +2,7 @@
   "line": "247",
   "trips": [
     {
-      "trip_id": "3_17703069",
+      "trip_id": "3_17731244",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "3",
@@ -262,7 +262,7 @@
       ]
     },
     {
-      "trip_id": "3_17703070",
+      "trip_id": "3_17731245",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -648,7 +648,7 @@
       ]
     },
     {
-      "trip_id": "3_17703071",
+      "trip_id": "3_17731246",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "3",
@@ -1061,7 +1061,7 @@
       ]
     },
     {
-      "trip_id": "3_17703072",
+      "trip_id": "3_17731247",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -1402,7 +1402,7 @@
       ]
     },
     {
-      "trip_id": "3_17703078",
+      "trip_id": "3_17731253",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "3",
@@ -1815,7 +1815,7 @@
       ]
     },
     {
-      "trip_id": "3_17703079",
+      "trip_id": "3_17731254",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -2201,7 +2201,7 @@
       ]
     },
     {
-      "trip_id": "3_17703080",
+      "trip_id": "3_17731255",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "3",
@@ -2614,7 +2614,7 @@
       ]
     },
     {
-      "trip_id": "3_17703081",
+      "trip_id": "3_17731256",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -2955,7 +2955,7 @@
       ]
     },
     {
-      "trip_id": "3_17703084",
+      "trip_id": "3_17731259",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "3",
@@ -3098,7 +3098,7 @@
       ]
     },
     {
-      "trip_id": "3_17703085",
+      "trip_id": "3_17731260",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -3484,7 +3484,7 @@
       ]
     },
     {
-      "trip_id": "3_17703086",
+      "trip_id": "3_17731261",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "3",
@@ -3897,7 +3897,7 @@
       ]
     },
     {
-      "trip_id": "3_17703087",
+      "trip_id": "3_17731262",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "3",
@@ -4283,7 +4283,7 @@
       ]
     },
     {
-      "trip_id": "3_17703088",
+      "trip_id": "3_17731263",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -4606,7 +4606,7 @@
       ]
     },
     {
-      "trip_id": "3_17703089",
+      "trip_id": "3_17731264",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -4812,7 +4812,7 @@
       ]
     },
     {
-      "trip_id": "3_17703106",
+      "trip_id": "3_17731281",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "3",
@@ -5009,7 +5009,7 @@
       ]
     },
     {
-      "trip_id": "4_17707481",
+      "trip_id": "4_17735660",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "4",
@@ -5269,7 +5269,7 @@
       ]
     },
     {
-      "trip_id": "4_17707482",
+      "trip_id": "4_17735661",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -5655,7 +5655,7 @@
       ]
     },
     {
-      "trip_id": "4_17707483",
+      "trip_id": "4_17735662",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "4",
@@ -6068,7 +6068,7 @@
       ]
     },
     {
-      "trip_id": "4_17707484",
+      "trip_id": "4_17735663",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -6409,7 +6409,7 @@
       ]
     },
     {
-      "trip_id": "4_17707490",
+      "trip_id": "4_17735669",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "4",
@@ -6822,7 +6822,7 @@
       ]
     },
     {
-      "trip_id": "4_17707491",
+      "trip_id": "4_17735670",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -7208,7 +7208,7 @@
       ]
     },
     {
-      "trip_id": "4_17707492",
+      "trip_id": "4_17735671",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "4",
@@ -7621,7 +7621,7 @@
       ]
     },
     {
-      "trip_id": "4_17707493",
+      "trip_id": "4_17735672",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -7962,7 +7962,7 @@
       ]
     },
     {
-      "trip_id": "4_17707496",
+      "trip_id": "4_17735675",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "4",
@@ -8105,7 +8105,7 @@
       ]
     },
     {
-      "trip_id": "4_17707497",
+      "trip_id": "4_17735676",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -8491,7 +8491,7 @@
       ]
     },
     {
-      "trip_id": "4_17707498",
+      "trip_id": "4_17735677",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "4",
@@ -8904,7 +8904,7 @@
       ]
     },
     {
-      "trip_id": "4_17707499",
+      "trip_id": "4_17735678",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "4",
@@ -9290,7 +9290,7 @@
       ]
     },
     {
-      "trip_id": "4_17707500",
+      "trip_id": "4_17735679",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -9433,7 +9433,7 @@
       ]
     },
     {
-      "trip_id": "4_17707515",
+      "trip_id": "4_17735694",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "4",
@@ -9630,7 +9630,7 @@
       ]
     },
     {
-      "trip_id": "6_17713673",
+      "trip_id": "6_17741854",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "6",
@@ -9890,7 +9890,7 @@
       ]
     },
     {
-      "trip_id": "6_17713674",
+      "trip_id": "6_17741855",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -10276,7 +10276,7 @@
       ]
     },
     {
-      "trip_id": "6_17713675",
+      "trip_id": "6_17741856",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "6",
@@ -10689,7 +10689,7 @@
       ]
     },
     {
-      "trip_id": "6_17713676",
+      "trip_id": "6_17741857",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -11030,7 +11030,7 @@
       ]
     },
     {
-      "trip_id": "6_17713682",
+      "trip_id": "6_17741863",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "6",
@@ -11443,7 +11443,7 @@
       ]
     },
     {
-      "trip_id": "6_17713683",
+      "trip_id": "6_17741864",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -11829,7 +11829,7 @@
       ]
     },
     {
-      "trip_id": "6_17713684",
+      "trip_id": "6_17741865",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "6",
@@ -12242,7 +12242,7 @@
       ]
     },
     {
-      "trip_id": "6_17713685",
+      "trip_id": "6_17741866",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -12583,7 +12583,7 @@
       ]
     },
     {
-      "trip_id": "6_17713688",
+      "trip_id": "6_17741869",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "6",
@@ -12726,7 +12726,7 @@
       ]
     },
     {
-      "trip_id": "6_17713689",
+      "trip_id": "6_17741870",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -13112,7 +13112,7 @@
       ]
     },
     {
-      "trip_id": "6_17713690",
+      "trip_id": "6_17741871",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "6",
@@ -13525,7 +13525,7 @@
       ]
     },
     {
-      "trip_id": "6_17713691",
+      "trip_id": "6_17741872",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "6",
@@ -13911,7 +13911,7 @@
       ]
     },
     {
-      "trip_id": "6_17713692",
+      "trip_id": "6_17741873",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -14054,7 +14054,7 @@
       ]
     },
     {
-      "trip_id": "6_17713707",
+      "trip_id": "6_17741888",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "6",
@@ -14251,7 +14251,7 @@
       ]
     },
     {
-      "trip_id": "8_17720499",
+      "trip_id": "8_17748683",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "8",
@@ -14511,7 +14511,7 @@
       ]
     },
     {
-      "trip_id": "8_17720500",
+      "trip_id": "8_17748684",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -14897,7 +14897,7 @@
       ]
     },
     {
-      "trip_id": "8_17720501",
+      "trip_id": "8_17748685",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "8",
@@ -15310,7 +15310,7 @@
       ]
     },
     {
-      "trip_id": "8_17720502",
+      "trip_id": "8_17748686",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -15651,7 +15651,7 @@
       ]
     },
     {
-      "trip_id": "8_17720508",
+      "trip_id": "8_17748692",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "8",
@@ -16064,7 +16064,7 @@
       ]
     },
     {
-      "trip_id": "8_17720509",
+      "trip_id": "8_17748693",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -16450,7 +16450,7 @@
       ]
     },
     {
-      "trip_id": "8_17720510",
+      "trip_id": "8_17748694",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "8",
@@ -16863,7 +16863,7 @@
       ]
     },
     {
-      "trip_id": "8_17720511",
+      "trip_id": "8_17748695",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -17204,7 +17204,7 @@
       ]
     },
     {
-      "trip_id": "8_17720514",
+      "trip_id": "8_17748698",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "8",
@@ -17347,7 +17347,7 @@
       ]
     },
     {
-      "trip_id": "8_17720515",
+      "trip_id": "8_17748699",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -17733,7 +17733,7 @@
       ]
     },
     {
-      "trip_id": "8_17720516",
+      "trip_id": "8_17748700",
       "direction_id": "1",
       "headsign": "GIEŁDOWA (Centrum Hurtu)",
       "service_id": "8",
@@ -18146,7 +18146,7 @@
       ]
     },
     {
-      "trip_id": "8_17720517",
+      "trip_id": "8_17748701",
       "direction_id": "0",
       "headsign": "POLANOWICE",
       "service_id": "8",
@@ -18532,7 +18532,7 @@
       ]
     },
     {
-      "trip_id": "8_17720518",
+      "trip_id": "8_17748702",
       "direction_id": "1",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -18855,7 +18855,7 @@
       ]
     },
     {
-      "trip_id": "8_17720519",
+      "trip_id": "8_17748703",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -19061,7 +19061,7 @@
       ]
     },
     {
-      "trip_id": "8_17720536",
+      "trip_id": "8_17748720",
       "direction_id": "0",
       "headsign": "PETRUSEWICZA",
       "service_id": "8",

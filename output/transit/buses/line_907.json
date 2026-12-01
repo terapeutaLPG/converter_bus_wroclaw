@@ -2,7 +2,7 @@
   "line": "907",
   "trips": [
     {
-      "trip_id": "3_17534961",
+      "trip_id": "3_17726486",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "trip_id": "3_17534962",
+      "trip_id": "3_17726487",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -234,7 +234,7 @@
       ]
     },
     {
-      "trip_id": "3_17534965",
+      "trip_id": "3_17726490",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -359,7 +359,7 @@
       ]
     },
     {
-      "trip_id": "3_17534966",
+      "trip_id": "3_17726491",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -466,7 +466,7 @@
       ]
     },
     {
-      "trip_id": "3_17534969",
+      "trip_id": "3_17726494",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -591,7 +591,7 @@
       ]
     },
     {
-      "trip_id": "3_17534970",
+      "trip_id": "3_17726495",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -698,7 +698,7 @@
       ]
     },
     {
-      "trip_id": "3_17534991",
+      "trip_id": "3_17726516",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -805,7 +805,7 @@
       ]
     },
     {
-      "trip_id": "3_17534994",
+      "trip_id": "3_17726519",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -930,7 +930,7 @@
       ]
     },
     {
-      "trip_id": "3_17534995",
+      "trip_id": "3_17726520",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1037,7 +1037,7 @@
       ]
     },
     {
-      "trip_id": "3_17534998",
+      "trip_id": "3_17726523",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -1162,7 +1162,7 @@
       ]
     },
     {
-      "trip_id": "3_17534999",
+      "trip_id": "3_17726524",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1269,7 +1269,7 @@
       ]
     },
     {
-      "trip_id": "3_17535002",
+      "trip_id": "3_17726527",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -1394,7 +1394,7 @@
       ]
     },
     {
-      "trip_id": "3_17535003",
+      "trip_id": "3_17726528",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1501,7 +1501,7 @@
       ]
     },
     {
-      "trip_id": "3_17535029",
+      "trip_id": "3_17726554",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -1626,7 +1626,7 @@
       ]
     },
     {
-      "trip_id": "3_17535030",
+      "trip_id": "3_17726555",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1733,7 +1733,7 @@
       ]
     },
     {
-      "trip_id": "3_17535033",
+      "trip_id": "3_17726558",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "3",
@@ -1858,7 +1858,7 @@
       ]
     },
     {
-      "trip_id": "3_17535034",
+      "trip_id": "3_17726559",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "3",
@@ -1965,7 +1965,7 @@
       ]
     },
     {
-      "trip_id": "4_17535140",
+      "trip_id": "4_17726665",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -2090,7 +2090,7 @@
       ]
     },
     {
-      "trip_id": "4_17535141",
+      "trip_id": "4_17726666",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -2197,7 +2197,7 @@
       ]
     },
     {
-      "trip_id": "4_17535144",
+      "trip_id": "4_17726669",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -2322,7 +2322,7 @@
       ]
     },
     {
-      "trip_id": "4_17535145",
+      "trip_id": "4_17726670",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -2429,7 +2429,7 @@
       ]
     },
     {
-      "trip_id": "4_17535148",
+      "trip_id": "4_17726673",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -2554,7 +2554,7 @@
       ]
     },
     {
-      "trip_id": "4_17535149",
+      "trip_id": "4_17726674",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -2661,7 +2661,7 @@
       ]
     },
     {
-      "trip_id": "4_17535165",
+      "trip_id": "4_17726690",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -2786,7 +2786,7 @@
       ]
     },
     {
-      "trip_id": "4_17535166",
+      "trip_id": "4_17726691",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -2893,7 +2893,7 @@
       ]
     },
     {
-      "trip_id": "4_17535169",
+      "trip_id": "4_17726694",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -3018,7 +3018,7 @@
       ]
     },
     {
-      "trip_id": "4_17535170",
+      "trip_id": "4_17726695",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3125,7 +3125,7 @@
       ]
     },
     {
-      "trip_id": "4_17535173",
+      "trip_id": "4_17726698",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -3250,7 +3250,7 @@
       ]
     },
     {
-      "trip_id": "4_17535174",
+      "trip_id": "4_17726699",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3357,7 +3357,7 @@
       ]
     },
     {
-      "trip_id": "4_17535200",
+      "trip_id": "4_17726725",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -3482,7 +3482,7 @@
       ]
     },
     {
-      "trip_id": "4_17535201",
+      "trip_id": "4_17726726",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3589,7 +3589,7 @@
       ]
     },
     {
-      "trip_id": "4_17535204",
+      "trip_id": "4_17726729",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "4",
@@ -3714,7 +3714,7 @@
       ]
     },
     {
-      "trip_id": "4_17535205",
+      "trip_id": "4_17726730",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "4",
@@ -3821,7 +3821,7 @@
       ]
     },
     {
-      "trip_id": "6_17535409",
+      "trip_id": "6_17726934",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -3928,7 +3928,7 @@
       ]
     },
     {
-      "trip_id": "6_17535416",
+      "trip_id": "6_17726941",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -4053,7 +4053,7 @@
       ]
     },
     {
-      "trip_id": "6_17535417",
+      "trip_id": "6_17726942",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -4160,7 +4160,7 @@
       ]
     },
     {
-      "trip_id": "6_17535420",
+      "trip_id": "6_17726945",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -4285,7 +4285,7 @@
       ]
     },
     {
-      "trip_id": "6_17535421",
+      "trip_id": "6_17726946",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -4392,7 +4392,7 @@
       ]
     },
     {
-      "trip_id": "6_17535426",
+      "trip_id": "6_17726951",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -4553,7 +4553,7 @@
       ]
     },
     {
-      "trip_id": "6_17535427",
+      "trip_id": "6_17726952",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -4660,7 +4660,7 @@
       ]
     },
     {
-      "trip_id": "6_17535430",
+      "trip_id": "6_17726955",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -4821,7 +4821,7 @@
       ]
     },
     {
-      "trip_id": "6_17535431",
+      "trip_id": "6_17726956",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -4928,7 +4928,7 @@
       ]
     },
     {
-      "trip_id": "6_17535434",
+      "trip_id": "6_17726959",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -5089,7 +5089,7 @@
       ]
     },
     {
-      "trip_id": "6_17535435",
+      "trip_id": "6_17726960",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -5232,7 +5232,7 @@
       ]
     },
     {
-      "trip_id": "6_17535436",
+      "trip_id": "6_17726961",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -5393,7 +5393,7 @@
       ]
     },
     {
-      "trip_id": "6_17535448",
+      "trip_id": "6_17726973",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -5554,7 +5554,7 @@
       ]
     },
     {
-      "trip_id": "6_17535449",
+      "trip_id": "6_17726974",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -5661,7 +5661,7 @@
       ]
     },
     {
-      "trip_id": "6_17535452",
+      "trip_id": "6_17726977",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -5786,7 +5786,7 @@
       ]
     },
     {
-      "trip_id": "6_17535453",
+      "trip_id": "6_17726978",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -5893,7 +5893,7 @@
       ]
     },
     {
-      "trip_id": "6_17535478",
+      "trip_id": "6_17727003",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -6054,7 +6054,7 @@
       ]
     },
     {
-      "trip_id": "6_17535479",
+      "trip_id": "6_17727004",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6197,7 +6197,7 @@
       ]
     },
     {
-      "trip_id": "6_17535499",
+      "trip_id": "6_17727024",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "6",
@@ -6358,7 +6358,7 @@
       ]
     },
     {
-      "trip_id": "6_17535503",
+      "trip_id": "6_17727028",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -6519,7 +6519,7 @@
       ]
     },
     {
-      "trip_id": "6_17535504",
+      "trip_id": "6_17727029",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6662,7 +6662,7 @@
       ]
     },
     {
-      "trip_id": "6_17535507",
+      "trip_id": "6_17727032",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -6823,7 +6823,7 @@
       ]
     },
     {
-      "trip_id": "6_17535508",
+      "trip_id": "6_17727033",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -6966,7 +6966,7 @@
       ]
     },
     {
-      "trip_id": "6_17535536",
+      "trip_id": "6_17727061",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -7091,7 +7091,7 @@
       ]
     },
     {
-      "trip_id": "6_17535537",
+      "trip_id": "6_17727062",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -7234,7 +7234,7 @@
       ]
     },
     {
-      "trip_id": "6_17535538",
+      "trip_id": "6_17727063",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "6",
@@ -7359,7 +7359,7 @@
       ]
     },
     {
-      "trip_id": "6_17535539",
+      "trip_id": "6_17727064",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "6",
@@ -7502,7 +7502,7 @@
       ]
     },
     {
-      "trip_id": "8_17535755",
+      "trip_id": "8_17727280",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -7609,7 +7609,7 @@
       ]
     },
     {
-      "trip_id": "8_17535762",
+      "trip_id": "8_17727287",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -7734,7 +7734,7 @@
       ]
     },
     {
-      "trip_id": "8_17535763",
+      "trip_id": "8_17727288",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -7841,7 +7841,7 @@
       ]
     },
     {
-      "trip_id": "8_17535766",
+      "trip_id": "8_17727291",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -7966,7 +7966,7 @@
       ]
     },
     {
-      "trip_id": "8_17535767",
+      "trip_id": "8_17727292",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8073,7 +8073,7 @@
       ]
     },
     {
-      "trip_id": "8_17535772",
+      "trip_id": "8_17727297",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -8234,7 +8234,7 @@
       ]
     },
     {
-      "trip_id": "8_17535773",
+      "trip_id": "8_17727298",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8341,7 +8341,7 @@
       ]
     },
     {
-      "trip_id": "8_17535776",
+      "trip_id": "8_17727301",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -8502,7 +8502,7 @@
       ]
     },
     {
-      "trip_id": "8_17535777",
+      "trip_id": "8_17727302",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8609,7 +8609,7 @@
       ]
     },
     {
-      "trip_id": "8_17535780",
+      "trip_id": "8_17727305",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -8770,7 +8770,7 @@
       ]
     },
     {
-      "trip_id": "8_17535781",
+      "trip_id": "8_17727306",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -8913,7 +8913,7 @@
       ]
     },
     {
-      "trip_id": "8_17535782",
+      "trip_id": "8_17727307",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -9074,7 +9074,7 @@
       ]
     },
     {
-      "trip_id": "8_17535794",
+      "trip_id": "8_17727319",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -9235,7 +9235,7 @@
       ]
     },
     {
-      "trip_id": "8_17535795",
+      "trip_id": "8_17727320",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -9342,7 +9342,7 @@
       ]
     },
     {
-      "trip_id": "8_17535798",
+      "trip_id": "8_17727323",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -9467,7 +9467,7 @@
       ]
     },
     {
-      "trip_id": "8_17535799",
+      "trip_id": "8_17727324",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -9574,7 +9574,7 @@
       ]
     },
     {
-      "trip_id": "8_17535824",
+      "trip_id": "8_17727349",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -9735,7 +9735,7 @@
       ]
     },
     {
-      "trip_id": "8_17535825",
+      "trip_id": "8_17727350",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -9878,7 +9878,7 @@
       ]
     },
     {
-      "trip_id": "8_17535845",
+      "trip_id": "8_17727370",
       "direction_id": "1",
       "headsign": "Smolec - Lipowa/pętla",
       "service_id": "8",
@@ -10039,7 +10039,7 @@
       ]
     },
     {
-      "trip_id": "8_17535849",
+      "trip_id": "8_17727374",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -10200,7 +10200,7 @@
       ]
     },
     {
-      "trip_id": "8_17535850",
+      "trip_id": "8_17727375",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -10343,7 +10343,7 @@
       ]
     },
     {
-      "trip_id": "8_17535853",
+      "trip_id": "8_17727378",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -10504,7 +10504,7 @@
       ]
     },
     {
-      "trip_id": "8_17535854",
+      "trip_id": "8_17727379",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -10647,7 +10647,7 @@
       ]
     },
     {
-      "trip_id": "8_17535882",
+      "trip_id": "8_17727407",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -10772,7 +10772,7 @@
       ]
     },
     {
-      "trip_id": "8_17535883",
+      "trip_id": "8_17727408",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",
@@ -10915,7 +10915,7 @@
       ]
     },
     {
-      "trip_id": "8_17535884",
+      "trip_id": "8_17727409",
       "direction_id": "1",
       "headsign": "Sadków - Szkolna/szkoła",
       "service_id": "8",
@@ -11040,7 +11040,7 @@
       ]
     },
     {
-      "trip_id": "8_17535885",
+      "trip_id": "8_17727410",
       "direction_id": "0",
       "headsign": "OPORÓW",
       "service_id": "8",

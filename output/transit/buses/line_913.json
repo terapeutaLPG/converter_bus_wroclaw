@@ -2,7 +2,7 @@
   "line": "913",
   "trips": [
     {
-      "trip_id": "3_17535036",
+      "trip_id": "3_17726561",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "trip_id": "3_17535037",
+      "trip_id": "3_17726562",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "3",
@@ -333,7 +333,7 @@
       ]
     },
     {
-      "trip_id": "3_17535038",
+      "trip_id": "3_17726563",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -503,7 +503,7 @@
       ]
     },
     {
-      "trip_id": "3_17535039",
+      "trip_id": "3_17726564",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -682,7 +682,7 @@
       ]
     },
     {
-      "trip_id": "3_17535040",
+      "trip_id": "3_17726565",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -861,7 +861,7 @@
       ]
     },
     {
-      "trip_id": "3_17535041",
+      "trip_id": "3_17726566",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "3",
@@ -1022,7 +1022,7 @@
       ]
     },
     {
-      "trip_id": "3_17535042",
+      "trip_id": "3_17726567",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1192,7 +1192,7 @@
       ]
     },
     {
-      "trip_id": "3_17535043",
+      "trip_id": "3_17726568",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -1371,7 +1371,7 @@
       ]
     },
     {
-      "trip_id": "3_17535044",
+      "trip_id": "3_17726569",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1550,7 +1550,7 @@
       ]
     },
     {
-      "trip_id": "3_17535045",
+      "trip_id": "3_17726570",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "3",
@@ -1711,7 +1711,7 @@
       ]
     },
     {
-      "trip_id": "3_17535046",
+      "trip_id": "3_17726571",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -1881,7 +1881,7 @@
       ]
     },
     {
-      "trip_id": "3_17535047",
+      "trip_id": "3_17726572",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -2060,7 +2060,7 @@
       ]
     },
     {
-      "trip_id": "3_17535048",
+      "trip_id": "3_17726573",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -2239,7 +2239,7 @@
       ]
     },
     {
-      "trip_id": "3_17535049",
+      "trip_id": "3_17726574",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "3",
@@ -2400,7 +2400,7 @@
       ]
     },
     {
-      "trip_id": "3_17535050",
+      "trip_id": "3_17726575",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -2570,7 +2570,7 @@
       ]
     },
     {
-      "trip_id": "3_17535051",
+      "trip_id": "3_17726576",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "3",
@@ -2749,7 +2749,7 @@
       ]
     },
     {
-      "trip_id": "3_17535052",
+      "trip_id": "3_17726577",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -2928,7 +2928,7 @@
       ]
     },
     {
-      "trip_id": "3_17535053",
+      "trip_id": "3_17726578",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "3",
@@ -3089,7 +3089,7 @@
       ]
     },
     {
-      "trip_id": "3_17535054",
+      "trip_id": "3_17726579",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "3",
@@ -3259,7 +3259,7 @@
       ]
     },
     {
-      "trip_id": "3_17535055",
+      "trip_id": "3_17726580",
       "direction_id": "1",
       "headsign": "Rzeplin - Al. Lipowa ",
       "service_id": "3",
@@ -3411,7 +3411,7 @@
       ]
     },
     {
-      "trip_id": "4_17535206",
+      "trip_id": "4_17726731",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -3590,7 +3590,7 @@
       ]
     },
     {
-      "trip_id": "4_17535207",
+      "trip_id": "4_17726732",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "4",
@@ -3751,7 +3751,7 @@
       ]
     },
     {
-      "trip_id": "4_17535208",
+      "trip_id": "4_17726733",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -3921,7 +3921,7 @@
       ]
     },
     {
-      "trip_id": "4_17535209",
+      "trip_id": "4_17726734",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -4100,7 +4100,7 @@
       ]
     },
     {
-      "trip_id": "4_17535210",
+      "trip_id": "4_17726735",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -4279,7 +4279,7 @@
       ]
     },
     {
-      "trip_id": "4_17535211",
+      "trip_id": "4_17726736",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "4",
@@ -4440,7 +4440,7 @@
       ]
     },
     {
-      "trip_id": "4_17535212",
+      "trip_id": "4_17726737",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -4610,7 +4610,7 @@
       ]
     },
     {
-      "trip_id": "4_17535213",
+      "trip_id": "4_17726738",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -4789,7 +4789,7 @@
       ]
     },
     {
-      "trip_id": "4_17535214",
+      "trip_id": "4_17726739",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -4968,7 +4968,7 @@
       ]
     },
     {
-      "trip_id": "4_17535215",
+      "trip_id": "4_17726740",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "4",
@@ -5129,7 +5129,7 @@
       ]
     },
     {
-      "trip_id": "4_17535216",
+      "trip_id": "4_17726741",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -5299,7 +5299,7 @@
       ]
     },
     {
-      "trip_id": "4_17535217",
+      "trip_id": "4_17726742",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "4",
@@ -5478,7 +5478,7 @@
       ]
     },
     {
-      "trip_id": "4_17535218",
+      "trip_id": "4_17726743",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "4",
@@ -5657,7 +5657,7 @@
       ]
     },
     {
-      "trip_id": "4_17535219",
+      "trip_id": "4_17726744",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "4",
@@ -5818,7 +5818,7 @@
       ]
     },
     {
-      "trip_id": "6_17535270",
+      "trip_id": "6_17726795",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6024,7 +6024,7 @@
       ]
     },
     {
-      "trip_id": "6_17535271",
+      "trip_id": "6_17726796",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "6",
@@ -6221,7 +6221,7 @@
       ]
     },
     {
-      "trip_id": "6_17535272",
+      "trip_id": "6_17726797",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6427,7 +6427,7 @@
       ]
     },
     {
-      "trip_id": "6_17535273",
+      "trip_id": "6_17726798",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "6",
@@ -6588,7 +6588,7 @@
       ]
     },
     {
-      "trip_id": "6_17535274",
+      "trip_id": "6_17726799",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6758,7 +6758,7 @@
       ]
     },
     {
-      "trip_id": "6_17535301",
+      "trip_id": "6_17726826",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -6937,7 +6937,7 @@
       ]
     },
     {
-      "trip_id": "6_17535302",
+      "trip_id": "6_17726827",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -7116,7 +7116,7 @@
       ]
     },
     {
-      "trip_id": "6_17535303",
+      "trip_id": "6_17726828",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -7295,7 +7295,7 @@
       ]
     },
     {
-      "trip_id": "6_17535304",
+      "trip_id": "6_17726829",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "6",
@@ -7492,7 +7492,7 @@
       ]
     },
     {
-      "trip_id": "6_17535305",
+      "trip_id": "6_17726830",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -7698,7 +7698,7 @@
       ]
     },
     {
-      "trip_id": "6_17535306",
+      "trip_id": "6_17726831",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -7877,7 +7877,7 @@
       ]
     },
     {
-      "trip_id": "6_17535307",
+      "trip_id": "6_17726832",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8056,7 +8056,7 @@
       ]
     },
     {
-      "trip_id": "6_17535308",
+      "trip_id": "6_17726833",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -8235,7 +8235,7 @@
       ]
     },
     {
-      "trip_id": "6_17535309",
+      "trip_id": "6_17726834",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8414,7 +8414,7 @@
       ]
     },
     {
-      "trip_id": "6_17535310",
+      "trip_id": "6_17726835",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "6",
@@ -8611,7 +8611,7 @@
       ]
     },
     {
-      "trip_id": "6_17535311",
+      "trip_id": "6_17726836",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -8817,7 +8817,7 @@
       ]
     },
     {
-      "trip_id": "6_17535312",
+      "trip_id": "6_17726837",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "6",
@@ -9014,7 +9014,7 @@
       ]
     },
     {
-      "trip_id": "6_17535313",
+      "trip_id": "6_17726838",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -9220,7 +9220,7 @@
       ]
     },
     {
-      "trip_id": "6_17535314",
+      "trip_id": "6_17726839",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "6",
@@ -9417,7 +9417,7 @@
       ]
     },
     {
-      "trip_id": "6_17535315",
+      "trip_id": "6_17726840",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -9623,7 +9623,7 @@
       ]
     },
     {
-      "trip_id": "6_17535316",
+      "trip_id": "6_17726841",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "6",
@@ -9820,7 +9820,7 @@
       ]
     },
     {
-      "trip_id": "6_17535317",
+      "trip_id": "6_17726842",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -10026,7 +10026,7 @@
       ]
     },
     {
-      "trip_id": "6_17535318",
+      "trip_id": "6_17726843",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -10205,7 +10205,7 @@
       ]
     },
     {
-      "trip_id": "6_17535324",
+      "trip_id": "6_17726849",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -10384,7 +10384,7 @@
       ]
     },
     {
-      "trip_id": "6_17535325",
+      "trip_id": "6_17726850",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -10563,7 +10563,7 @@
       ]
     },
     {
-      "trip_id": "6_17535326",
+      "trip_id": "6_17726851",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "6",
@@ -10724,7 +10724,7 @@
       ]
     },
     {
-      "trip_id": "6_17535327",
+      "trip_id": "6_17726852",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -10894,7 +10894,7 @@
       ]
     },
     {
-      "trip_id": "6_17535328",
+      "trip_id": "6_17726853",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "6",
@@ -11055,7 +11055,7 @@
       ]
     },
     {
-      "trip_id": "6_17535329",
+      "trip_id": "6_17726854",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -11225,7 +11225,7 @@
       ]
     },
     {
-      "trip_id": "6_17535330",
+      "trip_id": "6_17726855",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -11404,7 +11404,7 @@
       ]
     },
     {
-      "trip_id": "6_17535331",
+      "trip_id": "6_17726856",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -11583,7 +11583,7 @@
       ]
     },
     {
-      "trip_id": "6_17535332",
+      "trip_id": "6_17726857",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -11762,7 +11762,7 @@
       ]
     },
     {
-      "trip_id": "6_17535333",
+      "trip_id": "6_17726858",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -11941,7 +11941,7 @@
       ]
     },
     {
-      "trip_id": "6_17535334",
+      "trip_id": "6_17726859",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -12120,7 +12120,7 @@
       ]
     },
     {
-      "trip_id": "6_17535335",
+      "trip_id": "6_17726860",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -12299,7 +12299,7 @@
       ]
     },
     {
-      "trip_id": "6_17535336",
+      "trip_id": "6_17726861",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "6",
@@ -12478,7 +12478,7 @@
       ]
     },
     {
-      "trip_id": "6_17535337",
+      "trip_id": "6_17726862",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -12657,7 +12657,7 @@
       ]
     },
     {
-      "trip_id": "6_17535568",
+      "trip_id": "6_17727093",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "6",
@@ -12836,7 +12836,7 @@
       ]
     },
     {
-      "trip_id": "8_17535616",
+      "trip_id": "8_17727141",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13042,7 +13042,7 @@
       ]
     },
     {
-      "trip_id": "8_17535617",
+      "trip_id": "8_17727142",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "8",
@@ -13239,7 +13239,7 @@
       ]
     },
     {
-      "trip_id": "8_17535618",
+      "trip_id": "8_17727143",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13445,7 +13445,7 @@
       ]
     },
     {
-      "trip_id": "8_17535619",
+      "trip_id": "8_17727144",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "8",
@@ -13606,7 +13606,7 @@
       ]
     },
     {
-      "trip_id": "8_17535620",
+      "trip_id": "8_17727145",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13776,7 +13776,7 @@
       ]
     },
     {
-      "trip_id": "8_17535647",
+      "trip_id": "8_17727172",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -13955,7 +13955,7 @@
       ]
     },
     {
-      "trip_id": "8_17535648",
+      "trip_id": "8_17727173",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -14134,7 +14134,7 @@
       ]
     },
     {
-      "trip_id": "8_17535649",
+      "trip_id": "8_17727174",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -14313,7 +14313,7 @@
       ]
     },
     {
-      "trip_id": "8_17535650",
+      "trip_id": "8_17727175",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "8",
@@ -14510,7 +14510,7 @@
       ]
     },
     {
-      "trip_id": "8_17535651",
+      "trip_id": "8_17727176",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -14716,7 +14716,7 @@
       ]
     },
     {
-      "trip_id": "8_17535652",
+      "trip_id": "8_17727177",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -14895,7 +14895,7 @@
       ]
     },
     {
-      "trip_id": "8_17535653",
+      "trip_id": "8_17727178",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -15074,7 +15074,7 @@
       ]
     },
     {
-      "trip_id": "8_17535654",
+      "trip_id": "8_17727179",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -15253,7 +15253,7 @@
       ]
     },
     {
-      "trip_id": "8_17535655",
+      "trip_id": "8_17727180",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -15432,7 +15432,7 @@
       ]
     },
     {
-      "trip_id": "8_17535656",
+      "trip_id": "8_17727181",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "8",
@@ -15629,7 +15629,7 @@
       ]
     },
     {
-      "trip_id": "8_17535657",
+      "trip_id": "8_17727182",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -15835,7 +15835,7 @@
       ]
     },
     {
-      "trip_id": "8_17535658",
+      "trip_id": "8_17727183",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "8",
@@ -16032,7 +16032,7 @@
       ]
     },
     {
-      "trip_id": "8_17535659",
+      "trip_id": "8_17727184",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -16238,7 +16238,7 @@
       ]
     },
     {
-      "trip_id": "8_17535660",
+      "trip_id": "8_17727185",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "8",
@@ -16435,7 +16435,7 @@
       ]
     },
     {
-      "trip_id": "8_17535661",
+      "trip_id": "8_17727186",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -16641,7 +16641,7 @@
       ]
     },
     {
-      "trip_id": "8_17535662",
+      "trip_id": "8_17727187",
       "direction_id": "1",
       "headsign": "Galowice - Muzeum Powozów",
       "service_id": "8",
@@ -16838,7 +16838,7 @@
       ]
     },
     {
-      "trip_id": "8_17535663",
+      "trip_id": "8_17727188",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -17044,7 +17044,7 @@
       ]
     },
     {
-      "trip_id": "8_17535664",
+      "trip_id": "8_17727189",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -17223,7 +17223,7 @@
       ]
     },
     {
-      "trip_id": "8_17535670",
+      "trip_id": "8_17727195",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -17402,7 +17402,7 @@
       ]
     },
     {
-      "trip_id": "8_17535671",
+      "trip_id": "8_17727196",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -17581,7 +17581,7 @@
       ]
     },
     {
-      "trip_id": "8_17535672",
+      "trip_id": "8_17727197",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "8",
@@ -17742,7 +17742,7 @@
       ]
     },
     {
-      "trip_id": "8_17535673",
+      "trip_id": "8_17727198",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -17912,7 +17912,7 @@
       ]
     },
     {
-      "trip_id": "8_17535674",
+      "trip_id": "8_17727199",
       "direction_id": "1",
       "headsign": "Rzeplin - pętla",
       "service_id": "8",
@@ -18073,7 +18073,7 @@
       ]
     },
     {
-      "trip_id": "8_17535675",
+      "trip_id": "8_17727200",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -18243,7 +18243,7 @@
       ]
     },
     {
-      "trip_id": "8_17535676",
+      "trip_id": "8_17727201",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -18422,7 +18422,7 @@
       ]
     },
     {
-      "trip_id": "8_17535677",
+      "trip_id": "8_17727202",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -18601,7 +18601,7 @@
       ]
     },
     {
-      "trip_id": "8_17535678",
+      "trip_id": "8_17727203",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -18780,7 +18780,7 @@
       ]
     },
     {
-      "trip_id": "8_17535679",
+      "trip_id": "8_17727204",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -18959,7 +18959,7 @@
       ]
     },
     {
-      "trip_id": "8_17535680",
+      "trip_id": "8_17727205",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -19138,7 +19138,7 @@
       ]
     },
     {
-      "trip_id": "8_17535681",
+      "trip_id": "8_17727206",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -19317,7 +19317,7 @@
       ]
     },
     {
-      "trip_id": "8_17535682",
+      "trip_id": "8_17727207",
       "direction_id": "1",
       "headsign": "Żórawina - Niepodległości (Mostek)",
       "service_id": "8",
@@ -19496,7 +19496,7 @@
       ]
     },
     {
-      "trip_id": "8_17535683",
+      "trip_id": "8_17727208",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",
@@ -19675,7 +19675,7 @@
       ]
     },
     {
-      "trip_id": "8_17535914",
+      "trip_id": "8_17727439",
       "direction_id": "0",
       "headsign": "KRZYKI",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "961",
   "trips": [
     {
-      "trip_id": "3_17636674",
+      "trip_id": "3_17750200",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -325,7 +325,7 @@
       ]
     },
     {
-      "trip_id": "3_17636675",
+      "trip_id": "3_17750201",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -630,7 +630,7 @@
       ]
     },
     {
-      "trip_id": "3_17636676",
+      "trip_id": "3_17750202",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -953,7 +953,7 @@
       ]
     },
     {
-      "trip_id": "3_17636677",
+      "trip_id": "3_17750203",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -1258,7 +1258,7 @@
       ]
     },
     {
-      "trip_id": "3_17636678",
+      "trip_id": "3_17750204",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -1581,7 +1581,7 @@
       ]
     },
     {
-      "trip_id": "3_17636679",
+      "trip_id": "3_17750205",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -1886,7 +1886,7 @@
       ]
     },
     {
-      "trip_id": "3_17636680",
+      "trip_id": "3_17750206",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -2209,7 +2209,7 @@
       ]
     },
     {
-      "trip_id": "3_17636683",
+      "trip_id": "3_17750209",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -2514,7 +2514,7 @@
       ]
     },
     {
-      "trip_id": "3_17636684",
+      "trip_id": "3_17750210",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -2837,7 +2837,7 @@
       ]
     },
     {
-      "trip_id": "3_17636817",
+      "trip_id": "3_17750343",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -3160,7 +3160,7 @@
       ]
     },
     {
-      "trip_id": "3_17636826",
+      "trip_id": "3_17750352",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -3465,7 +3465,7 @@
       ]
     },
     {
-      "trip_id": "3_17636827",
+      "trip_id": "3_17750353",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -3788,7 +3788,7 @@
       ]
     },
     {
-      "trip_id": "3_17636830",
+      "trip_id": "3_17750356",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -4093,7 +4093,7 @@
       ]
     },
     {
-      "trip_id": "3_17636831",
+      "trip_id": "3_17750357",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -4416,7 +4416,7 @@
       ]
     },
     {
-      "trip_id": "3_17636832",
+      "trip_id": "3_17750358",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -4721,7 +4721,7 @@
       ]
     },
     {
-      "trip_id": "3_17636833",
+      "trip_id": "3_17750359",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -5044,7 +5044,7 @@
       ]
     },
     {
-      "trip_id": "3_17636834",
+      "trip_id": "3_17750360",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -5349,7 +5349,7 @@
       ]
     },
     {
-      "trip_id": "3_17636835",
+      "trip_id": "3_17750361",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -5672,7 +5672,7 @@
       ]
     },
     {
-      "trip_id": "3_17636838",
+      "trip_id": "3_17750364",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -5977,7 +5977,7 @@
       ]
     },
     {
-      "trip_id": "3_17636839",
+      "trip_id": "3_17750365",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -6300,7 +6300,7 @@
       ]
     },
     {
-      "trip_id": "3_17636842",
+      "trip_id": "3_17750368",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -6605,7 +6605,7 @@
       ]
     },
     {
-      "trip_id": "3_17636843",
+      "trip_id": "3_17750369",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -6928,7 +6928,7 @@
       ]
     },
     {
-      "trip_id": "3_17636850",
+      "trip_id": "3_17750376",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -7233,7 +7233,7 @@
       ]
     },
     {
-      "trip_id": "3_17636851",
+      "trip_id": "3_17750377",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -7556,7 +7556,7 @@
       ]
     },
     {
-      "trip_id": "3_17636859",
+      "trip_id": "3_17750385",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -7861,7 +7861,7 @@
       ]
     },
     {
-      "trip_id": "3_17636860",
+      "trip_id": "3_17750386",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -8184,7 +8184,7 @@
       ]
     },
     {
-      "trip_id": "3_17636863",
+      "trip_id": "3_17750389",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -8489,7 +8489,7 @@
       ]
     },
     {
-      "trip_id": "3_17636864",
+      "trip_id": "3_17750390",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -8812,7 +8812,7 @@
       ]
     },
     {
-      "trip_id": "3_17636865",
+      "trip_id": "3_17750391",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -9117,7 +9117,7 @@
       ]
     },
     {
-      "trip_id": "3_17636866",
+      "trip_id": "3_17750392",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -9440,7 +9440,7 @@
       ]
     },
     {
-      "trip_id": "3_17636867",
+      "trip_id": "3_17750393",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -9745,7 +9745,7 @@
       ]
     },
     {
-      "trip_id": "3_17636868",
+      "trip_id": "3_17750394",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -10068,7 +10068,7 @@
       ]
     },
     {
-      "trip_id": "3_17636871",
+      "trip_id": "3_17750397",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -10373,7 +10373,7 @@
       ]
     },
     {
-      "trip_id": "3_17637133",
+      "trip_id": "3_17750659",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -10678,7 +10678,7 @@
       ]
     },
     {
-      "trip_id": "3_17637134",
+      "trip_id": "3_17750660",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -11001,7 +11001,7 @@
       ]
     },
     {
-      "trip_id": "3_17637135",
+      "trip_id": "3_17750661",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -11306,7 +11306,7 @@
       ]
     },
     {
-      "trip_id": "3_17637136",
+      "trip_id": "3_17750662",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -11629,7 +11629,7 @@
       ]
     },
     {
-      "trip_id": "3_17637137",
+      "trip_id": "3_17750663",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -11934,7 +11934,7 @@
       ]
     },
     {
-      "trip_id": "3_17637138",
+      "trip_id": "3_17750664",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -12257,7 +12257,7 @@
       ]
     },
     {
-      "trip_id": "3_17637141",
+      "trip_id": "3_17750667",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -12562,7 +12562,7 @@
       ]
     },
     {
-      "trip_id": "3_17637142",
+      "trip_id": "3_17750668",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -12885,7 +12885,7 @@
       ]
     },
     {
-      "trip_id": "3_17637145",
+      "trip_id": "3_17750671",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -13190,7 +13190,7 @@
       ]
     },
     {
-      "trip_id": "3_17637147",
+      "trip_id": "3_17750673",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -13495,7 +13495,7 @@
       ]
     },
     {
-      "trip_id": "3_17637148",
+      "trip_id": "3_17750674",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -13818,7 +13818,7 @@
       ]
     },
     {
-      "trip_id": "3_17637151",
+      "trip_id": "3_17750677",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -14123,7 +14123,7 @@
       ]
     },
     {
-      "trip_id": "3_17637152",
+      "trip_id": "3_17750678",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -14446,7 +14446,7 @@
       ]
     },
     {
-      "trip_id": "3_17637175",
+      "trip_id": "3_17750701",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -14769,7 +14769,7 @@
       ]
     },
     {
-      "trip_id": "3_17637178",
+      "trip_id": "3_17750704",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "3",
@@ -15074,7 +15074,7 @@
       ]
     },
     {
-      "trip_id": "3_17637179",
+      "trip_id": "3_17750705",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "3",
@@ -15397,7 +15397,7 @@
       ]
     },
     {
-      "trip_id": "4_17637462",
+      "trip_id": "4_17750988",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -15720,7 +15720,7 @@
       ]
     },
     {
-      "trip_id": "4_17637479",
+      "trip_id": "4_17751005",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -16025,7 +16025,7 @@
       ]
     },
     {
-      "trip_id": "4_17637480",
+      "trip_id": "4_17751006",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -16348,7 +16348,7 @@
       ]
     },
     {
-      "trip_id": "4_17637483",
+      "trip_id": "4_17751009",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -16671,7 +16671,7 @@
       ]
     },
     {
-      "trip_id": "4_17637484",
+      "trip_id": "4_17751010",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -16976,7 +16976,7 @@
       ]
     },
     {
-      "trip_id": "4_17637485",
+      "trip_id": "4_17751011",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -17299,7 +17299,7 @@
       ]
     },
     {
-      "trip_id": "4_17637486",
+      "trip_id": "4_17751012",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -17604,7 +17604,7 @@
       ]
     },
     {
-      "trip_id": "4_17637487",
+      "trip_id": "4_17751013",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -17927,7 +17927,7 @@
       ]
     },
     {
-      "trip_id": "4_17637488",
+      "trip_id": "4_17751014",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -18232,7 +18232,7 @@
       ]
     },
     {
-      "trip_id": "4_17637489",
+      "trip_id": "4_17751015",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -18555,7 +18555,7 @@
       ]
     },
     {
-      "trip_id": "4_17637490",
+      "trip_id": "4_17751016",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -18860,7 +18860,7 @@
       ]
     },
     {
-      "trip_id": "4_17637491",
+      "trip_id": "4_17751017",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -19183,7 +19183,7 @@
       ]
     },
     {
-      "trip_id": "4_17637492",
+      "trip_id": "4_17751018",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -19488,7 +19488,7 @@
       ]
     },
     {
-      "trip_id": "4_17637493",
+      "trip_id": "4_17751019",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -19811,7 +19811,7 @@
       ]
     },
     {
-      "trip_id": "4_17637494",
+      "trip_id": "4_17751020",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -20116,7 +20116,7 @@
       ]
     },
     {
-      "trip_id": "4_17637495",
+      "trip_id": "4_17751021",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -20439,7 +20439,7 @@
       ]
     },
     {
-      "trip_id": "4_17637496",
+      "trip_id": "4_17751022",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -20744,7 +20744,7 @@
       ]
     },
     {
-      "trip_id": "4_17637497",
+      "trip_id": "4_17751023",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -21067,7 +21067,7 @@
       ]
     },
     {
-      "trip_id": "4_17637500",
+      "trip_id": "4_17751026",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -21372,7 +21372,7 @@
       ]
     },
     {
-      "trip_id": "4_17637501",
+      "trip_id": "4_17751027",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -21695,7 +21695,7 @@
       ]
     },
     {
-      "trip_id": "4_17637502",
+      "trip_id": "4_17751028",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -22000,7 +22000,7 @@
       ]
     },
     {
-      "trip_id": "4_17637503",
+      "trip_id": "4_17751029",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -22323,7 +22323,7 @@
       ]
     },
     {
-      "trip_id": "4_17637504",
+      "trip_id": "4_17751030",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -22628,7 +22628,7 @@
       ]
     },
     {
-      "trip_id": "4_17637505",
+      "trip_id": "4_17751031",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -22951,7 +22951,7 @@
       ]
     },
     {
-      "trip_id": "4_17637506",
+      "trip_id": "4_17751032",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -23256,7 +23256,7 @@
       ]
     },
     {
-      "trip_id": "4_17637507",
+      "trip_id": "4_17751033",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -23579,7 +23579,7 @@
       ]
     },
     {
-      "trip_id": "4_17637508",
+      "trip_id": "4_17751034",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -23884,7 +23884,7 @@
       ]
     },
     {
-      "trip_id": "4_17637509",
+      "trip_id": "4_17751035",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -24207,7 +24207,7 @@
       ]
     },
     {
-      "trip_id": "4_17637510",
+      "trip_id": "4_17751036",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -24512,7 +24512,7 @@
       ]
     },
     {
-      "trip_id": "4_17637511",
+      "trip_id": "4_17751037",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -24835,7 +24835,7 @@
       ]
     },
     {
-      "trip_id": "4_17637512",
+      "trip_id": "4_17751038",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -25140,7 +25140,7 @@
       ]
     },
     {
-      "trip_id": "4_17637513",
+      "trip_id": "4_17751039",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -25463,7 +25463,7 @@
       ]
     },
     {
-      "trip_id": "4_17637514",
+      "trip_id": "4_17751040",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -25768,7 +25768,7 @@
       ]
     },
     {
-      "trip_id": "4_17637515",
+      "trip_id": "4_17751041",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -26091,7 +26091,7 @@
       ]
     },
     {
-      "trip_id": "4_17637518",
+      "trip_id": "4_17751044",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -26396,7 +26396,7 @@
       ]
     },
     {
-      "trip_id": "4_17637745",
+      "trip_id": "4_17751271",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "4",
@@ -26701,7 +26701,7 @@
       ]
     },
     {
-      "trip_id": "4_17637746",
+      "trip_id": "4_17751272",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "4",
@@ -27024,7 +27024,7 @@
       ]
     },
     {
-      "trip_id": "6_17638055",
+      "trip_id": "6_17751577",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -27347,7 +27347,7 @@
       ]
     },
     {
-      "trip_id": "6_17638056",
+      "trip_id": "6_17751578",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -27652,7 +27652,7 @@
       ]
     },
     {
-      "trip_id": "6_17638057",
+      "trip_id": "6_17751579",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -27975,7 +27975,7 @@
       ]
     },
     {
-      "trip_id": "6_17638190",
+      "trip_id": "6_17751718",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -28298,7 +28298,7 @@
       ]
     },
     {
-      "trip_id": "6_17638453",
+      "trip_id": "6_17751976",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -28621,7 +28621,7 @@
       ]
     },
     {
-      "trip_id": "6_17638454",
+      "trip_id": "6_17751977",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -28926,7 +28926,7 @@
       ]
     },
     {
-      "trip_id": "6_17638455",
+      "trip_id": "6_17751978",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -29249,7 +29249,7 @@
       ]
     },
     {
-      "trip_id": "6_17638456",
+      "trip_id": "6_17751979",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -29554,7 +29554,7 @@
       ]
     },
     {
-      "trip_id": "6_17638457",
+      "trip_id": "6_17751980",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -29877,7 +29877,7 @@
       ]
     },
     {
-      "trip_id": "6_17638458",
+      "trip_id": "6_17751981",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -30182,7 +30182,7 @@
       ]
     },
     {
-      "trip_id": "6_17638459",
+      "trip_id": "6_17751982",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -30505,7 +30505,7 @@
       ]
     },
     {
-      "trip_id": "6_17638460",
+      "trip_id": "6_17751983",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -30810,7 +30810,7 @@
       ]
     },
     {
-      "trip_id": "6_17638461",
+      "trip_id": "6_17751984",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -31133,7 +31133,7 @@
       ]
     },
     {
-      "trip_id": "6_17638462",
+      "trip_id": "6_17751985",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -31438,7 +31438,7 @@
       ]
     },
     {
-      "trip_id": "6_17638463",
+      "trip_id": "6_17751986",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -31761,7 +31761,7 @@
       ]
     },
     {
-      "trip_id": "6_17638464",
+      "trip_id": "6_17751987",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -32066,7 +32066,7 @@
       ]
     },
     {
-      "trip_id": "6_17638465",
+      "trip_id": "6_17751988",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -32389,7 +32389,7 @@
       ]
     },
     {
-      "trip_id": "6_17638466",
+      "trip_id": "6_17751989",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -32694,7 +32694,7 @@
       ]
     },
     {
-      "trip_id": "6_17638467",
+      "trip_id": "6_17751990",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -33017,7 +33017,7 @@
       ]
     },
     {
-      "trip_id": "6_17638468",
+      "trip_id": "6_17751991",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -33322,7 +33322,7 @@
       ]
     },
     {
-      "trip_id": "6_17638469",
+      "trip_id": "6_17751992",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -33645,7 +33645,7 @@
       ]
     },
     {
-      "trip_id": "6_17638470",
+      "trip_id": "6_17751993",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -33950,7 +33950,7 @@
       ]
     },
     {
-      "trip_id": "6_17638471",
+      "trip_id": "6_17751994",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -34273,7 +34273,7 @@
       ]
     },
     {
-      "trip_id": "6_17638472",
+      "trip_id": "6_17751995",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -34578,7 +34578,7 @@
       ]
     },
     {
-      "trip_id": "6_17638473",
+      "trip_id": "6_17751996",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -34901,7 +34901,7 @@
       ]
     },
     {
-      "trip_id": "6_17638474",
+      "trip_id": "6_17751997",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -35206,7 +35206,7 @@
       ]
     },
     {
-      "trip_id": "6_17638475",
+      "trip_id": "6_17751998",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -35529,7 +35529,7 @@
       ]
     },
     {
-      "trip_id": "6_17638476",
+      "trip_id": "6_17751999",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -35834,7 +35834,7 @@
       ]
     },
     {
-      "trip_id": "6_17638477",
+      "trip_id": "6_17752000",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -36157,7 +36157,7 @@
       ]
     },
     {
-      "trip_id": "6_17638478",
+      "trip_id": "6_17752001",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -36462,7 +36462,7 @@
       ]
     },
     {
-      "trip_id": "6_17638479",
+      "trip_id": "6_17752002",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -36785,7 +36785,7 @@
       ]
     },
     {
-      "trip_id": "6_17638480",
+      "trip_id": "6_17752003",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -37090,7 +37090,7 @@
       ]
     },
     {
-      "trip_id": "6_17638481",
+      "trip_id": "6_17752004",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -37413,7 +37413,7 @@
       ]
     },
     {
-      "trip_id": "6_17638482",
+      "trip_id": "6_17752005",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -37718,7 +37718,7 @@
       ]
     },
     {
-      "trip_id": "6_17638483",
+      "trip_id": "6_17752006",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -38041,7 +38041,7 @@
       ]
     },
     {
-      "trip_id": "6_17638484",
+      "trip_id": "6_17752007",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -38346,7 +38346,7 @@
       ]
     },
     {
-      "trip_id": "6_17638485",
+      "trip_id": "6_17752008",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -38669,7 +38669,7 @@
       ]
     },
     {
-      "trip_id": "6_17638486",
+      "trip_id": "6_17752009",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -38974,7 +38974,7 @@
       ]
     },
     {
-      "trip_id": "6_17638487",
+      "trip_id": "6_17752010",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -39297,7 +39297,7 @@
       ]
     },
     {
-      "trip_id": "6_17638488",
+      "trip_id": "6_17752011",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -39602,7 +39602,7 @@
       ]
     },
     {
-      "trip_id": "6_17638489",
+      "trip_id": "6_17752012",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -39925,7 +39925,7 @@
       ]
     },
     {
-      "trip_id": "6_17638490",
+      "trip_id": "6_17752013",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -40230,7 +40230,7 @@
       ]
     },
     {
-      "trip_id": "6_17638491",
+      "trip_id": "6_17752014",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -40553,7 +40553,7 @@
       ]
     },
     {
-      "trip_id": "6_17638498",
+      "trip_id": "6_17752021",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -40858,7 +40858,7 @@
       ]
     },
     {
-      "trip_id": "6_17638499",
+      "trip_id": "6_17752022",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -41181,7 +41181,7 @@
       ]
     },
     {
-      "trip_id": "6_17638500",
+      "trip_id": "6_17752023",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -41486,7 +41486,7 @@
       ]
     },
     {
-      "trip_id": "6_17638501",
+      "trip_id": "6_17752024",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -41809,7 +41809,7 @@
       ]
     },
     {
-      "trip_id": "6_17638505",
+      "trip_id": "6_17752028",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -42114,7 +42114,7 @@
       ]
     },
     {
-      "trip_id": "6_17638506",
+      "trip_id": "6_17752029",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "6",
@@ -42437,7 +42437,7 @@
       ]
     },
     {
-      "trip_id": "6_17638507",
+      "trip_id": "6_17752030",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "6",
@@ -42742,7 +42742,7 @@
       ]
     },
     {
-      "trip_id": "8_17639101",
+      "trip_id": "8_17752633",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -43065,7 +43065,7 @@
       ]
     },
     {
-      "trip_id": "8_17639102",
+      "trip_id": "8_17752634",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -43370,7 +43370,7 @@
       ]
     },
     {
-      "trip_id": "8_17639103",
+      "trip_id": "8_17752635",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -43693,7 +43693,7 @@
       ]
     },
     {
-      "trip_id": "8_17639236",
+      "trip_id": "8_17752774",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -44016,7 +44016,7 @@
       ]
     },
     {
-      "trip_id": "8_17639499",
+      "trip_id": "8_17753032",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -44339,7 +44339,7 @@
       ]
     },
     {
-      "trip_id": "8_17639500",
+      "trip_id": "8_17753033",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -44644,7 +44644,7 @@
       ]
     },
     {
-      "trip_id": "8_17639501",
+      "trip_id": "8_17753034",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -44967,7 +44967,7 @@
       ]
     },
     {
-      "trip_id": "8_17639502",
+      "trip_id": "8_17753035",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -45272,7 +45272,7 @@
       ]
     },
     {
-      "trip_id": "8_17639503",
+      "trip_id": "8_17753036",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -45595,7 +45595,7 @@
       ]
     },
     {
-      "trip_id": "8_17639504",
+      "trip_id": "8_17753037",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -45900,7 +45900,7 @@
       ]
     },
     {
-      "trip_id": "8_17639505",
+      "trip_id": "8_17753038",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -46223,7 +46223,7 @@
       ]
     },
     {
-      "trip_id": "8_17639506",
+      "trip_id": "8_17753039",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -46528,7 +46528,7 @@
       ]
     },
     {
-      "trip_id": "8_17639507",
+      "trip_id": "8_17753040",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -46851,7 +46851,7 @@
       ]
     },
     {
-      "trip_id": "8_17639508",
+      "trip_id": "8_17753041",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -47156,7 +47156,7 @@
       ]
     },
     {
-      "trip_id": "8_17639509",
+      "trip_id": "8_17753042",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -47479,7 +47479,7 @@
       ]
     },
     {
-      "trip_id": "8_17639510",
+      "trip_id": "8_17753043",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -47784,7 +47784,7 @@
       ]
     },
     {
-      "trip_id": "8_17639511",
+      "trip_id": "8_17753044",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -48107,7 +48107,7 @@
       ]
     },
     {
-      "trip_id": "8_17639512",
+      "trip_id": "8_17753045",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -48412,7 +48412,7 @@
       ]
     },
     {
-      "trip_id": "8_17639513",
+      "trip_id": "8_17753046",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -48735,7 +48735,7 @@
       ]
     },
     {
-      "trip_id": "8_17639514",
+      "trip_id": "8_17753047",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -49040,7 +49040,7 @@
       ]
     },
     {
-      "trip_id": "8_17639515",
+      "trip_id": "8_17753048",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -49363,7 +49363,7 @@
       ]
     },
     {
-      "trip_id": "8_17639516",
+      "trip_id": "8_17753049",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -49668,7 +49668,7 @@
       ]
     },
     {
-      "trip_id": "8_17639517",
+      "trip_id": "8_17753050",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -49991,7 +49991,7 @@
       ]
     },
     {
-      "trip_id": "8_17639518",
+      "trip_id": "8_17753051",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -50296,7 +50296,7 @@
       ]
     },
     {
-      "trip_id": "8_17639519",
+      "trip_id": "8_17753052",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -50619,7 +50619,7 @@
       ]
     },
     {
-      "trip_id": "8_17639520",
+      "trip_id": "8_17753053",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -50924,7 +50924,7 @@
       ]
     },
     {
-      "trip_id": "8_17639521",
+      "trip_id": "8_17753054",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -51247,7 +51247,7 @@
       ]
     },
     {
-      "trip_id": "8_17639522",
+      "trip_id": "8_17753055",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -51552,7 +51552,7 @@
       ]
     },
     {
-      "trip_id": "8_17639523",
+      "trip_id": "8_17753056",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -51875,7 +51875,7 @@
       ]
     },
     {
-      "trip_id": "8_17639524",
+      "trip_id": "8_17753057",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -52180,7 +52180,7 @@
       ]
     },
     {
-      "trip_id": "8_17639525",
+      "trip_id": "8_17753058",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -52503,7 +52503,7 @@
       ]
     },
     {
-      "trip_id": "8_17639526",
+      "trip_id": "8_17753059",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -52808,7 +52808,7 @@
       ]
     },
     {
-      "trip_id": "8_17639527",
+      "trip_id": "8_17753060",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -53131,7 +53131,7 @@
       ]
     },
     {
-      "trip_id": "8_17639528",
+      "trip_id": "8_17753061",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -53436,7 +53436,7 @@
       ]
     },
     {
-      "trip_id": "8_17639529",
+      "trip_id": "8_17753062",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -53759,7 +53759,7 @@
       ]
     },
     {
-      "trip_id": "8_17639530",
+      "trip_id": "8_17753063",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -54064,7 +54064,7 @@
       ]
     },
     {
-      "trip_id": "8_17639531",
+      "trip_id": "8_17753064",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -54387,7 +54387,7 @@
       ]
     },
     {
-      "trip_id": "8_17639532",
+      "trip_id": "8_17753065",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -54692,7 +54692,7 @@
       ]
     },
     {
-      "trip_id": "8_17639533",
+      "trip_id": "8_17753066",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -55015,7 +55015,7 @@
       ]
     },
     {
-      "trip_id": "8_17639534",
+      "trip_id": "8_17753067",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -55320,7 +55320,7 @@
       ]
     },
     {
-      "trip_id": "8_17639535",
+      "trip_id": "8_17753068",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -55643,7 +55643,7 @@
       ]
     },
     {
-      "trip_id": "8_17639536",
+      "trip_id": "8_17753069",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -55948,7 +55948,7 @@
       ]
     },
     {
-      "trip_id": "8_17639537",
+      "trip_id": "8_17753070",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -56271,7 +56271,7 @@
       ]
     },
     {
-      "trip_id": "8_17639544",
+      "trip_id": "8_17753077",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -56576,7 +56576,7 @@
       ]
     },
     {
-      "trip_id": "8_17639545",
+      "trip_id": "8_17753078",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -56899,7 +56899,7 @@
       ]
     },
     {
-      "trip_id": "8_17639546",
+      "trip_id": "8_17753079",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -57204,7 +57204,7 @@
       ]
     },
     {
-      "trip_id": "8_17639547",
+      "trip_id": "8_17753080",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -57527,7 +57527,7 @@
       ]
     },
     {
-      "trip_id": "8_17639551",
+      "trip_id": "8_17753084",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",
@@ -57832,7 +57832,7 @@
       ]
     },
     {
-      "trip_id": "8_17639552",
+      "trip_id": "8_17753085",
       "direction_id": "0",
       "headsign": "PL. GRUNWALDZKI",
       "service_id": "8",
@@ -58155,7 +58155,7 @@
       ]
     },
     {
-      "trip_id": "8_17639553",
+      "trip_id": "8_17753086",
       "direction_id": "1",
       "headsign": "Brzezia Łąka - Główna pętla",
       "service_id": "8",

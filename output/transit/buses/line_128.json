@@ -2,7 +2,7 @@
   "line": "128",
   "trips": [
     {
-      "trip_id": "3_17701228",
+      "trip_id": "3_17729404",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -253,7 +253,7 @@
       ]
     },
     {
-      "trip_id": "3_17701229",
+      "trip_id": "3_17729405",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -612,7 +612,7 @@
       ]
     },
     {
-      "trip_id": "3_17701230",
+      "trip_id": "3_17729406",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -980,7 +980,7 @@
       ]
     },
     {
-      "trip_id": "3_17701231",
+      "trip_id": "3_17729407",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -1339,7 +1339,7 @@
       ]
     },
     {
-      "trip_id": "3_17701232",
+      "trip_id": "3_17729408",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -1707,7 +1707,7 @@
       ]
     },
     {
-      "trip_id": "3_17701233",
+      "trip_id": "3_17729409",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -2066,7 +2066,7 @@
       ]
     },
     {
-      "trip_id": "3_17701234",
+      "trip_id": "3_17729410",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -2434,7 +2434,7 @@
       ]
     },
     {
-      "trip_id": "3_17701235",
+      "trip_id": "3_17729411",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -2793,7 +2793,7 @@
       ]
     },
     {
-      "trip_id": "3_17701236",
+      "trip_id": "3_17729412",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -3161,7 +3161,7 @@
       ]
     },
     {
-      "trip_id": "3_17701237",
+      "trip_id": "3_17729413",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -3520,7 +3520,7 @@
       ]
     },
     {
-      "trip_id": "3_17701238",
+      "trip_id": "3_17729414",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -3888,7 +3888,7 @@
       ]
     },
     {
-      "trip_id": "3_17701239",
+      "trip_id": "3_17729415",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -4247,7 +4247,7 @@
       ]
     },
     {
-      "trip_id": "3_17701240",
+      "trip_id": "3_17729416",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -4615,7 +4615,7 @@
       ]
     },
     {
-      "trip_id": "3_17701241",
+      "trip_id": "3_17729417",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -4974,7 +4974,7 @@
       ]
     },
     {
-      "trip_id": "3_17701242",
+      "trip_id": "3_17729418",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -5342,7 +5342,7 @@
       ]
     },
     {
-      "trip_id": "3_17701243",
+      "trip_id": "3_17729419",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -5701,7 +5701,7 @@
       ]
     },
     {
-      "trip_id": "3_17701244",
+      "trip_id": "3_17729420",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5925,7 +5925,7 @@
       ]
     },
     {
-      "trip_id": "3_17701245",
+      "trip_id": "3_17729421",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -6176,7 +6176,7 @@
       ]
     },
     {
-      "trip_id": "3_17701246",
+      "trip_id": "3_17729422",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -6535,7 +6535,7 @@
       ]
     },
     {
-      "trip_id": "3_17701247",
+      "trip_id": "3_17729423",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -6903,7 +6903,7 @@
       ]
     },
     {
-      "trip_id": "3_17701248",
+      "trip_id": "3_17729424",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -7262,7 +7262,7 @@
       ]
     },
     {
-      "trip_id": "3_17701249",
+      "trip_id": "3_17729425",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -7630,7 +7630,7 @@
       ]
     },
     {
-      "trip_id": "3_17701250",
+      "trip_id": "3_17729426",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -7989,7 +7989,7 @@
       ]
     },
     {
-      "trip_id": "3_17701251",
+      "trip_id": "3_17729427",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -8357,7 +8357,7 @@
       ]
     },
     {
-      "trip_id": "3_17701252",
+      "trip_id": "3_17729428",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -8716,7 +8716,7 @@
       ]
     },
     {
-      "trip_id": "3_17701253",
+      "trip_id": "3_17729429",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -9084,7 +9084,7 @@
       ]
     },
     {
-      "trip_id": "3_17701254",
+      "trip_id": "3_17729430",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -9443,7 +9443,7 @@
       ]
     },
     {
-      "trip_id": "3_17701255",
+      "trip_id": "3_17729431",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -9811,7 +9811,7 @@
       ]
     },
     {
-      "trip_id": "3_17701256",
+      "trip_id": "3_17729432",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -10170,7 +10170,7 @@
       ]
     },
     {
-      "trip_id": "3_17701257",
+      "trip_id": "3_17729433",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -10538,7 +10538,7 @@
       ]
     },
     {
-      "trip_id": "3_17701258",
+      "trip_id": "3_17729434",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -10897,7 +10897,7 @@
       ]
     },
     {
-      "trip_id": "3_17701259",
+      "trip_id": "3_17729435",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -11265,7 +11265,7 @@
       ]
     },
     {
-      "trip_id": "3_17701260",
+      "trip_id": "3_17729436",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -11435,7 +11435,7 @@
       ]
     },
     {
-      "trip_id": "3_17701261",
+      "trip_id": "3_17729437",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -11641,7 +11641,7 @@
       ]
     },
     {
-      "trip_id": "3_17701262",
+      "trip_id": "3_17729438",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -12009,7 +12009,7 @@
       ]
     },
     {
-      "trip_id": "3_17701263",
+      "trip_id": "3_17729439",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -12368,7 +12368,7 @@
       ]
     },
     {
-      "trip_id": "3_17701264",
+      "trip_id": "3_17729440",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -12736,7 +12736,7 @@
       ]
     },
     {
-      "trip_id": "3_17701265",
+      "trip_id": "3_17729441",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -13095,7 +13095,7 @@
       ]
     },
     {
-      "trip_id": "3_17701266",
+      "trip_id": "3_17729442",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -13463,7 +13463,7 @@
       ]
     },
     {
-      "trip_id": "3_17701267",
+      "trip_id": "3_17729443",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -13822,7 +13822,7 @@
       ]
     },
     {
-      "trip_id": "3_17701268",
+      "trip_id": "3_17729444",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -14190,7 +14190,7 @@
       ]
     },
     {
-      "trip_id": "3_17701269",
+      "trip_id": "3_17729445",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -14549,7 +14549,7 @@
       ]
     },
     {
-      "trip_id": "3_17701270",
+      "trip_id": "3_17729446",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -14917,7 +14917,7 @@
       ]
     },
     {
-      "trip_id": "3_17701271",
+      "trip_id": "3_17729447",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -15276,7 +15276,7 @@
       ]
     },
     {
-      "trip_id": "3_17701272",
+      "trip_id": "3_17729448",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -15644,7 +15644,7 @@
       ]
     },
     {
-      "trip_id": "3_17701273",
+      "trip_id": "3_17729449",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -16003,7 +16003,7 @@
       ]
     },
     {
-      "trip_id": "3_17701274",
+      "trip_id": "3_17729450",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -16371,7 +16371,7 @@
       ]
     },
     {
-      "trip_id": "3_17701275",
+      "trip_id": "3_17729451",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -16730,7 +16730,7 @@
       ]
     },
     {
-      "trip_id": "3_17701276",
+      "trip_id": "3_17729452",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -16954,7 +16954,7 @@
       ]
     },
     {
-      "trip_id": "3_17701277",
+      "trip_id": "3_17729453",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -17205,7 +17205,7 @@
       ]
     },
     {
-      "trip_id": "3_17701278",
+      "trip_id": "3_17729454",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -17564,7 +17564,7 @@
       ]
     },
     {
-      "trip_id": "3_17701279",
+      "trip_id": "3_17729455",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -17932,7 +17932,7 @@
       ]
     },
     {
-      "trip_id": "3_17701280",
+      "trip_id": "3_17729456",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -18291,7 +18291,7 @@
       ]
     },
     {
-      "trip_id": "3_17701281",
+      "trip_id": "3_17729457",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -18659,7 +18659,7 @@
       ]
     },
     {
-      "trip_id": "3_17701282",
+      "trip_id": "3_17729458",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -19018,7 +19018,7 @@
       ]
     },
     {
-      "trip_id": "3_17701283",
+      "trip_id": "3_17729459",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -19386,7 +19386,7 @@
       ]
     },
     {
-      "trip_id": "3_17701284",
+      "trip_id": "3_17729460",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -19745,7 +19745,7 @@
       ]
     },
     {
-      "trip_id": "3_17701285",
+      "trip_id": "3_17729461",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -20113,7 +20113,7 @@
       ]
     },
     {
-      "trip_id": "3_17701286",
+      "trip_id": "3_17729462",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -20472,7 +20472,7 @@
       ]
     },
     {
-      "trip_id": "3_17701287",
+      "trip_id": "3_17729463",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -20840,7 +20840,7 @@
       ]
     },
     {
-      "trip_id": "3_17701288",
+      "trip_id": "3_17729464",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -21199,7 +21199,7 @@
       ]
     },
     {
-      "trip_id": "3_17701289",
+      "trip_id": "3_17729465",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -21567,7 +21567,7 @@
       ]
     },
     {
-      "trip_id": "3_17701290",
+      "trip_id": "3_17729466",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -21926,7 +21926,7 @@
       ]
     },
     {
-      "trip_id": "3_17701291",
+      "trip_id": "3_17729467",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -22294,7 +22294,7 @@
       ]
     },
     {
-      "trip_id": "3_17701292",
+      "trip_id": "3_17729468",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -22464,7 +22464,7 @@
       ]
     },
     {
-      "trip_id": "3_17701293",
+      "trip_id": "3_17729469",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -22715,7 +22715,7 @@
       ]
     },
     {
-      "trip_id": "3_17701294",
+      "trip_id": "3_17729470",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -23074,7 +23074,7 @@
       ]
     },
     {
-      "trip_id": "3_17701295",
+      "trip_id": "3_17729471",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -23442,7 +23442,7 @@
       ]
     },
     {
-      "trip_id": "3_17701296",
+      "trip_id": "3_17729472",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -23801,7 +23801,7 @@
       ]
     },
     {
-      "trip_id": "3_17701297",
+      "trip_id": "3_17729473",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -24169,7 +24169,7 @@
       ]
     },
     {
-      "trip_id": "3_17701298",
+      "trip_id": "3_17729474",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -24528,7 +24528,7 @@
       ]
     },
     {
-      "trip_id": "3_17701299",
+      "trip_id": "3_17729475",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -24896,7 +24896,7 @@
       ]
     },
     {
-      "trip_id": "3_17701300",
+      "trip_id": "3_17729476",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -25255,7 +25255,7 @@
       ]
     },
     {
-      "trip_id": "3_17701301",
+      "trip_id": "3_17729477",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -25623,7 +25623,7 @@
       ]
     },
     {
-      "trip_id": "3_17701302",
+      "trip_id": "3_17729478",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -25982,7 +25982,7 @@
       ]
     },
     {
-      "trip_id": "3_17701303",
+      "trip_id": "3_17729479",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -26350,7 +26350,7 @@
       ]
     },
     {
-      "trip_id": "3_17701304",
+      "trip_id": "3_17729480",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -26709,7 +26709,7 @@
       ]
     },
     {
-      "trip_id": "3_17701305",
+      "trip_id": "3_17729481",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -27077,7 +27077,7 @@
       ]
     },
     {
-      "trip_id": "3_17701306",
+      "trip_id": "3_17729482",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -27436,7 +27436,7 @@
       ]
     },
     {
-      "trip_id": "3_17701307",
+      "trip_id": "3_17729483",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -27804,7 +27804,7 @@
       ]
     },
     {
-      "trip_id": "3_17701308",
+      "trip_id": "3_17729484",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -27974,7 +27974,7 @@
       ]
     },
     {
-      "trip_id": "3_17703502",
+      "trip_id": "3_17731683",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "3",
@@ -28018,7 +28018,7 @@
       ]
     },
     {
-      "trip_id": "3_17703503",
+      "trip_id": "3_17731684",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "3",
@@ -28386,7 +28386,7 @@
       ]
     },
     {
-      "trip_id": "3_17703504",
+      "trip_id": "3_17731685",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -28556,7 +28556,7 @@
       ]
     },
     {
-      "trip_id": "4_17705699",
+      "trip_id": "4_17733879",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -28762,7 +28762,7 @@
       ]
     },
     {
-      "trip_id": "4_17705700",
+      "trip_id": "4_17733880",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -29130,7 +29130,7 @@
       ]
     },
     {
-      "trip_id": "4_17705701",
+      "trip_id": "4_17733881",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -29489,7 +29489,7 @@
       ]
     },
     {
-      "trip_id": "4_17705702",
+      "trip_id": "4_17733882",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -29857,7 +29857,7 @@
       ]
     },
     {
-      "trip_id": "4_17705703",
+      "trip_id": "4_17733883",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -30216,7 +30216,7 @@
       ]
     },
     {
-      "trip_id": "4_17705704",
+      "trip_id": "4_17733884",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -30584,7 +30584,7 @@
       ]
     },
     {
-      "trip_id": "4_17705705",
+      "trip_id": "4_17733885",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -30943,7 +30943,7 @@
       ]
     },
     {
-      "trip_id": "4_17705706",
+      "trip_id": "4_17733886",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -31311,7 +31311,7 @@
       ]
     },
     {
-      "trip_id": "4_17705707",
+      "trip_id": "4_17733887",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -31670,7 +31670,7 @@
       ]
     },
     {
-      "trip_id": "4_17705708",
+      "trip_id": "4_17733888",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -32038,7 +32038,7 @@
       ]
     },
     {
-      "trip_id": "4_17705709",
+      "trip_id": "4_17733889",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -32397,7 +32397,7 @@
       ]
     },
     {
-      "trip_id": "4_17705710",
+      "trip_id": "4_17733890",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -32765,7 +32765,7 @@
       ]
     },
     {
-      "trip_id": "4_17705711",
+      "trip_id": "4_17733891",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -33124,7 +33124,7 @@
       ]
     },
     {
-      "trip_id": "4_17705712",
+      "trip_id": "4_17733892",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -33492,7 +33492,7 @@
       ]
     },
     {
-      "trip_id": "4_17705713",
+      "trip_id": "4_17733893",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -33851,7 +33851,7 @@
       ]
     },
     {
-      "trip_id": "4_17705714",
+      "trip_id": "4_17733894",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -34075,7 +34075,7 @@
       ]
     },
     {
-      "trip_id": "4_17705715",
+      "trip_id": "4_17733895",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -34326,7 +34326,7 @@
       ]
     },
     {
-      "trip_id": "4_17705716",
+      "trip_id": "4_17733896",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -34685,7 +34685,7 @@
       ]
     },
     {
-      "trip_id": "4_17705717",
+      "trip_id": "4_17733897",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -35053,7 +35053,7 @@
       ]
     },
     {
-      "trip_id": "4_17705718",
+      "trip_id": "4_17733898",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -35412,7 +35412,7 @@
       ]
     },
     {
-      "trip_id": "4_17705719",
+      "trip_id": "4_17733899",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -35780,7 +35780,7 @@
       ]
     },
     {
-      "trip_id": "4_17705720",
+      "trip_id": "4_17733900",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -36139,7 +36139,7 @@
       ]
     },
     {
-      "trip_id": "4_17705721",
+      "trip_id": "4_17733901",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -36507,7 +36507,7 @@
       ]
     },
     {
-      "trip_id": "4_17705722",
+      "trip_id": "4_17733902",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -36866,7 +36866,7 @@
       ]
     },
     {
-      "trip_id": "4_17705723",
+      "trip_id": "4_17733903",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -37234,7 +37234,7 @@
       ]
     },
     {
-      "trip_id": "4_17705724",
+      "trip_id": "4_17733904",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -37593,7 +37593,7 @@
       ]
     },
     {
-      "trip_id": "4_17705725",
+      "trip_id": "4_17733905",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -37961,7 +37961,7 @@
       ]
     },
     {
-      "trip_id": "4_17705726",
+      "trip_id": "4_17733906",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -38320,7 +38320,7 @@
       ]
     },
     {
-      "trip_id": "4_17705727",
+      "trip_id": "4_17733907",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -38688,7 +38688,7 @@
       ]
     },
     {
-      "trip_id": "4_17705728",
+      "trip_id": "4_17733908",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -39047,7 +39047,7 @@
       ]
     },
     {
-      "trip_id": "4_17705729",
+      "trip_id": "4_17733909",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -39415,7 +39415,7 @@
       ]
     },
     {
-      "trip_id": "4_17705730",
+      "trip_id": "4_17733910",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -39585,7 +39585,7 @@
       ]
     },
     {
-      "trip_id": "4_17705731",
+      "trip_id": "4_17733911",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -39791,7 +39791,7 @@
       ]
     },
     {
-      "trip_id": "4_17705732",
+      "trip_id": "4_17733912",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -40159,7 +40159,7 @@
       ]
     },
     {
-      "trip_id": "4_17705733",
+      "trip_id": "4_17733913",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -40518,7 +40518,7 @@
       ]
     },
     {
-      "trip_id": "4_17705734",
+      "trip_id": "4_17733914",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -40886,7 +40886,7 @@
       ]
     },
     {
-      "trip_id": "4_17705735",
+      "trip_id": "4_17733915",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -41245,7 +41245,7 @@
       ]
     },
     {
-      "trip_id": "4_17705736",
+      "trip_id": "4_17733916",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -41613,7 +41613,7 @@
       ]
     },
     {
-      "trip_id": "4_17705737",
+      "trip_id": "4_17733917",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -41972,7 +41972,7 @@
       ]
     },
     {
-      "trip_id": "4_17705738",
+      "trip_id": "4_17733918",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -42340,7 +42340,7 @@
       ]
     },
     {
-      "trip_id": "4_17705739",
+      "trip_id": "4_17733919",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -42699,7 +42699,7 @@
       ]
     },
     {
-      "trip_id": "4_17705740",
+      "trip_id": "4_17733920",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -43067,7 +43067,7 @@
       ]
     },
     {
-      "trip_id": "4_17705741",
+      "trip_id": "4_17733921",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -43426,7 +43426,7 @@
       ]
     },
     {
-      "trip_id": "4_17705742",
+      "trip_id": "4_17733922",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -43794,7 +43794,7 @@
       ]
     },
     {
-      "trip_id": "4_17705743",
+      "trip_id": "4_17733923",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -44153,7 +44153,7 @@
       ]
     },
     {
-      "trip_id": "4_17705744",
+      "trip_id": "4_17733924",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -44521,7 +44521,7 @@
       ]
     },
     {
-      "trip_id": "4_17705745",
+      "trip_id": "4_17733925",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -44880,7 +44880,7 @@
       ]
     },
     {
-      "trip_id": "4_17705746",
+      "trip_id": "4_17733926",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -45104,7 +45104,7 @@
       ]
     },
     {
-      "trip_id": "4_17705747",
+      "trip_id": "4_17733927",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -45355,7 +45355,7 @@
       ]
     },
     {
-      "trip_id": "4_17705748",
+      "trip_id": "4_17733928",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -45714,7 +45714,7 @@
       ]
     },
     {
-      "trip_id": "4_17705749",
+      "trip_id": "4_17733929",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -46082,7 +46082,7 @@
       ]
     },
     {
-      "trip_id": "4_17705750",
+      "trip_id": "4_17733930",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -46441,7 +46441,7 @@
       ]
     },
     {
-      "trip_id": "4_17705751",
+      "trip_id": "4_17733931",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -46809,7 +46809,7 @@
       ]
     },
     {
-      "trip_id": "4_17705752",
+      "trip_id": "4_17733932",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -47168,7 +47168,7 @@
       ]
     },
     {
-      "trip_id": "4_17705753",
+      "trip_id": "4_17733933",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -47536,7 +47536,7 @@
       ]
     },
     {
-      "trip_id": "4_17705754",
+      "trip_id": "4_17733934",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -47895,7 +47895,7 @@
       ]
     },
     {
-      "trip_id": "4_17705755",
+      "trip_id": "4_17733935",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -48263,7 +48263,7 @@
       ]
     },
     {
-      "trip_id": "4_17705756",
+      "trip_id": "4_17733936",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -48622,7 +48622,7 @@
       ]
     },
     {
-      "trip_id": "4_17705757",
+      "trip_id": "4_17733937",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -48990,7 +48990,7 @@
       ]
     },
     {
-      "trip_id": "4_17705758",
+      "trip_id": "4_17733938",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -49349,7 +49349,7 @@
       ]
     },
     {
-      "trip_id": "4_17705759",
+      "trip_id": "4_17733939",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -49717,7 +49717,7 @@
       ]
     },
     {
-      "trip_id": "4_17705760",
+      "trip_id": "4_17733940",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -50076,7 +50076,7 @@
       ]
     },
     {
-      "trip_id": "4_17705761",
+      "trip_id": "4_17733941",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -50444,7 +50444,7 @@
       ]
     },
     {
-      "trip_id": "4_17705762",
+      "trip_id": "4_17733942",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -50614,7 +50614,7 @@
       ]
     },
     {
-      "trip_id": "4_17705763",
+      "trip_id": "4_17733943",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -50865,7 +50865,7 @@
       ]
     },
     {
-      "trip_id": "4_17705764",
+      "trip_id": "4_17733944",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -51224,7 +51224,7 @@
       ]
     },
     {
-      "trip_id": "4_17705765",
+      "trip_id": "4_17733945",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -51592,7 +51592,7 @@
       ]
     },
     {
-      "trip_id": "4_17705766",
+      "trip_id": "4_17733946",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -51951,7 +51951,7 @@
       ]
     },
     {
-      "trip_id": "4_17705767",
+      "trip_id": "4_17733947",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -52319,7 +52319,7 @@
       ]
     },
     {
-      "trip_id": "4_17705768",
+      "trip_id": "4_17733948",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -52678,7 +52678,7 @@
       ]
     },
     {
-      "trip_id": "4_17705769",
+      "trip_id": "4_17733949",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -53046,7 +53046,7 @@
       ]
     },
     {
-      "trip_id": "4_17705770",
+      "trip_id": "4_17733950",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -53405,7 +53405,7 @@
       ]
     },
     {
-      "trip_id": "4_17705771",
+      "trip_id": "4_17733951",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -53773,7 +53773,7 @@
       ]
     },
     {
-      "trip_id": "4_17705772",
+      "trip_id": "4_17733952",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -54132,7 +54132,7 @@
       ]
     },
     {
-      "trip_id": "4_17705773",
+      "trip_id": "4_17733953",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -54500,7 +54500,7 @@
       ]
     },
     {
-      "trip_id": "4_17705774",
+      "trip_id": "4_17733954",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -54859,7 +54859,7 @@
       ]
     },
     {
-      "trip_id": "4_17705775",
+      "trip_id": "4_17733955",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -55227,7 +55227,7 @@
       ]
     },
     {
-      "trip_id": "4_17705776",
+      "trip_id": "4_17733956",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -55586,7 +55586,7 @@
       ]
     },
     {
-      "trip_id": "4_17705777",
+      "trip_id": "4_17733957",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -55954,7 +55954,7 @@
       ]
     },
     {
-      "trip_id": "4_17705778",
+      "trip_id": "4_17733958",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -56124,7 +56124,7 @@
       ]
     },
     {
-      "trip_id": "4_17707911",
+      "trip_id": "4_17736096",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "4",
@@ -56168,7 +56168,7 @@
       ]
     },
     {
-      "trip_id": "4_17707912",
+      "trip_id": "4_17736097",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "4",
@@ -56536,7 +56536,7 @@
       ]
     },
     {
-      "trip_id": "4_17707913",
+      "trip_id": "4_17736098",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -56706,7 +56706,7 @@
       ]
     },
     {
-      "trip_id": "6_17710951",
+      "trip_id": "6_17739133",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -56912,7 +56912,7 @@
       ]
     },
     {
-      "trip_id": "6_17710952",
+      "trip_id": "6_17739134",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -57280,7 +57280,7 @@
       ]
     },
     {
-      "trip_id": "6_17710953",
+      "trip_id": "6_17739135",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -57639,7 +57639,7 @@
       ]
     },
     {
-      "trip_id": "6_17710954",
+      "trip_id": "6_17739136",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -58007,7 +58007,7 @@
       ]
     },
     {
-      "trip_id": "6_17710955",
+      "trip_id": "6_17739137",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -58366,7 +58366,7 @@
       ]
     },
     {
-      "trip_id": "6_17710956",
+      "trip_id": "6_17739138",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -58734,7 +58734,7 @@
       ]
     },
     {
-      "trip_id": "6_17710957",
+      "trip_id": "6_17739139",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -58985,7 +58985,7 @@
       ]
     },
     {
-      "trip_id": "6_17710958",
+      "trip_id": "6_17739140",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -59191,7 +59191,7 @@
       ]
     },
     {
-      "trip_id": "6_17710959",
+      "trip_id": "6_17739141",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -59559,7 +59559,7 @@
       ]
     },
     {
-      "trip_id": "6_17710960",
+      "trip_id": "6_17739142",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -59918,7 +59918,7 @@
       ]
     },
     {
-      "trip_id": "6_17710961",
+      "trip_id": "6_17739143",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -60286,7 +60286,7 @@
       ]
     },
     {
-      "trip_id": "6_17710962",
+      "trip_id": "6_17739144",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -60645,7 +60645,7 @@
       ]
     },
     {
-      "trip_id": "6_17710963",
+      "trip_id": "6_17739145",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -61013,7 +61013,7 @@
       ]
     },
     {
-      "trip_id": "6_17710964",
+      "trip_id": "6_17739146",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -61372,7 +61372,7 @@
       ]
     },
     {
-      "trip_id": "6_17710965",
+      "trip_id": "6_17739147",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -61740,7 +61740,7 @@
       ]
     },
     {
-      "trip_id": "6_17710966",
+      "trip_id": "6_17739148",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -62099,7 +62099,7 @@
       ]
     },
     {
-      "trip_id": "6_17710967",
+      "trip_id": "6_17739149",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -62467,7 +62467,7 @@
       ]
     },
     {
-      "trip_id": "6_17710968",
+      "trip_id": "6_17739150",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -62826,7 +62826,7 @@
       ]
     },
     {
-      "trip_id": "6_17710969",
+      "trip_id": "6_17739151",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -63194,7 +63194,7 @@
       ]
     },
     {
-      "trip_id": "6_17710970",
+      "trip_id": "6_17739152",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -63553,7 +63553,7 @@
       ]
     },
     {
-      "trip_id": "6_17710971",
+      "trip_id": "6_17739153",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -63777,7 +63777,7 @@
       ]
     },
     {
-      "trip_id": "6_17710972",
+      "trip_id": "6_17739154",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -64010,7 +64010,7 @@
       ]
     },
     {
-      "trip_id": "6_17710973",
+      "trip_id": "6_17739155",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -64378,7 +64378,7 @@
       ]
     },
     {
-      "trip_id": "6_17710974",
+      "trip_id": "6_17739156",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -64737,7 +64737,7 @@
       ]
     },
     {
-      "trip_id": "6_17710975",
+      "trip_id": "6_17739157",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -65105,7 +65105,7 @@
       ]
     },
     {
-      "trip_id": "6_17710976",
+      "trip_id": "6_17739158",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -65464,7 +65464,7 @@
       ]
     },
     {
-      "trip_id": "6_17710977",
+      "trip_id": "6_17739159",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -65832,7 +65832,7 @@
       ]
     },
     {
-      "trip_id": "6_17710978",
+      "trip_id": "6_17739160",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -66191,7 +66191,7 @@
       ]
     },
     {
-      "trip_id": "6_17710979",
+      "trip_id": "6_17739161",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -66559,7 +66559,7 @@
       ]
     },
     {
-      "trip_id": "6_17710980",
+      "trip_id": "6_17739162",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -66918,7 +66918,7 @@
       ]
     },
     {
-      "trip_id": "6_17710981",
+      "trip_id": "6_17739163",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -67286,7 +67286,7 @@
       ]
     },
     {
-      "trip_id": "6_17710982",
+      "trip_id": "6_17739164",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -67645,7 +67645,7 @@
       ]
     },
     {
-      "trip_id": "6_17710983",
+      "trip_id": "6_17739165",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -68013,7 +68013,7 @@
       ]
     },
     {
-      "trip_id": "6_17710984",
+      "trip_id": "6_17739166",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -68354,7 +68354,7 @@
       ]
     },
     {
-      "trip_id": "6_17710985",
+      "trip_id": "6_17739167",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -68587,7 +68587,7 @@
       ]
     },
     {
-      "trip_id": "6_17710986",
+      "trip_id": "6_17739168",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -68955,7 +68955,7 @@
       ]
     },
     {
-      "trip_id": "6_17710987",
+      "trip_id": "6_17739169",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -69314,7 +69314,7 @@
       ]
     },
     {
-      "trip_id": "6_17710988",
+      "trip_id": "6_17739170",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -69682,7 +69682,7 @@
       ]
     },
     {
-      "trip_id": "6_17710989",
+      "trip_id": "6_17739171",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -70041,7 +70041,7 @@
       ]
     },
     {
-      "trip_id": "6_17710990",
+      "trip_id": "6_17739172",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -70409,7 +70409,7 @@
       ]
     },
     {
-      "trip_id": "6_17710991",
+      "trip_id": "6_17739173",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -70768,7 +70768,7 @@
       ]
     },
     {
-      "trip_id": "6_17710992",
+      "trip_id": "6_17739174",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -71136,7 +71136,7 @@
       ]
     },
     {
-      "trip_id": "6_17710993",
+      "trip_id": "6_17739175",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -71495,7 +71495,7 @@
       ]
     },
     {
-      "trip_id": "6_17710994",
+      "trip_id": "6_17739176",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -71863,7 +71863,7 @@
       ]
     },
     {
-      "trip_id": "6_17710995",
+      "trip_id": "6_17739177",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -72222,7 +72222,7 @@
       ]
     },
     {
-      "trip_id": "6_17710996",
+      "trip_id": "6_17739178",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -72590,7 +72590,7 @@
       ]
     },
     {
-      "trip_id": "6_17710997",
+      "trip_id": "6_17739179",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -72949,7 +72949,7 @@
       ]
     },
     {
-      "trip_id": "6_17710998",
+      "trip_id": "6_17739180",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -73317,7 +73317,7 @@
       ]
     },
     {
-      "trip_id": "6_17710999",
+      "trip_id": "6_17739181",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -73487,7 +73487,7 @@
       ]
     },
     {
-      "trip_id": "6_17711000",
+      "trip_id": "6_17739182",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -73738,7 +73738,7 @@
       ]
     },
     {
-      "trip_id": "6_17711001",
+      "trip_id": "6_17739183",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -74097,7 +74097,7 @@
       ]
     },
     {
-      "trip_id": "6_17711002",
+      "trip_id": "6_17739184",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -74465,7 +74465,7 @@
       ]
     },
     {
-      "trip_id": "6_17711003",
+      "trip_id": "6_17739185",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -74824,7 +74824,7 @@
       ]
     },
     {
-      "trip_id": "6_17711004",
+      "trip_id": "6_17739186",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -75192,7 +75192,7 @@
       ]
     },
     {
-      "trip_id": "6_17711005",
+      "trip_id": "6_17739187",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -75551,7 +75551,7 @@
       ]
     },
     {
-      "trip_id": "6_17711006",
+      "trip_id": "6_17739188",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -75919,7 +75919,7 @@
       ]
     },
     {
-      "trip_id": "6_17711007",
+      "trip_id": "6_17739189",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -76278,7 +76278,7 @@
       ]
     },
     {
-      "trip_id": "6_17711008",
+      "trip_id": "6_17739190",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -76646,7 +76646,7 @@
       ]
     },
     {
-      "trip_id": "6_17711009",
+      "trip_id": "6_17739191",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -77005,7 +77005,7 @@
       ]
     },
     {
-      "trip_id": "6_17711010",
+      "trip_id": "6_17739192",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -77373,7 +77373,7 @@
       ]
     },
     {
-      "trip_id": "6_17711011",
+      "trip_id": "6_17739193",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -77732,7 +77732,7 @@
       ]
     },
     {
-      "trip_id": "6_17711012",
+      "trip_id": "6_17739194",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -77956,7 +77956,7 @@
       ]
     },
     {
-      "trip_id": "6_17711013",
+      "trip_id": "6_17739195",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -78207,7 +78207,7 @@
       ]
     },
     {
-      "trip_id": "6_17711014",
+      "trip_id": "6_17739196",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -78566,7 +78566,7 @@
       ]
     },
     {
-      "trip_id": "6_17711015",
+      "trip_id": "6_17739197",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -78934,7 +78934,7 @@
       ]
     },
     {
-      "trip_id": "6_17711016",
+      "trip_id": "6_17739198",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -79293,7 +79293,7 @@
       ]
     },
     {
-      "trip_id": "6_17711017",
+      "trip_id": "6_17739199",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -79661,7 +79661,7 @@
       ]
     },
     {
-      "trip_id": "6_17711018",
+      "trip_id": "6_17739200",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -80020,7 +80020,7 @@
       ]
     },
     {
-      "trip_id": "6_17711019",
+      "trip_id": "6_17739201",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -80388,7 +80388,7 @@
       ]
     },
     {
-      "trip_id": "6_17711020",
+      "trip_id": "6_17739202",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -80747,7 +80747,7 @@
       ]
     },
     {
-      "trip_id": "6_17711021",
+      "trip_id": "6_17739203",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -81115,7 +81115,7 @@
       ]
     },
     {
-      "trip_id": "6_17711022",
+      "trip_id": "6_17739204",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -81474,7 +81474,7 @@
       ]
     },
     {
-      "trip_id": "6_17711023",
+      "trip_id": "6_17739205",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -81842,7 +81842,7 @@
       ]
     },
     {
-      "trip_id": "6_17711024",
+      "trip_id": "6_17739206",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -82201,7 +82201,7 @@
       ]
     },
     {
-      "trip_id": "6_17711025",
+      "trip_id": "6_17739207",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -82569,7 +82569,7 @@
       ]
     },
     {
-      "trip_id": "6_17711026",
+      "trip_id": "6_17739208",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -82820,7 +82820,7 @@
       ]
     },
     {
-      "trip_id": "6_17711027",
+      "trip_id": "6_17739209",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -83026,7 +83026,7 @@
       ]
     },
     {
-      "trip_id": "6_17711028",
+      "trip_id": "6_17739210",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -83394,7 +83394,7 @@
       ]
     },
     {
-      "trip_id": "6_17711029",
+      "trip_id": "6_17739211",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -83753,7 +83753,7 @@
       ]
     },
     {
-      "trip_id": "6_17711030",
+      "trip_id": "6_17739212",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -84121,7 +84121,7 @@
       ]
     },
     {
-      "trip_id": "6_17711031",
+      "trip_id": "6_17739213",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -84480,7 +84480,7 @@
       ]
     },
     {
-      "trip_id": "6_17711032",
+      "trip_id": "6_17739214",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -84848,7 +84848,7 @@
       ]
     },
     {
-      "trip_id": "6_17711033",
+      "trip_id": "6_17739215",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -85207,7 +85207,7 @@
       ]
     },
     {
-      "trip_id": "6_17711034",
+      "trip_id": "6_17739216",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -85575,7 +85575,7 @@
       ]
     },
     {
-      "trip_id": "6_17711035",
+      "trip_id": "6_17739217",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -85934,7 +85934,7 @@
       ]
     },
     {
-      "trip_id": "6_17711036",
+      "trip_id": "6_17739218",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -86302,7 +86302,7 @@
       ]
     },
     {
-      "trip_id": "6_17711037",
+      "trip_id": "6_17739219",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -86553,7 +86553,7 @@
       ]
     },
     {
-      "trip_id": "6_17711038",
+      "trip_id": "6_17739220",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -86804,7 +86804,7 @@
       ]
     },
     {
-      "trip_id": "6_17711039",
+      "trip_id": "6_17739221",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -87163,7 +87163,7 @@
       ]
     },
     {
-      "trip_id": "6_17711040",
+      "trip_id": "6_17739222",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -87531,7 +87531,7 @@
       ]
     },
     {
-      "trip_id": "6_17711041",
+      "trip_id": "6_17739223",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -87890,7 +87890,7 @@
       ]
     },
     {
-      "trip_id": "6_17711042",
+      "trip_id": "6_17739224",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -88258,7 +88258,7 @@
       ]
     },
     {
-      "trip_id": "6_17711043",
+      "trip_id": "6_17739225",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -88617,7 +88617,7 @@
       ]
     },
     {
-      "trip_id": "6_17711044",
+      "trip_id": "6_17739226",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -88985,7 +88985,7 @@
       ]
     },
     {
-      "trip_id": "6_17711045",
+      "trip_id": "6_17739227",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -89344,7 +89344,7 @@
       ]
     },
     {
-      "trip_id": "6_17711046",
+      "trip_id": "6_17739228",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -89712,7 +89712,7 @@
       ]
     },
     {
-      "trip_id": "6_17711047",
+      "trip_id": "6_17739229",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -90071,7 +90071,7 @@
       ]
     },
     {
-      "trip_id": "6_17711048",
+      "trip_id": "6_17739230",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -90439,7 +90439,7 @@
       ]
     },
     {
-      "trip_id": "6_17711049",
+      "trip_id": "6_17739231",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -90798,7 +90798,7 @@
       ]
     },
     {
-      "trip_id": "6_17711050",
+      "trip_id": "6_17739232",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -91166,7 +91166,7 @@
       ]
     },
     {
-      "trip_id": "6_17711051",
+      "trip_id": "6_17739233",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -91525,7 +91525,7 @@
       ]
     },
     {
-      "trip_id": "6_17711052",
+      "trip_id": "6_17739234",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -91893,7 +91893,7 @@
       ]
     },
     {
-      "trip_id": "6_17711053",
+      "trip_id": "6_17739235",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -92063,7 +92063,7 @@
       ]
     },
     {
-      "trip_id": "6_17711054",
+      "trip_id": "6_17739236",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -92314,7 +92314,7 @@
       ]
     },
     {
-      "trip_id": "6_17711055",
+      "trip_id": "6_17739237",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -92673,7 +92673,7 @@
       ]
     },
     {
-      "trip_id": "6_17711056",
+      "trip_id": "6_17739238",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -93041,7 +93041,7 @@
       ]
     },
     {
-      "trip_id": "6_17711057",
+      "trip_id": "6_17739239",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -93400,7 +93400,7 @@
       ]
     },
     {
-      "trip_id": "6_17711058",
+      "trip_id": "6_17739240",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -93768,7 +93768,7 @@
       ]
     },
     {
-      "trip_id": "6_17711059",
+      "trip_id": "6_17739241",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -94127,7 +94127,7 @@
       ]
     },
     {
-      "trip_id": "6_17711060",
+      "trip_id": "6_17739242",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -94495,7 +94495,7 @@
       ]
     },
     {
-      "trip_id": "6_17711061",
+      "trip_id": "6_17739243",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -94854,7 +94854,7 @@
       ]
     },
     {
-      "trip_id": "6_17711062",
+      "trip_id": "6_17739244",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -95222,7 +95222,7 @@
       ]
     },
     {
-      "trip_id": "6_17711063",
+      "trip_id": "6_17739245",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -95581,7 +95581,7 @@
       ]
     },
     {
-      "trip_id": "6_17711064",
+      "trip_id": "6_17739246",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -95949,7 +95949,7 @@
       ]
     },
     {
-      "trip_id": "6_17711065",
+      "trip_id": "6_17739247",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -96290,7 +96290,7 @@
       ]
     },
     {
-      "trip_id": "6_17711066",
+      "trip_id": "6_17739248",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -96541,7 +96541,7 @@
       ]
     },
     {
-      "trip_id": "6_17711067",
+      "trip_id": "6_17739249",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -96900,7 +96900,7 @@
       ]
     },
     {
-      "trip_id": "6_17711068",
+      "trip_id": "6_17739250",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -97268,7 +97268,7 @@
       ]
     },
     {
-      "trip_id": "6_17711069",
+      "trip_id": "6_17739251",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -97627,7 +97627,7 @@
       ]
     },
     {
-      "trip_id": "6_17711070",
+      "trip_id": "6_17739252",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -97995,7 +97995,7 @@
       ]
     },
     {
-      "trip_id": "6_17711071",
+      "trip_id": "6_17739253",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -98354,7 +98354,7 @@
       ]
     },
     {
-      "trip_id": "6_17711072",
+      "trip_id": "6_17739254",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -98722,7 +98722,7 @@
       ]
     },
     {
-      "trip_id": "6_17711073",
+      "trip_id": "6_17739255",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -99081,7 +99081,7 @@
       ]
     },
     {
-      "trip_id": "6_17711074",
+      "trip_id": "6_17739256",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -99449,7 +99449,7 @@
       ]
     },
     {
-      "trip_id": "6_17711075",
+      "trip_id": "6_17739257",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -99808,7 +99808,7 @@
       ]
     },
     {
-      "trip_id": "6_17711076",
+      "trip_id": "6_17739258",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -100176,7 +100176,7 @@
       ]
     },
     {
-      "trip_id": "6_17711077",
+      "trip_id": "6_17739259",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -100535,7 +100535,7 @@
       ]
     },
     {
-      "trip_id": "6_17711078",
+      "trip_id": "6_17739260",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -100903,7 +100903,7 @@
       ]
     },
     {
-      "trip_id": "6_17711079",
+      "trip_id": "6_17739261",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -101262,7 +101262,7 @@
       ]
     },
     {
-      "trip_id": "6_17711080",
+      "trip_id": "6_17739262",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -101630,7 +101630,7 @@
       ]
     },
     {
-      "trip_id": "6_17711081",
+      "trip_id": "6_17739263",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -101800,7 +101800,7 @@
       ]
     },
     {
-      "trip_id": "6_17711082",
+      "trip_id": "6_17739264",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -102051,7 +102051,7 @@
       ]
     },
     {
-      "trip_id": "6_17711083",
+      "trip_id": "6_17739265",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -102410,7 +102410,7 @@
       ]
     },
     {
-      "trip_id": "6_17711084",
+      "trip_id": "6_17739266",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -102778,7 +102778,7 @@
       ]
     },
     {
-      "trip_id": "6_17711085",
+      "trip_id": "6_17739267",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -103137,7 +103137,7 @@
       ]
     },
     {
-      "trip_id": "6_17711086",
+      "trip_id": "6_17739268",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -103505,7 +103505,7 @@
       ]
     },
     {
-      "trip_id": "6_17711087",
+      "trip_id": "6_17739269",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -103864,7 +103864,7 @@
       ]
     },
     {
-      "trip_id": "6_17711088",
+      "trip_id": "6_17739270",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -104232,7 +104232,7 @@
       ]
     },
     {
-      "trip_id": "6_17711089",
+      "trip_id": "6_17739271",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -104591,7 +104591,7 @@
       ]
     },
     {
-      "trip_id": "6_17711090",
+      "trip_id": "6_17739272",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -104959,7 +104959,7 @@
       ]
     },
     {
-      "trip_id": "6_17711091",
+      "trip_id": "6_17739273",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -105318,7 +105318,7 @@
       ]
     },
     {
-      "trip_id": "6_17711092",
+      "trip_id": "6_17739274",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -105686,7 +105686,7 @@
       ]
     },
     {
-      "trip_id": "6_17711093",
+      "trip_id": "6_17739275",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -106045,7 +106045,7 @@
       ]
     },
     {
-      "trip_id": "6_17711094",
+      "trip_id": "6_17739276",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -106413,7 +106413,7 @@
       ]
     },
     {
-      "trip_id": "6_17711095",
+      "trip_id": "6_17739277",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -106772,7 +106772,7 @@
       ]
     },
     {
-      "trip_id": "6_17711096",
+      "trip_id": "6_17739278",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -106996,7 +106996,7 @@
       ]
     },
     {
-      "trip_id": "6_17711097",
+      "trip_id": "6_17739279",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -107202,7 +107202,7 @@
       ]
     },
     {
-      "trip_id": "6_17711098",
+      "trip_id": "6_17739280",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -107570,7 +107570,7 @@
       ]
     },
     {
-      "trip_id": "6_17711099",
+      "trip_id": "6_17739281",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -107929,7 +107929,7 @@
       ]
     },
     {
-      "trip_id": "6_17711100",
+      "trip_id": "6_17739282",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -108297,7 +108297,7 @@
       ]
     },
     {
-      "trip_id": "6_17711101",
+      "trip_id": "6_17739283",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -108656,7 +108656,7 @@
       ]
     },
     {
-      "trip_id": "6_17711102",
+      "trip_id": "6_17739284",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -109024,7 +109024,7 @@
       ]
     },
     {
-      "trip_id": "6_17711103",
+      "trip_id": "6_17739285",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -109383,7 +109383,7 @@
       ]
     },
     {
-      "trip_id": "6_17711104",
+      "trip_id": "6_17739286",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -109607,7 +109607,7 @@
       ]
     },
     {
-      "trip_id": "6_17714232",
+      "trip_id": "6_17742412",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -109616,8 +109616,8 @@
           "stop_sequence": 0,
           "stop_id": "212",
           "stop_name": "Kwiska",
-          "arrival_time": "16:38:00",
-          "departure_time": "16:38:00",
+          "arrival_time": "16:34:00",
+          "departure_time": "16:34:00",
           "lat": 51.12558237,
           "lon": 16.98341998
         },
@@ -109625,8 +109625,8 @@
           "stop_sequence": 1,
           "stop_id": "204",
           "stop_name": "Na Ostatnim Groszu",
-          "arrival_time": "16:41:00",
-          "departure_time": "16:41:00",
+          "arrival_time": "16:37:00",
+          "departure_time": "16:37:00",
           "lat": 51.12318049,
           "lon": 16.97507808
         },
@@ -109634,8 +109634,8 @@
           "stop_sequence": 2,
           "stop_id": "206",
           "stop_name": "Orlińskiego",
-          "arrival_time": "16:42:00",
-          "departure_time": "16:42:00",
+          "arrival_time": "16:38:00",
+          "departure_time": "16:38:00",
           "lat": 51.12212052,
           "lon": 16.97192044
         },
@@ -109643,8 +109643,8 @@
           "stop_sequence": 3,
           "stop_id": "203",
           "stop_name": "Drzewieckiego",
-          "arrival_time": "16:43:00",
-          "departure_time": "16:43:00",
+          "arrival_time": "16:39:00",
+          "departure_time": "16:39:00",
           "lat": 51.12179582,
           "lon": 16.96774683
         },
@@ -109652,8 +109652,8 @@
           "stop_sequence": 4,
           "stop_id": "200",
           "stop_name": "Hynka",
-          "arrival_time": "16:45:00",
-          "departure_time": "16:45:00",
+          "arrival_time": "16:41:00",
+          "departure_time": "16:41:00",
           "lat": 51.12246208,
           "lon": 16.96215449
         },
@@ -109661,8 +109661,8 @@
           "stop_sequence": 5,
           "stop_id": "198",
           "stop_name": "Bystrzycka",
-          "arrival_time": "16:47:00",
-          "departure_time": "16:47:00",
+          "arrival_time": "16:43:00",
+          "departure_time": "16:43:00",
           "lat": 51.12405663,
           "lon": 16.95807128
         },
@@ -109670,8 +109670,8 @@
           "stop_sequence": 6,
           "stop_id": "6080",
           "stop_name": "KUŹNIKI (Stacja Kolejowa)",
-          "arrival_time": "16:48:00",
-          "departure_time": "16:48:00",
+          "arrival_time": "16:44:00",
+          "departure_time": "16:44:00",
           "lat": 51.12621515,
           "lon": 16.95508704
         },
@@ -109679,8 +109679,8 @@
           "stop_sequence": 7,
           "stop_id": "3547",
           "stop_name": "KUŹNIKI",
-          "arrival_time": "16:50:00",
-          "departure_time": "16:50:00",
+          "arrival_time": "16:46:00",
+          "departure_time": "16:46:00",
           "lat": 51.12349711,
           "lon": 16.95112839
         },
@@ -109688,8 +109688,8 @@
           "stop_sequence": 8,
           "stop_id": "196",
           "stop_name": "Hermanowska",
-          "arrival_time": "16:51:00",
-          "departure_time": "16:51:00",
+          "arrival_time": "16:47:00",
+          "departure_time": "16:47:00",
           "lat": 51.12217945,
           "lon": 16.95577595
         },
@@ -109697,8 +109697,8 @@
           "stop_sequence": 9,
           "stop_id": "5278",
           "stop_name": "Rogowska (Ośrodek sportu)",
-          "arrival_time": "16:53:00",
-          "departure_time": "16:53:00",
+          "arrival_time": "16:49:00",
+          "departure_time": "16:49:00",
           "lat": 51.11862311,
           "lon": 16.95486963
         },
@@ -109706,15 +109706,15 @@
           "stop_sequence": 10,
           "stop_id": "5472",
           "stop_name": "Wrocław Nowy Dwór (P+R)",
-          "arrival_time": "16:54:00",
-          "departure_time": "16:54:00",
+          "arrival_time": "16:50:00",
+          "departure_time": "16:50:00",
           "lat": 51.119349,
           "lon": 16.95207
         }
       ]
     },
     {
-      "trip_id": "6_17714233",
+      "trip_id": "6_17742413",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "6",
@@ -110073,7 +110073,7 @@
       ]
     },
     {
-      "trip_id": "6_17714234",
+      "trip_id": "6_17742414",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "6",
@@ -110441,7 +110441,7 @@
       ]
     },
     {
-      "trip_id": "6_17714235",
+      "trip_id": "6_17742415",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -110692,7 +110692,7 @@
       ]
     },
     {
-      "trip_id": "8_17717777",
+      "trip_id": "8_17745962",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -110898,7 +110898,7 @@
       ]
     },
     {
-      "trip_id": "8_17717778",
+      "trip_id": "8_17745963",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -111266,7 +111266,7 @@
       ]
     },
     {
-      "trip_id": "8_17717779",
+      "trip_id": "8_17745964",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -111625,7 +111625,7 @@
       ]
     },
     {
-      "trip_id": "8_17717780",
+      "trip_id": "8_17745965",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -111993,7 +111993,7 @@
       ]
     },
     {
-      "trip_id": "8_17717781",
+      "trip_id": "8_17745966",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -112352,7 +112352,7 @@
       ]
     },
     {
-      "trip_id": "8_17717782",
+      "trip_id": "8_17745967",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -112720,7 +112720,7 @@
       ]
     },
     {
-      "trip_id": "8_17717783",
+      "trip_id": "8_17745968",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -112971,7 +112971,7 @@
       ]
     },
     {
-      "trip_id": "8_17717784",
+      "trip_id": "8_17745969",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -113177,7 +113177,7 @@
       ]
     },
     {
-      "trip_id": "8_17717785",
+      "trip_id": "8_17745970",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -113545,7 +113545,7 @@
       ]
     },
     {
-      "trip_id": "8_17717786",
+      "trip_id": "8_17745971",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -113904,7 +113904,7 @@
       ]
     },
     {
-      "trip_id": "8_17717787",
+      "trip_id": "8_17745972",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -114272,7 +114272,7 @@
       ]
     },
     {
-      "trip_id": "8_17717788",
+      "trip_id": "8_17745973",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -114631,7 +114631,7 @@
       ]
     },
     {
-      "trip_id": "8_17717789",
+      "trip_id": "8_17745974",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -114999,7 +114999,7 @@
       ]
     },
     {
-      "trip_id": "8_17717790",
+      "trip_id": "8_17745975",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -115358,7 +115358,7 @@
       ]
     },
     {
-      "trip_id": "8_17717791",
+      "trip_id": "8_17745976",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -115726,7 +115726,7 @@
       ]
     },
     {
-      "trip_id": "8_17717792",
+      "trip_id": "8_17745977",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -116085,7 +116085,7 @@
       ]
     },
     {
-      "trip_id": "8_17717793",
+      "trip_id": "8_17745978",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -116453,7 +116453,7 @@
       ]
     },
     {
-      "trip_id": "8_17717794",
+      "trip_id": "8_17745979",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -116812,7 +116812,7 @@
       ]
     },
     {
-      "trip_id": "8_17717795",
+      "trip_id": "8_17745980",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -117180,7 +117180,7 @@
       ]
     },
     {
-      "trip_id": "8_17717796",
+      "trip_id": "8_17745981",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -117539,7 +117539,7 @@
       ]
     },
     {
-      "trip_id": "8_17717797",
+      "trip_id": "8_17745982",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -117763,7 +117763,7 @@
       ]
     },
     {
-      "trip_id": "8_17717798",
+      "trip_id": "8_17745983",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -117996,7 +117996,7 @@
       ]
     },
     {
-      "trip_id": "8_17717799",
+      "trip_id": "8_17745984",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -118364,7 +118364,7 @@
       ]
     },
     {
-      "trip_id": "8_17717800",
+      "trip_id": "8_17745985",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -118723,7 +118723,7 @@
       ]
     },
     {
-      "trip_id": "8_17717801",
+      "trip_id": "8_17745986",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -119091,7 +119091,7 @@
       ]
     },
     {
-      "trip_id": "8_17717802",
+      "trip_id": "8_17745987",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -119450,7 +119450,7 @@
       ]
     },
     {
-      "trip_id": "8_17717803",
+      "trip_id": "8_17745988",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -119818,7 +119818,7 @@
       ]
     },
     {
-      "trip_id": "8_17717804",
+      "trip_id": "8_17745989",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -120177,7 +120177,7 @@
       ]
     },
     {
-      "trip_id": "8_17717805",
+      "trip_id": "8_17745990",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -120545,7 +120545,7 @@
       ]
     },
     {
-      "trip_id": "8_17717806",
+      "trip_id": "8_17745991",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -120904,7 +120904,7 @@
       ]
     },
     {
-      "trip_id": "8_17717807",
+      "trip_id": "8_17745992",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -121272,7 +121272,7 @@
       ]
     },
     {
-      "trip_id": "8_17717808",
+      "trip_id": "8_17745993",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -121631,7 +121631,7 @@
       ]
     },
     {
-      "trip_id": "8_17717809",
+      "trip_id": "8_17745994",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -121999,7 +121999,7 @@
       ]
     },
     {
-      "trip_id": "8_17717810",
+      "trip_id": "8_17745995",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -122340,7 +122340,7 @@
       ]
     },
     {
-      "trip_id": "8_17717811",
+      "trip_id": "8_17745996",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -122573,7 +122573,7 @@
       ]
     },
     {
-      "trip_id": "8_17717812",
+      "trip_id": "8_17745997",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -122941,7 +122941,7 @@
       ]
     },
     {
-      "trip_id": "8_17717813",
+      "trip_id": "8_17745998",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -123300,7 +123300,7 @@
       ]
     },
     {
-      "trip_id": "8_17717814",
+      "trip_id": "8_17745999",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -123668,7 +123668,7 @@
       ]
     },
     {
-      "trip_id": "8_17717815",
+      "trip_id": "8_17746000",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -124027,7 +124027,7 @@
       ]
     },
     {
-      "trip_id": "8_17717816",
+      "trip_id": "8_17746001",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -124395,7 +124395,7 @@
       ]
     },
     {
-      "trip_id": "8_17717817",
+      "trip_id": "8_17746002",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -124754,7 +124754,7 @@
       ]
     },
     {
-      "trip_id": "8_17717818",
+      "trip_id": "8_17746003",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -125122,7 +125122,7 @@
       ]
     },
     {
-      "trip_id": "8_17717819",
+      "trip_id": "8_17746004",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -125481,7 +125481,7 @@
       ]
     },
     {
-      "trip_id": "8_17717820",
+      "trip_id": "8_17746005",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -125849,7 +125849,7 @@
       ]
     },
     {
-      "trip_id": "8_17717821",
+      "trip_id": "8_17746006",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -126208,7 +126208,7 @@
       ]
     },
     {
-      "trip_id": "8_17717822",
+      "trip_id": "8_17746007",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -126576,7 +126576,7 @@
       ]
     },
     {
-      "trip_id": "8_17717823",
+      "trip_id": "8_17746008",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -126935,7 +126935,7 @@
       ]
     },
     {
-      "trip_id": "8_17717824",
+      "trip_id": "8_17746009",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -127303,7 +127303,7 @@
       ]
     },
     {
-      "trip_id": "8_17717825",
+      "trip_id": "8_17746010",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -127473,7 +127473,7 @@
       ]
     },
     {
-      "trip_id": "8_17717826",
+      "trip_id": "8_17746011",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -127724,7 +127724,7 @@
       ]
     },
     {
-      "trip_id": "8_17717827",
+      "trip_id": "8_17746012",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -128083,7 +128083,7 @@
       ]
     },
     {
-      "trip_id": "8_17717828",
+      "trip_id": "8_17746013",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -128451,7 +128451,7 @@
       ]
     },
     {
-      "trip_id": "8_17717829",
+      "trip_id": "8_17746014",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -128810,7 +128810,7 @@
       ]
     },
     {
-      "trip_id": "8_17717830",
+      "trip_id": "8_17746015",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -129178,7 +129178,7 @@
       ]
     },
     {
-      "trip_id": "8_17717831",
+      "trip_id": "8_17746016",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -129537,7 +129537,7 @@
       ]
     },
     {
-      "trip_id": "8_17717832",
+      "trip_id": "8_17746017",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -129905,7 +129905,7 @@
       ]
     },
     {
-      "trip_id": "8_17717833",
+      "trip_id": "8_17746018",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -130264,7 +130264,7 @@
       ]
     },
     {
-      "trip_id": "8_17717834",
+      "trip_id": "8_17746019",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -130632,7 +130632,7 @@
       ]
     },
     {
-      "trip_id": "8_17717835",
+      "trip_id": "8_17746020",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -130991,7 +130991,7 @@
       ]
     },
     {
-      "trip_id": "8_17717836",
+      "trip_id": "8_17746021",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -131359,7 +131359,7 @@
       ]
     },
     {
-      "trip_id": "8_17717837",
+      "trip_id": "8_17746022",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -131718,7 +131718,7 @@
       ]
     },
     {
-      "trip_id": "8_17717838",
+      "trip_id": "8_17746023",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -131942,7 +131942,7 @@
       ]
     },
     {
-      "trip_id": "8_17717839",
+      "trip_id": "8_17746024",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -132193,7 +132193,7 @@
       ]
     },
     {
-      "trip_id": "8_17717840",
+      "trip_id": "8_17746025",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -132552,7 +132552,7 @@
       ]
     },
     {
-      "trip_id": "8_17717841",
+      "trip_id": "8_17746026",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -132920,7 +132920,7 @@
       ]
     },
     {
-      "trip_id": "8_17717842",
+      "trip_id": "8_17746027",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -133279,7 +133279,7 @@
       ]
     },
     {
-      "trip_id": "8_17717843",
+      "trip_id": "8_17746028",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -133647,7 +133647,7 @@
       ]
     },
     {
-      "trip_id": "8_17717844",
+      "trip_id": "8_17746029",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -134006,7 +134006,7 @@
       ]
     },
     {
-      "trip_id": "8_17717845",
+      "trip_id": "8_17746030",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -134374,7 +134374,7 @@
       ]
     },
     {
-      "trip_id": "8_17717846",
+      "trip_id": "8_17746031",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -134733,7 +134733,7 @@
       ]
     },
     {
-      "trip_id": "8_17717847",
+      "trip_id": "8_17746032",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -135101,7 +135101,7 @@
       ]
     },
     {
-      "trip_id": "8_17717848",
+      "trip_id": "8_17746033",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -135460,7 +135460,7 @@
       ]
     },
     {
-      "trip_id": "8_17717849",
+      "trip_id": "8_17746034",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -135828,7 +135828,7 @@
       ]
     },
     {
-      "trip_id": "8_17717850",
+      "trip_id": "8_17746035",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -136187,7 +136187,7 @@
       ]
     },
     {
-      "trip_id": "8_17717851",
+      "trip_id": "8_17746036",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -136555,7 +136555,7 @@
       ]
     },
     {
-      "trip_id": "8_17717852",
+      "trip_id": "8_17746037",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -136806,7 +136806,7 @@
       ]
     },
     {
-      "trip_id": "8_17717853",
+      "trip_id": "8_17746038",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -137012,7 +137012,7 @@
       ]
     },
     {
-      "trip_id": "8_17717854",
+      "trip_id": "8_17746039",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -137380,7 +137380,7 @@
       ]
     },
     {
-      "trip_id": "8_17717855",
+      "trip_id": "8_17746040",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -137739,7 +137739,7 @@
       ]
     },
     {
-      "trip_id": "8_17717856",
+      "trip_id": "8_17746041",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -138107,7 +138107,7 @@
       ]
     },
     {
-      "trip_id": "8_17717857",
+      "trip_id": "8_17746042",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -138466,7 +138466,7 @@
       ]
     },
     {
-      "trip_id": "8_17717858",
+      "trip_id": "8_17746043",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -138834,7 +138834,7 @@
       ]
     },
     {
-      "trip_id": "8_17717859",
+      "trip_id": "8_17746044",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -139193,7 +139193,7 @@
       ]
     },
     {
-      "trip_id": "8_17717860",
+      "trip_id": "8_17746045",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -139561,7 +139561,7 @@
       ]
     },
     {
-      "trip_id": "8_17717861",
+      "trip_id": "8_17746046",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -139920,7 +139920,7 @@
       ]
     },
     {
-      "trip_id": "8_17717862",
+      "trip_id": "8_17746047",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -140288,7 +140288,7 @@
       ]
     },
     {
-      "trip_id": "8_17717863",
+      "trip_id": "8_17746048",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -140539,7 +140539,7 @@
       ]
     },
     {
-      "trip_id": "8_17717864",
+      "trip_id": "8_17746049",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -140790,7 +140790,7 @@
       ]
     },
     {
-      "trip_id": "8_17717865",
+      "trip_id": "8_17746050",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -141149,7 +141149,7 @@
       ]
     },
     {
-      "trip_id": "8_17717866",
+      "trip_id": "8_17746051",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -141517,7 +141517,7 @@
       ]
     },
     {
-      "trip_id": "8_17717867",
+      "trip_id": "8_17746052",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -141876,7 +141876,7 @@
       ]
     },
     {
-      "trip_id": "8_17717868",
+      "trip_id": "8_17746053",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -142244,7 +142244,7 @@
       ]
     },
     {
-      "trip_id": "8_17717869",
+      "trip_id": "8_17746054",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -142603,7 +142603,7 @@
       ]
     },
     {
-      "trip_id": "8_17717870",
+      "trip_id": "8_17746055",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -142971,7 +142971,7 @@
       ]
     },
     {
-      "trip_id": "8_17717871",
+      "trip_id": "8_17746056",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -143330,7 +143330,7 @@
       ]
     },
     {
-      "trip_id": "8_17717872",
+      "trip_id": "8_17746057",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -143698,7 +143698,7 @@
       ]
     },
     {
-      "trip_id": "8_17717873",
+      "trip_id": "8_17746058",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -144057,7 +144057,7 @@
       ]
     },
     {
-      "trip_id": "8_17717874",
+      "trip_id": "8_17746059",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -144425,7 +144425,7 @@
       ]
     },
     {
-      "trip_id": "8_17717875",
+      "trip_id": "8_17746060",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -144784,7 +144784,7 @@
       ]
     },
     {
-      "trip_id": "8_17717876",
+      "trip_id": "8_17746061",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -145152,7 +145152,7 @@
       ]
     },
     {
-      "trip_id": "8_17717877",
+      "trip_id": "8_17746062",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -145511,7 +145511,7 @@
       ]
     },
     {
-      "trip_id": "8_17717878",
+      "trip_id": "8_17746063",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -145879,7 +145879,7 @@
       ]
     },
     {
-      "trip_id": "8_17717879",
+      "trip_id": "8_17746064",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -146049,7 +146049,7 @@
       ]
     },
     {
-      "trip_id": "8_17717880",
+      "trip_id": "8_17746065",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -146300,7 +146300,7 @@
       ]
     },
     {
-      "trip_id": "8_17717881",
+      "trip_id": "8_17746066",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -146659,7 +146659,7 @@
       ]
     },
     {
-      "trip_id": "8_17717882",
+      "trip_id": "8_17746067",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -147027,7 +147027,7 @@
       ]
     },
     {
-      "trip_id": "8_17717883",
+      "trip_id": "8_17746068",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -147386,7 +147386,7 @@
       ]
     },
     {
-      "trip_id": "8_17717884",
+      "trip_id": "8_17746069",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -147754,7 +147754,7 @@
       ]
     },
     {
-      "trip_id": "8_17717885",
+      "trip_id": "8_17746070",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -148113,7 +148113,7 @@
       ]
     },
     {
-      "trip_id": "8_17717886",
+      "trip_id": "8_17746071",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -148481,7 +148481,7 @@
       ]
     },
     {
-      "trip_id": "8_17717887",
+      "trip_id": "8_17746072",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -148840,7 +148840,7 @@
       ]
     },
     {
-      "trip_id": "8_17717888",
+      "trip_id": "8_17746073",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -149208,7 +149208,7 @@
       ]
     },
     {
-      "trip_id": "8_17717889",
+      "trip_id": "8_17746074",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -149567,7 +149567,7 @@
       ]
     },
     {
-      "trip_id": "8_17717890",
+      "trip_id": "8_17746075",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -149935,7 +149935,7 @@
       ]
     },
     {
-      "trip_id": "8_17717891",
+      "trip_id": "8_17746076",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -150276,7 +150276,7 @@
       ]
     },
     {
-      "trip_id": "8_17717892",
+      "trip_id": "8_17746077",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -150527,7 +150527,7 @@
       ]
     },
     {
-      "trip_id": "8_17717893",
+      "trip_id": "8_17746078",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -150886,7 +150886,7 @@
       ]
     },
     {
-      "trip_id": "8_17717894",
+      "trip_id": "8_17746079",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -151254,7 +151254,7 @@
       ]
     },
     {
-      "trip_id": "8_17717895",
+      "trip_id": "8_17746080",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -151613,7 +151613,7 @@
       ]
     },
     {
-      "trip_id": "8_17717896",
+      "trip_id": "8_17746081",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -151981,7 +151981,7 @@
       ]
     },
     {
-      "trip_id": "8_17717897",
+      "trip_id": "8_17746082",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -152340,7 +152340,7 @@
       ]
     },
     {
-      "trip_id": "8_17717898",
+      "trip_id": "8_17746083",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -152708,7 +152708,7 @@
       ]
     },
     {
-      "trip_id": "8_17717899",
+      "trip_id": "8_17746084",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -153067,7 +153067,7 @@
       ]
     },
     {
-      "trip_id": "8_17717900",
+      "trip_id": "8_17746085",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -153435,7 +153435,7 @@
       ]
     },
     {
-      "trip_id": "8_17717901",
+      "trip_id": "8_17746086",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -153794,7 +153794,7 @@
       ]
     },
     {
-      "trip_id": "8_17717902",
+      "trip_id": "8_17746087",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -154162,7 +154162,7 @@
       ]
     },
     {
-      "trip_id": "8_17717903",
+      "trip_id": "8_17746088",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -154521,7 +154521,7 @@
       ]
     },
     {
-      "trip_id": "8_17717904",
+      "trip_id": "8_17746089",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -154889,7 +154889,7 @@
       ]
     },
     {
-      "trip_id": "8_17717905",
+      "trip_id": "8_17746090",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -155248,7 +155248,7 @@
       ]
     },
     {
-      "trip_id": "8_17717906",
+      "trip_id": "8_17746091",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -155616,7 +155616,7 @@
       ]
     },
     {
-      "trip_id": "8_17717907",
+      "trip_id": "8_17746092",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -155786,7 +155786,7 @@
       ]
     },
     {
-      "trip_id": "8_17717908",
+      "trip_id": "8_17746093",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -156037,7 +156037,7 @@
       ]
     },
     {
-      "trip_id": "8_17717909",
+      "trip_id": "8_17746094",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -156396,7 +156396,7 @@
       ]
     },
     {
-      "trip_id": "8_17717910",
+      "trip_id": "8_17746095",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -156764,7 +156764,7 @@
       ]
     },
     {
-      "trip_id": "8_17717911",
+      "trip_id": "8_17746096",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -157123,7 +157123,7 @@
       ]
     },
     {
-      "trip_id": "8_17717912",
+      "trip_id": "8_17746097",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -157491,7 +157491,7 @@
       ]
     },
     {
-      "trip_id": "8_17717913",
+      "trip_id": "8_17746098",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -157850,7 +157850,7 @@
       ]
     },
     {
-      "trip_id": "8_17717914",
+      "trip_id": "8_17746099",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -158218,7 +158218,7 @@
       ]
     },
     {
-      "trip_id": "8_17717915",
+      "trip_id": "8_17746100",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -158577,7 +158577,7 @@
       ]
     },
     {
-      "trip_id": "8_17717916",
+      "trip_id": "8_17746101",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -158945,7 +158945,7 @@
       ]
     },
     {
-      "trip_id": "8_17717917",
+      "trip_id": "8_17746102",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -159304,7 +159304,7 @@
       ]
     },
     {
-      "trip_id": "8_17717918",
+      "trip_id": "8_17746103",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -159672,7 +159672,7 @@
       ]
     },
     {
-      "trip_id": "8_17717919",
+      "trip_id": "8_17746104",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -160031,7 +160031,7 @@
       ]
     },
     {
-      "trip_id": "8_17717920",
+      "trip_id": "8_17746105",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -160399,7 +160399,7 @@
       ]
     },
     {
-      "trip_id": "8_17717921",
+      "trip_id": "8_17746106",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -160758,7 +160758,7 @@
       ]
     },
     {
-      "trip_id": "8_17717922",
+      "trip_id": "8_17746107",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -160982,7 +160982,7 @@
       ]
     },
     {
-      "trip_id": "8_17717923",
+      "trip_id": "8_17746108",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -161188,7 +161188,7 @@
       ]
     },
     {
-      "trip_id": "8_17717924",
+      "trip_id": "8_17746109",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -161556,7 +161556,7 @@
       ]
     },
     {
-      "trip_id": "8_17717925",
+      "trip_id": "8_17746110",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -161915,7 +161915,7 @@
       ]
     },
     {
-      "trip_id": "8_17717926",
+      "trip_id": "8_17746111",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -162283,7 +162283,7 @@
       ]
     },
     {
-      "trip_id": "8_17717927",
+      "trip_id": "8_17746112",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -162642,7 +162642,7 @@
       ]
     },
     {
-      "trip_id": "8_17717928",
+      "trip_id": "8_17746113",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -163010,7 +163010,7 @@
       ]
     },
     {
-      "trip_id": "8_17717929",
+      "trip_id": "8_17746114",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -163369,7 +163369,7 @@
       ]
     },
     {
-      "trip_id": "8_17717930",
+      "trip_id": "8_17746115",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -163593,7 +163593,7 @@
       ]
     },
     {
-      "trip_id": "8_17721061",
+      "trip_id": "8_17749244",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -163602,8 +163602,8 @@
           "stop_sequence": 0,
           "stop_id": "212",
           "stop_name": "Kwiska",
-          "arrival_time": "16:38:00",
-          "departure_time": "16:38:00",
+          "arrival_time": "16:34:00",
+          "departure_time": "16:34:00",
           "lat": 51.12558237,
           "lon": 16.98341998
         },
@@ -163611,8 +163611,8 @@
           "stop_sequence": 1,
           "stop_id": "204",
           "stop_name": "Na Ostatnim Groszu",
-          "arrival_time": "16:41:00",
-          "departure_time": "16:41:00",
+          "arrival_time": "16:37:00",
+          "departure_time": "16:37:00",
           "lat": 51.12318049,
           "lon": 16.97507808
         },
@@ -163620,8 +163620,8 @@
           "stop_sequence": 2,
           "stop_id": "206",
           "stop_name": "Orlińskiego",
-          "arrival_time": "16:42:00",
-          "departure_time": "16:42:00",
+          "arrival_time": "16:38:00",
+          "departure_time": "16:38:00",
           "lat": 51.12212052,
           "lon": 16.97192044
         },
@@ -163629,8 +163629,8 @@
           "stop_sequence": 3,
           "stop_id": "203",
           "stop_name": "Drzewieckiego",
-          "arrival_time": "16:43:00",
-          "departure_time": "16:43:00",
+          "arrival_time": "16:39:00",
+          "departure_time": "16:39:00",
           "lat": 51.12179582,
           "lon": 16.96774683
         },
@@ -163638,8 +163638,8 @@
           "stop_sequence": 4,
           "stop_id": "200",
           "stop_name": "Hynka",
-          "arrival_time": "16:45:00",
-          "departure_time": "16:45:00",
+          "arrival_time": "16:41:00",
+          "departure_time": "16:41:00",
           "lat": 51.12246208,
           "lon": 16.96215449
         },
@@ -163647,8 +163647,8 @@
           "stop_sequence": 5,
           "stop_id": "198",
           "stop_name": "Bystrzycka",
-          "arrival_time": "16:47:00",
-          "departure_time": "16:47:00",
+          "arrival_time": "16:43:00",
+          "departure_time": "16:43:00",
           "lat": 51.12405663,
           "lon": 16.95807128
         },
@@ -163656,8 +163656,8 @@
           "stop_sequence": 6,
           "stop_id": "6080",
           "stop_name": "KUŹNIKI (Stacja Kolejowa)",
-          "arrival_time": "16:48:00",
-          "departure_time": "16:48:00",
+          "arrival_time": "16:44:00",
+          "departure_time": "16:44:00",
           "lat": 51.12621515,
           "lon": 16.95508704
         },
@@ -163665,8 +163665,8 @@
           "stop_sequence": 7,
           "stop_id": "3547",
           "stop_name": "KUŹNIKI",
-          "arrival_time": "16:50:00",
-          "departure_time": "16:50:00",
+          "arrival_time": "16:46:00",
+          "departure_time": "16:46:00",
           "lat": 51.12349711,
           "lon": 16.95112839
         },
@@ -163674,8 +163674,8 @@
           "stop_sequence": 8,
           "stop_id": "196",
           "stop_name": "Hermanowska",
-          "arrival_time": "16:51:00",
-          "departure_time": "16:51:00",
+          "arrival_time": "16:47:00",
+          "departure_time": "16:47:00",
           "lat": 51.12217945,
           "lon": 16.95577595
         },
@@ -163683,8 +163683,8 @@
           "stop_sequence": 9,
           "stop_id": "5278",
           "stop_name": "Rogowska (Ośrodek sportu)",
-          "arrival_time": "16:53:00",
-          "departure_time": "16:53:00",
+          "arrival_time": "16:49:00",
+          "departure_time": "16:49:00",
           "lat": 51.11862311,
           "lon": 16.95486963
         },
@@ -163692,15 +163692,15 @@
           "stop_sequence": 10,
           "stop_id": "5472",
           "stop_name": "Wrocław Nowy Dwór (P+R)",
-          "arrival_time": "16:54:00",
-          "departure_time": "16:54:00",
+          "arrival_time": "16:50:00",
+          "departure_time": "16:50:00",
           "lat": 51.119349,
           "lon": 16.95207
         }
       ]
     },
     {
-      "trip_id": "8_17721062",
+      "trip_id": "8_17749245",
       "direction_id": "0",
       "headsign": "ZAKRZÓW",
       "service_id": "8",
@@ -164059,7 +164059,7 @@
       ]
     },
     {
-      "trip_id": "8_17721063",
+      "trip_id": "8_17749246",
       "direction_id": "1",
       "headsign": "Wrocław Nowy Dwór (P+R)",
       "service_id": "8",
@@ -164427,7 +164427,7 @@
       ]
     },
     {
-      "trip_id": "8_17721064",
+      "trip_id": "8_17749247",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

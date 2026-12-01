@@ -2,7 +2,7 @@
   "line": "101",
   "trips": [
     {
-      "trip_id": "3_17699320",
+      "trip_id": "3_17727494",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "trip_id": "3_17699321",
+      "trip_id": "3_17727495",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -288,7 +288,7 @@
       ]
     },
     {
-      "trip_id": "3_17699322",
+      "trip_id": "3_17727496",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "trip_id": "3_17699323",
+      "trip_id": "3_17727497",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -763,7 +763,7 @@
       ]
     },
     {
-      "trip_id": "3_17699324",
+      "trip_id": "3_17727498",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -1023,7 +1023,7 @@
       ]
     },
     {
-      "trip_id": "3_17699325",
+      "trip_id": "3_17727499",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -1238,7 +1238,7 @@
       ]
     },
     {
-      "trip_id": "3_17699326",
+      "trip_id": "3_17727500",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -1498,7 +1498,7 @@
       ]
     },
     {
-      "trip_id": "3_17699327",
+      "trip_id": "3_17727501",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -1713,7 +1713,7 @@
       ]
     },
     {
-      "trip_id": "3_17699328",
+      "trip_id": "3_17727502",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -1973,7 +1973,7 @@
       ]
     },
     {
-      "trip_id": "3_17699329",
+      "trip_id": "3_17727503",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -2188,7 +2188,7 @@
       ]
     },
     {
-      "trip_id": "3_17699330",
+      "trip_id": "3_17727504",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -2448,7 +2448,7 @@
       ]
     },
     {
-      "trip_id": "3_17699331",
+      "trip_id": "3_17727505",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -2663,7 +2663,7 @@
       ]
     },
     {
-      "trip_id": "3_17699332",
+      "trip_id": "3_17727506",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -2923,7 +2923,7 @@
       ]
     },
     {
-      "trip_id": "3_17699333",
+      "trip_id": "3_17727507",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -3138,7 +3138,7 @@
       ]
     },
     {
-      "trip_id": "3_17699334",
+      "trip_id": "3_17727508",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -3398,7 +3398,7 @@
       ]
     },
     {
-      "trip_id": "3_17699335",
+      "trip_id": "3_17727509",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -3613,7 +3613,7 @@
       ]
     },
     {
-      "trip_id": "3_17699336",
+      "trip_id": "3_17727510",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -3873,7 +3873,7 @@
       ]
     },
     {
-      "trip_id": "3_17699337",
+      "trip_id": "3_17727511",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -4088,7 +4088,7 @@
       ]
     },
     {
-      "trip_id": "3_17699338",
+      "trip_id": "3_17727512",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -4348,7 +4348,7 @@
       ]
     },
     {
-      "trip_id": "3_17699339",
+      "trip_id": "3_17727513",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -4563,7 +4563,7 @@
       ]
     },
     {
-      "trip_id": "3_17699340",
+      "trip_id": "3_17727514",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -4823,7 +4823,7 @@
       ]
     },
     {
-      "trip_id": "3_17699341",
+      "trip_id": "3_17727515",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -5038,7 +5038,7 @@
       ]
     },
     {
-      "trip_id": "3_17699342",
+      "trip_id": "3_17727516",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -5298,7 +5298,7 @@
       ]
     },
     {
-      "trip_id": "3_17699343",
+      "trip_id": "3_17727517",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5360,7 +5360,7 @@
       ]
     },
     {
-      "trip_id": "3_17699344",
+      "trip_id": "3_17727518",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -5431,7 +5431,7 @@
       ]
     },
     {
-      "trip_id": "3_17699345",
+      "trip_id": "3_17727519",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -5646,7 +5646,7 @@
       ]
     },
     {
-      "trip_id": "3_17699346",
+      "trip_id": "3_17727520",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -5906,7 +5906,7 @@
       ]
     },
     {
-      "trip_id": "3_17699347",
+      "trip_id": "3_17727521",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -6121,7 +6121,7 @@
       ]
     },
     {
-      "trip_id": "3_17699348",
+      "trip_id": "3_17727522",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -6381,7 +6381,7 @@
       ]
     },
     {
-      "trip_id": "3_17699349",
+      "trip_id": "3_17727523",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -6596,7 +6596,7 @@
       ]
     },
     {
-      "trip_id": "3_17699350",
+      "trip_id": "3_17727524",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -6856,7 +6856,7 @@
       ]
     },
     {
-      "trip_id": "3_17699351",
+      "trip_id": "3_17727525",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -7071,7 +7071,7 @@
       ]
     },
     {
-      "trip_id": "3_17699352",
+      "trip_id": "3_17727526",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -7331,7 +7331,7 @@
       ]
     },
     {
-      "trip_id": "3_17699353",
+      "trip_id": "3_17727527",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -7546,7 +7546,7 @@
       ]
     },
     {
-      "trip_id": "3_17699354",
+      "trip_id": "3_17727528",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -7806,7 +7806,7 @@
       ]
     },
     {
-      "trip_id": "3_17699355",
+      "trip_id": "3_17727529",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -8021,7 +8021,7 @@
       ]
     },
     {
-      "trip_id": "3_17699356",
+      "trip_id": "3_17727530",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -8281,7 +8281,7 @@
       ]
     },
     {
-      "trip_id": "3_17699357",
+      "trip_id": "3_17727531",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -8496,7 +8496,7 @@
       ]
     },
     {
-      "trip_id": "3_17699358",
+      "trip_id": "3_17727532",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -8756,7 +8756,7 @@
       ]
     },
     {
-      "trip_id": "3_17699359",
+      "trip_id": "3_17727533",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -8971,7 +8971,7 @@
       ]
     },
     {
-      "trip_id": "3_17699360",
+      "trip_id": "3_17727534",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -9231,7 +9231,7 @@
       ]
     },
     {
-      "trip_id": "3_17699361",
+      "trip_id": "3_17727535",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -9446,7 +9446,7 @@
       ]
     },
     {
-      "trip_id": "3_17699362",
+      "trip_id": "3_17727536",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -9706,7 +9706,7 @@
       ]
     },
     {
-      "trip_id": "3_17699363",
+      "trip_id": "3_17727537",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -9921,7 +9921,7 @@
       ]
     },
     {
-      "trip_id": "3_17699364",
+      "trip_id": "3_17727538",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -10181,7 +10181,7 @@
       ]
     },
     {
-      "trip_id": "3_17699365",
+      "trip_id": "3_17727539",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -10243,7 +10243,7 @@
       ]
     },
     {
-      "trip_id": "3_17699366",
+      "trip_id": "3_17727540",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -10494,7 +10494,7 @@
       ]
     },
     {
-      "trip_id": "3_17699367",
+      "trip_id": "3_17727541",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -10754,7 +10754,7 @@
       ]
     },
     {
-      "trip_id": "3_17699368",
+      "trip_id": "3_17727542",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -10969,7 +10969,7 @@
       ]
     },
     {
-      "trip_id": "3_17699369",
+      "trip_id": "3_17727543",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -11229,7 +11229,7 @@
       ]
     },
     {
-      "trip_id": "3_17699370",
+      "trip_id": "3_17727544",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -11444,7 +11444,7 @@
       ]
     },
     {
-      "trip_id": "3_17699371",
+      "trip_id": "3_17727545",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -11704,7 +11704,7 @@
       ]
     },
     {
-      "trip_id": "3_17699372",
+      "trip_id": "3_17727546",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -11919,7 +11919,7 @@
       ]
     },
     {
-      "trip_id": "3_17699373",
+      "trip_id": "3_17727547",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -12179,7 +12179,7 @@
       ]
     },
     {
-      "trip_id": "3_17699374",
+      "trip_id": "3_17727548",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -12394,7 +12394,7 @@
       ]
     },
     {
-      "trip_id": "3_17699375",
+      "trip_id": "3_17727549",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -12654,7 +12654,7 @@
       ]
     },
     {
-      "trip_id": "3_17699376",
+      "trip_id": "3_17727550",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -12869,7 +12869,7 @@
       ]
     },
     {
-      "trip_id": "3_17699377",
+      "trip_id": "3_17727551",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -13129,7 +13129,7 @@
       ]
     },
     {
-      "trip_id": "3_17699378",
+      "trip_id": "3_17727552",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -13344,7 +13344,7 @@
       ]
     },
     {
-      "trip_id": "3_17699379",
+      "trip_id": "3_17727553",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -13604,7 +13604,7 @@
       ]
     },
     {
-      "trip_id": "3_17699380",
+      "trip_id": "3_17727554",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -13819,7 +13819,7 @@
       ]
     },
     {
-      "trip_id": "3_17699381",
+      "trip_id": "3_17727555",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -14079,7 +14079,7 @@
       ]
     },
     {
-      "trip_id": "3_17699382",
+      "trip_id": "3_17727556",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -14294,7 +14294,7 @@
       ]
     },
     {
-      "trip_id": "3_17699383",
+      "trip_id": "3_17727557",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -14554,7 +14554,7 @@
       ]
     },
     {
-      "trip_id": "3_17699384",
+      "trip_id": "3_17727558",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -14769,7 +14769,7 @@
       ]
     },
     {
-      "trip_id": "3_17699385",
+      "trip_id": "3_17727559",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -15029,7 +15029,7 @@
       ]
     },
     {
-      "trip_id": "3_17699386",
+      "trip_id": "3_17727560",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -15244,7 +15244,7 @@
       ]
     },
     {
-      "trip_id": "3_17699387",
+      "trip_id": "3_17727561",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -15504,7 +15504,7 @@
       ]
     },
     {
-      "trip_id": "3_17699388",
+      "trip_id": "3_17727562",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -15566,7 +15566,7 @@
       ]
     },
     {
-      "trip_id": "3_17699413",
+      "trip_id": "3_17727587",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -15781,7 +15781,7 @@
       ]
     },
     {
-      "trip_id": "3_17699414",
+      "trip_id": "3_17727588",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -16041,7 +16041,7 @@
       ]
     },
     {
-      "trip_id": "3_17699415",
+      "trip_id": "3_17727589",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -16256,7 +16256,7 @@
       ]
     },
     {
-      "trip_id": "3_17699416",
+      "trip_id": "3_17727590",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -16516,7 +16516,7 @@
       ]
     },
     {
-      "trip_id": "3_17699417",
+      "trip_id": "3_17727591",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -16731,7 +16731,7 @@
       ]
     },
     {
-      "trip_id": "3_17699418",
+      "trip_id": "3_17727592",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -17018,7 +17018,7 @@
       ]
     },
     {
-      "trip_id": "3_17699455",
+      "trip_id": "3_17727629",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -17233,7 +17233,7 @@
       ]
     },
     {
-      "trip_id": "3_17699456",
+      "trip_id": "3_17727630",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -17493,7 +17493,7 @@
       ]
     },
     {
-      "trip_id": "3_17699457",
+      "trip_id": "3_17727631",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -17708,7 +17708,7 @@
       ]
     },
     {
-      "trip_id": "3_17699458",
+      "trip_id": "3_17727632",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -17995,7 +17995,7 @@
       ]
     },
     {
-      "trip_id": "3_17699517",
+      "trip_id": "3_17727694",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -18210,7 +18210,7 @@
       ]
     },
     {
-      "trip_id": "3_17699518",
+      "trip_id": "3_17727695",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -18470,7 +18470,7 @@
       ]
     },
     {
-      "trip_id": "3_17699519",
+      "trip_id": "3_17727696",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -18685,7 +18685,7 @@
       ]
     },
     {
-      "trip_id": "3_17699520",
+      "trip_id": "3_17727697",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "3",
@@ -18945,7 +18945,7 @@
       ]
     },
     {
-      "trip_id": "3_17699521",
+      "trip_id": "3_17727698",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "3",
@@ -19160,7 +19160,7 @@
       ]
     },
     {
-      "trip_id": "3_17699522",
+      "trip_id": "3_17727699",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -19447,7 +19447,7 @@
       ]
     },
     {
-      "trip_id": "4_17703879",
+      "trip_id": "4_17732057",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -19518,7 +19518,7 @@
       ]
     },
     {
-      "trip_id": "4_17703880",
+      "trip_id": "4_17732058",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -19733,7 +19733,7 @@
       ]
     },
     {
-      "trip_id": "4_17703881",
+      "trip_id": "4_17732059",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -19993,7 +19993,7 @@
       ]
     },
     {
-      "trip_id": "4_17703882",
+      "trip_id": "4_17732060",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -20208,7 +20208,7 @@
       ]
     },
     {
-      "trip_id": "4_17703883",
+      "trip_id": "4_17732061",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -20468,7 +20468,7 @@
       ]
     },
     {
-      "trip_id": "4_17703884",
+      "trip_id": "4_17732062",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -20683,7 +20683,7 @@
       ]
     },
     {
-      "trip_id": "4_17703885",
+      "trip_id": "4_17732063",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -20943,7 +20943,7 @@
       ]
     },
     {
-      "trip_id": "4_17703886",
+      "trip_id": "4_17732064",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -21158,7 +21158,7 @@
       ]
     },
     {
-      "trip_id": "4_17703887",
+      "trip_id": "4_17732065",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -21418,7 +21418,7 @@
       ]
     },
     {
-      "trip_id": "4_17703888",
+      "trip_id": "4_17732066",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -21633,7 +21633,7 @@
       ]
     },
     {
-      "trip_id": "4_17703889",
+      "trip_id": "4_17732067",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -21893,7 +21893,7 @@
       ]
     },
     {
-      "trip_id": "4_17703890",
+      "trip_id": "4_17732068",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -22108,7 +22108,7 @@
       ]
     },
     {
-      "trip_id": "4_17703891",
+      "trip_id": "4_17732069",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -22368,7 +22368,7 @@
       ]
     },
     {
-      "trip_id": "4_17703892",
+      "trip_id": "4_17732070",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -22583,7 +22583,7 @@
       ]
     },
     {
-      "trip_id": "4_17703893",
+      "trip_id": "4_17732071",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -22843,7 +22843,7 @@
       ]
     },
     {
-      "trip_id": "4_17703894",
+      "trip_id": "4_17732072",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -23058,7 +23058,7 @@
       ]
     },
     {
-      "trip_id": "4_17703895",
+      "trip_id": "4_17732073",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -23318,7 +23318,7 @@
       ]
     },
     {
-      "trip_id": "4_17703896",
+      "trip_id": "4_17732074",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -23533,7 +23533,7 @@
       ]
     },
     {
-      "trip_id": "4_17703897",
+      "trip_id": "4_17732075",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -23793,7 +23793,7 @@
       ]
     },
     {
-      "trip_id": "4_17703898",
+      "trip_id": "4_17732076",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -24008,7 +24008,7 @@
       ]
     },
     {
-      "trip_id": "4_17703899",
+      "trip_id": "4_17732077",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -24268,7 +24268,7 @@
       ]
     },
     {
-      "trip_id": "4_17703900",
+      "trip_id": "4_17732078",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -24483,7 +24483,7 @@
       ]
     },
     {
-      "trip_id": "4_17703901",
+      "trip_id": "4_17732079",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -24743,7 +24743,7 @@
       ]
     },
     {
-      "trip_id": "4_17703902",
+      "trip_id": "4_17732080",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -24805,7 +24805,7 @@
       ]
     },
     {
-      "trip_id": "4_17703903",
+      "trip_id": "4_17732081",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -24876,7 +24876,7 @@
       ]
     },
     {
-      "trip_id": "4_17703904",
+      "trip_id": "4_17732082",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -25091,7 +25091,7 @@
       ]
     },
     {
-      "trip_id": "4_17703905",
+      "trip_id": "4_17732083",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -25351,7 +25351,7 @@
       ]
     },
     {
-      "trip_id": "4_17703906",
+      "trip_id": "4_17732084",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -25566,7 +25566,7 @@
       ]
     },
     {
-      "trip_id": "4_17703907",
+      "trip_id": "4_17732085",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -25826,7 +25826,7 @@
       ]
     },
     {
-      "trip_id": "4_17703908",
+      "trip_id": "4_17732086",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -26041,7 +26041,7 @@
       ]
     },
     {
-      "trip_id": "4_17703909",
+      "trip_id": "4_17732087",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -26301,7 +26301,7 @@
       ]
     },
     {
-      "trip_id": "4_17703910",
+      "trip_id": "4_17732088",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -26516,7 +26516,7 @@
       ]
     },
     {
-      "trip_id": "4_17703911",
+      "trip_id": "4_17732089",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -26776,7 +26776,7 @@
       ]
     },
     {
-      "trip_id": "4_17703912",
+      "trip_id": "4_17732090",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -26991,7 +26991,7 @@
       ]
     },
     {
-      "trip_id": "4_17703913",
+      "trip_id": "4_17732091",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -27251,7 +27251,7 @@
       ]
     },
     {
-      "trip_id": "4_17703914",
+      "trip_id": "4_17732092",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -27466,7 +27466,7 @@
       ]
     },
     {
-      "trip_id": "4_17703915",
+      "trip_id": "4_17732093",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -27726,7 +27726,7 @@
       ]
     },
     {
-      "trip_id": "4_17703916",
+      "trip_id": "4_17732094",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -27941,7 +27941,7 @@
       ]
     },
     {
-      "trip_id": "4_17703917",
+      "trip_id": "4_17732095",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -28201,7 +28201,7 @@
       ]
     },
     {
-      "trip_id": "4_17703918",
+      "trip_id": "4_17732096",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -28416,7 +28416,7 @@
       ]
     },
     {
-      "trip_id": "4_17703919",
+      "trip_id": "4_17732097",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -28676,7 +28676,7 @@
       ]
     },
     {
-      "trip_id": "4_17703920",
+      "trip_id": "4_17732098",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -28891,7 +28891,7 @@
       ]
     },
     {
-      "trip_id": "4_17703921",
+      "trip_id": "4_17732099",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -29151,7 +29151,7 @@
       ]
     },
     {
-      "trip_id": "4_17703922",
+      "trip_id": "4_17732100",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -29366,7 +29366,7 @@
       ]
     },
     {
-      "trip_id": "4_17703923",
+      "trip_id": "4_17732101",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -29626,7 +29626,7 @@
       ]
     },
     {
-      "trip_id": "4_17703924",
+      "trip_id": "4_17732102",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -29688,7 +29688,7 @@
       ]
     },
     {
-      "trip_id": "4_17703925",
+      "trip_id": "4_17732103",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -29939,7 +29939,7 @@
       ]
     },
     {
-      "trip_id": "4_17703926",
+      "trip_id": "4_17732104",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -30199,7 +30199,7 @@
       ]
     },
     {
-      "trip_id": "4_17703927",
+      "trip_id": "4_17732105",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -30414,7 +30414,7 @@
       ]
     },
     {
-      "trip_id": "4_17703928",
+      "trip_id": "4_17732106",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -30674,7 +30674,7 @@
       ]
     },
     {
-      "trip_id": "4_17703929",
+      "trip_id": "4_17732107",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -30889,7 +30889,7 @@
       ]
     },
     {
-      "trip_id": "4_17703930",
+      "trip_id": "4_17732108",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -31149,7 +31149,7 @@
       ]
     },
     {
-      "trip_id": "4_17703931",
+      "trip_id": "4_17732109",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -31364,7 +31364,7 @@
       ]
     },
     {
-      "trip_id": "4_17703932",
+      "trip_id": "4_17732110",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -31624,7 +31624,7 @@
       ]
     },
     {
-      "trip_id": "4_17703933",
+      "trip_id": "4_17732111",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -31839,7 +31839,7 @@
       ]
     },
     {
-      "trip_id": "4_17703934",
+      "trip_id": "4_17732112",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -32099,7 +32099,7 @@
       ]
     },
     {
-      "trip_id": "4_17703935",
+      "trip_id": "4_17732113",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -32314,7 +32314,7 @@
       ]
     },
     {
-      "trip_id": "4_17703936",
+      "trip_id": "4_17732114",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -32574,7 +32574,7 @@
       ]
     },
     {
-      "trip_id": "4_17703937",
+      "trip_id": "4_17732115",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -32789,7 +32789,7 @@
       ]
     },
     {
-      "trip_id": "4_17703938",
+      "trip_id": "4_17732116",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -33049,7 +33049,7 @@
       ]
     },
     {
-      "trip_id": "4_17703939",
+      "trip_id": "4_17732117",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -33264,7 +33264,7 @@
       ]
     },
     {
-      "trip_id": "4_17703940",
+      "trip_id": "4_17732118",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -33524,7 +33524,7 @@
       ]
     },
     {
-      "trip_id": "4_17703941",
+      "trip_id": "4_17732119",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -33739,7 +33739,7 @@
       ]
     },
     {
-      "trip_id": "4_17703942",
+      "trip_id": "4_17732120",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -33999,7 +33999,7 @@
       ]
     },
     {
-      "trip_id": "4_17703943",
+      "trip_id": "4_17732121",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -34214,7 +34214,7 @@
       ]
     },
     {
-      "trip_id": "4_17703944",
+      "trip_id": "4_17732122",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -34474,7 +34474,7 @@
       ]
     },
     {
-      "trip_id": "4_17703945",
+      "trip_id": "4_17732123",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -34689,7 +34689,7 @@
       ]
     },
     {
-      "trip_id": "4_17703946",
+      "trip_id": "4_17732124",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -34949,7 +34949,7 @@
       ]
     },
     {
-      "trip_id": "4_17703947",
+      "trip_id": "4_17732125",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -35011,7 +35011,7 @@
       ]
     },
     {
-      "trip_id": "4_17703972",
+      "trip_id": "4_17732150",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -35226,7 +35226,7 @@
       ]
     },
     {
-      "trip_id": "4_17703973",
+      "trip_id": "4_17732151",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -35486,7 +35486,7 @@
       ]
     },
     {
-      "trip_id": "4_17703974",
+      "trip_id": "4_17732152",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -35701,7 +35701,7 @@
       ]
     },
     {
-      "trip_id": "4_17703975",
+      "trip_id": "4_17732153",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -35961,7 +35961,7 @@
       ]
     },
     {
-      "trip_id": "4_17703976",
+      "trip_id": "4_17732154",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -36176,7 +36176,7 @@
       ]
     },
     {
-      "trip_id": "4_17703977",
+      "trip_id": "4_17732155",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -36463,7 +36463,7 @@
       ]
     },
     {
-      "trip_id": "4_17704014",
+      "trip_id": "4_17732192",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -36678,7 +36678,7 @@
       ]
     },
     {
-      "trip_id": "4_17704015",
+      "trip_id": "4_17732193",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -36938,7 +36938,7 @@
       ]
     },
     {
-      "trip_id": "4_17704016",
+      "trip_id": "4_17732194",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -37153,7 +37153,7 @@
       ]
     },
     {
-      "trip_id": "4_17704017",
+      "trip_id": "4_17732195",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -37440,7 +37440,7 @@
       ]
     },
     {
-      "trip_id": "4_17704076",
+      "trip_id": "4_17732257",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -37655,7 +37655,7 @@
       ]
     },
     {
-      "trip_id": "4_17704077",
+      "trip_id": "4_17732258",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -37915,7 +37915,7 @@
       ]
     },
     {
-      "trip_id": "4_17704078",
+      "trip_id": "4_17732259",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -38130,7 +38130,7 @@
       ]
     },
     {
-      "trip_id": "4_17704079",
+      "trip_id": "4_17732260",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "4",
@@ -38390,7 +38390,7 @@
       ]
     },
     {
-      "trip_id": "4_17704080",
+      "trip_id": "4_17732261",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "4",
@@ -38605,7 +38605,7 @@
       ]
     },
     {
-      "trip_id": "4_17704081",
+      "trip_id": "4_17732262",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -38892,7 +38892,7 @@
       ]
     },
     {
-      "trip_id": "6_17708304",
+      "trip_id": "6_17736486",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -38963,7 +38963,7 @@
       ]
     },
     {
-      "trip_id": "6_17708305",
+      "trip_id": "6_17736487",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -39178,7 +39178,7 @@
       ]
     },
     {
-      "trip_id": "6_17708306",
+      "trip_id": "6_17736488",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -39438,7 +39438,7 @@
       ]
     },
     {
-      "trip_id": "6_17708307",
+      "trip_id": "6_17736489",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -39653,7 +39653,7 @@
       ]
     },
     {
-      "trip_id": "6_17708308",
+      "trip_id": "6_17736490",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -39913,7 +39913,7 @@
       ]
     },
     {
-      "trip_id": "6_17708309",
+      "trip_id": "6_17736491",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -40128,7 +40128,7 @@
       ]
     },
     {
-      "trip_id": "6_17708310",
+      "trip_id": "6_17736492",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -40388,7 +40388,7 @@
       ]
     },
     {
-      "trip_id": "6_17708311",
+      "trip_id": "6_17736493",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -40603,7 +40603,7 @@
       ]
     },
     {
-      "trip_id": "6_17708312",
+      "trip_id": "6_17736494",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -40863,7 +40863,7 @@
       ]
     },
     {
-      "trip_id": "6_17708313",
+      "trip_id": "6_17736495",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -41078,7 +41078,7 @@
       ]
     },
     {
-      "trip_id": "6_17708314",
+      "trip_id": "6_17736496",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -41338,7 +41338,7 @@
       ]
     },
     {
-      "trip_id": "6_17708315",
+      "trip_id": "6_17736497",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -41553,7 +41553,7 @@
       ]
     },
     {
-      "trip_id": "6_17708316",
+      "trip_id": "6_17736498",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -41813,7 +41813,7 @@
       ]
     },
     {
-      "trip_id": "6_17708317",
+      "trip_id": "6_17736499",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -42028,7 +42028,7 @@
       ]
     },
     {
-      "trip_id": "6_17708318",
+      "trip_id": "6_17736500",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -42288,7 +42288,7 @@
       ]
     },
     {
-      "trip_id": "6_17708319",
+      "trip_id": "6_17736501",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -42503,7 +42503,7 @@
       ]
     },
     {
-      "trip_id": "6_17708320",
+      "trip_id": "6_17736502",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -42763,7 +42763,7 @@
       ]
     },
     {
-      "trip_id": "6_17708321",
+      "trip_id": "6_17736503",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -42978,7 +42978,7 @@
       ]
     },
     {
-      "trip_id": "6_17708322",
+      "trip_id": "6_17736504",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -43238,7 +43238,7 @@
       ]
     },
     {
-      "trip_id": "6_17708323",
+      "trip_id": "6_17736505",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -43300,7 +43300,7 @@
       ]
     },
     {
-      "trip_id": "6_17708324",
+      "trip_id": "6_17736506",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -43551,7 +43551,7 @@
       ]
     },
     {
-      "trip_id": "6_17708325",
+      "trip_id": "6_17736507",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -43811,7 +43811,7 @@
       ]
     },
     {
-      "trip_id": "6_17708326",
+      "trip_id": "6_17736508",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -44026,7 +44026,7 @@
       ]
     },
     {
-      "trip_id": "6_17708327",
+      "trip_id": "6_17736509",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -44286,7 +44286,7 @@
       ]
     },
     {
-      "trip_id": "6_17708328",
+      "trip_id": "6_17736510",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -44501,7 +44501,7 @@
       ]
     },
     {
-      "trip_id": "6_17708329",
+      "trip_id": "6_17736511",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -44761,7 +44761,7 @@
       ]
     },
     {
-      "trip_id": "6_17708330",
+      "trip_id": "6_17736512",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -44823,7 +44823,7 @@
       ]
     },
     {
-      "trip_id": "6_17708331",
+      "trip_id": "6_17736513",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -44894,7 +44894,7 @@
       ]
     },
     {
-      "trip_id": "6_17708332",
+      "trip_id": "6_17736514",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -45109,7 +45109,7 @@
       ]
     },
     {
-      "trip_id": "6_17708333",
+      "trip_id": "6_17736515",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -45369,7 +45369,7 @@
       ]
     },
     {
-      "trip_id": "6_17708334",
+      "trip_id": "6_17736516",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -45584,7 +45584,7 @@
       ]
     },
     {
-      "trip_id": "6_17708335",
+      "trip_id": "6_17736517",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -45844,7 +45844,7 @@
       ]
     },
     {
-      "trip_id": "6_17708336",
+      "trip_id": "6_17736518",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -46059,7 +46059,7 @@
       ]
     },
     {
-      "trip_id": "6_17708337",
+      "trip_id": "6_17736519",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -46319,7 +46319,7 @@
       ]
     },
     {
-      "trip_id": "6_17708338",
+      "trip_id": "6_17736520",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -46534,7 +46534,7 @@
       ]
     },
     {
-      "trip_id": "6_17708339",
+      "trip_id": "6_17736521",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -46794,7 +46794,7 @@
       ]
     },
     {
-      "trip_id": "6_17708340",
+      "trip_id": "6_17736522",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -47009,7 +47009,7 @@
       ]
     },
     {
-      "trip_id": "6_17708341",
+      "trip_id": "6_17736523",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -47269,7 +47269,7 @@
       ]
     },
     {
-      "trip_id": "6_17708342",
+      "trip_id": "6_17736524",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -47484,7 +47484,7 @@
       ]
     },
     {
-      "trip_id": "6_17708343",
+      "trip_id": "6_17736525",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -47744,7 +47744,7 @@
       ]
     },
     {
-      "trip_id": "6_17708344",
+      "trip_id": "6_17736526",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -47959,7 +47959,7 @@
       ]
     },
     {
-      "trip_id": "6_17708345",
+      "trip_id": "6_17736527",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -48219,7 +48219,7 @@
       ]
     },
     {
-      "trip_id": "6_17708346",
+      "trip_id": "6_17736528",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -48434,7 +48434,7 @@
       ]
     },
     {
-      "trip_id": "6_17708347",
+      "trip_id": "6_17736529",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -48694,7 +48694,7 @@
       ]
     },
     {
-      "trip_id": "6_17708348",
+      "trip_id": "6_17736530",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -48909,7 +48909,7 @@
       ]
     },
     {
-      "trip_id": "6_17708349",
+      "trip_id": "6_17736531",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -49169,7 +49169,7 @@
       ]
     },
     {
-      "trip_id": "6_17708350",
+      "trip_id": "6_17736532",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -49384,7 +49384,7 @@
       ]
     },
     {
-      "trip_id": "6_17708351",
+      "trip_id": "6_17736533",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -49644,7 +49644,7 @@
       ]
     },
     {
-      "trip_id": "6_17708352",
+      "trip_id": "6_17736534",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -49859,7 +49859,7 @@
       ]
     },
     {
-      "trip_id": "6_17708353",
+      "trip_id": "6_17736535",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -50119,7 +50119,7 @@
       ]
     },
     {
-      "trip_id": "6_17708354",
+      "trip_id": "6_17736536",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -50334,7 +50334,7 @@
       ]
     },
     {
-      "trip_id": "6_17708355",
+      "trip_id": "6_17736537",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -50621,7 +50621,7 @@
       ]
     },
     {
-      "trip_id": "6_17708356",
+      "trip_id": "6_17736538",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -50872,7 +50872,7 @@
       ]
     },
     {
-      "trip_id": "6_17708357",
+      "trip_id": "6_17736539",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -51132,7 +51132,7 @@
       ]
     },
     {
-      "trip_id": "6_17708358",
+      "trip_id": "6_17736540",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -51347,7 +51347,7 @@
       ]
     },
     {
-      "trip_id": "6_17708359",
+      "trip_id": "6_17736541",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -51607,7 +51607,7 @@
       ]
     },
     {
-      "trip_id": "6_17708360",
+      "trip_id": "6_17736542",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -51822,7 +51822,7 @@
       ]
     },
     {
-      "trip_id": "6_17708361",
+      "trip_id": "6_17736543",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -52082,7 +52082,7 @@
       ]
     },
     {
-      "trip_id": "6_17708362",
+      "trip_id": "6_17736544",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -52297,7 +52297,7 @@
       ]
     },
     {
-      "trip_id": "6_17708363",
+      "trip_id": "6_17736545",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -52557,7 +52557,7 @@
       ]
     },
     {
-      "trip_id": "6_17708364",
+      "trip_id": "6_17736546",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -52772,7 +52772,7 @@
       ]
     },
     {
-      "trip_id": "6_17708365",
+      "trip_id": "6_17736547",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -53032,7 +53032,7 @@
       ]
     },
     {
-      "trip_id": "6_17708366",
+      "trip_id": "6_17736548",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -53247,7 +53247,7 @@
       ]
     },
     {
-      "trip_id": "6_17708367",
+      "trip_id": "6_17736549",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -53507,7 +53507,7 @@
       ]
     },
     {
-      "trip_id": "6_17708368",
+      "trip_id": "6_17736550",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -53722,7 +53722,7 @@
       ]
     },
     {
-      "trip_id": "6_17708369",
+      "trip_id": "6_17736551",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -53982,7 +53982,7 @@
       ]
     },
     {
-      "trip_id": "6_17708370",
+      "trip_id": "6_17736552",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -54197,7 +54197,7 @@
       ]
     },
     {
-      "trip_id": "6_17708371",
+      "trip_id": "6_17736553",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -54457,7 +54457,7 @@
       ]
     },
     {
-      "trip_id": "6_17708372",
+      "trip_id": "6_17736554",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -54672,7 +54672,7 @@
       ]
     },
     {
-      "trip_id": "6_17708373",
+      "trip_id": "6_17736555",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -54932,7 +54932,7 @@
       ]
     },
     {
-      "trip_id": "6_17708374",
+      "trip_id": "6_17736556",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -54994,7 +54994,7 @@
       ]
     },
     {
-      "trip_id": "6_17708375",
+      "trip_id": "6_17736557",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -55065,7 +55065,7 @@
       ]
     },
     {
-      "trip_id": "6_17708376",
+      "trip_id": "6_17736558",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -55280,7 +55280,7 @@
       ]
     },
     {
-      "trip_id": "6_17708377",
+      "trip_id": "6_17736559",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -55540,7 +55540,7 @@
       ]
     },
     {
-      "trip_id": "6_17708378",
+      "trip_id": "6_17736560",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -55755,7 +55755,7 @@
       ]
     },
     {
-      "trip_id": "6_17708379",
+      "trip_id": "6_17736561",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -56015,7 +56015,7 @@
       ]
     },
     {
-      "trip_id": "6_17708380",
+      "trip_id": "6_17736562",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -56230,7 +56230,7 @@
       ]
     },
     {
-      "trip_id": "6_17708381",
+      "trip_id": "6_17736563",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -56490,7 +56490,7 @@
       ]
     },
     {
-      "trip_id": "6_17708382",
+      "trip_id": "6_17736564",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -56705,7 +56705,7 @@
       ]
     },
     {
-      "trip_id": "6_17708383",
+      "trip_id": "6_17736565",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -56965,7 +56965,7 @@
       ]
     },
     {
-      "trip_id": "6_17708384",
+      "trip_id": "6_17736566",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -57180,7 +57180,7 @@
       ]
     },
     {
-      "trip_id": "6_17708385",
+      "trip_id": "6_17736567",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -57440,7 +57440,7 @@
       ]
     },
     {
-      "trip_id": "6_17708386",
+      "trip_id": "6_17736568",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -57655,7 +57655,7 @@
       ]
     },
     {
-      "trip_id": "6_17708387",
+      "trip_id": "6_17736569",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -57915,7 +57915,7 @@
       ]
     },
     {
-      "trip_id": "6_17708388",
+      "trip_id": "6_17736570",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -58130,7 +58130,7 @@
       ]
     },
     {
-      "trip_id": "6_17708389",
+      "trip_id": "6_17736571",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -58390,7 +58390,7 @@
       ]
     },
     {
-      "trip_id": "6_17708390",
+      "trip_id": "6_17736572",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -58605,7 +58605,7 @@
       ]
     },
     {
-      "trip_id": "6_17708391",
+      "trip_id": "6_17736573",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -58865,7 +58865,7 @@
       ]
     },
     {
-      "trip_id": "6_17708392",
+      "trip_id": "6_17736574",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -59080,7 +59080,7 @@
       ]
     },
     {
-      "trip_id": "6_17708393",
+      "trip_id": "6_17736575",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -59340,7 +59340,7 @@
       ]
     },
     {
-      "trip_id": "6_17708394",
+      "trip_id": "6_17736576",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -59555,7 +59555,7 @@
       ]
     },
     {
-      "trip_id": "6_17708395",
+      "trip_id": "6_17736577",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -59815,7 +59815,7 @@
       ]
     },
     {
-      "trip_id": "6_17708396",
+      "trip_id": "6_17736578",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -60030,7 +60030,7 @@
       ]
     },
     {
-      "trip_id": "6_17708397",
+      "trip_id": "6_17736579",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -60290,7 +60290,7 @@
       ]
     },
     {
-      "trip_id": "6_17708398",
+      "trip_id": "6_17736580",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -60505,7 +60505,7 @@
       ]
     },
     {
-      "trip_id": "6_17708399",
+      "trip_id": "6_17736581",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -60792,7 +60792,7 @@
       ]
     },
     {
-      "trip_id": "6_17708400",
+      "trip_id": "6_17736582",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -61043,7 +61043,7 @@
       ]
     },
     {
-      "trip_id": "6_17708401",
+      "trip_id": "6_17736583",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -61303,7 +61303,7 @@
       ]
     },
     {
-      "trip_id": "6_17708402",
+      "trip_id": "6_17736584",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -61518,7 +61518,7 @@
       ]
     },
     {
-      "trip_id": "6_17708403",
+      "trip_id": "6_17736585",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -61778,7 +61778,7 @@
       ]
     },
     {
-      "trip_id": "6_17708404",
+      "trip_id": "6_17736586",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -61993,7 +61993,7 @@
       ]
     },
     {
-      "trip_id": "6_17708405",
+      "trip_id": "6_17736587",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -62253,7 +62253,7 @@
       ]
     },
     {
-      "trip_id": "6_17708406",
+      "trip_id": "6_17736588",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -62468,7 +62468,7 @@
       ]
     },
     {
-      "trip_id": "6_17708407",
+      "trip_id": "6_17736589",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -62728,7 +62728,7 @@
       ]
     },
     {
-      "trip_id": "6_17708408",
+      "trip_id": "6_17736590",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -62943,7 +62943,7 @@
       ]
     },
     {
-      "trip_id": "6_17708409",
+      "trip_id": "6_17736591",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -63203,7 +63203,7 @@
       ]
     },
     {
-      "trip_id": "6_17708410",
+      "trip_id": "6_17736592",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -63418,7 +63418,7 @@
       ]
     },
     {
-      "trip_id": "6_17708411",
+      "trip_id": "6_17736593",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -63678,7 +63678,7 @@
       ]
     },
     {
-      "trip_id": "6_17708412",
+      "trip_id": "6_17736594",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -63893,7 +63893,7 @@
       ]
     },
     {
-      "trip_id": "6_17708413",
+      "trip_id": "6_17736595",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -64180,7 +64180,7 @@
       ]
     },
     {
-      "trip_id": "6_17708414",
+      "trip_id": "6_17736596",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -64431,7 +64431,7 @@
       ]
     },
     {
-      "trip_id": "6_17708415",
+      "trip_id": "6_17736597",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -64691,7 +64691,7 @@
       ]
     },
     {
-      "trip_id": "6_17708416",
+      "trip_id": "6_17736598",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -64906,7 +64906,7 @@
       ]
     },
     {
-      "trip_id": "6_17708417",
+      "trip_id": "6_17736599",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -65166,7 +65166,7 @@
       ]
     },
     {
-      "trip_id": "6_17708418",
+      "trip_id": "6_17736600",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -65381,7 +65381,7 @@
       ]
     },
     {
-      "trip_id": "6_17708419",
+      "trip_id": "6_17736601",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "6",
@@ -65641,7 +65641,7 @@
       ]
     },
     {
-      "trip_id": "6_17708420",
+      "trip_id": "6_17736602",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "6",
@@ -65856,7 +65856,7 @@
       ]
     },
     {
-      "trip_id": "6_17708421",
+      "trip_id": "6_17736603",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -66143,7 +66143,7 @@
       ]
     },
     {
-      "trip_id": "8_17715130",
+      "trip_id": "8_17743315",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -66214,7 +66214,7 @@
       ]
     },
     {
-      "trip_id": "8_17715131",
+      "trip_id": "8_17743316",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -66429,7 +66429,7 @@
       ]
     },
     {
-      "trip_id": "8_17715132",
+      "trip_id": "8_17743317",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -66689,7 +66689,7 @@
       ]
     },
     {
-      "trip_id": "8_17715133",
+      "trip_id": "8_17743318",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -66904,7 +66904,7 @@
       ]
     },
     {
-      "trip_id": "8_17715134",
+      "trip_id": "8_17743319",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -67164,7 +67164,7 @@
       ]
     },
     {
-      "trip_id": "8_17715135",
+      "trip_id": "8_17743320",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -67379,7 +67379,7 @@
       ]
     },
     {
-      "trip_id": "8_17715136",
+      "trip_id": "8_17743321",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -67639,7 +67639,7 @@
       ]
     },
     {
-      "trip_id": "8_17715137",
+      "trip_id": "8_17743322",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -67854,7 +67854,7 @@
       ]
     },
     {
-      "trip_id": "8_17715138",
+      "trip_id": "8_17743323",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -68114,7 +68114,7 @@
       ]
     },
     {
-      "trip_id": "8_17715139",
+      "trip_id": "8_17743324",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -68329,7 +68329,7 @@
       ]
     },
     {
-      "trip_id": "8_17715140",
+      "trip_id": "8_17743325",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -68589,7 +68589,7 @@
       ]
     },
     {
-      "trip_id": "8_17715141",
+      "trip_id": "8_17743326",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -68804,7 +68804,7 @@
       ]
     },
     {
-      "trip_id": "8_17715142",
+      "trip_id": "8_17743327",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -69064,7 +69064,7 @@
       ]
     },
     {
-      "trip_id": "8_17715143",
+      "trip_id": "8_17743328",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -69279,7 +69279,7 @@
       ]
     },
     {
-      "trip_id": "8_17715144",
+      "trip_id": "8_17743329",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -69539,7 +69539,7 @@
       ]
     },
     {
-      "trip_id": "8_17715145",
+      "trip_id": "8_17743330",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -69754,7 +69754,7 @@
       ]
     },
     {
-      "trip_id": "8_17715146",
+      "trip_id": "8_17743331",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -70014,7 +70014,7 @@
       ]
     },
     {
-      "trip_id": "8_17715147",
+      "trip_id": "8_17743332",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -70229,7 +70229,7 @@
       ]
     },
     {
-      "trip_id": "8_17715148",
+      "trip_id": "8_17743333",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -70489,7 +70489,7 @@
       ]
     },
     {
-      "trip_id": "8_17715149",
+      "trip_id": "8_17743334",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -70551,7 +70551,7 @@
       ]
     },
     {
-      "trip_id": "8_17715150",
+      "trip_id": "8_17743335",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -70802,7 +70802,7 @@
       ]
     },
     {
-      "trip_id": "8_17715151",
+      "trip_id": "8_17743336",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -71062,7 +71062,7 @@
       ]
     },
     {
-      "trip_id": "8_17715152",
+      "trip_id": "8_17743337",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -71277,7 +71277,7 @@
       ]
     },
     {
-      "trip_id": "8_17715153",
+      "trip_id": "8_17743338",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -71537,7 +71537,7 @@
       ]
     },
     {
-      "trip_id": "8_17715154",
+      "trip_id": "8_17743339",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -71752,7 +71752,7 @@
       ]
     },
     {
-      "trip_id": "8_17715155",
+      "trip_id": "8_17743340",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -72012,7 +72012,7 @@
       ]
     },
     {
-      "trip_id": "8_17715156",
+      "trip_id": "8_17743341",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -72074,7 +72074,7 @@
       ]
     },
     {
-      "trip_id": "8_17715157",
+      "trip_id": "8_17743342",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -72145,7 +72145,7 @@
       ]
     },
     {
-      "trip_id": "8_17715158",
+      "trip_id": "8_17743343",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -72360,7 +72360,7 @@
       ]
     },
     {
-      "trip_id": "8_17715159",
+      "trip_id": "8_17743344",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -72620,7 +72620,7 @@
       ]
     },
     {
-      "trip_id": "8_17715160",
+      "trip_id": "8_17743345",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -72835,7 +72835,7 @@
       ]
     },
     {
-      "trip_id": "8_17715161",
+      "trip_id": "8_17743346",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -73095,7 +73095,7 @@
       ]
     },
     {
-      "trip_id": "8_17715162",
+      "trip_id": "8_17743347",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -73310,7 +73310,7 @@
       ]
     },
     {
-      "trip_id": "8_17715163",
+      "trip_id": "8_17743348",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -73570,7 +73570,7 @@
       ]
     },
     {
-      "trip_id": "8_17715164",
+      "trip_id": "8_17743349",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -73785,7 +73785,7 @@
       ]
     },
     {
-      "trip_id": "8_17715165",
+      "trip_id": "8_17743350",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -74045,7 +74045,7 @@
       ]
     },
     {
-      "trip_id": "8_17715166",
+      "trip_id": "8_17743351",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -74260,7 +74260,7 @@
       ]
     },
     {
-      "trip_id": "8_17715167",
+      "trip_id": "8_17743352",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -74520,7 +74520,7 @@
       ]
     },
     {
-      "trip_id": "8_17715168",
+      "trip_id": "8_17743353",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -74735,7 +74735,7 @@
       ]
     },
     {
-      "trip_id": "8_17715169",
+      "trip_id": "8_17743354",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -74995,7 +74995,7 @@
       ]
     },
     {
-      "trip_id": "8_17715170",
+      "trip_id": "8_17743355",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -75210,7 +75210,7 @@
       ]
     },
     {
-      "trip_id": "8_17715171",
+      "trip_id": "8_17743356",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -75470,7 +75470,7 @@
       ]
     },
     {
-      "trip_id": "8_17715172",
+      "trip_id": "8_17743357",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -75685,7 +75685,7 @@
       ]
     },
     {
-      "trip_id": "8_17715173",
+      "trip_id": "8_17743358",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -75945,7 +75945,7 @@
       ]
     },
     {
-      "trip_id": "8_17715174",
+      "trip_id": "8_17743359",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -76160,7 +76160,7 @@
       ]
     },
     {
-      "trip_id": "8_17715175",
+      "trip_id": "8_17743360",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -76420,7 +76420,7 @@
       ]
     },
     {
-      "trip_id": "8_17715176",
+      "trip_id": "8_17743361",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -76635,7 +76635,7 @@
       ]
     },
     {
-      "trip_id": "8_17715177",
+      "trip_id": "8_17743362",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -76895,7 +76895,7 @@
       ]
     },
     {
-      "trip_id": "8_17715178",
+      "trip_id": "8_17743363",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -77110,7 +77110,7 @@
       ]
     },
     {
-      "trip_id": "8_17715179",
+      "trip_id": "8_17743364",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -77370,7 +77370,7 @@
       ]
     },
     {
-      "trip_id": "8_17715180",
+      "trip_id": "8_17743365",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -77585,7 +77585,7 @@
       ]
     },
     {
-      "trip_id": "8_17715181",
+      "trip_id": "8_17743366",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -77872,7 +77872,7 @@
       ]
     },
     {
-      "trip_id": "8_17715182",
+      "trip_id": "8_17743367",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -78123,7 +78123,7 @@
       ]
     },
     {
-      "trip_id": "8_17715183",
+      "trip_id": "8_17743368",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -78383,7 +78383,7 @@
       ]
     },
     {
-      "trip_id": "8_17715184",
+      "trip_id": "8_17743369",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -78598,7 +78598,7 @@
       ]
     },
     {
-      "trip_id": "8_17715185",
+      "trip_id": "8_17743370",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -78858,7 +78858,7 @@
       ]
     },
     {
-      "trip_id": "8_17715186",
+      "trip_id": "8_17743371",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -79073,7 +79073,7 @@
       ]
     },
     {
-      "trip_id": "8_17715187",
+      "trip_id": "8_17743372",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -79333,7 +79333,7 @@
       ]
     },
     {
-      "trip_id": "8_17715188",
+      "trip_id": "8_17743373",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -79548,7 +79548,7 @@
       ]
     },
     {
-      "trip_id": "8_17715189",
+      "trip_id": "8_17743374",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -79808,7 +79808,7 @@
       ]
     },
     {
-      "trip_id": "8_17715190",
+      "trip_id": "8_17743375",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -80023,7 +80023,7 @@
       ]
     },
     {
-      "trip_id": "8_17715191",
+      "trip_id": "8_17743376",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -80283,7 +80283,7 @@
       ]
     },
     {
-      "trip_id": "8_17715192",
+      "trip_id": "8_17743377",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -80498,7 +80498,7 @@
       ]
     },
     {
-      "trip_id": "8_17715193",
+      "trip_id": "8_17743378",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -80758,7 +80758,7 @@
       ]
     },
     {
-      "trip_id": "8_17715194",
+      "trip_id": "8_17743379",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -80973,7 +80973,7 @@
       ]
     },
     {
-      "trip_id": "8_17715195",
+      "trip_id": "8_17743380",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -81233,7 +81233,7 @@
       ]
     },
     {
-      "trip_id": "8_17715196",
+      "trip_id": "8_17743381",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -81448,7 +81448,7 @@
       ]
     },
     {
-      "trip_id": "8_17715197",
+      "trip_id": "8_17743382",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -81708,7 +81708,7 @@
       ]
     },
     {
-      "trip_id": "8_17715198",
+      "trip_id": "8_17743383",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -81923,7 +81923,7 @@
       ]
     },
     {
-      "trip_id": "8_17715199",
+      "trip_id": "8_17743384",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -82183,7 +82183,7 @@
       ]
     },
     {
-      "trip_id": "8_17715200",
+      "trip_id": "8_17743385",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -82245,7 +82245,7 @@
       ]
     },
     {
-      "trip_id": "8_17715201",
+      "trip_id": "8_17743386",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -82316,7 +82316,7 @@
       ]
     },
     {
-      "trip_id": "8_17715202",
+      "trip_id": "8_17743387",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -82531,7 +82531,7 @@
       ]
     },
     {
-      "trip_id": "8_17715203",
+      "trip_id": "8_17743388",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -82791,7 +82791,7 @@
       ]
     },
     {
-      "trip_id": "8_17715204",
+      "trip_id": "8_17743389",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -83006,7 +83006,7 @@
       ]
     },
     {
-      "trip_id": "8_17715205",
+      "trip_id": "8_17743390",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -83266,7 +83266,7 @@
       ]
     },
     {
-      "trip_id": "8_17715206",
+      "trip_id": "8_17743391",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -83481,7 +83481,7 @@
       ]
     },
     {
-      "trip_id": "8_17715207",
+      "trip_id": "8_17743392",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -83741,7 +83741,7 @@
       ]
     },
     {
-      "trip_id": "8_17715208",
+      "trip_id": "8_17743393",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -83956,7 +83956,7 @@
       ]
     },
     {
-      "trip_id": "8_17715209",
+      "trip_id": "8_17743394",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -84216,7 +84216,7 @@
       ]
     },
     {
-      "trip_id": "8_17715210",
+      "trip_id": "8_17743395",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -84431,7 +84431,7 @@
       ]
     },
     {
-      "trip_id": "8_17715211",
+      "trip_id": "8_17743396",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -84691,7 +84691,7 @@
       ]
     },
     {
-      "trip_id": "8_17715212",
+      "trip_id": "8_17743397",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -84906,7 +84906,7 @@
       ]
     },
     {
-      "trip_id": "8_17715213",
+      "trip_id": "8_17743398",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -85166,7 +85166,7 @@
       ]
     },
     {
-      "trip_id": "8_17715214",
+      "trip_id": "8_17743399",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -85381,7 +85381,7 @@
       ]
     },
     {
-      "trip_id": "8_17715215",
+      "trip_id": "8_17743400",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -85641,7 +85641,7 @@
       ]
     },
     {
-      "trip_id": "8_17715216",
+      "trip_id": "8_17743401",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -85856,7 +85856,7 @@
       ]
     },
     {
-      "trip_id": "8_17715217",
+      "trip_id": "8_17743402",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -86116,7 +86116,7 @@
       ]
     },
     {
-      "trip_id": "8_17715218",
+      "trip_id": "8_17743403",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -86331,7 +86331,7 @@
       ]
     },
     {
-      "trip_id": "8_17715219",
+      "trip_id": "8_17743404",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -86591,7 +86591,7 @@
       ]
     },
     {
-      "trip_id": "8_17715220",
+      "trip_id": "8_17743405",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -86806,7 +86806,7 @@
       ]
     },
     {
-      "trip_id": "8_17715221",
+      "trip_id": "8_17743406",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -87066,7 +87066,7 @@
       ]
     },
     {
-      "trip_id": "8_17715222",
+      "trip_id": "8_17743407",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -87281,7 +87281,7 @@
       ]
     },
     {
-      "trip_id": "8_17715223",
+      "trip_id": "8_17743408",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -87541,7 +87541,7 @@
       ]
     },
     {
-      "trip_id": "8_17715224",
+      "trip_id": "8_17743409",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -87756,7 +87756,7 @@
       ]
     },
     {
-      "trip_id": "8_17715225",
+      "trip_id": "8_17743410",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -88043,7 +88043,7 @@
       ]
     },
     {
-      "trip_id": "8_17715226",
+      "trip_id": "8_17743411",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -88294,7 +88294,7 @@
       ]
     },
     {
-      "trip_id": "8_17715227",
+      "trip_id": "8_17743412",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -88554,7 +88554,7 @@
       ]
     },
     {
-      "trip_id": "8_17715228",
+      "trip_id": "8_17743413",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -88769,7 +88769,7 @@
       ]
     },
     {
-      "trip_id": "8_17715229",
+      "trip_id": "8_17743414",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -89029,7 +89029,7 @@
       ]
     },
     {
-      "trip_id": "8_17715230",
+      "trip_id": "8_17743415",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -89244,7 +89244,7 @@
       ]
     },
     {
-      "trip_id": "8_17715231",
+      "trip_id": "8_17743416",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -89504,7 +89504,7 @@
       ]
     },
     {
-      "trip_id": "8_17715232",
+      "trip_id": "8_17743417",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -89719,7 +89719,7 @@
       ]
     },
     {
-      "trip_id": "8_17715233",
+      "trip_id": "8_17743418",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -89979,7 +89979,7 @@
       ]
     },
     {
-      "trip_id": "8_17715234",
+      "trip_id": "8_17743419",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -90194,7 +90194,7 @@
       ]
     },
     {
-      "trip_id": "8_17715235",
+      "trip_id": "8_17743420",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -90454,7 +90454,7 @@
       ]
     },
     {
-      "trip_id": "8_17715236",
+      "trip_id": "8_17743421",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -90669,7 +90669,7 @@
       ]
     },
     {
-      "trip_id": "8_17715237",
+      "trip_id": "8_17743422",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -90929,7 +90929,7 @@
       ]
     },
     {
-      "trip_id": "8_17715238",
+      "trip_id": "8_17743423",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -91144,7 +91144,7 @@
       ]
     },
     {
-      "trip_id": "8_17715239",
+      "trip_id": "8_17743424",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -91431,7 +91431,7 @@
       ]
     },
     {
-      "trip_id": "8_17715240",
+      "trip_id": "8_17743425",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -91682,7 +91682,7 @@
       ]
     },
     {
-      "trip_id": "8_17715241",
+      "trip_id": "8_17743426",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -91942,7 +91942,7 @@
       ]
     },
     {
-      "trip_id": "8_17715242",
+      "trip_id": "8_17743427",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -92157,7 +92157,7 @@
       ]
     },
     {
-      "trip_id": "8_17715243",
+      "trip_id": "8_17743428",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -92417,7 +92417,7 @@
       ]
     },
     {
-      "trip_id": "8_17715244",
+      "trip_id": "8_17743429",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -92632,7 +92632,7 @@
       ]
     },
     {
-      "trip_id": "8_17715245",
+      "trip_id": "8_17743430",
       "direction_id": "0",
       "headsign": "Kwiska",
       "service_id": "8",
@@ -92892,7 +92892,7 @@
       ]
     },
     {
-      "trip_id": "8_17715246",
+      "trip_id": "8_17743431",
       "direction_id": "1",
       "headsign": "LEŚNICA",
       "service_id": "8",
@@ -93107,7 +93107,7 @@
       ]
     },
     {
-      "trip_id": "8_17715247",
+      "trip_id": "8_17743432",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "136",
   "trips": [
     {
-      "trip_id": "3_17701856",
+      "trip_id": "3_17730032",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "trip_id": "3_17701857",
+      "trip_id": "3_17730033",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -369,7 +369,7 @@
       ]
     },
     {
-      "trip_id": "3_17701858",
+      "trip_id": "3_17730034",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -665,7 +665,7 @@
       ]
     },
     {
-      "trip_id": "3_17701859",
+      "trip_id": "3_17730035",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -961,7 +961,7 @@
       ]
     },
     {
-      "trip_id": "3_17701860",
+      "trip_id": "3_17730036",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -1257,7 +1257,7 @@
       ]
     },
     {
-      "trip_id": "3_17701861",
+      "trip_id": "3_17730037",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -1553,7 +1553,7 @@
       ]
     },
     {
-      "trip_id": "3_17701862",
+      "trip_id": "3_17730038",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -1849,7 +1849,7 @@
       ]
     },
     {
-      "trip_id": "3_17701863",
+      "trip_id": "3_17730039",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -2145,7 +2145,7 @@
       ]
     },
     {
-      "trip_id": "3_17701864",
+      "trip_id": "3_17730040",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -2441,7 +2441,7 @@
       ]
     },
     {
-      "trip_id": "3_17701865",
+      "trip_id": "3_17730041",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -2737,7 +2737,7 @@
       ]
     },
     {
-      "trip_id": "3_17701866",
+      "trip_id": "3_17730042",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -3033,7 +3033,7 @@
       ]
     },
     {
-      "trip_id": "3_17701867",
+      "trip_id": "3_17730043",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -3329,7 +3329,7 @@
       ]
     },
     {
-      "trip_id": "3_17701868",
+      "trip_id": "3_17730044",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -3625,7 +3625,7 @@
       ]
     },
     {
-      "trip_id": "3_17701869",
+      "trip_id": "3_17730045",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -3921,7 +3921,7 @@
       ]
     },
     {
-      "trip_id": "3_17701870",
+      "trip_id": "3_17730046",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -4217,7 +4217,7 @@
       ]
     },
     {
-      "trip_id": "3_17701871",
+      "trip_id": "3_17730047",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -4513,7 +4513,7 @@
       ]
     },
     {
-      "trip_id": "3_17701872",
+      "trip_id": "3_17730048",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -4809,7 +4809,7 @@
       ]
     },
     {
-      "trip_id": "3_17701873",
+      "trip_id": "3_17730049",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -4907,7 +4907,7 @@
       ]
     },
     {
-      "trip_id": "3_17701874",
+      "trip_id": "3_17730050",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -4978,7 +4978,7 @@
       ]
     },
     {
-      "trip_id": "3_17701875",
+      "trip_id": "3_17730051",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -5274,7 +5274,7 @@
       ]
     },
     {
-      "trip_id": "3_17701876",
+      "trip_id": "3_17730052",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -5570,7 +5570,7 @@
       ]
     },
     {
-      "trip_id": "3_17701877",
+      "trip_id": "3_17730053",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -5866,7 +5866,7 @@
       ]
     },
     {
-      "trip_id": "3_17701878",
+      "trip_id": "3_17730054",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -6162,7 +6162,7 @@
       ]
     },
     {
-      "trip_id": "3_17701879",
+      "trip_id": "3_17730055",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -6458,7 +6458,7 @@
       ]
     },
     {
-      "trip_id": "3_17701880",
+      "trip_id": "3_17730056",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -6754,7 +6754,7 @@
       ]
     },
     {
-      "trip_id": "3_17701881",
+      "trip_id": "3_17730057",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -7050,7 +7050,7 @@
       ]
     },
     {
-      "trip_id": "3_17701882",
+      "trip_id": "3_17730058",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -7346,7 +7346,7 @@
       ]
     },
     {
-      "trip_id": "3_17701883",
+      "trip_id": "3_17730059",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -7642,7 +7642,7 @@
       ]
     },
     {
-      "trip_id": "3_17701884",
+      "trip_id": "3_17730060",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -7938,7 +7938,7 @@
       ]
     },
     {
-      "trip_id": "3_17701885",
+      "trip_id": "3_17730061",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -8234,7 +8234,7 @@
       ]
     },
     {
-      "trip_id": "3_17701886",
+      "trip_id": "3_17730062",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -8530,7 +8530,7 @@
       ]
     },
     {
-      "trip_id": "3_17701887",
+      "trip_id": "3_17730063",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -8826,7 +8826,7 @@
       ]
     },
     {
-      "trip_id": "3_17701888",
+      "trip_id": "3_17730064",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -9122,7 +9122,7 @@
       ]
     },
     {
-      "trip_id": "3_17701889",
+      "trip_id": "3_17730065",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -9418,7 +9418,7 @@
       ]
     },
     {
-      "trip_id": "3_17701890",
+      "trip_id": "3_17730066",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -9714,7 +9714,7 @@
       ]
     },
     {
-      "trip_id": "3_17701891",
+      "trip_id": "3_17730067",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -9812,7 +9812,7 @@
       ]
     },
     {
-      "trip_id": "3_17701892",
+      "trip_id": "3_17730068",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -9883,7 +9883,7 @@
       ]
     },
     {
-      "trip_id": "3_17701893",
+      "trip_id": "3_17730069",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -10179,7 +10179,7 @@
       ]
     },
     {
-      "trip_id": "3_17701894",
+      "trip_id": "3_17730070",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -10475,7 +10475,7 @@
       ]
     },
     {
-      "trip_id": "3_17701895",
+      "trip_id": "3_17730071",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -10771,7 +10771,7 @@
       ]
     },
     {
-      "trip_id": "3_17701896",
+      "trip_id": "3_17730072",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -11067,7 +11067,7 @@
       ]
     },
     {
-      "trip_id": "3_17701897",
+      "trip_id": "3_17730073",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -11363,7 +11363,7 @@
       ]
     },
     {
-      "trip_id": "3_17701898",
+      "trip_id": "3_17730074",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -11659,7 +11659,7 @@
       ]
     },
     {
-      "trip_id": "3_17701899",
+      "trip_id": "3_17730075",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -11955,7 +11955,7 @@
       ]
     },
     {
-      "trip_id": "3_17701900",
+      "trip_id": "3_17730076",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -12251,7 +12251,7 @@
       ]
     },
     {
-      "trip_id": "3_17701901",
+      "trip_id": "3_17730077",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -12547,7 +12547,7 @@
       ]
     },
     {
-      "trip_id": "3_17701902",
+      "trip_id": "3_17730078",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -12843,7 +12843,7 @@
       ]
     },
     {
-      "trip_id": "3_17701903",
+      "trip_id": "3_17730079",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -13139,7 +13139,7 @@
       ]
     },
     {
-      "trip_id": "3_17701904",
+      "trip_id": "3_17730080",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -13435,7 +13435,7 @@
       ]
     },
     {
-      "trip_id": "3_17701905",
+      "trip_id": "3_17730081",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -13533,7 +13533,7 @@
       ]
     },
     {
-      "trip_id": "3_17701906",
+      "trip_id": "3_17730082",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -13640,7 +13640,7 @@
       ]
     },
     {
-      "trip_id": "3_17701907",
+      "trip_id": "3_17730083",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -13936,7 +13936,7 @@
       ]
     },
     {
-      "trip_id": "3_17701908",
+      "trip_id": "3_17730084",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -14232,7 +14232,7 @@
       ]
     },
     {
-      "trip_id": "3_17701909",
+      "trip_id": "3_17730085",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -14528,7 +14528,7 @@
       ]
     },
     {
-      "trip_id": "3_17701910",
+      "trip_id": "3_17730086",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -14824,7 +14824,7 @@
       ]
     },
     {
-      "trip_id": "3_17701911",
+      "trip_id": "3_17730087",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -15120,7 +15120,7 @@
       ]
     },
     {
-      "trip_id": "3_17701912",
+      "trip_id": "3_17730088",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -15416,7 +15416,7 @@
       ]
     },
     {
-      "trip_id": "3_17701913",
+      "trip_id": "3_17730089",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -15712,7 +15712,7 @@
       ]
     },
     {
-      "trip_id": "3_17701914",
+      "trip_id": "3_17730090",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -16008,7 +16008,7 @@
       ]
     },
     {
-      "trip_id": "3_17701915",
+      "trip_id": "3_17730091",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -16304,7 +16304,7 @@
       ]
     },
     {
-      "trip_id": "3_17701916",
+      "trip_id": "3_17730092",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -16600,7 +16600,7 @@
       ]
     },
     {
-      "trip_id": "3_17701917",
+      "trip_id": "3_17730093",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -16896,7 +16896,7 @@
       ]
     },
     {
-      "trip_id": "3_17701918",
+      "trip_id": "3_17730094",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -17192,7 +17192,7 @@
       ]
     },
     {
-      "trip_id": "3_17701919",
+      "trip_id": "3_17730095",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -17488,7 +17488,7 @@
       ]
     },
     {
-      "trip_id": "3_17701920",
+      "trip_id": "3_17730096",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -17784,7 +17784,7 @@
       ]
     },
     {
-      "trip_id": "3_17701921",
+      "trip_id": "3_17730097",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -17882,7 +17882,7 @@
       ]
     },
     {
-      "trip_id": "3_17701922",
+      "trip_id": "3_17730098",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -17989,7 +17989,7 @@
       ]
     },
     {
-      "trip_id": "3_17701923",
+      "trip_id": "3_17730099",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -18285,7 +18285,7 @@
       ]
     },
     {
-      "trip_id": "3_17701924",
+      "trip_id": "3_17730100",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -18581,7 +18581,7 @@
       ]
     },
     {
-      "trip_id": "3_17701925",
+      "trip_id": "3_17730101",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -18877,7 +18877,7 @@
       ]
     },
     {
-      "trip_id": "3_17701926",
+      "trip_id": "3_17730102",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -19173,7 +19173,7 @@
       ]
     },
     {
-      "trip_id": "3_17701927",
+      "trip_id": "3_17730103",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -19469,7 +19469,7 @@
       ]
     },
     {
-      "trip_id": "3_17701928",
+      "trip_id": "3_17730104",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -19765,7 +19765,7 @@
       ]
     },
     {
-      "trip_id": "3_17701929",
+      "trip_id": "3_17730105",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -20061,7 +20061,7 @@
       ]
     },
     {
-      "trip_id": "3_17701930",
+      "trip_id": "3_17730106",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -20357,7 +20357,7 @@
       ]
     },
     {
-      "trip_id": "3_17701931",
+      "trip_id": "3_17730107",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -20653,7 +20653,7 @@
       ]
     },
     {
-      "trip_id": "3_17701932",
+      "trip_id": "3_17730108",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -20949,7 +20949,7 @@
       ]
     },
     {
-      "trip_id": "3_17701933",
+      "trip_id": "3_17730109",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -21245,7 +21245,7 @@
       ]
     },
     {
-      "trip_id": "3_17701934",
+      "trip_id": "3_17730110",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -21541,7 +21541,7 @@
       ]
     },
     {
-      "trip_id": "3_17701935",
+      "trip_id": "3_17730111",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -21837,7 +21837,7 @@
       ]
     },
     {
-      "trip_id": "3_17701936",
+      "trip_id": "3_17730112",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -22133,7 +22133,7 @@
       ]
     },
     {
-      "trip_id": "3_17701937",
+      "trip_id": "3_17730113",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -22429,7 +22429,7 @@
       ]
     },
     {
-      "trip_id": "3_17701938",
+      "trip_id": "3_17730114",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -22725,7 +22725,7 @@
       ]
     },
     {
-      "trip_id": "3_17701939",
+      "trip_id": "3_17730115",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -22823,7 +22823,7 @@
       ]
     },
     {
-      "trip_id": "3_17702899",
+      "trip_id": "3_17731075",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "3",
@@ -22894,7 +22894,7 @@
       ]
     },
     {
-      "trip_id": "3_17702900",
+      "trip_id": "3_17731076",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "3",
@@ -23190,7 +23190,7 @@
       ]
     },
     {
-      "trip_id": "4_17706296",
+      "trip_id": "4_17734476",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -23261,7 +23261,7 @@
       ]
     },
     {
-      "trip_id": "4_17706297",
+      "trip_id": "4_17734477",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -23557,7 +23557,7 @@
       ]
     },
     {
-      "trip_id": "4_17706298",
+      "trip_id": "4_17734478",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -23853,7 +23853,7 @@
       ]
     },
     {
-      "trip_id": "4_17706299",
+      "trip_id": "4_17734479",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -24149,7 +24149,7 @@
       ]
     },
     {
-      "trip_id": "4_17706300",
+      "trip_id": "4_17734480",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -24445,7 +24445,7 @@
       ]
     },
     {
-      "trip_id": "4_17706301",
+      "trip_id": "4_17734481",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -24741,7 +24741,7 @@
       ]
     },
     {
-      "trip_id": "4_17706302",
+      "trip_id": "4_17734482",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -25037,7 +25037,7 @@
       ]
     },
     {
-      "trip_id": "4_17706303",
+      "trip_id": "4_17734483",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -25333,7 +25333,7 @@
       ]
     },
     {
-      "trip_id": "4_17706304",
+      "trip_id": "4_17734484",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -25629,7 +25629,7 @@
       ]
     },
     {
-      "trip_id": "4_17706305",
+      "trip_id": "4_17734485",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -25925,7 +25925,7 @@
       ]
     },
     {
-      "trip_id": "4_17706306",
+      "trip_id": "4_17734486",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -26221,7 +26221,7 @@
       ]
     },
     {
-      "trip_id": "4_17706307",
+      "trip_id": "4_17734487",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -26517,7 +26517,7 @@
       ]
     },
     {
-      "trip_id": "4_17706308",
+      "trip_id": "4_17734488",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -26813,7 +26813,7 @@
       ]
     },
     {
-      "trip_id": "4_17706309",
+      "trip_id": "4_17734489",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -27109,7 +27109,7 @@
       ]
     },
     {
-      "trip_id": "4_17706310",
+      "trip_id": "4_17734490",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -27405,7 +27405,7 @@
       ]
     },
     {
-      "trip_id": "4_17706311",
+      "trip_id": "4_17734491",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -27701,7 +27701,7 @@
       ]
     },
     {
-      "trip_id": "4_17706312",
+      "trip_id": "4_17734492",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -27997,7 +27997,7 @@
       ]
     },
     {
-      "trip_id": "4_17706313",
+      "trip_id": "4_17734493",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -28095,7 +28095,7 @@
       ]
     },
     {
-      "trip_id": "4_17706314",
+      "trip_id": "4_17734494",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -28337,7 +28337,7 @@
       ]
     },
     {
-      "trip_id": "4_17706315",
+      "trip_id": "4_17734495",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -28633,7 +28633,7 @@
       ]
     },
     {
-      "trip_id": "4_17706316",
+      "trip_id": "4_17734496",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -28929,7 +28929,7 @@
       ]
     },
     {
-      "trip_id": "4_17706317",
+      "trip_id": "4_17734497",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -29225,7 +29225,7 @@
       ]
     },
     {
-      "trip_id": "4_17706318",
+      "trip_id": "4_17734498",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -29521,7 +29521,7 @@
       ]
     },
     {
-      "trip_id": "4_17706319",
+      "trip_id": "4_17734499",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -29817,7 +29817,7 @@
       ]
     },
     {
-      "trip_id": "4_17706320",
+      "trip_id": "4_17734500",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -30113,7 +30113,7 @@
       ]
     },
     {
-      "trip_id": "4_17706321",
+      "trip_id": "4_17734501",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -30409,7 +30409,7 @@
       ]
     },
     {
-      "trip_id": "4_17706322",
+      "trip_id": "4_17734502",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -30705,7 +30705,7 @@
       ]
     },
     {
-      "trip_id": "4_17706323",
+      "trip_id": "4_17734503",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -31001,7 +31001,7 @@
       ]
     },
     {
-      "trip_id": "4_17706324",
+      "trip_id": "4_17734504",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -31297,7 +31297,7 @@
       ]
     },
     {
-      "trip_id": "4_17706325",
+      "trip_id": "4_17734505",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -31593,7 +31593,7 @@
       ]
     },
     {
-      "trip_id": "4_17706326",
+      "trip_id": "4_17734506",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -31889,7 +31889,7 @@
       ]
     },
     {
-      "trip_id": "4_17706327",
+      "trip_id": "4_17734507",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -32185,7 +32185,7 @@
       ]
     },
     {
-      "trip_id": "4_17706328",
+      "trip_id": "4_17734508",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -32481,7 +32481,7 @@
       ]
     },
     {
-      "trip_id": "4_17706329",
+      "trip_id": "4_17734509",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -32777,7 +32777,7 @@
       ]
     },
     {
-      "trip_id": "4_17706330",
+      "trip_id": "4_17734510",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -32875,7 +32875,7 @@
       ]
     },
     {
-      "trip_id": "4_17706331",
+      "trip_id": "4_17734511",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -32946,7 +32946,7 @@
       ]
     },
     {
-      "trip_id": "4_17706332",
+      "trip_id": "4_17734512",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -33242,7 +33242,7 @@
       ]
     },
     {
-      "trip_id": "4_17706333",
+      "trip_id": "4_17734513",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -33538,7 +33538,7 @@
       ]
     },
     {
-      "trip_id": "4_17706334",
+      "trip_id": "4_17734514",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -33834,7 +33834,7 @@
       ]
     },
     {
-      "trip_id": "4_17706335",
+      "trip_id": "4_17734515",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -34130,7 +34130,7 @@
       ]
     },
     {
-      "trip_id": "4_17706336",
+      "trip_id": "4_17734516",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -34426,7 +34426,7 @@
       ]
     },
     {
-      "trip_id": "4_17706337",
+      "trip_id": "4_17734517",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -34722,7 +34722,7 @@
       ]
     },
     {
-      "trip_id": "4_17706338",
+      "trip_id": "4_17734518",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -35018,7 +35018,7 @@
       ]
     },
     {
-      "trip_id": "4_17706339",
+      "trip_id": "4_17734519",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -35314,7 +35314,7 @@
       ]
     },
     {
-      "trip_id": "4_17706340",
+      "trip_id": "4_17734520",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -35610,7 +35610,7 @@
       ]
     },
     {
-      "trip_id": "4_17706341",
+      "trip_id": "4_17734521",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -35906,7 +35906,7 @@
       ]
     },
     {
-      "trip_id": "4_17706342",
+      "trip_id": "4_17734522",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -36202,7 +36202,7 @@
       ]
     },
     {
-      "trip_id": "4_17706343",
+      "trip_id": "4_17734523",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -36498,7 +36498,7 @@
       ]
     },
     {
-      "trip_id": "4_17706344",
+      "trip_id": "4_17734524",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -36596,7 +36596,7 @@
       ]
     },
     {
-      "trip_id": "4_17706345",
+      "trip_id": "4_17734525",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -36703,7 +36703,7 @@
       ]
     },
     {
-      "trip_id": "4_17706346",
+      "trip_id": "4_17734526",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -36999,7 +36999,7 @@
       ]
     },
     {
-      "trip_id": "4_17706347",
+      "trip_id": "4_17734527",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -37295,7 +37295,7 @@
       ]
     },
     {
-      "trip_id": "4_17706348",
+      "trip_id": "4_17734528",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -37591,7 +37591,7 @@
       ]
     },
     {
-      "trip_id": "4_17706349",
+      "trip_id": "4_17734529",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -37887,7 +37887,7 @@
       ]
     },
     {
-      "trip_id": "4_17706350",
+      "trip_id": "4_17734530",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -38183,7 +38183,7 @@
       ]
     },
     {
-      "trip_id": "4_17706351",
+      "trip_id": "4_17734531",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -38479,7 +38479,7 @@
       ]
     },
     {
-      "trip_id": "4_17706352",
+      "trip_id": "4_17734532",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -38775,7 +38775,7 @@
       ]
     },
     {
-      "trip_id": "4_17706353",
+      "trip_id": "4_17734533",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -39071,7 +39071,7 @@
       ]
     },
     {
-      "trip_id": "4_17706354",
+      "trip_id": "4_17734534",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -39367,7 +39367,7 @@
       ]
     },
     {
-      "trip_id": "4_17706355",
+      "trip_id": "4_17734535",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -39663,7 +39663,7 @@
       ]
     },
     {
-      "trip_id": "4_17706356",
+      "trip_id": "4_17734536",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -39959,7 +39959,7 @@
       ]
     },
     {
-      "trip_id": "4_17706357",
+      "trip_id": "4_17734537",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -40255,7 +40255,7 @@
       ]
     },
     {
-      "trip_id": "4_17706358",
+      "trip_id": "4_17734538",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -40551,7 +40551,7 @@
       ]
     },
     {
-      "trip_id": "4_17706359",
+      "trip_id": "4_17734539",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -40847,7 +40847,7 @@
       ]
     },
     {
-      "trip_id": "4_17706360",
+      "trip_id": "4_17734540",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -40945,7 +40945,7 @@
       ]
     },
     {
-      "trip_id": "4_17706361",
+      "trip_id": "4_17734541",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -41052,7 +41052,7 @@
       ]
     },
     {
-      "trip_id": "4_17706362",
+      "trip_id": "4_17734542",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -41348,7 +41348,7 @@
       ]
     },
     {
-      "trip_id": "4_17706363",
+      "trip_id": "4_17734543",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -41644,7 +41644,7 @@
       ]
     },
     {
-      "trip_id": "4_17706364",
+      "trip_id": "4_17734544",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -41940,7 +41940,7 @@
       ]
     },
     {
-      "trip_id": "4_17706365",
+      "trip_id": "4_17734545",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -42236,7 +42236,7 @@
       ]
     },
     {
-      "trip_id": "4_17706366",
+      "trip_id": "4_17734546",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -42532,7 +42532,7 @@
       ]
     },
     {
-      "trip_id": "4_17706367",
+      "trip_id": "4_17734547",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -42828,7 +42828,7 @@
       ]
     },
     {
-      "trip_id": "4_17706368",
+      "trip_id": "4_17734548",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -43124,7 +43124,7 @@
       ]
     },
     {
-      "trip_id": "4_17706369",
+      "trip_id": "4_17734549",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -43420,7 +43420,7 @@
       ]
     },
     {
-      "trip_id": "4_17706370",
+      "trip_id": "4_17734550",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -43716,7 +43716,7 @@
       ]
     },
     {
-      "trip_id": "4_17706371",
+      "trip_id": "4_17734551",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -44012,7 +44012,7 @@
       ]
     },
     {
-      "trip_id": "4_17706372",
+      "trip_id": "4_17734552",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -44308,7 +44308,7 @@
       ]
     },
     {
-      "trip_id": "4_17706373",
+      "trip_id": "4_17734553",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -44604,7 +44604,7 @@
       ]
     },
     {
-      "trip_id": "4_17706374",
+      "trip_id": "4_17734554",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -44900,7 +44900,7 @@
       ]
     },
     {
-      "trip_id": "4_17706375",
+      "trip_id": "4_17734555",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -45196,7 +45196,7 @@
       ]
     },
     {
-      "trip_id": "4_17706376",
+      "trip_id": "4_17734556",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -45492,7 +45492,7 @@
       ]
     },
     {
-      "trip_id": "4_17706377",
+      "trip_id": "4_17734557",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -45788,7 +45788,7 @@
       ]
     },
     {
-      "trip_id": "4_17706378",
+      "trip_id": "4_17734558",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -45886,7 +45886,7 @@
       ]
     },
     {
-      "trip_id": "4_17707311",
+      "trip_id": "4_17735491",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "4",
@@ -45957,7 +45957,7 @@
       ]
     },
     {
-      "trip_id": "4_17707312",
+      "trip_id": "4_17735492",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "4",
@@ -46253,7 +46253,7 @@
       ]
     },
     {
-      "trip_id": "6_17711868",
+      "trip_id": "6_17740050",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -46495,7 +46495,7 @@
       ]
     },
     {
-      "trip_id": "6_17711869",
+      "trip_id": "6_17740051",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -46791,7 +46791,7 @@
       ]
     },
     {
-      "trip_id": "6_17711870",
+      "trip_id": "6_17740052",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -47087,7 +47087,7 @@
       ]
     },
     {
-      "trip_id": "6_17711871",
+      "trip_id": "6_17740053",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -47383,7 +47383,7 @@
       ]
     },
     {
-      "trip_id": "6_17711872",
+      "trip_id": "6_17740054",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -47679,7 +47679,7 @@
       ]
     },
     {
-      "trip_id": "6_17711873",
+      "trip_id": "6_17740055",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -47975,7 +47975,7 @@
       ]
     },
     {
-      "trip_id": "6_17711874",
+      "trip_id": "6_17740056",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -48271,7 +48271,7 @@
       ]
     },
     {
-      "trip_id": "6_17711875",
+      "trip_id": "6_17740057",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -48567,7 +48567,7 @@
       ]
     },
     {
-      "trip_id": "6_17711876",
+      "trip_id": "6_17740058",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -48863,7 +48863,7 @@
       ]
     },
     {
-      "trip_id": "6_17711877",
+      "trip_id": "6_17740059",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -49159,7 +49159,7 @@
       ]
     },
     {
-      "trip_id": "6_17711878",
+      "trip_id": "6_17740060",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -49455,7 +49455,7 @@
       ]
     },
     {
-      "trip_id": "6_17711879",
+      "trip_id": "6_17740061",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -49697,7 +49697,7 @@
       ]
     },
     {
-      "trip_id": "6_17711880",
+      "trip_id": "6_17740062",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -49939,7 +49939,7 @@
       ]
     },
     {
-      "trip_id": "6_17711881",
+      "trip_id": "6_17740063",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -50235,7 +50235,7 @@
       ]
     },
     {
-      "trip_id": "6_17711882",
+      "trip_id": "6_17740064",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -50531,7 +50531,7 @@
       ]
     },
     {
-      "trip_id": "6_17711883",
+      "trip_id": "6_17740065",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -50827,7 +50827,7 @@
       ]
     },
     {
-      "trip_id": "6_17711884",
+      "trip_id": "6_17740066",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -51123,7 +51123,7 @@
       ]
     },
     {
-      "trip_id": "6_17711885",
+      "trip_id": "6_17740067",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -51419,7 +51419,7 @@
       ]
     },
     {
-      "trip_id": "6_17711886",
+      "trip_id": "6_17740068",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -51715,7 +51715,7 @@
       ]
     },
     {
-      "trip_id": "6_17711887",
+      "trip_id": "6_17740069",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -52011,7 +52011,7 @@
       ]
     },
     {
-      "trip_id": "6_17711888",
+      "trip_id": "6_17740070",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -52307,7 +52307,7 @@
       ]
     },
     {
-      "trip_id": "6_17711889",
+      "trip_id": "6_17740071",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -52603,7 +52603,7 @@
       ]
     },
     {
-      "trip_id": "6_17711890",
+      "trip_id": "6_17740072",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -52899,7 +52899,7 @@
       ]
     },
     {
-      "trip_id": "6_17711891",
+      "trip_id": "6_17740073",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -53195,7 +53195,7 @@
       ]
     },
     {
-      "trip_id": "6_17711892",
+      "trip_id": "6_17740074",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -53491,7 +53491,7 @@
       ]
     },
     {
-      "trip_id": "6_17711893",
+      "trip_id": "6_17740075",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -53787,7 +53787,7 @@
       ]
     },
     {
-      "trip_id": "6_17711894",
+      "trip_id": "6_17740076",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -54083,7 +54083,7 @@
       ]
     },
     {
-      "trip_id": "6_17711895",
+      "trip_id": "6_17740077",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -54379,7 +54379,7 @@
       ]
     },
     {
-      "trip_id": "6_17711896",
+      "trip_id": "6_17740078",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -54675,7 +54675,7 @@
       ]
     },
     {
-      "trip_id": "6_17711897",
+      "trip_id": "6_17740079",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -54971,7 +54971,7 @@
       ]
     },
     {
-      "trip_id": "6_17711898",
+      "trip_id": "6_17740080",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -55069,7 +55069,7 @@
       ]
     },
     {
-      "trip_id": "6_17711899",
+      "trip_id": "6_17740081",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -55140,7 +55140,7 @@
       ]
     },
     {
-      "trip_id": "6_17711900",
+      "trip_id": "6_17740082",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -55436,7 +55436,7 @@
       ]
     },
     {
-      "trip_id": "6_17711901",
+      "trip_id": "6_17740083",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -55732,7 +55732,7 @@
       ]
     },
     {
-      "trip_id": "6_17711902",
+      "trip_id": "6_17740084",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -56028,7 +56028,7 @@
       ]
     },
     {
-      "trip_id": "6_17711903",
+      "trip_id": "6_17740085",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -56324,7 +56324,7 @@
       ]
     },
     {
-      "trip_id": "6_17711904",
+      "trip_id": "6_17740086",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -56620,7 +56620,7 @@
       ]
     },
     {
-      "trip_id": "6_17711905",
+      "trip_id": "6_17740087",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -56916,7 +56916,7 @@
       ]
     },
     {
-      "trip_id": "6_17711906",
+      "trip_id": "6_17740088",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -57212,7 +57212,7 @@
       ]
     },
     {
-      "trip_id": "6_17711907",
+      "trip_id": "6_17740089",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -57508,7 +57508,7 @@
       ]
     },
     {
-      "trip_id": "6_17711908",
+      "trip_id": "6_17740090",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -57804,7 +57804,7 @@
       ]
     },
     {
-      "trip_id": "6_17711909",
+      "trip_id": "6_17740091",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -58100,7 +58100,7 @@
       ]
     },
     {
-      "trip_id": "6_17711910",
+      "trip_id": "6_17740092",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -58396,7 +58396,7 @@
       ]
     },
     {
-      "trip_id": "6_17711911",
+      "trip_id": "6_17740093",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -58638,7 +58638,7 @@
       ]
     },
     {
-      "trip_id": "6_17711912",
+      "trip_id": "6_17740094",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -58709,7 +58709,7 @@
       ]
     },
     {
-      "trip_id": "6_17711913",
+      "trip_id": "6_17740095",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -59005,7 +59005,7 @@
       ]
     },
     {
-      "trip_id": "6_17711914",
+      "trip_id": "6_17740096",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -59301,7 +59301,7 @@
       ]
     },
     {
-      "trip_id": "6_17711915",
+      "trip_id": "6_17740097",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -59597,7 +59597,7 @@
       ]
     },
     {
-      "trip_id": "6_17711916",
+      "trip_id": "6_17740098",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -59893,7 +59893,7 @@
       ]
     },
     {
-      "trip_id": "6_17711917",
+      "trip_id": "6_17740099",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -60189,7 +60189,7 @@
       ]
     },
     {
-      "trip_id": "6_17711918",
+      "trip_id": "6_17740100",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -60485,7 +60485,7 @@
       ]
     },
     {
-      "trip_id": "6_17711919",
+      "trip_id": "6_17740101",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -60781,7 +60781,7 @@
       ]
     },
     {
-      "trip_id": "6_17711920",
+      "trip_id": "6_17740102",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -61077,7 +61077,7 @@
       ]
     },
     {
-      "trip_id": "6_17711921",
+      "trip_id": "6_17740103",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -61373,7 +61373,7 @@
       ]
     },
     {
-      "trip_id": "6_17711922",
+      "trip_id": "6_17740104",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -61669,7 +61669,7 @@
       ]
     },
     {
-      "trip_id": "6_17711923",
+      "trip_id": "6_17740105",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -61965,7 +61965,7 @@
       ]
     },
     {
-      "trip_id": "6_17711924",
+      "trip_id": "6_17740106",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -62261,7 +62261,7 @@
       ]
     },
     {
-      "trip_id": "6_17711925",
+      "trip_id": "6_17740107",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -62557,7 +62557,7 @@
       ]
     },
     {
-      "trip_id": "6_17711926",
+      "trip_id": "6_17740108",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -62853,7 +62853,7 @@
       ]
     },
     {
-      "trip_id": "6_17711927",
+      "trip_id": "6_17740109",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -63149,7 +63149,7 @@
       ]
     },
     {
-      "trip_id": "6_17711928",
+      "trip_id": "6_17740110",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -63445,7 +63445,7 @@
       ]
     },
     {
-      "trip_id": "6_17711929",
+      "trip_id": "6_17740111",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -63543,7 +63543,7 @@
       ]
     },
     {
-      "trip_id": "6_17711930",
+      "trip_id": "6_17740112",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -63614,7 +63614,7 @@
       ]
     },
     {
-      "trip_id": "6_17711931",
+      "trip_id": "6_17740113",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -63910,7 +63910,7 @@
       ]
     },
     {
-      "trip_id": "6_17711932",
+      "trip_id": "6_17740114",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -64206,7 +64206,7 @@
       ]
     },
     {
-      "trip_id": "6_17711933",
+      "trip_id": "6_17740115",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -64502,7 +64502,7 @@
       ]
     },
     {
-      "trip_id": "6_17711934",
+      "trip_id": "6_17740116",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -64798,7 +64798,7 @@
       ]
     },
     {
-      "trip_id": "6_17711935",
+      "trip_id": "6_17740117",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -65094,7 +65094,7 @@
       ]
     },
     {
-      "trip_id": "6_17711936",
+      "trip_id": "6_17740118",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -65390,7 +65390,7 @@
       ]
     },
     {
-      "trip_id": "6_17711937",
+      "trip_id": "6_17740119",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -65686,7 +65686,7 @@
       ]
     },
     {
-      "trip_id": "6_17711938",
+      "trip_id": "6_17740120",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -65982,7 +65982,7 @@
       ]
     },
     {
-      "trip_id": "6_17711939",
+      "trip_id": "6_17740121",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -66278,7 +66278,7 @@
       ]
     },
     {
-      "trip_id": "6_17711940",
+      "trip_id": "6_17740122",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -66574,7 +66574,7 @@
       ]
     },
     {
-      "trip_id": "6_17711941",
+      "trip_id": "6_17740123",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -66870,7 +66870,7 @@
       ]
     },
     {
-      "trip_id": "6_17711942",
+      "trip_id": "6_17740124",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -67166,7 +67166,7 @@
       ]
     },
     {
-      "trip_id": "6_17711943",
+      "trip_id": "6_17740125",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -67264,7 +67264,7 @@
       ]
     },
     {
-      "trip_id": "6_17711944",
+      "trip_id": "6_17740126",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -67335,7 +67335,7 @@
       ]
     },
     {
-      "trip_id": "6_17711945",
+      "trip_id": "6_17740127",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -67631,7 +67631,7 @@
       ]
     },
     {
-      "trip_id": "6_17711946",
+      "trip_id": "6_17740128",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -67927,7 +67927,7 @@
       ]
     },
     {
-      "trip_id": "6_17711947",
+      "trip_id": "6_17740129",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -68223,7 +68223,7 @@
       ]
     },
     {
-      "trip_id": "6_17711948",
+      "trip_id": "6_17740130",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -68519,7 +68519,7 @@
       ]
     },
     {
-      "trip_id": "6_17711949",
+      "trip_id": "6_17740131",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -68815,7 +68815,7 @@
       ]
     },
     {
-      "trip_id": "6_17711950",
+      "trip_id": "6_17740132",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -69111,7 +69111,7 @@
       ]
     },
     {
-      "trip_id": "6_17711951",
+      "trip_id": "6_17740133",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -69407,7 +69407,7 @@
       ]
     },
     {
-      "trip_id": "6_17711952",
+      "trip_id": "6_17740134",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -69703,7 +69703,7 @@
       ]
     },
     {
-      "trip_id": "6_17711953",
+      "trip_id": "6_17740135",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -69999,7 +69999,7 @@
       ]
     },
     {
-      "trip_id": "6_17711954",
+      "trip_id": "6_17740136",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -70295,7 +70295,7 @@
       ]
     },
     {
-      "trip_id": "6_17711955",
+      "trip_id": "6_17740137",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -70591,7 +70591,7 @@
       ]
     },
     {
-      "trip_id": "6_17711956",
+      "trip_id": "6_17740138",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -70887,7 +70887,7 @@
       ]
     },
     {
-      "trip_id": "6_17711957",
+      "trip_id": "6_17740139",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -70985,7 +70985,7 @@
       ]
     },
     {
-      "trip_id": "6_17711958",
+      "trip_id": "6_17740140",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -71056,7 +71056,7 @@
       ]
     },
     {
-      "trip_id": "6_17711959",
+      "trip_id": "6_17740141",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -71352,7 +71352,7 @@
       ]
     },
     {
-      "trip_id": "6_17711960",
+      "trip_id": "6_17740142",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -71648,7 +71648,7 @@
       ]
     },
     {
-      "trip_id": "6_17711961",
+      "trip_id": "6_17740143",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -71944,7 +71944,7 @@
       ]
     },
     {
-      "trip_id": "6_17711962",
+      "trip_id": "6_17740144",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -72240,7 +72240,7 @@
       ]
     },
     {
-      "trip_id": "6_17711963",
+      "trip_id": "6_17740145",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -72536,7 +72536,7 @@
       ]
     },
     {
-      "trip_id": "6_17711964",
+      "trip_id": "6_17740146",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -72832,7 +72832,7 @@
       ]
     },
     {
-      "trip_id": "6_17711965",
+      "trip_id": "6_17740147",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -73128,7 +73128,7 @@
       ]
     },
     {
-      "trip_id": "6_17711966",
+      "trip_id": "6_17740148",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -73424,7 +73424,7 @@
       ]
     },
     {
-      "trip_id": "6_17711967",
+      "trip_id": "6_17740149",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -73720,7 +73720,7 @@
       ]
     },
     {
-      "trip_id": "6_17711968",
+      "trip_id": "6_17740150",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -74016,7 +74016,7 @@
       ]
     },
     {
-      "trip_id": "6_17711969",
+      "trip_id": "6_17740151",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -74312,7 +74312,7 @@
       ]
     },
     {
-      "trip_id": "6_17711970",
+      "trip_id": "6_17740152",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -74608,7 +74608,7 @@
       ]
     },
     {
-      "trip_id": "6_17711971",
+      "trip_id": "6_17740153",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -74706,7 +74706,7 @@
       ]
     },
     {
-      "trip_id": "6_17711972",
+      "trip_id": "6_17740154",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -74777,7 +74777,7 @@
       ]
     },
     {
-      "trip_id": "6_17711973",
+      "trip_id": "6_17740155",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -75073,7 +75073,7 @@
       ]
     },
     {
-      "trip_id": "6_17711974",
+      "trip_id": "6_17740156",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -75369,7 +75369,7 @@
       ]
     },
     {
-      "trip_id": "6_17711975",
+      "trip_id": "6_17740157",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -75665,7 +75665,7 @@
       ]
     },
     {
-      "trip_id": "6_17711976",
+      "trip_id": "6_17740158",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -75961,7 +75961,7 @@
       ]
     },
     {
-      "trip_id": "6_17711977",
+      "trip_id": "6_17740159",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -76257,7 +76257,7 @@
       ]
     },
     {
-      "trip_id": "6_17711978",
+      "trip_id": "6_17740160",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -76553,7 +76553,7 @@
       ]
     },
     {
-      "trip_id": "6_17711979",
+      "trip_id": "6_17740161",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -76849,7 +76849,7 @@
       ]
     },
     {
-      "trip_id": "6_17711980",
+      "trip_id": "6_17740162",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -77145,7 +77145,7 @@
       ]
     },
     {
-      "trip_id": "6_17711981",
+      "trip_id": "6_17740163",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -77441,7 +77441,7 @@
       ]
     },
     {
-      "trip_id": "6_17711982",
+      "trip_id": "6_17740164",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -77737,7 +77737,7 @@
       ]
     },
     {
-      "trip_id": "6_17711983",
+      "trip_id": "6_17740165",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -78033,7 +78033,7 @@
       ]
     },
     {
-      "trip_id": "6_17711984",
+      "trip_id": "6_17740166",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -78329,7 +78329,7 @@
       ]
     },
     {
-      "trip_id": "6_17711985",
+      "trip_id": "6_17740167",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -78625,7 +78625,7 @@
       ]
     },
     {
-      "trip_id": "6_17711986",
+      "trip_id": "6_17740168",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -78921,7 +78921,7 @@
       ]
     },
     {
-      "trip_id": "6_17711987",
+      "trip_id": "6_17740169",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -79019,7 +79019,7 @@
       ]
     },
     {
-      "trip_id": "6_17711988",
+      "trip_id": "6_17740170",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -79126,7 +79126,7 @@
       ]
     },
     {
-      "trip_id": "6_17711989",
+      "trip_id": "6_17740171",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -79422,7 +79422,7 @@
       ]
     },
     {
-      "trip_id": "6_17711990",
+      "trip_id": "6_17740172",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -79718,7 +79718,7 @@
       ]
     },
     {
-      "trip_id": "6_17711991",
+      "trip_id": "6_17740173",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -80014,7 +80014,7 @@
       ]
     },
     {
-      "trip_id": "6_17711992",
+      "trip_id": "6_17740174",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -80310,7 +80310,7 @@
       ]
     },
     {
-      "trip_id": "6_17711993",
+      "trip_id": "6_17740175",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -80606,7 +80606,7 @@
       ]
     },
     {
-      "trip_id": "6_17711994",
+      "trip_id": "6_17740176",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -80902,7 +80902,7 @@
       ]
     },
     {
-      "trip_id": "6_17711995",
+      "trip_id": "6_17740177",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -81198,7 +81198,7 @@
       ]
     },
     {
-      "trip_id": "6_17711996",
+      "trip_id": "6_17740178",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -81494,7 +81494,7 @@
       ]
     },
     {
-      "trip_id": "6_17711997",
+      "trip_id": "6_17740179",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -81790,7 +81790,7 @@
       ]
     },
     {
-      "trip_id": "6_17711998",
+      "trip_id": "6_17740180",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -82086,7 +82086,7 @@
       ]
     },
     {
-      "trip_id": "6_17711999",
+      "trip_id": "6_17740181",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -82382,7 +82382,7 @@
       ]
     },
     {
-      "trip_id": "6_17712000",
+      "trip_id": "6_17740182",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -82678,7 +82678,7 @@
       ]
     },
     {
-      "trip_id": "6_17712001",
+      "trip_id": "6_17740183",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -82776,7 +82776,7 @@
       ]
     },
     {
-      "trip_id": "6_17712002",
+      "trip_id": "6_17740184",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -82883,7 +82883,7 @@
       ]
     },
     {
-      "trip_id": "6_17712003",
+      "trip_id": "6_17740185",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -83179,7 +83179,7 @@
       ]
     },
     {
-      "trip_id": "6_17712004",
+      "trip_id": "6_17740186",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -83475,7 +83475,7 @@
       ]
     },
     {
-      "trip_id": "6_17712005",
+      "trip_id": "6_17740187",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -83771,7 +83771,7 @@
       ]
     },
     {
-      "trip_id": "6_17712006",
+      "trip_id": "6_17740188",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -84067,7 +84067,7 @@
       ]
     },
     {
-      "trip_id": "6_17712007",
+      "trip_id": "6_17740189",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -84363,7 +84363,7 @@
       ]
     },
     {
-      "trip_id": "6_17712008",
+      "trip_id": "6_17740190",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -84659,7 +84659,7 @@
       ]
     },
     {
-      "trip_id": "6_17712009",
+      "trip_id": "6_17740191",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -84955,7 +84955,7 @@
       ]
     },
     {
-      "trip_id": "6_17712010",
+      "trip_id": "6_17740192",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -85251,7 +85251,7 @@
       ]
     },
     {
-      "trip_id": "6_17712011",
+      "trip_id": "6_17740193",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -85547,7 +85547,7 @@
       ]
     },
     {
-      "trip_id": "6_17712012",
+      "trip_id": "6_17740194",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -85843,7 +85843,7 @@
       ]
     },
     {
-      "trip_id": "6_17712013",
+      "trip_id": "6_17740195",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -86139,7 +86139,7 @@
       ]
     },
     {
-      "trip_id": "6_17712014",
+      "trip_id": "6_17740196",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -86435,7 +86435,7 @@
       ]
     },
     {
-      "trip_id": "6_17712015",
+      "trip_id": "6_17740197",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -86731,7 +86731,7 @@
       ]
     },
     {
-      "trip_id": "6_17712016",
+      "trip_id": "6_17740198",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -87027,7 +87027,7 @@
       ]
     },
     {
-      "trip_id": "6_17712017",
+      "trip_id": "6_17740199",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -87323,7 +87323,7 @@
       ]
     },
     {
-      "trip_id": "6_17712018",
+      "trip_id": "6_17740200",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -87619,7 +87619,7 @@
       ]
     },
     {
-      "trip_id": "6_17712019",
+      "trip_id": "6_17740201",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -87717,7 +87717,7 @@
       ]
     },
     {
-      "trip_id": "6_17713510",
+      "trip_id": "6_17741692",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "6",
@@ -87788,7 +87788,7 @@
       ]
     },
     {
-      "trip_id": "6_17713511",
+      "trip_id": "6_17741693",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "6",
@@ -88084,7 +88084,7 @@
       ]
     },
     {
-      "trip_id": "8_17718694",
+      "trip_id": "8_17746879",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -88326,7 +88326,7 @@
       ]
     },
     {
-      "trip_id": "8_17718695",
+      "trip_id": "8_17746880",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -88622,7 +88622,7 @@
       ]
     },
     {
-      "trip_id": "8_17718696",
+      "trip_id": "8_17746881",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -88918,7 +88918,7 @@
       ]
     },
     {
-      "trip_id": "8_17718697",
+      "trip_id": "8_17746882",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -89214,7 +89214,7 @@
       ]
     },
     {
-      "trip_id": "8_17718698",
+      "trip_id": "8_17746883",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -89510,7 +89510,7 @@
       ]
     },
     {
-      "trip_id": "8_17718699",
+      "trip_id": "8_17746884",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -89806,7 +89806,7 @@
       ]
     },
     {
-      "trip_id": "8_17718700",
+      "trip_id": "8_17746885",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -90102,7 +90102,7 @@
       ]
     },
     {
-      "trip_id": "8_17718701",
+      "trip_id": "8_17746886",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -90398,7 +90398,7 @@
       ]
     },
     {
-      "trip_id": "8_17718702",
+      "trip_id": "8_17746887",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -90694,7 +90694,7 @@
       ]
     },
     {
-      "trip_id": "8_17718703",
+      "trip_id": "8_17746888",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -90990,7 +90990,7 @@
       ]
     },
     {
-      "trip_id": "8_17718704",
+      "trip_id": "8_17746889",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -91286,7 +91286,7 @@
       ]
     },
     {
-      "trip_id": "8_17718705",
+      "trip_id": "8_17746890",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -91528,7 +91528,7 @@
       ]
     },
     {
-      "trip_id": "8_17718706",
+      "trip_id": "8_17746891",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -91770,7 +91770,7 @@
       ]
     },
     {
-      "trip_id": "8_17718707",
+      "trip_id": "8_17746892",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -92066,7 +92066,7 @@
       ]
     },
     {
-      "trip_id": "8_17718708",
+      "trip_id": "8_17746893",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -92362,7 +92362,7 @@
       ]
     },
     {
-      "trip_id": "8_17718709",
+      "trip_id": "8_17746894",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -92658,7 +92658,7 @@
       ]
     },
     {
-      "trip_id": "8_17718710",
+      "trip_id": "8_17746895",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -92954,7 +92954,7 @@
       ]
     },
     {
-      "trip_id": "8_17718711",
+      "trip_id": "8_17746896",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -93250,7 +93250,7 @@
       ]
     },
     {
-      "trip_id": "8_17718712",
+      "trip_id": "8_17746897",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -93546,7 +93546,7 @@
       ]
     },
     {
-      "trip_id": "8_17718713",
+      "trip_id": "8_17746898",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -93842,7 +93842,7 @@
       ]
     },
     {
-      "trip_id": "8_17718714",
+      "trip_id": "8_17746899",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -94138,7 +94138,7 @@
       ]
     },
     {
-      "trip_id": "8_17718715",
+      "trip_id": "8_17746900",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -94434,7 +94434,7 @@
       ]
     },
     {
-      "trip_id": "8_17718716",
+      "trip_id": "8_17746901",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -94730,7 +94730,7 @@
       ]
     },
     {
-      "trip_id": "8_17718717",
+      "trip_id": "8_17746902",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -95026,7 +95026,7 @@
       ]
     },
     {
-      "trip_id": "8_17718718",
+      "trip_id": "8_17746903",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -95322,7 +95322,7 @@
       ]
     },
     {
-      "trip_id": "8_17718719",
+      "trip_id": "8_17746904",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -95618,7 +95618,7 @@
       ]
     },
     {
-      "trip_id": "8_17718720",
+      "trip_id": "8_17746905",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -95914,7 +95914,7 @@
       ]
     },
     {
-      "trip_id": "8_17718721",
+      "trip_id": "8_17746906",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -96210,7 +96210,7 @@
       ]
     },
     {
-      "trip_id": "8_17718722",
+      "trip_id": "8_17746907",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -96506,7 +96506,7 @@
       ]
     },
     {
-      "trip_id": "8_17718723",
+      "trip_id": "8_17746908",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -96802,7 +96802,7 @@
       ]
     },
     {
-      "trip_id": "8_17718724",
+      "trip_id": "8_17746909",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -96900,7 +96900,7 @@
       ]
     },
     {
-      "trip_id": "8_17718725",
+      "trip_id": "8_17746910",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -96971,7 +96971,7 @@
       ]
     },
     {
-      "trip_id": "8_17718726",
+      "trip_id": "8_17746911",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -97267,7 +97267,7 @@
       ]
     },
     {
-      "trip_id": "8_17718727",
+      "trip_id": "8_17746912",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -97563,7 +97563,7 @@
       ]
     },
     {
-      "trip_id": "8_17718728",
+      "trip_id": "8_17746913",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -97859,7 +97859,7 @@
       ]
     },
     {
-      "trip_id": "8_17718729",
+      "trip_id": "8_17746914",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -98155,7 +98155,7 @@
       ]
     },
     {
-      "trip_id": "8_17718730",
+      "trip_id": "8_17746915",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -98451,7 +98451,7 @@
       ]
     },
     {
-      "trip_id": "8_17718731",
+      "trip_id": "8_17746916",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -98747,7 +98747,7 @@
       ]
     },
     {
-      "trip_id": "8_17718732",
+      "trip_id": "8_17746917",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -99043,7 +99043,7 @@
       ]
     },
     {
-      "trip_id": "8_17718733",
+      "trip_id": "8_17746918",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -99339,7 +99339,7 @@
       ]
     },
     {
-      "trip_id": "8_17718734",
+      "trip_id": "8_17746919",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -99635,7 +99635,7 @@
       ]
     },
     {
-      "trip_id": "8_17718735",
+      "trip_id": "8_17746920",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -99931,7 +99931,7 @@
       ]
     },
     {
-      "trip_id": "8_17718736",
+      "trip_id": "8_17746921",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -100227,7 +100227,7 @@
       ]
     },
     {
-      "trip_id": "8_17718737",
+      "trip_id": "8_17746922",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -100469,7 +100469,7 @@
       ]
     },
     {
-      "trip_id": "8_17718738",
+      "trip_id": "8_17746923",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -100540,7 +100540,7 @@
       ]
     },
     {
-      "trip_id": "8_17718739",
+      "trip_id": "8_17746924",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -100836,7 +100836,7 @@
       ]
     },
     {
-      "trip_id": "8_17718740",
+      "trip_id": "8_17746925",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -101132,7 +101132,7 @@
       ]
     },
     {
-      "trip_id": "8_17718741",
+      "trip_id": "8_17746926",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -101428,7 +101428,7 @@
       ]
     },
     {
-      "trip_id": "8_17718742",
+      "trip_id": "8_17746927",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -101724,7 +101724,7 @@
       ]
     },
     {
-      "trip_id": "8_17718743",
+      "trip_id": "8_17746928",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -102020,7 +102020,7 @@
       ]
     },
     {
-      "trip_id": "8_17718744",
+      "trip_id": "8_17746929",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -102316,7 +102316,7 @@
       ]
     },
     {
-      "trip_id": "8_17718745",
+      "trip_id": "8_17746930",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -102612,7 +102612,7 @@
       ]
     },
     {
-      "trip_id": "8_17718746",
+      "trip_id": "8_17746931",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -102908,7 +102908,7 @@
       ]
     },
     {
-      "trip_id": "8_17718747",
+      "trip_id": "8_17746932",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -103204,7 +103204,7 @@
       ]
     },
     {
-      "trip_id": "8_17718748",
+      "trip_id": "8_17746933",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -103500,7 +103500,7 @@
       ]
     },
     {
-      "trip_id": "8_17718749",
+      "trip_id": "8_17746934",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -103796,7 +103796,7 @@
       ]
     },
     {
-      "trip_id": "8_17718750",
+      "trip_id": "8_17746935",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -104092,7 +104092,7 @@
       ]
     },
     {
-      "trip_id": "8_17718751",
+      "trip_id": "8_17746936",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -104388,7 +104388,7 @@
       ]
     },
     {
-      "trip_id": "8_17718752",
+      "trip_id": "8_17746937",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -104684,7 +104684,7 @@
       ]
     },
     {
-      "trip_id": "8_17718753",
+      "trip_id": "8_17746938",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -104980,7 +104980,7 @@
       ]
     },
     {
-      "trip_id": "8_17718754",
+      "trip_id": "8_17746939",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -105276,7 +105276,7 @@
       ]
     },
     {
-      "trip_id": "8_17718755",
+      "trip_id": "8_17746940",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -105374,7 +105374,7 @@
       ]
     },
     {
-      "trip_id": "8_17718756",
+      "trip_id": "8_17746941",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -105445,7 +105445,7 @@
       ]
     },
     {
-      "trip_id": "8_17718757",
+      "trip_id": "8_17746942",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -105741,7 +105741,7 @@
       ]
     },
     {
-      "trip_id": "8_17718758",
+      "trip_id": "8_17746943",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -106037,7 +106037,7 @@
       ]
     },
     {
-      "trip_id": "8_17718759",
+      "trip_id": "8_17746944",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -106333,7 +106333,7 @@
       ]
     },
     {
-      "trip_id": "8_17718760",
+      "trip_id": "8_17746945",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -106629,7 +106629,7 @@
       ]
     },
     {
-      "trip_id": "8_17718761",
+      "trip_id": "8_17746946",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -106925,7 +106925,7 @@
       ]
     },
     {
-      "trip_id": "8_17718762",
+      "trip_id": "8_17746947",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -107221,7 +107221,7 @@
       ]
     },
     {
-      "trip_id": "8_17718763",
+      "trip_id": "8_17746948",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -107517,7 +107517,7 @@
       ]
     },
     {
-      "trip_id": "8_17718764",
+      "trip_id": "8_17746949",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -107813,7 +107813,7 @@
       ]
     },
     {
-      "trip_id": "8_17718765",
+      "trip_id": "8_17746950",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -108109,7 +108109,7 @@
       ]
     },
     {
-      "trip_id": "8_17718766",
+      "trip_id": "8_17746951",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -108405,7 +108405,7 @@
       ]
     },
     {
-      "trip_id": "8_17718767",
+      "trip_id": "8_17746952",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -108701,7 +108701,7 @@
       ]
     },
     {
-      "trip_id": "8_17718768",
+      "trip_id": "8_17746953",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -108997,7 +108997,7 @@
       ]
     },
     {
-      "trip_id": "8_17718769",
+      "trip_id": "8_17746954",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -109095,7 +109095,7 @@
       ]
     },
     {
-      "trip_id": "8_17718770",
+      "trip_id": "8_17746955",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -109166,7 +109166,7 @@
       ]
     },
     {
-      "trip_id": "8_17718771",
+      "trip_id": "8_17746956",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -109462,7 +109462,7 @@
       ]
     },
     {
-      "trip_id": "8_17718772",
+      "trip_id": "8_17746957",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -109758,7 +109758,7 @@
       ]
     },
     {
-      "trip_id": "8_17718773",
+      "trip_id": "8_17746958",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -110054,7 +110054,7 @@
       ]
     },
     {
-      "trip_id": "8_17718774",
+      "trip_id": "8_17746959",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -110350,7 +110350,7 @@
       ]
     },
     {
-      "trip_id": "8_17718775",
+      "trip_id": "8_17746960",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -110646,7 +110646,7 @@
       ]
     },
     {
-      "trip_id": "8_17718776",
+      "trip_id": "8_17746961",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -110942,7 +110942,7 @@
       ]
     },
     {
-      "trip_id": "8_17718777",
+      "trip_id": "8_17746962",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -111238,7 +111238,7 @@
       ]
     },
     {
-      "trip_id": "8_17718778",
+      "trip_id": "8_17746963",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -111534,7 +111534,7 @@
       ]
     },
     {
-      "trip_id": "8_17718779",
+      "trip_id": "8_17746964",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -111830,7 +111830,7 @@
       ]
     },
     {
-      "trip_id": "8_17718780",
+      "trip_id": "8_17746965",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -112126,7 +112126,7 @@
       ]
     },
     {
-      "trip_id": "8_17718781",
+      "trip_id": "8_17746966",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -112422,7 +112422,7 @@
       ]
     },
     {
-      "trip_id": "8_17718782",
+      "trip_id": "8_17746967",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -112718,7 +112718,7 @@
       ]
     },
     {
-      "trip_id": "8_17718783",
+      "trip_id": "8_17746968",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -112816,7 +112816,7 @@
       ]
     },
     {
-      "trip_id": "8_17718784",
+      "trip_id": "8_17746969",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -112887,7 +112887,7 @@
       ]
     },
     {
-      "trip_id": "8_17718785",
+      "trip_id": "8_17746970",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -113183,7 +113183,7 @@
       ]
     },
     {
-      "trip_id": "8_17718786",
+      "trip_id": "8_17746971",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -113479,7 +113479,7 @@
       ]
     },
     {
-      "trip_id": "8_17718787",
+      "trip_id": "8_17746972",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -113775,7 +113775,7 @@
       ]
     },
     {
-      "trip_id": "8_17718788",
+      "trip_id": "8_17746973",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -114071,7 +114071,7 @@
       ]
     },
     {
-      "trip_id": "8_17718789",
+      "trip_id": "8_17746974",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -114367,7 +114367,7 @@
       ]
     },
     {
-      "trip_id": "8_17718790",
+      "trip_id": "8_17746975",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -114663,7 +114663,7 @@
       ]
     },
     {
-      "trip_id": "8_17718791",
+      "trip_id": "8_17746976",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -114959,7 +114959,7 @@
       ]
     },
     {
-      "trip_id": "8_17718792",
+      "trip_id": "8_17746977",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -115255,7 +115255,7 @@
       ]
     },
     {
-      "trip_id": "8_17718793",
+      "trip_id": "8_17746978",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -115551,7 +115551,7 @@
       ]
     },
     {
-      "trip_id": "8_17718794",
+      "trip_id": "8_17746979",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -115847,7 +115847,7 @@
       ]
     },
     {
-      "trip_id": "8_17718795",
+      "trip_id": "8_17746980",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -116143,7 +116143,7 @@
       ]
     },
     {
-      "trip_id": "8_17718796",
+      "trip_id": "8_17746981",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -116439,7 +116439,7 @@
       ]
     },
     {
-      "trip_id": "8_17718797",
+      "trip_id": "8_17746982",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -116537,7 +116537,7 @@
       ]
     },
     {
-      "trip_id": "8_17718798",
+      "trip_id": "8_17746983",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -116608,7 +116608,7 @@
       ]
     },
     {
-      "trip_id": "8_17718799",
+      "trip_id": "8_17746984",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -116904,7 +116904,7 @@
       ]
     },
     {
-      "trip_id": "8_17718800",
+      "trip_id": "8_17746985",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -117200,7 +117200,7 @@
       ]
     },
     {
-      "trip_id": "8_17718801",
+      "trip_id": "8_17746986",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -117496,7 +117496,7 @@
       ]
     },
     {
-      "trip_id": "8_17718802",
+      "trip_id": "8_17746987",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -117792,7 +117792,7 @@
       ]
     },
     {
-      "trip_id": "8_17718803",
+      "trip_id": "8_17746988",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -118088,7 +118088,7 @@
       ]
     },
     {
-      "trip_id": "8_17718804",
+      "trip_id": "8_17746989",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -118384,7 +118384,7 @@
       ]
     },
     {
-      "trip_id": "8_17718805",
+      "trip_id": "8_17746990",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -118680,7 +118680,7 @@
       ]
     },
     {
-      "trip_id": "8_17718806",
+      "trip_id": "8_17746991",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -118976,7 +118976,7 @@
       ]
     },
     {
-      "trip_id": "8_17718807",
+      "trip_id": "8_17746992",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -119272,7 +119272,7 @@
       ]
     },
     {
-      "trip_id": "8_17718808",
+      "trip_id": "8_17746993",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -119568,7 +119568,7 @@
       ]
     },
     {
-      "trip_id": "8_17718809",
+      "trip_id": "8_17746994",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -119864,7 +119864,7 @@
       ]
     },
     {
-      "trip_id": "8_17718810",
+      "trip_id": "8_17746995",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -120160,7 +120160,7 @@
       ]
     },
     {
-      "trip_id": "8_17718811",
+      "trip_id": "8_17746996",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -120456,7 +120456,7 @@
       ]
     },
     {
-      "trip_id": "8_17718812",
+      "trip_id": "8_17746997",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -120752,7 +120752,7 @@
       ]
     },
     {
-      "trip_id": "8_17718813",
+      "trip_id": "8_17746998",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -120850,7 +120850,7 @@
       ]
     },
     {
-      "trip_id": "8_17718814",
+      "trip_id": "8_17746999",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -120957,7 +120957,7 @@
       ]
     },
     {
-      "trip_id": "8_17718815",
+      "trip_id": "8_17747000",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -121253,7 +121253,7 @@
       ]
     },
     {
-      "trip_id": "8_17718816",
+      "trip_id": "8_17747001",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -121549,7 +121549,7 @@
       ]
     },
     {
-      "trip_id": "8_17718817",
+      "trip_id": "8_17747002",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -121845,7 +121845,7 @@
       ]
     },
     {
-      "trip_id": "8_17718818",
+      "trip_id": "8_17747003",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -122141,7 +122141,7 @@
       ]
     },
     {
-      "trip_id": "8_17718819",
+      "trip_id": "8_17747004",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -122437,7 +122437,7 @@
       ]
     },
     {
-      "trip_id": "8_17718820",
+      "trip_id": "8_17747005",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -122733,7 +122733,7 @@
       ]
     },
     {
-      "trip_id": "8_17718821",
+      "trip_id": "8_17747006",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -123029,7 +123029,7 @@
       ]
     },
     {
-      "trip_id": "8_17718822",
+      "trip_id": "8_17747007",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -123325,7 +123325,7 @@
       ]
     },
     {
-      "trip_id": "8_17718823",
+      "trip_id": "8_17747008",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -123621,7 +123621,7 @@
       ]
     },
     {
-      "trip_id": "8_17718824",
+      "trip_id": "8_17747009",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -123917,7 +123917,7 @@
       ]
     },
     {
-      "trip_id": "8_17718825",
+      "trip_id": "8_17747010",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -124213,7 +124213,7 @@
       ]
     },
     {
-      "trip_id": "8_17718826",
+      "trip_id": "8_17747011",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -124509,7 +124509,7 @@
       ]
     },
     {
-      "trip_id": "8_17718827",
+      "trip_id": "8_17747012",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -124607,7 +124607,7 @@
       ]
     },
     {
-      "trip_id": "8_17718828",
+      "trip_id": "8_17747013",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -124714,7 +124714,7 @@
       ]
     },
     {
-      "trip_id": "8_17718829",
+      "trip_id": "8_17747014",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -125010,7 +125010,7 @@
       ]
     },
     {
-      "trip_id": "8_17718830",
+      "trip_id": "8_17747015",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -125306,7 +125306,7 @@
       ]
     },
     {
-      "trip_id": "8_17718831",
+      "trip_id": "8_17747016",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -125602,7 +125602,7 @@
       ]
     },
     {
-      "trip_id": "8_17718832",
+      "trip_id": "8_17747017",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -125898,7 +125898,7 @@
       ]
     },
     {
-      "trip_id": "8_17718833",
+      "trip_id": "8_17747018",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -126194,7 +126194,7 @@
       ]
     },
     {
-      "trip_id": "8_17718834",
+      "trip_id": "8_17747019",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -126490,7 +126490,7 @@
       ]
     },
     {
-      "trip_id": "8_17718835",
+      "trip_id": "8_17747020",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -126786,7 +126786,7 @@
       ]
     },
     {
-      "trip_id": "8_17718836",
+      "trip_id": "8_17747021",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -127082,7 +127082,7 @@
       ]
     },
     {
-      "trip_id": "8_17718837",
+      "trip_id": "8_17747022",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -127378,7 +127378,7 @@
       ]
     },
     {
-      "trip_id": "8_17718838",
+      "trip_id": "8_17747023",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -127674,7 +127674,7 @@
       ]
     },
     {
-      "trip_id": "8_17718839",
+      "trip_id": "8_17747024",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -127970,7 +127970,7 @@
       ]
     },
     {
-      "trip_id": "8_17718840",
+      "trip_id": "8_17747025",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -128266,7 +128266,7 @@
       ]
     },
     {
-      "trip_id": "8_17718841",
+      "trip_id": "8_17747026",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -128562,7 +128562,7 @@
       ]
     },
     {
-      "trip_id": "8_17718842",
+      "trip_id": "8_17747027",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -128858,7 +128858,7 @@
       ]
     },
     {
-      "trip_id": "8_17718843",
+      "trip_id": "8_17747028",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -129154,7 +129154,7 @@
       ]
     },
     {
-      "trip_id": "8_17718844",
+      "trip_id": "8_17747029",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",
@@ -129450,7 +129450,7 @@
       ]
     },
     {
-      "trip_id": "8_17718845",
+      "trip_id": "8_17747030",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -129548,7 +129548,7 @@
       ]
     },
     {
-      "trip_id": "8_17720336",
+      "trip_id": "8_17748521",
       "direction_id": "0",
       "headsign": "KOZANÓW",
       "service_id": "8",
@@ -129619,7 +129619,7 @@
       ]
     },
     {
-      "trip_id": "8_17720337",
+      "trip_id": "8_17748522",
       "direction_id": "1",
       "headsign": "TARNOGAJ",
       "service_id": "8",

@@ -2,7 +2,7 @@
   "line": "110",
   "trips": [
     {
-      "trip_id": "3_17699993",
+      "trip_id": "3_17728169",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "trip_id": "3_17699994",
+      "trip_id": "3_17728170",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -378,7 +378,7 @@
       ]
     },
     {
-      "trip_id": "3_17699995",
+      "trip_id": "3_17728171",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -548,7 +548,7 @@
       ]
     },
     {
-      "trip_id": "3_17699996",
+      "trip_id": "3_17728172",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -745,7 +745,7 @@
       ]
     },
     {
-      "trip_id": "3_17699997",
+      "trip_id": "3_17728173",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -915,7 +915,7 @@
       ]
     },
     {
-      "trip_id": "3_17699998",
+      "trip_id": "3_17728174",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -1112,7 +1112,7 @@
       ]
     },
     {
-      "trip_id": "3_17699999",
+      "trip_id": "3_17728175",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -1282,7 +1282,7 @@
       ]
     },
     {
-      "trip_id": "3_17700000",
+      "trip_id": "3_17728176",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -1479,7 +1479,7 @@
       ]
     },
     {
-      "trip_id": "3_17700001",
+      "trip_id": "3_17728177",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -1649,7 +1649,7 @@
       ]
     },
     {
-      "trip_id": "3_17700002",
+      "trip_id": "3_17728178",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -1846,7 +1846,7 @@
       ]
     },
     {
-      "trip_id": "3_17700003",
+      "trip_id": "3_17728179",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -2016,7 +2016,7 @@
       ]
     },
     {
-      "trip_id": "3_17700004",
+      "trip_id": "3_17728180",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -2213,7 +2213,7 @@
       ]
     },
     {
-      "trip_id": "3_17700005",
+      "trip_id": "3_17728181",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -2383,7 +2383,7 @@
       ]
     },
     {
-      "trip_id": "3_17700006",
+      "trip_id": "3_17728182",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -2580,7 +2580,7 @@
       ]
     },
     {
-      "trip_id": "3_17700007",
+      "trip_id": "3_17728183",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -2750,7 +2750,7 @@
       ]
     },
     {
-      "trip_id": "3_17700008",
+      "trip_id": "3_17728184",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -2947,7 +2947,7 @@
       ]
     },
     {
-      "trip_id": "3_17700009",
+      "trip_id": "3_17728185",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -3234,7 +3234,7 @@
       ]
     },
     {
-      "trip_id": "3_17700010",
+      "trip_id": "3_17728186",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -3440,7 +3440,7 @@
       ]
     },
     {
-      "trip_id": "3_17700011",
+      "trip_id": "3_17728187",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -3610,7 +3610,7 @@
       ]
     },
     {
-      "trip_id": "3_17700012",
+      "trip_id": "3_17728188",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -3807,7 +3807,7 @@
       ]
     },
     {
-      "trip_id": "3_17700013",
+      "trip_id": "3_17728189",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -3977,7 +3977,7 @@
       ]
     },
     {
-      "trip_id": "3_17700014",
+      "trip_id": "3_17728190",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -4174,7 +4174,7 @@
       ]
     },
     {
-      "trip_id": "3_17700015",
+      "trip_id": "3_17728191",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -4344,7 +4344,7 @@
       ]
     },
     {
-      "trip_id": "3_17700016",
+      "trip_id": "3_17728192",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -4541,7 +4541,7 @@
       ]
     },
     {
-      "trip_id": "3_17700017",
+      "trip_id": "3_17728193",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -4711,7 +4711,7 @@
       ]
     },
     {
-      "trip_id": "3_17700018",
+      "trip_id": "3_17728194",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -4908,7 +4908,7 @@
       ]
     },
     {
-      "trip_id": "3_17700019",
+      "trip_id": "3_17728195",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -5078,7 +5078,7 @@
       ]
     },
     {
-      "trip_id": "3_17700020",
+      "trip_id": "3_17728196",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -5275,7 +5275,7 @@
       ]
     },
     {
-      "trip_id": "3_17700021",
+      "trip_id": "3_17728197",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -5445,7 +5445,7 @@
       ]
     },
     {
-      "trip_id": "3_17700022",
+      "trip_id": "3_17728198",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -5642,7 +5642,7 @@
       ]
     },
     {
-      "trip_id": "3_17700023",
+      "trip_id": "3_17728199",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -5812,7 +5812,7 @@
       ]
     },
     {
-      "trip_id": "3_17700024",
+      "trip_id": "3_17728200",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -6009,7 +6009,7 @@
       ]
     },
     {
-      "trip_id": "3_17700025",
+      "trip_id": "3_17728201",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -6179,7 +6179,7 @@
       ]
     },
     {
-      "trip_id": "3_17700026",
+      "trip_id": "3_17728202",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -6376,7 +6376,7 @@
       ]
     },
     {
-      "trip_id": "3_17700027",
+      "trip_id": "3_17728203",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -6546,7 +6546,7 @@
       ]
     },
     {
-      "trip_id": "3_17700028",
+      "trip_id": "3_17728204",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -6743,7 +6743,7 @@
       ]
     },
     {
-      "trip_id": "3_17700029",
+      "trip_id": "3_17728205",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -6913,7 +6913,7 @@
       ]
     },
     {
-      "trip_id": "3_17700030",
+      "trip_id": "3_17728206",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -7110,7 +7110,7 @@
       ]
     },
     {
-      "trip_id": "3_17700031",
+      "trip_id": "3_17728207",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -7280,7 +7280,7 @@
       ]
     },
     {
-      "trip_id": "3_17700032",
+      "trip_id": "3_17728208",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -7504,7 +7504,7 @@
       ]
     },
     {
-      "trip_id": "3_17700033",
+      "trip_id": "3_17728209",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -7710,7 +7710,7 @@
       ]
     },
     {
-      "trip_id": "3_17700034",
+      "trip_id": "3_17728210",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -7916,7 +7916,7 @@
       ]
     },
     {
-      "trip_id": "3_17700035",
+      "trip_id": "3_17728211",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -8086,7 +8086,7 @@
       ]
     },
     {
-      "trip_id": "3_17700036",
+      "trip_id": "3_17728212",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -8310,7 +8310,7 @@
       ]
     },
     {
-      "trip_id": "3_17700037",
+      "trip_id": "3_17728213",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -8489,7 +8489,7 @@
       ]
     },
     {
-      "trip_id": "3_17700038",
+      "trip_id": "3_17728214",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -8686,7 +8686,7 @@
       ]
     },
     {
-      "trip_id": "3_17700039",
+      "trip_id": "3_17728215",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -8856,7 +8856,7 @@
       ]
     },
     {
-      "trip_id": "3_17700040",
+      "trip_id": "3_17728216",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -9053,7 +9053,7 @@
       ]
     },
     {
-      "trip_id": "3_17700041",
+      "trip_id": "3_17728217",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -9223,7 +9223,7 @@
       ]
     },
     {
-      "trip_id": "3_17700042",
+      "trip_id": "3_17728218",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -9420,7 +9420,7 @@
       ]
     },
     {
-      "trip_id": "3_17700043",
+      "trip_id": "3_17728219",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -9590,7 +9590,7 @@
       ]
     },
     {
-      "trip_id": "3_17700044",
+      "trip_id": "3_17728220",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -9787,7 +9787,7 @@
       ]
     },
     {
-      "trip_id": "3_17700045",
+      "trip_id": "3_17728221",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -9957,7 +9957,7 @@
       ]
     },
     {
-      "trip_id": "3_17700046",
+      "trip_id": "3_17728222",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -10154,7 +10154,7 @@
       ]
     },
     {
-      "trip_id": "3_17700047",
+      "trip_id": "3_17728223",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -10324,7 +10324,7 @@
       ]
     },
     {
-      "trip_id": "3_17700048",
+      "trip_id": "3_17728224",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -10521,7 +10521,7 @@
       ]
     },
     {
-      "trip_id": "3_17700049",
+      "trip_id": "3_17728225",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -10691,7 +10691,7 @@
       ]
     },
     {
-      "trip_id": "3_17700050",
+      "trip_id": "3_17728226",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -10888,7 +10888,7 @@
       ]
     },
     {
-      "trip_id": "3_17700051",
+      "trip_id": "3_17728227",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -11058,7 +11058,7 @@
       ]
     },
     {
-      "trip_id": "3_17700052",
+      "trip_id": "3_17728228",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -11255,7 +11255,7 @@
       ]
     },
     {
-      "trip_id": "3_17700053",
+      "trip_id": "3_17728229",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -11425,7 +11425,7 @@
       ]
     },
     {
-      "trip_id": "3_17700054",
+      "trip_id": "3_17728230",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -11622,7 +11622,7 @@
       ]
     },
     {
-      "trip_id": "3_17700055",
+      "trip_id": "3_17728231",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -11792,7 +11792,7 @@
       ]
     },
     {
-      "trip_id": "3_17700056",
+      "trip_id": "3_17728232",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -11989,7 +11989,7 @@
       ]
     },
     {
-      "trip_id": "3_17700057",
+      "trip_id": "3_17728233",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -12186,7 +12186,7 @@
       ]
     },
     {
-      "trip_id": "3_17700058",
+      "trip_id": "3_17728234",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -12419,7 +12419,7 @@
       ]
     },
     {
-      "trip_id": "3_17700059",
+      "trip_id": "3_17728235",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -12598,7 +12598,7 @@
       ]
     },
     {
-      "trip_id": "3_17700060",
+      "trip_id": "3_17728236",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -12822,7 +12822,7 @@
       ]
     },
     {
-      "trip_id": "3_17700061",
+      "trip_id": "3_17728237",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -13001,7 +13001,7 @@
       ]
     },
     {
-      "trip_id": "3_17700062",
+      "trip_id": "3_17728238",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -13225,7 +13225,7 @@
       ]
     },
     {
-      "trip_id": "3_17700063",
+      "trip_id": "3_17728239",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -13404,7 +13404,7 @@
       ]
     },
     {
-      "trip_id": "3_17700064",
+      "trip_id": "3_17728240",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -13628,7 +13628,7 @@
       ]
     },
     {
-      "trip_id": "3_17700065",
+      "trip_id": "3_17728241",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -13807,7 +13807,7 @@
       ]
     },
     {
-      "trip_id": "3_17700066",
+      "trip_id": "3_17728242",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -14031,7 +14031,7 @@
       ]
     },
     {
-      "trip_id": "3_17700067",
+      "trip_id": "3_17728243",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -14210,7 +14210,7 @@
       ]
     },
     {
-      "trip_id": "3_17700068",
+      "trip_id": "3_17728244",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -14434,7 +14434,7 @@
       ]
     },
     {
-      "trip_id": "3_17700069",
+      "trip_id": "3_17728245",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -14613,7 +14613,7 @@
       ]
     },
     {
-      "trip_id": "3_17700070",
+      "trip_id": "3_17728246",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -14837,7 +14837,7 @@
       ]
     },
     {
-      "trip_id": "3_17700071",
+      "trip_id": "3_17728247",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -15016,7 +15016,7 @@
       ]
     },
     {
-      "trip_id": "3_17700072",
+      "trip_id": "3_17728248",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "3",
@@ -15240,7 +15240,7 @@
       ]
     },
     {
-      "trip_id": "3_17700073",
+      "trip_id": "3_17728249",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "3",
@@ -15419,7 +15419,7 @@
       ]
     },
     {
-      "trip_id": "3_17700074",
+      "trip_id": "3_17728250",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "3",
@@ -15616,7 +15616,7 @@
       ]
     },
     {
-      "trip_id": "3_17700075",
+      "trip_id": "3_17728251",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -15903,7 +15903,7 @@
       ]
     },
     {
-      "trip_id": "4_17704548",
+      "trip_id": "4_17732728",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -16082,7 +16082,7 @@
       ]
     },
     {
-      "trip_id": "4_17704549",
+      "trip_id": "4_17732729",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -16279,7 +16279,7 @@
       ]
     },
     {
-      "trip_id": "4_17704550",
+      "trip_id": "4_17732730",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -16449,7 +16449,7 @@
       ]
     },
     {
-      "trip_id": "4_17704551",
+      "trip_id": "4_17732731",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -16646,7 +16646,7 @@
       ]
     },
     {
-      "trip_id": "4_17704552",
+      "trip_id": "4_17732732",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -16816,7 +16816,7 @@
       ]
     },
     {
-      "trip_id": "4_17704553",
+      "trip_id": "4_17732733",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -17013,7 +17013,7 @@
       ]
     },
     {
-      "trip_id": "4_17704554",
+      "trip_id": "4_17732734",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -17183,7 +17183,7 @@
       ]
     },
     {
-      "trip_id": "4_17704555",
+      "trip_id": "4_17732735",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -17380,7 +17380,7 @@
       ]
     },
     {
-      "trip_id": "4_17704556",
+      "trip_id": "4_17732736",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -17550,7 +17550,7 @@
       ]
     },
     {
-      "trip_id": "4_17704557",
+      "trip_id": "4_17732737",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -17747,7 +17747,7 @@
       ]
     },
     {
-      "trip_id": "4_17704558",
+      "trip_id": "4_17732738",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -17917,7 +17917,7 @@
       ]
     },
     {
-      "trip_id": "4_17704559",
+      "trip_id": "4_17732739",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -18114,7 +18114,7 @@
       ]
     },
     {
-      "trip_id": "4_17704560",
+      "trip_id": "4_17732740",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -18284,7 +18284,7 @@
       ]
     },
     {
-      "trip_id": "4_17704561",
+      "trip_id": "4_17732741",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -18481,7 +18481,7 @@
       ]
     },
     {
-      "trip_id": "4_17704562",
+      "trip_id": "4_17732742",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -18651,7 +18651,7 @@
       ]
     },
     {
-      "trip_id": "4_17704563",
+      "trip_id": "4_17732743",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -18848,7 +18848,7 @@
       ]
     },
     {
-      "trip_id": "4_17704564",
+      "trip_id": "4_17732744",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -19135,7 +19135,7 @@
       ]
     },
     {
-      "trip_id": "4_17704565",
+      "trip_id": "4_17732745",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -19341,7 +19341,7 @@
       ]
     },
     {
-      "trip_id": "4_17704566",
+      "trip_id": "4_17732746",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -19511,7 +19511,7 @@
       ]
     },
     {
-      "trip_id": "4_17704567",
+      "trip_id": "4_17732747",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -19708,7 +19708,7 @@
       ]
     },
     {
-      "trip_id": "4_17704568",
+      "trip_id": "4_17732748",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -19878,7 +19878,7 @@
       ]
     },
     {
-      "trip_id": "4_17704569",
+      "trip_id": "4_17732749",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -20075,7 +20075,7 @@
       ]
     },
     {
-      "trip_id": "4_17704570",
+      "trip_id": "4_17732750",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -20245,7 +20245,7 @@
       ]
     },
     {
-      "trip_id": "4_17704571",
+      "trip_id": "4_17732751",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -20442,7 +20442,7 @@
       ]
     },
     {
-      "trip_id": "4_17704572",
+      "trip_id": "4_17732752",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -20612,7 +20612,7 @@
       ]
     },
     {
-      "trip_id": "4_17704573",
+      "trip_id": "4_17732753",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -20809,7 +20809,7 @@
       ]
     },
     {
-      "trip_id": "4_17704574",
+      "trip_id": "4_17732754",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -20979,7 +20979,7 @@
       ]
     },
     {
-      "trip_id": "4_17704575",
+      "trip_id": "4_17732755",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -21176,7 +21176,7 @@
       ]
     },
     {
-      "trip_id": "4_17704576",
+      "trip_id": "4_17732756",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -21346,7 +21346,7 @@
       ]
     },
     {
-      "trip_id": "4_17704577",
+      "trip_id": "4_17732757",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -21543,7 +21543,7 @@
       ]
     },
     {
-      "trip_id": "4_17704578",
+      "trip_id": "4_17732758",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -21713,7 +21713,7 @@
       ]
     },
     {
-      "trip_id": "4_17704579",
+      "trip_id": "4_17732759",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -21910,7 +21910,7 @@
       ]
     },
     {
-      "trip_id": "4_17704580",
+      "trip_id": "4_17732760",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -22080,7 +22080,7 @@
       ]
     },
     {
-      "trip_id": "4_17704581",
+      "trip_id": "4_17732761",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -22277,7 +22277,7 @@
       ]
     },
     {
-      "trip_id": "4_17704582",
+      "trip_id": "4_17732762",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -22447,7 +22447,7 @@
       ]
     },
     {
-      "trip_id": "4_17704583",
+      "trip_id": "4_17732763",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -22644,7 +22644,7 @@
       ]
     },
     {
-      "trip_id": "4_17704584",
+      "trip_id": "4_17732764",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -22814,7 +22814,7 @@
       ]
     },
     {
-      "trip_id": "4_17704585",
+      "trip_id": "4_17732765",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -23011,7 +23011,7 @@
       ]
     },
     {
-      "trip_id": "4_17704586",
+      "trip_id": "4_17732766",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -23181,7 +23181,7 @@
       ]
     },
     {
-      "trip_id": "4_17704587",
+      "trip_id": "4_17732767",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -23405,7 +23405,7 @@
       ]
     },
     {
-      "trip_id": "4_17704588",
+      "trip_id": "4_17732768",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -23611,7 +23611,7 @@
       ]
     },
     {
-      "trip_id": "4_17704589",
+      "trip_id": "4_17732769",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -23817,7 +23817,7 @@
       ]
     },
     {
-      "trip_id": "4_17704590",
+      "trip_id": "4_17732770",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -23987,7 +23987,7 @@
       ]
     },
     {
-      "trip_id": "4_17704591",
+      "trip_id": "4_17732771",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -24211,7 +24211,7 @@
       ]
     },
     {
-      "trip_id": "4_17704592",
+      "trip_id": "4_17732772",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -24390,7 +24390,7 @@
       ]
     },
     {
-      "trip_id": "4_17704593",
+      "trip_id": "4_17732773",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -24587,7 +24587,7 @@
       ]
     },
     {
-      "trip_id": "4_17704594",
+      "trip_id": "4_17732774",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -24757,7 +24757,7 @@
       ]
     },
     {
-      "trip_id": "4_17704595",
+      "trip_id": "4_17732775",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -24954,7 +24954,7 @@
       ]
     },
     {
-      "trip_id": "4_17704596",
+      "trip_id": "4_17732776",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -25124,7 +25124,7 @@
       ]
     },
     {
-      "trip_id": "4_17704597",
+      "trip_id": "4_17732777",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -25321,7 +25321,7 @@
       ]
     },
     {
-      "trip_id": "4_17704598",
+      "trip_id": "4_17732778",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -25491,7 +25491,7 @@
       ]
     },
     {
-      "trip_id": "4_17704599",
+      "trip_id": "4_17732779",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -25688,7 +25688,7 @@
       ]
     },
     {
-      "trip_id": "4_17704600",
+      "trip_id": "4_17732780",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -25858,7 +25858,7 @@
       ]
     },
     {
-      "trip_id": "4_17704601",
+      "trip_id": "4_17732781",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -26055,7 +26055,7 @@
       ]
     },
     {
-      "trip_id": "4_17704602",
+      "trip_id": "4_17732782",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -26225,7 +26225,7 @@
       ]
     },
     {
-      "trip_id": "4_17704603",
+      "trip_id": "4_17732783",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -26422,7 +26422,7 @@
       ]
     },
     {
-      "trip_id": "4_17704604",
+      "trip_id": "4_17732784",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -26592,7 +26592,7 @@
       ]
     },
     {
-      "trip_id": "4_17704605",
+      "trip_id": "4_17732785",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -26789,7 +26789,7 @@
       ]
     },
     {
-      "trip_id": "4_17704606",
+      "trip_id": "4_17732786",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -26959,7 +26959,7 @@
       ]
     },
     {
-      "trip_id": "4_17704607",
+      "trip_id": "4_17732787",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -27156,7 +27156,7 @@
       ]
     },
     {
-      "trip_id": "4_17704608",
+      "trip_id": "4_17732788",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -27326,7 +27326,7 @@
       ]
     },
     {
-      "trip_id": "4_17704609",
+      "trip_id": "4_17732789",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -27523,7 +27523,7 @@
       ]
     },
     {
-      "trip_id": "4_17704610",
+      "trip_id": "4_17732790",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -27693,7 +27693,7 @@
       ]
     },
     {
-      "trip_id": "4_17704611",
+      "trip_id": "4_17732791",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -27890,7 +27890,7 @@
       ]
     },
     {
-      "trip_id": "4_17704612",
+      "trip_id": "4_17732792",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -28087,7 +28087,7 @@
       ]
     },
     {
-      "trip_id": "4_17704613",
+      "trip_id": "4_17732793",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -28320,7 +28320,7 @@
       ]
     },
     {
-      "trip_id": "4_17704614",
+      "trip_id": "4_17732794",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -28499,7 +28499,7 @@
       ]
     },
     {
-      "trip_id": "4_17704615",
+      "trip_id": "4_17732795",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -28723,7 +28723,7 @@
       ]
     },
     {
-      "trip_id": "4_17704616",
+      "trip_id": "4_17732796",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -28902,7 +28902,7 @@
       ]
     },
     {
-      "trip_id": "4_17704617",
+      "trip_id": "4_17732797",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -29126,7 +29126,7 @@
       ]
     },
     {
-      "trip_id": "4_17704618",
+      "trip_id": "4_17732798",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -29305,7 +29305,7 @@
       ]
     },
     {
-      "trip_id": "4_17704619",
+      "trip_id": "4_17732799",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -29529,7 +29529,7 @@
       ]
     },
     {
-      "trip_id": "4_17704620",
+      "trip_id": "4_17732800",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -29708,7 +29708,7 @@
       ]
     },
     {
-      "trip_id": "4_17704621",
+      "trip_id": "4_17732801",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -29932,7 +29932,7 @@
       ]
     },
     {
-      "trip_id": "4_17704622",
+      "trip_id": "4_17732802",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -30111,7 +30111,7 @@
       ]
     },
     {
-      "trip_id": "4_17704623",
+      "trip_id": "4_17732803",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -30335,7 +30335,7 @@
       ]
     },
     {
-      "trip_id": "4_17704624",
+      "trip_id": "4_17732804",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -30514,7 +30514,7 @@
       ]
     },
     {
-      "trip_id": "4_17704625",
+      "trip_id": "4_17732805",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -30738,7 +30738,7 @@
       ]
     },
     {
-      "trip_id": "4_17704626",
+      "trip_id": "4_17732806",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -30917,7 +30917,7 @@
       ]
     },
     {
-      "trip_id": "4_17704627",
+      "trip_id": "4_17732807",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "4",
@@ -31141,7 +31141,7 @@
       ]
     },
     {
-      "trip_id": "4_17704628",
+      "trip_id": "4_17732808",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "4",
@@ -31320,7 +31320,7 @@
       ]
     },
     {
-      "trip_id": "4_17704629",
+      "trip_id": "4_17732809",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "4",
@@ -31517,7 +31517,7 @@
       ]
     },
     {
-      "trip_id": "4_17704630",
+      "trip_id": "4_17732810",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -31804,7 +31804,7 @@
       ]
     },
     {
-      "trip_id": "6_17709143",
+      "trip_id": "6_17737325",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -32118,7 +32118,7 @@
       ]
     },
     {
-      "trip_id": "6_17709144",
+      "trip_id": "6_17737326",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -32297,7 +32297,7 @@
       ]
     },
     {
-      "trip_id": "6_17709145",
+      "trip_id": "6_17737327",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -32521,7 +32521,7 @@
       ]
     },
     {
-      "trip_id": "6_17709146",
+      "trip_id": "6_17737328",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -32700,7 +32700,7 @@
       ]
     },
     {
-      "trip_id": "6_17709147",
+      "trip_id": "6_17737329",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -32897,7 +32897,7 @@
       ]
     },
     {
-      "trip_id": "6_17709148",
+      "trip_id": "6_17737330",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -33067,7 +33067,7 @@
       ]
     },
     {
-      "trip_id": "6_17709149",
+      "trip_id": "6_17737331",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -33264,7 +33264,7 @@
       ]
     },
     {
-      "trip_id": "6_17709150",
+      "trip_id": "6_17737332",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -33434,7 +33434,7 @@
       ]
     },
     {
-      "trip_id": "6_17709151",
+      "trip_id": "6_17737333",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -33631,7 +33631,7 @@
       ]
     },
     {
-      "trip_id": "6_17709152",
+      "trip_id": "6_17737334",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -33801,7 +33801,7 @@
       ]
     },
     {
-      "trip_id": "6_17709153",
+      "trip_id": "6_17737335",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -33998,7 +33998,7 @@
       ]
     },
     {
-      "trip_id": "6_17709154",
+      "trip_id": "6_17737336",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -34168,7 +34168,7 @@
       ]
     },
     {
-      "trip_id": "6_17709155",
+      "trip_id": "6_17737337",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -34365,7 +34365,7 @@
       ]
     },
     {
-      "trip_id": "6_17709156",
+      "trip_id": "6_17737338",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -34535,7 +34535,7 @@
       ]
     },
     {
-      "trip_id": "6_17709157",
+      "trip_id": "6_17737339",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -34759,7 +34759,7 @@
       ]
     },
     {
-      "trip_id": "6_17709158",
+      "trip_id": "6_17737340",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -34938,7 +34938,7 @@
       ]
     },
     {
-      "trip_id": "6_17709159",
+      "trip_id": "6_17737341",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -35135,7 +35135,7 @@
       ]
     },
     {
-      "trip_id": "6_17709160",
+      "trip_id": "6_17737342",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -35305,7 +35305,7 @@
       ]
     },
     {
-      "trip_id": "6_17709161",
+      "trip_id": "6_17737343",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -35529,7 +35529,7 @@
       ]
     },
     {
-      "trip_id": "6_17709162",
+      "trip_id": "6_17737344",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -35798,7 +35798,7 @@
       ]
     },
     {
-      "trip_id": "6_17709163",
+      "trip_id": "6_17737345",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -36085,7 +36085,7 @@
       ]
     },
     {
-      "trip_id": "6_17709164",
+      "trip_id": "6_17737346",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -36255,7 +36255,7 @@
       ]
     },
     {
-      "trip_id": "6_17709165",
+      "trip_id": "6_17737347",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -36452,7 +36452,7 @@
       ]
     },
     {
-      "trip_id": "6_17709166",
+      "trip_id": "6_17737348",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -36622,7 +36622,7 @@
       ]
     },
     {
-      "trip_id": "6_17709167",
+      "trip_id": "6_17737349",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -36819,7 +36819,7 @@
       ]
     },
     {
-      "trip_id": "6_17709168",
+      "trip_id": "6_17737350",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -36989,7 +36989,7 @@
       ]
     },
     {
-      "trip_id": "6_17709169",
+      "trip_id": "6_17737351",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -37186,7 +37186,7 @@
       ]
     },
     {
-      "trip_id": "6_17709170",
+      "trip_id": "6_17737352",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -37356,7 +37356,7 @@
       ]
     },
     {
-      "trip_id": "6_17709171",
+      "trip_id": "6_17737353",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -37553,7 +37553,7 @@
       ]
     },
     {
-      "trip_id": "6_17709172",
+      "trip_id": "6_17737354",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -37723,7 +37723,7 @@
       ]
     },
     {
-      "trip_id": "6_17709173",
+      "trip_id": "6_17737355",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -37920,7 +37920,7 @@
       ]
     },
     {
-      "trip_id": "6_17709174",
+      "trip_id": "6_17737356",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -38090,7 +38090,7 @@
       ]
     },
     {
-      "trip_id": "6_17709175",
+      "trip_id": "6_17737357",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -38314,7 +38314,7 @@
       ]
     },
     {
-      "trip_id": "6_17709176",
+      "trip_id": "6_17737358",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -38493,7 +38493,7 @@
       ]
     },
     {
-      "trip_id": "6_17709177",
+      "trip_id": "6_17737359",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -38690,7 +38690,7 @@
       ]
     },
     {
-      "trip_id": "6_17709178",
+      "trip_id": "6_17737360",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -38860,7 +38860,7 @@
       ]
     },
     {
-      "trip_id": "6_17709179",
+      "trip_id": "6_17737361",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -39057,7 +39057,7 @@
       ]
     },
     {
-      "trip_id": "6_17709180",
+      "trip_id": "6_17737362",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -39227,7 +39227,7 @@
       ]
     },
     {
-      "trip_id": "6_17709181",
+      "trip_id": "6_17737363",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -39424,7 +39424,7 @@
       ]
     },
     {
-      "trip_id": "6_17709182",
+      "trip_id": "6_17737364",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -39684,7 +39684,7 @@
       ]
     },
     {
-      "trip_id": "6_17709183",
+      "trip_id": "6_17737365",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -39800,7 +39800,7 @@
       ]
     },
     {
-      "trip_id": "6_17709184",
+      "trip_id": "6_17737366",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -40024,7 +40024,7 @@
       ]
     },
     {
-      "trip_id": "6_17709185",
+      "trip_id": "6_17737367",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -40203,7 +40203,7 @@
       ]
     },
     {
-      "trip_id": "6_17709186",
+      "trip_id": "6_17737368",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -40400,7 +40400,7 @@
       ]
     },
     {
-      "trip_id": "6_17709187",
+      "trip_id": "6_17737369",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -40570,7 +40570,7 @@
       ]
     },
     {
-      "trip_id": "6_17709188",
+      "trip_id": "6_17737370",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -40767,7 +40767,7 @@
       ]
     },
     {
-      "trip_id": "6_17709189",
+      "trip_id": "6_17737371",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -40937,7 +40937,7 @@
       ]
     },
     {
-      "trip_id": "6_17709190",
+      "trip_id": "6_17737372",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -41134,7 +41134,7 @@
       ]
     },
     {
-      "trip_id": "6_17709191",
+      "trip_id": "6_17737373",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -41304,7 +41304,7 @@
       ]
     },
     {
-      "trip_id": "6_17709192",
+      "trip_id": "6_17737374",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -41501,7 +41501,7 @@
       ]
     },
     {
-      "trip_id": "6_17709193",
+      "trip_id": "6_17737375",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -41671,7 +41671,7 @@
       ]
     },
     {
-      "trip_id": "6_17709194",
+      "trip_id": "6_17737376",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -41868,7 +41868,7 @@
       ]
     },
     {
-      "trip_id": "6_17709195",
+      "trip_id": "6_17737377",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -42038,7 +42038,7 @@
       ]
     },
     {
-      "trip_id": "6_17709196",
+      "trip_id": "6_17737378",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -42235,7 +42235,7 @@
       ]
     },
     {
-      "trip_id": "6_17709197",
+      "trip_id": "6_17737379",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -42405,7 +42405,7 @@
       ]
     },
     {
-      "trip_id": "6_17709198",
+      "trip_id": "6_17737380",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -42629,7 +42629,7 @@
       ]
     },
     {
-      "trip_id": "6_17709199",
+      "trip_id": "6_17737381",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -42808,7 +42808,7 @@
       ]
     },
     {
-      "trip_id": "6_17709200",
+      "trip_id": "6_17737382",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -43005,7 +43005,7 @@
       ]
     },
     {
-      "trip_id": "6_17709201",
+      "trip_id": "6_17737383",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -43175,7 +43175,7 @@
       ]
     },
     {
-      "trip_id": "6_17709202",
+      "trip_id": "6_17737384",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -43399,7 +43399,7 @@
       ]
     },
     {
-      "trip_id": "6_17709203",
+      "trip_id": "6_17737385",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -43578,7 +43578,7 @@
       ]
     },
     {
-      "trip_id": "6_17709204",
+      "trip_id": "6_17737386",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -43775,7 +43775,7 @@
       ]
     },
     {
-      "trip_id": "6_17709205",
+      "trip_id": "6_17737387",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -44035,7 +44035,7 @@
       ]
     },
     {
-      "trip_id": "6_17709206",
+      "trip_id": "6_17737388",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -44214,7 +44214,7 @@
       ]
     },
     {
-      "trip_id": "6_17709207",
+      "trip_id": "6_17737389",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -44438,7 +44438,7 @@
       ]
     },
     {
-      "trip_id": "6_17709208",
+      "trip_id": "6_17737390",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -44617,7 +44617,7 @@
       ]
     },
     {
-      "trip_id": "6_17709209",
+      "trip_id": "6_17737391",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -44814,7 +44814,7 @@
       ]
     },
     {
-      "trip_id": "6_17709210",
+      "trip_id": "6_17737392",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -44984,7 +44984,7 @@
       ]
     },
     {
-      "trip_id": "6_17709211",
+      "trip_id": "6_17737393",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -45181,7 +45181,7 @@
       ]
     },
     {
-      "trip_id": "6_17709212",
+      "trip_id": "6_17737394",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -45351,7 +45351,7 @@
       ]
     },
     {
-      "trip_id": "6_17709213",
+      "trip_id": "6_17737395",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -45548,7 +45548,7 @@
       ]
     },
     {
-      "trip_id": "6_17709214",
+      "trip_id": "6_17737396",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -45718,7 +45718,7 @@
       ]
     },
     {
-      "trip_id": "6_17709215",
+      "trip_id": "6_17737397",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -45915,7 +45915,7 @@
       ]
     },
     {
-      "trip_id": "6_17709216",
+      "trip_id": "6_17737398",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -46085,7 +46085,7 @@
       ]
     },
     {
-      "trip_id": "6_17709217",
+      "trip_id": "6_17737399",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -46282,7 +46282,7 @@
       ]
     },
     {
-      "trip_id": "6_17709218",
+      "trip_id": "6_17737400",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -46452,7 +46452,7 @@
       ]
     },
     {
-      "trip_id": "6_17709219",
+      "trip_id": "6_17737401",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -46649,7 +46649,7 @@
       ]
     },
     {
-      "trip_id": "6_17709220",
+      "trip_id": "6_17737402",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -46819,7 +46819,7 @@
       ]
     },
     {
-      "trip_id": "6_17709221",
+      "trip_id": "6_17737403",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -47016,7 +47016,7 @@
       ]
     },
     {
-      "trip_id": "6_17709222",
+      "trip_id": "6_17737404",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -47186,7 +47186,7 @@
       ]
     },
     {
-      "trip_id": "6_17709223",
+      "trip_id": "6_17737405",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -47410,7 +47410,7 @@
       ]
     },
     {
-      "trip_id": "6_17709224",
+      "trip_id": "6_17737406",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -47589,7 +47589,7 @@
       ]
     },
     {
-      "trip_id": "6_17709225",
+      "trip_id": "6_17737407",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -47786,7 +47786,7 @@
       ]
     },
     {
-      "trip_id": "6_17709226",
+      "trip_id": "6_17737408",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -47956,7 +47956,7 @@
       ]
     },
     {
-      "trip_id": "6_17709227",
+      "trip_id": "6_17737409",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -48153,7 +48153,7 @@
       ]
     },
     {
-      "trip_id": "6_17709228",
+      "trip_id": "6_17737410",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -48323,7 +48323,7 @@
       ]
     },
     {
-      "trip_id": "6_17709229",
+      "trip_id": "6_17737411",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -48547,7 +48547,7 @@
       ]
     },
     {
-      "trip_id": "6_17709230",
+      "trip_id": "6_17737412",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -48753,7 +48753,7 @@
       ]
     },
     {
-      "trip_id": "6_17709231",
+      "trip_id": "6_17737413",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -48959,7 +48959,7 @@
       ]
     },
     {
-      "trip_id": "6_17709232",
+      "trip_id": "6_17737414",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -49129,7 +49129,7 @@
       ]
     },
     {
-      "trip_id": "6_17709233",
+      "trip_id": "6_17737415",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -49326,7 +49326,7 @@
       ]
     },
     {
-      "trip_id": "6_17709234",
+      "trip_id": "6_17737416",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -49496,7 +49496,7 @@
       ]
     },
     {
-      "trip_id": "6_17709235",
+      "trip_id": "6_17737417",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -49720,7 +49720,7 @@
       ]
     },
     {
-      "trip_id": "6_17709236",
+      "trip_id": "6_17737418",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -49899,7 +49899,7 @@
       ]
     },
     {
-      "trip_id": "6_17709237",
+      "trip_id": "6_17737419",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -50096,7 +50096,7 @@
       ]
     },
     {
-      "trip_id": "6_17709238",
+      "trip_id": "6_17737420",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -50266,7 +50266,7 @@
       ]
     },
     {
-      "trip_id": "6_17709239",
+      "trip_id": "6_17737421",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -50490,7 +50490,7 @@
       ]
     },
     {
-      "trip_id": "6_17709240",
+      "trip_id": "6_17737422",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -50669,7 +50669,7 @@
       ]
     },
     {
-      "trip_id": "6_17709241",
+      "trip_id": "6_17737423",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -50866,7 +50866,7 @@
       ]
     },
     {
-      "trip_id": "6_17709242",
+      "trip_id": "6_17737424",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -51036,7 +51036,7 @@
       ]
     },
     {
-      "trip_id": "6_17709243",
+      "trip_id": "6_17737425",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -51233,7 +51233,7 @@
       ]
     },
     {
-      "trip_id": "6_17709244",
+      "trip_id": "6_17737426",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -51403,7 +51403,7 @@
       ]
     },
     {
-      "trip_id": "6_17709245",
+      "trip_id": "6_17737427",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -51600,7 +51600,7 @@
       ]
     },
     {
-      "trip_id": "6_17709246",
+      "trip_id": "6_17737428",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -51770,7 +51770,7 @@
       ]
     },
     {
-      "trip_id": "6_17709247",
+      "trip_id": "6_17737429",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -51967,7 +51967,7 @@
       ]
     },
     {
-      "trip_id": "6_17709248",
+      "trip_id": "6_17737430",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -52137,7 +52137,7 @@
       ]
     },
     {
-      "trip_id": "6_17709249",
+      "trip_id": "6_17737431",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -52334,7 +52334,7 @@
       ]
     },
     {
-      "trip_id": "6_17709250",
+      "trip_id": "6_17737432",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -52504,7 +52504,7 @@
       ]
     },
     {
-      "trip_id": "6_17709251",
+      "trip_id": "6_17737433",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -52701,7 +52701,7 @@
       ]
     },
     {
-      "trip_id": "6_17709252",
+      "trip_id": "6_17737434",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -52871,7 +52871,7 @@
       ]
     },
     {
-      "trip_id": "6_17709253",
+      "trip_id": "6_17737435",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -53068,7 +53068,7 @@
       ]
     },
     {
-      "trip_id": "6_17709254",
+      "trip_id": "6_17737436",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -53238,7 +53238,7 @@
       ]
     },
     {
-      "trip_id": "6_17709255",
+      "trip_id": "6_17737437",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -53435,7 +53435,7 @@
       ]
     },
     {
-      "trip_id": "6_17709256",
+      "trip_id": "6_17737438",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -53632,7 +53632,7 @@
       ]
     },
     {
-      "trip_id": "6_17709257",
+      "trip_id": "6_17737439",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -53811,7 +53811,7 @@
       ]
     },
     {
-      "trip_id": "6_17709258",
+      "trip_id": "6_17737440",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -54035,7 +54035,7 @@
       ]
     },
     {
-      "trip_id": "6_17709259",
+      "trip_id": "6_17737441",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -54214,7 +54214,7 @@
       ]
     },
     {
-      "trip_id": "6_17709260",
+      "trip_id": "6_17737442",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -54438,7 +54438,7 @@
       ]
     },
     {
-      "trip_id": "6_17709261",
+      "trip_id": "6_17737443",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -54617,7 +54617,7 @@
       ]
     },
     {
-      "trip_id": "6_17709262",
+      "trip_id": "6_17737444",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -54814,7 +54814,7 @@
       ]
     },
     {
-      "trip_id": "6_17709263",
+      "trip_id": "6_17737445",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -54984,7 +54984,7 @@
       ]
     },
     {
-      "trip_id": "6_17709264",
+      "trip_id": "6_17737446",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -55181,7 +55181,7 @@
       ]
     },
     {
-      "trip_id": "6_17709265",
+      "trip_id": "6_17737447",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -55351,7 +55351,7 @@
       ]
     },
     {
-      "trip_id": "6_17709266",
+      "trip_id": "6_17737448",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -55548,7 +55548,7 @@
       ]
     },
     {
-      "trip_id": "6_17709267",
+      "trip_id": "6_17737449",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -55718,7 +55718,7 @@
       ]
     },
     {
-      "trip_id": "6_17709268",
+      "trip_id": "6_17737450",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -55915,7 +55915,7 @@
       ]
     },
     {
-      "trip_id": "6_17709269",
+      "trip_id": "6_17737451",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -56085,7 +56085,7 @@
       ]
     },
     {
-      "trip_id": "6_17709270",
+      "trip_id": "6_17737452",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -56309,7 +56309,7 @@
       ]
     },
     {
-      "trip_id": "6_17709271",
+      "trip_id": "6_17737453",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -56488,7 +56488,7 @@
       ]
     },
     {
-      "trip_id": "6_17709272",
+      "trip_id": "6_17737454",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -56685,7 +56685,7 @@
       ]
     },
     {
-      "trip_id": "6_17709273",
+      "trip_id": "6_17737455",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -56855,7 +56855,7 @@
       ]
     },
     {
-      "trip_id": "6_17709274",
+      "trip_id": "6_17737456",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -57052,7 +57052,7 @@
       ]
     },
     {
-      "trip_id": "6_17709275",
+      "trip_id": "6_17737457",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -57222,7 +57222,7 @@
       ]
     },
     {
-      "trip_id": "6_17709276",
+      "trip_id": "6_17737458",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -57419,7 +57419,7 @@
       ]
     },
     {
-      "trip_id": "6_17709277",
+      "trip_id": "6_17737459",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -57616,7 +57616,7 @@
       ]
     },
     {
-      "trip_id": "6_17709278",
+      "trip_id": "6_17737460",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -57822,7 +57822,7 @@
       ]
     },
     {
-      "trip_id": "6_17709279",
+      "trip_id": "6_17737461",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -57992,7 +57992,7 @@
       ]
     },
     {
-      "trip_id": "6_17709280",
+      "trip_id": "6_17737462",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -58216,7 +58216,7 @@
       ]
     },
     {
-      "trip_id": "6_17709281",
+      "trip_id": "6_17737463",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -58395,7 +58395,7 @@
       ]
     },
     {
-      "trip_id": "6_17709282",
+      "trip_id": "6_17737464",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -58592,7 +58592,7 @@
       ]
     },
     {
-      "trip_id": "6_17709283",
+      "trip_id": "6_17737465",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -58789,7 +58789,7 @@
       ]
     },
     {
-      "trip_id": "6_17709284",
+      "trip_id": "6_17737466",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -58968,7 +58968,7 @@
       ]
     },
     {
-      "trip_id": "6_17709285",
+      "trip_id": "6_17737467",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -59165,7 +59165,7 @@
       ]
     },
     {
-      "trip_id": "6_17709286",
+      "trip_id": "6_17737468",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -59335,7 +59335,7 @@
       ]
     },
     {
-      "trip_id": "6_17709287",
+      "trip_id": "6_17737469",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "6",
@@ -59559,7 +59559,7 @@
       ]
     },
     {
-      "trip_id": "6_17709288",
+      "trip_id": "6_17737470",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -59738,7 +59738,7 @@
       ]
     },
     {
-      "trip_id": "6_17709289",
+      "trip_id": "6_17737471",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -59935,7 +59935,7 @@
       ]
     },
     {
-      "trip_id": "6_17709290",
+      "trip_id": "6_17737472",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "6",
@@ -60105,7 +60105,7 @@
       ]
     },
     {
-      "trip_id": "6_17709291",
+      "trip_id": "6_17737473",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "6",
@@ -60302,7 +60302,7 @@
       ]
     },
     {
-      "trip_id": "6_17709292",
+      "trip_id": "6_17737474",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "6",
@@ -60499,7 +60499,7 @@
       ]
     },
     {
-      "trip_id": "8_17715969",
+      "trip_id": "8_17744154",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -60813,7 +60813,7 @@
       ]
     },
     {
-      "trip_id": "8_17715970",
+      "trip_id": "8_17744155",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -60992,7 +60992,7 @@
       ]
     },
     {
-      "trip_id": "8_17715971",
+      "trip_id": "8_17744156",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -61216,7 +61216,7 @@
       ]
     },
     {
-      "trip_id": "8_17715972",
+      "trip_id": "8_17744157",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -61395,7 +61395,7 @@
       ]
     },
     {
-      "trip_id": "8_17715973",
+      "trip_id": "8_17744158",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -61592,7 +61592,7 @@
       ]
     },
     {
-      "trip_id": "8_17715974",
+      "trip_id": "8_17744159",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -61762,7 +61762,7 @@
       ]
     },
     {
-      "trip_id": "8_17715975",
+      "trip_id": "8_17744160",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -61959,7 +61959,7 @@
       ]
     },
     {
-      "trip_id": "8_17715976",
+      "trip_id": "8_17744161",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -62129,7 +62129,7 @@
       ]
     },
     {
-      "trip_id": "8_17715977",
+      "trip_id": "8_17744162",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -62326,7 +62326,7 @@
       ]
     },
     {
-      "trip_id": "8_17715978",
+      "trip_id": "8_17744163",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -62496,7 +62496,7 @@
       ]
     },
     {
-      "trip_id": "8_17715979",
+      "trip_id": "8_17744164",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -62693,7 +62693,7 @@
       ]
     },
     {
-      "trip_id": "8_17715980",
+      "trip_id": "8_17744165",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -62863,7 +62863,7 @@
       ]
     },
     {
-      "trip_id": "8_17715981",
+      "trip_id": "8_17744166",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -63060,7 +63060,7 @@
       ]
     },
     {
-      "trip_id": "8_17715982",
+      "trip_id": "8_17744167",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -63230,7 +63230,7 @@
       ]
     },
     {
-      "trip_id": "8_17715983",
+      "trip_id": "8_17744168",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -63454,7 +63454,7 @@
       ]
     },
     {
-      "trip_id": "8_17715984",
+      "trip_id": "8_17744169",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -63633,7 +63633,7 @@
       ]
     },
     {
-      "trip_id": "8_17715985",
+      "trip_id": "8_17744170",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -63830,7 +63830,7 @@
       ]
     },
     {
-      "trip_id": "8_17715986",
+      "trip_id": "8_17744171",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -64000,7 +64000,7 @@
       ]
     },
     {
-      "trip_id": "8_17715987",
+      "trip_id": "8_17744172",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -64224,7 +64224,7 @@
       ]
     },
     {
-      "trip_id": "8_17715988",
+      "trip_id": "8_17744173",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -64493,7 +64493,7 @@
       ]
     },
     {
-      "trip_id": "8_17715989",
+      "trip_id": "8_17744174",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -64780,7 +64780,7 @@
       ]
     },
     {
-      "trip_id": "8_17715990",
+      "trip_id": "8_17744175",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -64950,7 +64950,7 @@
       ]
     },
     {
-      "trip_id": "8_17715991",
+      "trip_id": "8_17744176",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -65147,7 +65147,7 @@
       ]
     },
     {
-      "trip_id": "8_17715992",
+      "trip_id": "8_17744177",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -65317,7 +65317,7 @@
       ]
     },
     {
-      "trip_id": "8_17715993",
+      "trip_id": "8_17744178",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -65514,7 +65514,7 @@
       ]
     },
     {
-      "trip_id": "8_17715994",
+      "trip_id": "8_17744179",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -65684,7 +65684,7 @@
       ]
     },
     {
-      "trip_id": "8_17715995",
+      "trip_id": "8_17744180",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -65881,7 +65881,7 @@
       ]
     },
     {
-      "trip_id": "8_17715996",
+      "trip_id": "8_17744181",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -66051,7 +66051,7 @@
       ]
     },
     {
-      "trip_id": "8_17715997",
+      "trip_id": "8_17744182",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -66248,7 +66248,7 @@
       ]
     },
     {
-      "trip_id": "8_17715998",
+      "trip_id": "8_17744183",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -66418,7 +66418,7 @@
       ]
     },
     {
-      "trip_id": "8_17715999",
+      "trip_id": "8_17744184",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -66615,7 +66615,7 @@
       ]
     },
     {
-      "trip_id": "8_17716000",
+      "trip_id": "8_17744185",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -66785,7 +66785,7 @@
       ]
     },
     {
-      "trip_id": "8_17716001",
+      "trip_id": "8_17744186",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -67009,7 +67009,7 @@
       ]
     },
     {
-      "trip_id": "8_17716002",
+      "trip_id": "8_17744187",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -67188,7 +67188,7 @@
       ]
     },
     {
-      "trip_id": "8_17716003",
+      "trip_id": "8_17744188",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -67385,7 +67385,7 @@
       ]
     },
     {
-      "trip_id": "8_17716004",
+      "trip_id": "8_17744189",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -67555,7 +67555,7 @@
       ]
     },
     {
-      "trip_id": "8_17716005",
+      "trip_id": "8_17744190",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -67752,7 +67752,7 @@
       ]
     },
     {
-      "trip_id": "8_17716006",
+      "trip_id": "8_17744191",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -67922,7 +67922,7 @@
       ]
     },
     {
-      "trip_id": "8_17716007",
+      "trip_id": "8_17744192",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -68119,7 +68119,7 @@
       ]
     },
     {
-      "trip_id": "8_17716008",
+      "trip_id": "8_17744193",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -68379,7 +68379,7 @@
       ]
     },
     {
-      "trip_id": "8_17716009",
+      "trip_id": "8_17744194",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -68495,7 +68495,7 @@
       ]
     },
     {
-      "trip_id": "8_17716010",
+      "trip_id": "8_17744195",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -68719,7 +68719,7 @@
       ]
     },
     {
-      "trip_id": "8_17716011",
+      "trip_id": "8_17744196",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -68898,7 +68898,7 @@
       ]
     },
     {
-      "trip_id": "8_17716012",
+      "trip_id": "8_17744197",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -69095,7 +69095,7 @@
       ]
     },
     {
-      "trip_id": "8_17716013",
+      "trip_id": "8_17744198",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -69265,7 +69265,7 @@
       ]
     },
     {
-      "trip_id": "8_17716014",
+      "trip_id": "8_17744199",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -69462,7 +69462,7 @@
       ]
     },
     {
-      "trip_id": "8_17716015",
+      "trip_id": "8_17744200",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -69632,7 +69632,7 @@
       ]
     },
     {
-      "trip_id": "8_17716016",
+      "trip_id": "8_17744201",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -69829,7 +69829,7 @@
       ]
     },
     {
-      "trip_id": "8_17716017",
+      "trip_id": "8_17744202",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -69999,7 +69999,7 @@
       ]
     },
     {
-      "trip_id": "8_17716018",
+      "trip_id": "8_17744203",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -70196,7 +70196,7 @@
       ]
     },
     {
-      "trip_id": "8_17716019",
+      "trip_id": "8_17744204",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -70366,7 +70366,7 @@
       ]
     },
     {
-      "trip_id": "8_17716020",
+      "trip_id": "8_17744205",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -70563,7 +70563,7 @@
       ]
     },
     {
-      "trip_id": "8_17716021",
+      "trip_id": "8_17744206",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -70733,7 +70733,7 @@
       ]
     },
     {
-      "trip_id": "8_17716022",
+      "trip_id": "8_17744207",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -70930,7 +70930,7 @@
       ]
     },
     {
-      "trip_id": "8_17716023",
+      "trip_id": "8_17744208",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -71100,7 +71100,7 @@
       ]
     },
     {
-      "trip_id": "8_17716024",
+      "trip_id": "8_17744209",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -71324,7 +71324,7 @@
       ]
     },
     {
-      "trip_id": "8_17716025",
+      "trip_id": "8_17744210",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -71503,7 +71503,7 @@
       ]
     },
     {
-      "trip_id": "8_17716026",
+      "trip_id": "8_17744211",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -71700,7 +71700,7 @@
       ]
     },
     {
-      "trip_id": "8_17716027",
+      "trip_id": "8_17744212",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -71870,7 +71870,7 @@
       ]
     },
     {
-      "trip_id": "8_17716028",
+      "trip_id": "8_17744213",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -72094,7 +72094,7 @@
       ]
     },
     {
-      "trip_id": "8_17716029",
+      "trip_id": "8_17744214",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -72273,7 +72273,7 @@
       ]
     },
     {
-      "trip_id": "8_17716030",
+      "trip_id": "8_17744215",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -72470,7 +72470,7 @@
       ]
     },
     {
-      "trip_id": "8_17716031",
+      "trip_id": "8_17744216",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -72730,7 +72730,7 @@
       ]
     },
     {
-      "trip_id": "8_17716032",
+      "trip_id": "8_17744217",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -72909,7 +72909,7 @@
       ]
     },
     {
-      "trip_id": "8_17716033",
+      "trip_id": "8_17744218",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -73133,7 +73133,7 @@
       ]
     },
     {
-      "trip_id": "8_17716034",
+      "trip_id": "8_17744219",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -73312,7 +73312,7 @@
       ]
     },
     {
-      "trip_id": "8_17716035",
+      "trip_id": "8_17744220",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -73509,7 +73509,7 @@
       ]
     },
     {
-      "trip_id": "8_17716036",
+      "trip_id": "8_17744221",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -73679,7 +73679,7 @@
       ]
     },
     {
-      "trip_id": "8_17716037",
+      "trip_id": "8_17744222",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -73876,7 +73876,7 @@
       ]
     },
     {
-      "trip_id": "8_17716038",
+      "trip_id": "8_17744223",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -74046,7 +74046,7 @@
       ]
     },
     {
-      "trip_id": "8_17716039",
+      "trip_id": "8_17744224",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -74243,7 +74243,7 @@
       ]
     },
     {
-      "trip_id": "8_17716040",
+      "trip_id": "8_17744225",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -74413,7 +74413,7 @@
       ]
     },
     {
-      "trip_id": "8_17716041",
+      "trip_id": "8_17744226",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -74610,7 +74610,7 @@
       ]
     },
     {
-      "trip_id": "8_17716042",
+      "trip_id": "8_17744227",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -74780,7 +74780,7 @@
       ]
     },
     {
-      "trip_id": "8_17716043",
+      "trip_id": "8_17744228",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -74977,7 +74977,7 @@
       ]
     },
     {
-      "trip_id": "8_17716044",
+      "trip_id": "8_17744229",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -75147,7 +75147,7 @@
       ]
     },
     {
-      "trip_id": "8_17716045",
+      "trip_id": "8_17744230",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -75344,7 +75344,7 @@
       ]
     },
     {
-      "trip_id": "8_17716046",
+      "trip_id": "8_17744231",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -75514,7 +75514,7 @@
       ]
     },
     {
-      "trip_id": "8_17716047",
+      "trip_id": "8_17744232",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -75711,7 +75711,7 @@
       ]
     },
     {
-      "trip_id": "8_17716048",
+      "trip_id": "8_17744233",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -75881,7 +75881,7 @@
       ]
     },
     {
-      "trip_id": "8_17716049",
+      "trip_id": "8_17744234",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -76105,7 +76105,7 @@
       ]
     },
     {
-      "trip_id": "8_17716050",
+      "trip_id": "8_17744235",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -76284,7 +76284,7 @@
       ]
     },
     {
-      "trip_id": "8_17716051",
+      "trip_id": "8_17744236",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -76481,7 +76481,7 @@
       ]
     },
     {
-      "trip_id": "8_17716052",
+      "trip_id": "8_17744237",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -76651,7 +76651,7 @@
       ]
     },
     {
-      "trip_id": "8_17716053",
+      "trip_id": "8_17744238",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -76848,7 +76848,7 @@
       ]
     },
     {
-      "trip_id": "8_17716054",
+      "trip_id": "8_17744239",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -77018,7 +77018,7 @@
       ]
     },
     {
-      "trip_id": "8_17716055",
+      "trip_id": "8_17744240",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -77242,7 +77242,7 @@
       ]
     },
     {
-      "trip_id": "8_17716056",
+      "trip_id": "8_17744241",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -77448,7 +77448,7 @@
       ]
     },
     {
-      "trip_id": "8_17716057",
+      "trip_id": "8_17744242",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -77654,7 +77654,7 @@
       ]
     },
     {
-      "trip_id": "8_17716058",
+      "trip_id": "8_17744243",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -77824,7 +77824,7 @@
       ]
     },
     {
-      "trip_id": "8_17716059",
+      "trip_id": "8_17744244",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -78021,7 +78021,7 @@
       ]
     },
     {
-      "trip_id": "8_17716060",
+      "trip_id": "8_17744245",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -78191,7 +78191,7 @@
       ]
     },
     {
-      "trip_id": "8_17716061",
+      "trip_id": "8_17744246",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -78415,7 +78415,7 @@
       ]
     },
     {
-      "trip_id": "8_17716062",
+      "trip_id": "8_17744247",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -78594,7 +78594,7 @@
       ]
     },
     {
-      "trip_id": "8_17716063",
+      "trip_id": "8_17744248",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -78791,7 +78791,7 @@
       ]
     },
     {
-      "trip_id": "8_17716064",
+      "trip_id": "8_17744249",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -78961,7 +78961,7 @@
       ]
     },
     {
-      "trip_id": "8_17716065",
+      "trip_id": "8_17744250",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -79185,7 +79185,7 @@
       ]
     },
     {
-      "trip_id": "8_17716066",
+      "trip_id": "8_17744251",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -79364,7 +79364,7 @@
       ]
     },
     {
-      "trip_id": "8_17716067",
+      "trip_id": "8_17744252",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -79561,7 +79561,7 @@
       ]
     },
     {
-      "trip_id": "8_17716068",
+      "trip_id": "8_17744253",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -79731,7 +79731,7 @@
       ]
     },
     {
-      "trip_id": "8_17716069",
+      "trip_id": "8_17744254",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -79928,7 +79928,7 @@
       ]
     },
     {
-      "trip_id": "8_17716070",
+      "trip_id": "8_17744255",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -80098,7 +80098,7 @@
       ]
     },
     {
-      "trip_id": "8_17716071",
+      "trip_id": "8_17744256",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -80295,7 +80295,7 @@
       ]
     },
     {
-      "trip_id": "8_17716072",
+      "trip_id": "8_17744257",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -80465,7 +80465,7 @@
       ]
     },
     {
-      "trip_id": "8_17716073",
+      "trip_id": "8_17744258",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -80662,7 +80662,7 @@
       ]
     },
     {
-      "trip_id": "8_17716074",
+      "trip_id": "8_17744259",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -80832,7 +80832,7 @@
       ]
     },
     {
-      "trip_id": "8_17716075",
+      "trip_id": "8_17744260",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -81029,7 +81029,7 @@
       ]
     },
     {
-      "trip_id": "8_17716076",
+      "trip_id": "8_17744261",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -81199,7 +81199,7 @@
       ]
     },
     {
-      "trip_id": "8_17716077",
+      "trip_id": "8_17744262",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -81396,7 +81396,7 @@
       ]
     },
     {
-      "trip_id": "8_17716078",
+      "trip_id": "8_17744263",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -81566,7 +81566,7 @@
       ]
     },
     {
-      "trip_id": "8_17716079",
+      "trip_id": "8_17744264",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -81763,7 +81763,7 @@
       ]
     },
     {
-      "trip_id": "8_17716080",
+      "trip_id": "8_17744265",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -81933,7 +81933,7 @@
       ]
     },
     {
-      "trip_id": "8_17716081",
+      "trip_id": "8_17744266",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -82130,7 +82130,7 @@
       ]
     },
     {
-      "trip_id": "8_17716082",
+      "trip_id": "8_17744267",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -82327,7 +82327,7 @@
       ]
     },
     {
-      "trip_id": "8_17716083",
+      "trip_id": "8_17744268",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -82506,7 +82506,7 @@
       ]
     },
     {
-      "trip_id": "8_17716084",
+      "trip_id": "8_17744269",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -82730,7 +82730,7 @@
       ]
     },
     {
-      "trip_id": "8_17716085",
+      "trip_id": "8_17744270",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -82909,7 +82909,7 @@
       ]
     },
     {
-      "trip_id": "8_17716086",
+      "trip_id": "8_17744271",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -83133,7 +83133,7 @@
       ]
     },
     {
-      "trip_id": "8_17716087",
+      "trip_id": "8_17744272",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -83312,7 +83312,7 @@
       ]
     },
     {
-      "trip_id": "8_17716088",
+      "trip_id": "8_17744273",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -83509,7 +83509,7 @@
       ]
     },
     {
-      "trip_id": "8_17716089",
+      "trip_id": "8_17744274",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -83679,7 +83679,7 @@
       ]
     },
     {
-      "trip_id": "8_17716090",
+      "trip_id": "8_17744275",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -83876,7 +83876,7 @@
       ]
     },
     {
-      "trip_id": "8_17716091",
+      "trip_id": "8_17744276",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -84046,7 +84046,7 @@
       ]
     },
     {
-      "trip_id": "8_17716092",
+      "trip_id": "8_17744277",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -84243,7 +84243,7 @@
       ]
     },
     {
-      "trip_id": "8_17716093",
+      "trip_id": "8_17744278",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -84413,7 +84413,7 @@
       ]
     },
     {
-      "trip_id": "8_17716094",
+      "trip_id": "8_17744279",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -84610,7 +84610,7 @@
       ]
     },
     {
-      "trip_id": "8_17716095",
+      "trip_id": "8_17744280",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -84780,7 +84780,7 @@
       ]
     },
     {
-      "trip_id": "8_17716096",
+      "trip_id": "8_17744281",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -85004,7 +85004,7 @@
       ]
     },
     {
-      "trip_id": "8_17716097",
+      "trip_id": "8_17744282",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -85183,7 +85183,7 @@
       ]
     },
     {
-      "trip_id": "8_17716098",
+      "trip_id": "8_17744283",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -85380,7 +85380,7 @@
       ]
     },
     {
-      "trip_id": "8_17716099",
+      "trip_id": "8_17744284",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -85550,7 +85550,7 @@
       ]
     },
     {
-      "trip_id": "8_17716100",
+      "trip_id": "8_17744285",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -85747,7 +85747,7 @@
       ]
     },
     {
-      "trip_id": "8_17716101",
+      "trip_id": "8_17744286",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -85917,7 +85917,7 @@
       ]
     },
     {
-      "trip_id": "8_17716102",
+      "trip_id": "8_17744287",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -86114,7 +86114,7 @@
       ]
     },
     {
-      "trip_id": "8_17716103",
+      "trip_id": "8_17744288",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -86311,7 +86311,7 @@
       ]
     },
     {
-      "trip_id": "8_17716104",
+      "trip_id": "8_17744289",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -86517,7 +86517,7 @@
       ]
     },
     {
-      "trip_id": "8_17716105",
+      "trip_id": "8_17744290",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -86687,7 +86687,7 @@
       ]
     },
     {
-      "trip_id": "8_17716106",
+      "trip_id": "8_17744291",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -86911,7 +86911,7 @@
       ]
     },
     {
-      "trip_id": "8_17716107",
+      "trip_id": "8_17744292",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -87090,7 +87090,7 @@
       ]
     },
     {
-      "trip_id": "8_17716108",
+      "trip_id": "8_17744293",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -87287,7 +87287,7 @@
       ]
     },
     {
-      "trip_id": "8_17716109",
+      "trip_id": "8_17744294",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",
@@ -87484,7 +87484,7 @@
       ]
     },
     {
-      "trip_id": "8_17716110",
+      "trip_id": "8_17744295",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -87663,7 +87663,7 @@
       ]
     },
     {
-      "trip_id": "8_17716111",
+      "trip_id": "8_17744296",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -87860,7 +87860,7 @@
       ]
     },
     {
-      "trip_id": "8_17716112",
+      "trip_id": "8_17744297",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -88030,7 +88030,7 @@
       ]
     },
     {
-      "trip_id": "8_17716113",
+      "trip_id": "8_17744298",
       "direction_id": "1",
       "headsign": "IWINY - pętla",
       "service_id": "8",
@@ -88254,7 +88254,7 @@
       ]
     },
     {
-      "trip_id": "8_17716114",
+      "trip_id": "8_17744299",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -88433,7 +88433,7 @@
       ]
     },
     {
-      "trip_id": "8_17716115",
+      "trip_id": "8_17744300",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -88630,7 +88630,7 @@
       ]
     },
     {
-      "trip_id": "8_17716116",
+      "trip_id": "8_17744301",
       "direction_id": "0",
       "headsign": "GALERIA DOMINIKAŃSKA",
       "service_id": "8",
@@ -88800,7 +88800,7 @@
       ]
     },
     {
-      "trip_id": "8_17716117",
+      "trip_id": "8_17744302",
       "direction_id": "1",
       "headsign": "IWINY - rondo",
       "service_id": "8",
@@ -88997,7 +88997,7 @@
       ]
     },
     {
-      "trip_id": "8_17716118",
+      "trip_id": "8_17744303",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "8",

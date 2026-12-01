@@ -2,7 +2,7 @@
   "line": "145",
   "trips": [
     {
-      "trip_id": "3_17702234",
+      "trip_id": "3_17730410",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -235,7 +235,7 @@
       ]
     },
     {
-      "trip_id": "3_17702235",
+      "trip_id": "3_17730411",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -540,7 +540,7 @@
       ]
     },
     {
-      "trip_id": "3_17702236",
+      "trip_id": "3_17730412",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -827,7 +827,7 @@
       ]
     },
     {
-      "trip_id": "3_17702237",
+      "trip_id": "3_17730413",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -1132,7 +1132,7 @@
       ]
     },
     {
-      "trip_id": "3_17702238",
+      "trip_id": "3_17730414",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -1419,7 +1419,7 @@
       ]
     },
     {
-      "trip_id": "3_17702239",
+      "trip_id": "3_17730415",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -1724,7 +1724,7 @@
       ]
     },
     {
-      "trip_id": "3_17702240",
+      "trip_id": "3_17730416",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -2011,7 +2011,7 @@
       ]
     },
     {
-      "trip_id": "3_17702241",
+      "trip_id": "3_17730417",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -2316,7 +2316,7 @@
       ]
     },
     {
-      "trip_id": "3_17702242",
+      "trip_id": "3_17730418",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -2603,7 +2603,7 @@
       ]
     },
     {
-      "trip_id": "3_17702243",
+      "trip_id": "3_17730419",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -2908,7 +2908,7 @@
       ]
     },
     {
-      "trip_id": "3_17702244",
+      "trip_id": "3_17730420",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -3195,7 +3195,7 @@
       ]
     },
     {
-      "trip_id": "3_17702245",
+      "trip_id": "3_17730421",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -3500,7 +3500,7 @@
       ]
     },
     {
-      "trip_id": "3_17702246",
+      "trip_id": "3_17730422",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -3787,7 +3787,7 @@
       ]
     },
     {
-      "trip_id": "3_17702247",
+      "trip_id": "3_17730423",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -4092,7 +4092,7 @@
       ]
     },
     {
-      "trip_id": "3_17702248",
+      "trip_id": "3_17730424",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -4379,7 +4379,7 @@
       ]
     },
     {
-      "trip_id": "3_17702249",
+      "trip_id": "3_17730425",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -4684,7 +4684,7 @@
       ]
     },
     {
-      "trip_id": "3_17702250",
+      "trip_id": "3_17730426",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -4971,7 +4971,7 @@
       ]
     },
     {
-      "trip_id": "3_17702251",
+      "trip_id": "3_17730427",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -5213,7 +5213,7 @@
       ]
     },
     {
-      "trip_id": "3_17702252",
+      "trip_id": "3_17730428",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -5563,7 +5563,7 @@
       ]
     },
     {
-      "trip_id": "3_17702253",
+      "trip_id": "3_17730429",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -5850,7 +5850,7 @@
       ]
     },
     {
-      "trip_id": "3_17702254",
+      "trip_id": "3_17730430",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -6155,7 +6155,7 @@
       ]
     },
     {
-      "trip_id": "3_17702255",
+      "trip_id": "3_17730431",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -6442,7 +6442,7 @@
       ]
     },
     {
-      "trip_id": "3_17702256",
+      "trip_id": "3_17730432",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -6747,7 +6747,7 @@
       ]
     },
     {
-      "trip_id": "3_17702257",
+      "trip_id": "3_17730433",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -7034,7 +7034,7 @@
       ]
     },
     {
-      "trip_id": "3_17702258",
+      "trip_id": "3_17730434",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -7339,7 +7339,7 @@
       ]
     },
     {
-      "trip_id": "3_17702259",
+      "trip_id": "3_17730435",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -7626,7 +7626,7 @@
       ]
     },
     {
-      "trip_id": "3_17702260",
+      "trip_id": "3_17730436",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -7931,7 +7931,7 @@
       ]
     },
     {
-      "trip_id": "3_17702261",
+      "trip_id": "3_17730437",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -8218,7 +8218,7 @@
       ]
     },
     {
-      "trip_id": "3_17702262",
+      "trip_id": "3_17730438",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -8523,7 +8523,7 @@
       ]
     },
     {
-      "trip_id": "3_17702263",
+      "trip_id": "3_17730439",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -8810,7 +8810,7 @@
       ]
     },
     {
-      "trip_id": "3_17702264",
+      "trip_id": "3_17730440",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -9115,7 +9115,7 @@
       ]
     },
     {
-      "trip_id": "3_17702265",
+      "trip_id": "3_17730441",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -9402,7 +9402,7 @@
       ]
     },
     {
-      "trip_id": "3_17702266",
+      "trip_id": "3_17730442",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "3",
@@ -9644,7 +9644,7 @@
       ]
     },
     {
-      "trip_id": "3_17702267",
+      "trip_id": "3_17730443",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -9796,7 +9796,7 @@
       ]
     },
     {
-      "trip_id": "3_17702268",
+      "trip_id": "3_17730444",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -10101,7 +10101,7 @@
       ]
     },
     {
-      "trip_id": "3_17702269",
+      "trip_id": "3_17730445",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -10388,7 +10388,7 @@
       ]
     },
     {
-      "trip_id": "3_17702270",
+      "trip_id": "3_17730446",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -10693,7 +10693,7 @@
       ]
     },
     {
-      "trip_id": "3_17702271",
+      "trip_id": "3_17730447",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -10980,7 +10980,7 @@
       ]
     },
     {
-      "trip_id": "3_17702272",
+      "trip_id": "3_17730448",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -11285,7 +11285,7 @@
       ]
     },
     {
-      "trip_id": "3_17702273",
+      "trip_id": "3_17730449",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -11572,7 +11572,7 @@
       ]
     },
     {
-      "trip_id": "3_17702274",
+      "trip_id": "3_17730450",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -11877,7 +11877,7 @@
       ]
     },
     {
-      "trip_id": "3_17702275",
+      "trip_id": "3_17730451",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -12164,7 +12164,7 @@
       ]
     },
     {
-      "trip_id": "3_17702276",
+      "trip_id": "3_17730452",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -12469,7 +12469,7 @@
       ]
     },
     {
-      "trip_id": "3_17702277",
+      "trip_id": "3_17730453",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -12756,7 +12756,7 @@
       ]
     },
     {
-      "trip_id": "3_17702278",
+      "trip_id": "3_17730454",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -13061,7 +13061,7 @@
       ]
     },
     {
-      "trip_id": "3_17702279",
+      "trip_id": "3_17730455",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -13348,7 +13348,7 @@
       ]
     },
     {
-      "trip_id": "3_17702280",
+      "trip_id": "3_17730456",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -13653,7 +13653,7 @@
       ]
     },
     {
-      "trip_id": "3_17702281",
+      "trip_id": "3_17730457",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -13940,7 +13940,7 @@
       ]
     },
     {
-      "trip_id": "3_17702282",
+      "trip_id": "3_17730458",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -14146,7 +14146,7 @@
       ]
     },
     {
-      "trip_id": "3_17702283",
+      "trip_id": "3_17730459",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -14379,7 +14379,7 @@
       ]
     },
     {
-      "trip_id": "3_17702284",
+      "trip_id": "3_17730460",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -14666,7 +14666,7 @@
       ]
     },
     {
-      "trip_id": "3_17702285",
+      "trip_id": "3_17730461",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -14971,7 +14971,7 @@
       ]
     },
     {
-      "trip_id": "3_17702286",
+      "trip_id": "3_17730462",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -15258,7 +15258,7 @@
       ]
     },
     {
-      "trip_id": "3_17702287",
+      "trip_id": "3_17730463",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -15563,7 +15563,7 @@
       ]
     },
     {
-      "trip_id": "3_17702288",
+      "trip_id": "3_17730464",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -15850,7 +15850,7 @@
       ]
     },
     {
-      "trip_id": "3_17702289",
+      "trip_id": "3_17730465",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -16155,7 +16155,7 @@
       ]
     },
     {
-      "trip_id": "3_17702290",
+      "trip_id": "3_17730466",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -16442,7 +16442,7 @@
       ]
     },
     {
-      "trip_id": "3_17702291",
+      "trip_id": "3_17730467",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -16747,7 +16747,7 @@
       ]
     },
     {
-      "trip_id": "3_17702292",
+      "trip_id": "3_17730468",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -17034,7 +17034,7 @@
       ]
     },
     {
-      "trip_id": "3_17702293",
+      "trip_id": "3_17730469",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -17339,7 +17339,7 @@
       ]
     },
     {
-      "trip_id": "3_17702294",
+      "trip_id": "3_17730470",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -17626,7 +17626,7 @@
       ]
     },
     {
-      "trip_id": "3_17702295",
+      "trip_id": "3_17730471",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -17931,7 +17931,7 @@
       ]
     },
     {
-      "trip_id": "3_17702296",
+      "trip_id": "3_17730472",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -18218,7 +18218,7 @@
       ]
     },
     {
-      "trip_id": "3_17702297",
+      "trip_id": "3_17730473",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -18523,7 +18523,7 @@
       ]
     },
     {
-      "trip_id": "3_17702298",
+      "trip_id": "3_17730474",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -18810,7 +18810,7 @@
       ]
     },
     {
-      "trip_id": "3_17702299",
+      "trip_id": "3_17730475",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -19016,7 +19016,7 @@
       ]
     },
     {
-      "trip_id": "3_17702300",
+      "trip_id": "3_17730476",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -19168,7 +19168,7 @@
       ]
     },
     {
-      "trip_id": "3_17702301",
+      "trip_id": "3_17730477",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -19473,7 +19473,7 @@
       ]
     },
     {
-      "trip_id": "3_17702302",
+      "trip_id": "3_17730478",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -19760,7 +19760,7 @@
       ]
     },
     {
-      "trip_id": "3_17702303",
+      "trip_id": "3_17730479",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -20065,7 +20065,7 @@
       ]
     },
     {
-      "trip_id": "3_17702304",
+      "trip_id": "3_17730480",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -20352,7 +20352,7 @@
       ]
     },
     {
-      "trip_id": "3_17702305",
+      "trip_id": "3_17730481",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -20657,7 +20657,7 @@
       ]
     },
     {
-      "trip_id": "3_17702306",
+      "trip_id": "3_17730482",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -20944,7 +20944,7 @@
       ]
     },
     {
-      "trip_id": "3_17702307",
+      "trip_id": "3_17730483",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -21249,7 +21249,7 @@
       ]
     },
     {
-      "trip_id": "3_17702308",
+      "trip_id": "3_17730484",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -21536,7 +21536,7 @@
       ]
     },
     {
-      "trip_id": "3_17702309",
+      "trip_id": "3_17730485",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -21841,7 +21841,7 @@
       ]
     },
     {
-      "trip_id": "3_17702310",
+      "trip_id": "3_17730486",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -22128,7 +22128,7 @@
       ]
     },
     {
-      "trip_id": "3_17702311",
+      "trip_id": "3_17730487",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -22433,7 +22433,7 @@
       ]
     },
     {
-      "trip_id": "3_17702312",
+      "trip_id": "3_17730488",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -22720,7 +22720,7 @@
       ]
     },
     {
-      "trip_id": "3_17702313",
+      "trip_id": "3_17730489",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -23025,7 +23025,7 @@
       ]
     },
     {
-      "trip_id": "3_17702314",
+      "trip_id": "3_17730490",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -23312,7 +23312,7 @@
       ]
     },
     {
-      "trip_id": "3_17702315",
+      "trip_id": "3_17730491",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -23617,7 +23617,7 @@
       ]
     },
     {
-      "trip_id": "3_17702316",
+      "trip_id": "3_17730492",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "3",
@@ -23805,7 +23805,7 @@
       ]
     },
     {
-      "trip_id": "3_17702980",
+      "trip_id": "3_17731155",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -24038,7 +24038,7 @@
       ]
     },
     {
-      "trip_id": "3_17702981",
+      "trip_id": "3_17731156",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -24343,7 +24343,7 @@
       ]
     },
     {
-      "trip_id": "3_17702982",
+      "trip_id": "3_17731157",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -24630,7 +24630,7 @@
       ]
     },
     {
-      "trip_id": "3_17703015",
+      "trip_id": "3_17731190",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "3",
@@ -24782,7 +24782,7 @@
       ]
     },
     {
-      "trip_id": "3_17703016",
+      "trip_id": "3_17731191",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "3",
@@ -25087,7 +25087,7 @@
       ]
     },
     {
-      "trip_id": "4_17706668",
+      "trip_id": "4_17734848",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -25320,7 +25320,7 @@
       ]
     },
     {
-      "trip_id": "4_17706669",
+      "trip_id": "4_17734849",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -25625,7 +25625,7 @@
       ]
     },
     {
-      "trip_id": "4_17706670",
+      "trip_id": "4_17734850",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -25912,7 +25912,7 @@
       ]
     },
     {
-      "trip_id": "4_17706671",
+      "trip_id": "4_17734851",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -26217,7 +26217,7 @@
       ]
     },
     {
-      "trip_id": "4_17706672",
+      "trip_id": "4_17734852",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -26504,7 +26504,7 @@
       ]
     },
     {
-      "trip_id": "4_17706673",
+      "trip_id": "4_17734853",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -26809,7 +26809,7 @@
       ]
     },
     {
-      "trip_id": "4_17706674",
+      "trip_id": "4_17734854",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -27096,7 +27096,7 @@
       ]
     },
     {
-      "trip_id": "4_17706675",
+      "trip_id": "4_17734855",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -27401,7 +27401,7 @@
       ]
     },
     {
-      "trip_id": "4_17706676",
+      "trip_id": "4_17734856",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -27688,7 +27688,7 @@
       ]
     },
     {
-      "trip_id": "4_17706677",
+      "trip_id": "4_17734857",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -27993,7 +27993,7 @@
       ]
     },
     {
-      "trip_id": "4_17706678",
+      "trip_id": "4_17734858",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -28280,7 +28280,7 @@
       ]
     },
     {
-      "trip_id": "4_17706679",
+      "trip_id": "4_17734859",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -28585,7 +28585,7 @@
       ]
     },
     {
-      "trip_id": "4_17706680",
+      "trip_id": "4_17734860",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -28872,7 +28872,7 @@
       ]
     },
     {
-      "trip_id": "4_17706681",
+      "trip_id": "4_17734861",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -29177,7 +29177,7 @@
       ]
     },
     {
-      "trip_id": "4_17706682",
+      "trip_id": "4_17734862",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -29464,7 +29464,7 @@
       ]
     },
     {
-      "trip_id": "4_17706683",
+      "trip_id": "4_17734863",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -29769,7 +29769,7 @@
       ]
     },
     {
-      "trip_id": "4_17706684",
+      "trip_id": "4_17734864",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -30056,7 +30056,7 @@
       ]
     },
     {
-      "trip_id": "4_17706685",
+      "trip_id": "4_17734865",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -30298,7 +30298,7 @@
       ]
     },
     {
-      "trip_id": "4_17706686",
+      "trip_id": "4_17734866",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -30648,7 +30648,7 @@
       ]
     },
     {
-      "trip_id": "4_17706687",
+      "trip_id": "4_17734867",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -30935,7 +30935,7 @@
       ]
     },
     {
-      "trip_id": "4_17706688",
+      "trip_id": "4_17734868",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -31240,7 +31240,7 @@
       ]
     },
     {
-      "trip_id": "4_17706689",
+      "trip_id": "4_17734869",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -31527,7 +31527,7 @@
       ]
     },
     {
-      "trip_id": "4_17706690",
+      "trip_id": "4_17734870",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -31832,7 +31832,7 @@
       ]
     },
     {
-      "trip_id": "4_17706691",
+      "trip_id": "4_17734871",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -32119,7 +32119,7 @@
       ]
     },
     {
-      "trip_id": "4_17706692",
+      "trip_id": "4_17734872",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -32424,7 +32424,7 @@
       ]
     },
     {
-      "trip_id": "4_17706693",
+      "trip_id": "4_17734873",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -32711,7 +32711,7 @@
       ]
     },
     {
-      "trip_id": "4_17706694",
+      "trip_id": "4_17734874",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -33016,7 +33016,7 @@
       ]
     },
     {
-      "trip_id": "4_17706695",
+      "trip_id": "4_17734875",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -33303,7 +33303,7 @@
       ]
     },
     {
-      "trip_id": "4_17706696",
+      "trip_id": "4_17734876",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -33608,7 +33608,7 @@
       ]
     },
     {
-      "trip_id": "4_17706697",
+      "trip_id": "4_17734877",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -33895,7 +33895,7 @@
       ]
     },
     {
-      "trip_id": "4_17706698",
+      "trip_id": "4_17734878",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -34200,7 +34200,7 @@
       ]
     },
     {
-      "trip_id": "4_17706699",
+      "trip_id": "4_17734879",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -34487,7 +34487,7 @@
       ]
     },
     {
-      "trip_id": "4_17706700",
+      "trip_id": "4_17734880",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "4",
@@ -34729,7 +34729,7 @@
       ]
     },
     {
-      "trip_id": "4_17706701",
+      "trip_id": "4_17734881",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -34881,7 +34881,7 @@
       ]
     },
     {
-      "trip_id": "4_17706702",
+      "trip_id": "4_17734882",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -35186,7 +35186,7 @@
       ]
     },
     {
-      "trip_id": "4_17706703",
+      "trip_id": "4_17734883",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -35473,7 +35473,7 @@
       ]
     },
     {
-      "trip_id": "4_17706704",
+      "trip_id": "4_17734884",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -35778,7 +35778,7 @@
       ]
     },
     {
-      "trip_id": "4_17706705",
+      "trip_id": "4_17734885",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -36065,7 +36065,7 @@
       ]
     },
     {
-      "trip_id": "4_17706706",
+      "trip_id": "4_17734886",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -36370,7 +36370,7 @@
       ]
     },
     {
-      "trip_id": "4_17706707",
+      "trip_id": "4_17734887",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -36657,7 +36657,7 @@
       ]
     },
     {
-      "trip_id": "4_17706708",
+      "trip_id": "4_17734888",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -36962,7 +36962,7 @@
       ]
     },
     {
-      "trip_id": "4_17706709",
+      "trip_id": "4_17734889",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -37249,7 +37249,7 @@
       ]
     },
     {
-      "trip_id": "4_17706710",
+      "trip_id": "4_17734890",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -37554,7 +37554,7 @@
       ]
     },
     {
-      "trip_id": "4_17706711",
+      "trip_id": "4_17734891",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -37841,7 +37841,7 @@
       ]
     },
     {
-      "trip_id": "4_17706712",
+      "trip_id": "4_17734892",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -38146,7 +38146,7 @@
       ]
     },
     {
-      "trip_id": "4_17706713",
+      "trip_id": "4_17734893",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -38433,7 +38433,7 @@
       ]
     },
     {
-      "trip_id": "4_17706714",
+      "trip_id": "4_17734894",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -38738,7 +38738,7 @@
       ]
     },
     {
-      "trip_id": "4_17706715",
+      "trip_id": "4_17734895",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -39025,7 +39025,7 @@
       ]
     },
     {
-      "trip_id": "4_17706716",
+      "trip_id": "4_17734896",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -39231,7 +39231,7 @@
       ]
     },
     {
-      "trip_id": "4_17706717",
+      "trip_id": "4_17734897",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -39464,7 +39464,7 @@
       ]
     },
     {
-      "trip_id": "4_17706718",
+      "trip_id": "4_17734898",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -39751,7 +39751,7 @@
       ]
     },
     {
-      "trip_id": "4_17706719",
+      "trip_id": "4_17734899",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -40056,7 +40056,7 @@
       ]
     },
     {
-      "trip_id": "4_17706720",
+      "trip_id": "4_17734900",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -40343,7 +40343,7 @@
       ]
     },
     {
-      "trip_id": "4_17706721",
+      "trip_id": "4_17734901",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -40648,7 +40648,7 @@
       ]
     },
     {
-      "trip_id": "4_17706722",
+      "trip_id": "4_17734902",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -40935,7 +40935,7 @@
       ]
     },
     {
-      "trip_id": "4_17706723",
+      "trip_id": "4_17734903",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -41240,7 +41240,7 @@
       ]
     },
     {
-      "trip_id": "4_17706724",
+      "trip_id": "4_17734904",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -41527,7 +41527,7 @@
       ]
     },
     {
-      "trip_id": "4_17706725",
+      "trip_id": "4_17734905",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -41832,7 +41832,7 @@
       ]
     },
     {
-      "trip_id": "4_17706726",
+      "trip_id": "4_17734906",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -42119,7 +42119,7 @@
       ]
     },
     {
-      "trip_id": "4_17706727",
+      "trip_id": "4_17734907",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -42424,7 +42424,7 @@
       ]
     },
     {
-      "trip_id": "4_17706728",
+      "trip_id": "4_17734908",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -42711,7 +42711,7 @@
       ]
     },
     {
-      "trip_id": "4_17706729",
+      "trip_id": "4_17734909",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -43016,7 +43016,7 @@
       ]
     },
     {
-      "trip_id": "4_17706730",
+      "trip_id": "4_17734910",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -43303,7 +43303,7 @@
       ]
     },
     {
-      "trip_id": "4_17706731",
+      "trip_id": "4_17734911",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -43608,7 +43608,7 @@
       ]
     },
     {
-      "trip_id": "4_17706732",
+      "trip_id": "4_17734912",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -43895,7 +43895,7 @@
       ]
     },
     {
-      "trip_id": "4_17706733",
+      "trip_id": "4_17734913",
       "direction_id": "0",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -44101,7 +44101,7 @@
       ]
     },
     {
-      "trip_id": "4_17706734",
+      "trip_id": "4_17734914",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -44253,7 +44253,7 @@
       ]
     },
     {
-      "trip_id": "4_17706735",
+      "trip_id": "4_17734915",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -44558,7 +44558,7 @@
       ]
     },
     {
-      "trip_id": "4_17706736",
+      "trip_id": "4_17734916",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -44845,7 +44845,7 @@
       ]
     },
     {
-      "trip_id": "4_17706737",
+      "trip_id": "4_17734917",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -45150,7 +45150,7 @@
       ]
     },
     {
-      "trip_id": "4_17706738",
+      "trip_id": "4_17734918",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -45437,7 +45437,7 @@
       ]
     },
     {
-      "trip_id": "4_17706739",
+      "trip_id": "4_17734919",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -45742,7 +45742,7 @@
       ]
     },
     {
-      "trip_id": "4_17706740",
+      "trip_id": "4_17734920",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -46029,7 +46029,7 @@
       ]
     },
     {
-      "trip_id": "4_17706741",
+      "trip_id": "4_17734921",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -46334,7 +46334,7 @@
       ]
     },
     {
-      "trip_id": "4_17706742",
+      "trip_id": "4_17734922",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -46621,7 +46621,7 @@
       ]
     },
     {
-      "trip_id": "4_17706743",
+      "trip_id": "4_17734923",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -46926,7 +46926,7 @@
       ]
     },
     {
-      "trip_id": "4_17706744",
+      "trip_id": "4_17734924",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -47213,7 +47213,7 @@
       ]
     },
     {
-      "trip_id": "4_17706745",
+      "trip_id": "4_17734925",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -47518,7 +47518,7 @@
       ]
     },
     {
-      "trip_id": "4_17706746",
+      "trip_id": "4_17734926",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -47805,7 +47805,7 @@
       ]
     },
     {
-      "trip_id": "4_17706747",
+      "trip_id": "4_17734927",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -48110,7 +48110,7 @@
       ]
     },
     {
-      "trip_id": "4_17706748",
+      "trip_id": "4_17734928",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -48397,7 +48397,7 @@
       ]
     },
     {
-      "trip_id": "4_17706749",
+      "trip_id": "4_17734929",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -48702,7 +48702,7 @@
       ]
     },
     {
-      "trip_id": "4_17706750",
+      "trip_id": "4_17734930",
       "direction_id": "1",
       "headsign": "Zajezdnia TYSKA",
       "service_id": "4",
@@ -48890,7 +48890,7 @@
       ]
     },
     {
-      "trip_id": "4_17707392",
+      "trip_id": "4_17735571",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -49123,7 +49123,7 @@
       ]
     },
     {
-      "trip_id": "4_17707393",
+      "trip_id": "4_17735572",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -49428,7 +49428,7 @@
       ]
     },
     {
-      "trip_id": "4_17707394",
+      "trip_id": "4_17735573",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -49715,7 +49715,7 @@
       ]
     },
     {
-      "trip_id": "4_17707427",
+      "trip_id": "4_17735606",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "4",
@@ -49867,7 +49867,7 @@
       ]
     },
     {
-      "trip_id": "4_17707428",
+      "trip_id": "4_17735607",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "4",
@@ -50172,7 +50172,7 @@
       ]
     },
     {
-      "trip_id": "6_17712435",
+      "trip_id": "6_17740617",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -50405,7 +50405,7 @@
       ]
     },
     {
-      "trip_id": "6_17712436",
+      "trip_id": "6_17740618",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -50710,7 +50710,7 @@
       ]
     },
     {
-      "trip_id": "6_17712437",
+      "trip_id": "6_17740619",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -50997,7 +50997,7 @@
       ]
     },
     {
-      "trip_id": "6_17712438",
+      "trip_id": "6_17740620",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -51302,7 +51302,7 @@
       ]
     },
     {
-      "trip_id": "6_17712439",
+      "trip_id": "6_17740621",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -51589,7 +51589,7 @@
       ]
     },
     {
-      "trip_id": "6_17712440",
+      "trip_id": "6_17740622",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -51894,7 +51894,7 @@
       ]
     },
     {
-      "trip_id": "6_17712441",
+      "trip_id": "6_17740623",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -52181,7 +52181,7 @@
       ]
     },
     {
-      "trip_id": "6_17712442",
+      "trip_id": "6_17740624",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -52486,7 +52486,7 @@
       ]
     },
     {
-      "trip_id": "6_17712443",
+      "trip_id": "6_17740625",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -52773,7 +52773,7 @@
       ]
     },
     {
-      "trip_id": "6_17712444",
+      "trip_id": "6_17740626",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -53078,7 +53078,7 @@
       ]
     },
     {
-      "trip_id": "6_17712445",
+      "trip_id": "6_17740627",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -53365,7 +53365,7 @@
       ]
     },
     {
-      "trip_id": "6_17712446",
+      "trip_id": "6_17740628",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -53670,7 +53670,7 @@
       ]
     },
     {
-      "trip_id": "6_17712447",
+      "trip_id": "6_17740629",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -53957,7 +53957,7 @@
       ]
     },
     {
-      "trip_id": "6_17712448",
+      "trip_id": "6_17740630",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -54262,7 +54262,7 @@
       ]
     },
     {
-      "trip_id": "6_17712449",
+      "trip_id": "6_17740631",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -54549,7 +54549,7 @@
       ]
     },
     {
-      "trip_id": "6_17712450",
+      "trip_id": "6_17740632",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -54854,7 +54854,7 @@
       ]
     },
     {
-      "trip_id": "6_17712451",
+      "trip_id": "6_17740633",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -55141,7 +55141,7 @@
       ]
     },
     {
-      "trip_id": "6_17712452",
+      "trip_id": "6_17740634",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -55383,7 +55383,7 @@
       ]
     },
     {
-      "trip_id": "6_17712453",
+      "trip_id": "6_17740635",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -55733,7 +55733,7 @@
       ]
     },
     {
-      "trip_id": "6_17712454",
+      "trip_id": "6_17740636",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -56020,7 +56020,7 @@
       ]
     },
     {
-      "trip_id": "6_17712455",
+      "trip_id": "6_17740637",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -56325,7 +56325,7 @@
       ]
     },
     {
-      "trip_id": "6_17712456",
+      "trip_id": "6_17740638",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -56612,7 +56612,7 @@
       ]
     },
     {
-      "trip_id": "6_17712457",
+      "trip_id": "6_17740639",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -56917,7 +56917,7 @@
       ]
     },
     {
-      "trip_id": "6_17712458",
+      "trip_id": "6_17740640",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -57204,7 +57204,7 @@
       ]
     },
     {
-      "trip_id": "6_17712459",
+      "trip_id": "6_17740641",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -57509,7 +57509,7 @@
       ]
     },
     {
-      "trip_id": "6_17712460",
+      "trip_id": "6_17740642",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -57796,7 +57796,7 @@
       ]
     },
     {
-      "trip_id": "6_17712461",
+      "trip_id": "6_17740643",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -58101,7 +58101,7 @@
       ]
     },
     {
-      "trip_id": "6_17712462",
+      "trip_id": "6_17740644",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -58388,7 +58388,7 @@
       ]
     },
     {
-      "trip_id": "6_17712463",
+      "trip_id": "6_17740645",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -58693,7 +58693,7 @@
       ]
     },
     {
-      "trip_id": "6_17712464",
+      "trip_id": "6_17740646",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -58980,7 +58980,7 @@
       ]
     },
     {
-      "trip_id": "6_17712465",
+      "trip_id": "6_17740647",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -59285,7 +59285,7 @@
       ]
     },
     {
-      "trip_id": "6_17712466",
+      "trip_id": "6_17740648",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -59572,7 +59572,7 @@
       ]
     },
     {
-      "trip_id": "6_17712467",
+      "trip_id": "6_17740649",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -59814,7 +59814,7 @@
       ]
     },
     {
-      "trip_id": "6_17712468",
+      "trip_id": "6_17740650",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -60164,7 +60164,7 @@
       ]
     },
     {
-      "trip_id": "6_17712469",
+      "trip_id": "6_17740651",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -60451,7 +60451,7 @@
       ]
     },
     {
-      "trip_id": "6_17712470",
+      "trip_id": "6_17740652",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -60756,7 +60756,7 @@
       ]
     },
     {
-      "trip_id": "6_17712471",
+      "trip_id": "6_17740653",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -61043,7 +61043,7 @@
       ]
     },
     {
-      "trip_id": "6_17712472",
+      "trip_id": "6_17740654",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -61348,7 +61348,7 @@
       ]
     },
     {
-      "trip_id": "6_17712473",
+      "trip_id": "6_17740655",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -61635,7 +61635,7 @@
       ]
     },
     {
-      "trip_id": "6_17712474",
+      "trip_id": "6_17740656",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -61940,7 +61940,7 @@
       ]
     },
     {
-      "trip_id": "6_17712475",
+      "trip_id": "6_17740657",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -62227,7 +62227,7 @@
       ]
     },
     {
-      "trip_id": "6_17712476",
+      "trip_id": "6_17740658",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -62532,7 +62532,7 @@
       ]
     },
     {
-      "trip_id": "6_17712477",
+      "trip_id": "6_17740659",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -62819,7 +62819,7 @@
       ]
     },
     {
-      "trip_id": "6_17712478",
+      "trip_id": "6_17740660",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -63124,7 +63124,7 @@
       ]
     },
     {
-      "trip_id": "6_17712479",
+      "trip_id": "6_17740661",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -63411,7 +63411,7 @@
       ]
     },
     {
-      "trip_id": "6_17712480",
+      "trip_id": "6_17740662",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -63716,7 +63716,7 @@
       ]
     },
     {
-      "trip_id": "6_17712481",
+      "trip_id": "6_17740663",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -64057,7 +64057,7 @@
       ]
     },
     {
-      "trip_id": "6_17712482",
+      "trip_id": "6_17740664",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -64290,7 +64290,7 @@
       ]
     },
     {
-      "trip_id": "6_17712483",
+      "trip_id": "6_17740665",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -64595,7 +64595,7 @@
       ]
     },
     {
-      "trip_id": "6_17712484",
+      "trip_id": "6_17740666",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -64882,7 +64882,7 @@
       ]
     },
     {
-      "trip_id": "6_17712485",
+      "trip_id": "6_17740667",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -65187,7 +65187,7 @@
       ]
     },
     {
-      "trip_id": "6_17712486",
+      "trip_id": "6_17740668",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -65474,7 +65474,7 @@
       ]
     },
     {
-      "trip_id": "6_17712487",
+      "trip_id": "6_17740669",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -65779,7 +65779,7 @@
       ]
     },
     {
-      "trip_id": "6_17712488",
+      "trip_id": "6_17740670",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -66066,7 +66066,7 @@
       ]
     },
     {
-      "trip_id": "6_17712489",
+      "trip_id": "6_17740671",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -66371,7 +66371,7 @@
       ]
     },
     {
-      "trip_id": "6_17712490",
+      "trip_id": "6_17740672",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -66658,7 +66658,7 @@
       ]
     },
     {
-      "trip_id": "6_17712491",
+      "trip_id": "6_17740673",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -66963,7 +66963,7 @@
       ]
     },
     {
-      "trip_id": "6_17712492",
+      "trip_id": "6_17740674",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -67250,7 +67250,7 @@
       ]
     },
     {
-      "trip_id": "6_17712493",
+      "trip_id": "6_17740675",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -67555,7 +67555,7 @@
       ]
     },
     {
-      "trip_id": "6_17712494",
+      "trip_id": "6_17740676",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -67896,7 +67896,7 @@
       ]
     },
     {
-      "trip_id": "6_17712495",
+      "trip_id": "6_17740677",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -68246,7 +68246,7 @@
       ]
     },
     {
-      "trip_id": "6_17712496",
+      "trip_id": "6_17740678",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -68533,7 +68533,7 @@
       ]
     },
     {
-      "trip_id": "6_17712497",
+      "trip_id": "6_17740679",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -68838,7 +68838,7 @@
       ]
     },
     {
-      "trip_id": "6_17712498",
+      "trip_id": "6_17740680",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -69125,7 +69125,7 @@
       ]
     },
     {
-      "trip_id": "6_17712499",
+      "trip_id": "6_17740681",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -69430,7 +69430,7 @@
       ]
     },
     {
-      "trip_id": "6_17712500",
+      "trip_id": "6_17740682",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -69717,7 +69717,7 @@
       ]
     },
     {
-      "trip_id": "6_17712501",
+      "trip_id": "6_17740683",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -70022,7 +70022,7 @@
       ]
     },
     {
-      "trip_id": "6_17712502",
+      "trip_id": "6_17740684",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -70309,7 +70309,7 @@
       ]
     },
     {
-      "trip_id": "6_17712503",
+      "trip_id": "6_17740685",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -70614,7 +70614,7 @@
       ]
     },
     {
-      "trip_id": "6_17712504",
+      "trip_id": "6_17740686",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -70901,7 +70901,7 @@
       ]
     },
     {
-      "trip_id": "6_17712505",
+      "trip_id": "6_17740687",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -71206,7 +71206,7 @@
       ]
     },
     {
-      "trip_id": "6_17712506",
+      "trip_id": "6_17740688",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -71493,7 +71493,7 @@
       ]
     },
     {
-      "trip_id": "6_17712507",
+      "trip_id": "6_17740689",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -71798,7 +71798,7 @@
       ]
     },
     {
-      "trip_id": "6_17712508",
+      "trip_id": "6_17740690",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -72085,7 +72085,7 @@
       ]
     },
     {
-      "trip_id": "6_17712509",
+      "trip_id": "6_17740691",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -72327,7 +72327,7 @@
       ]
     },
     {
-      "trip_id": "6_17712510",
+      "trip_id": "6_17740692",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -72560,7 +72560,7 @@
       ]
     },
     {
-      "trip_id": "6_17712511",
+      "trip_id": "6_17740693",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -72865,7 +72865,7 @@
       ]
     },
     {
-      "trip_id": "6_17712512",
+      "trip_id": "6_17740694",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -73152,7 +73152,7 @@
       ]
     },
     {
-      "trip_id": "6_17712513",
+      "trip_id": "6_17740695",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -73457,7 +73457,7 @@
       ]
     },
     {
-      "trip_id": "6_17712514",
+      "trip_id": "6_17740696",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -73744,7 +73744,7 @@
       ]
     },
     {
-      "trip_id": "6_17712515",
+      "trip_id": "6_17740697",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -74049,7 +74049,7 @@
       ]
     },
     {
-      "trip_id": "6_17712516",
+      "trip_id": "6_17740698",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -74336,7 +74336,7 @@
       ]
     },
     {
-      "trip_id": "6_17712517",
+      "trip_id": "6_17740699",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -74641,7 +74641,7 @@
       ]
     },
     {
-      "trip_id": "6_17712518",
+      "trip_id": "6_17740700",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -74928,7 +74928,7 @@
       ]
     },
     {
-      "trip_id": "6_17712519",
+      "trip_id": "6_17740701",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -75233,7 +75233,7 @@
       ]
     },
     {
-      "trip_id": "6_17712520",
+      "trip_id": "6_17740702",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -75520,7 +75520,7 @@
       ]
     },
     {
-      "trip_id": "6_17712521",
+      "trip_id": "6_17740703",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -75825,7 +75825,7 @@
       ]
     },
     {
-      "trip_id": "6_17712522",
+      "trip_id": "6_17740704",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -76112,7 +76112,7 @@
       ]
     },
     {
-      "trip_id": "6_17712523",
+      "trip_id": "6_17740705",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -76354,7 +76354,7 @@
       ]
     },
     {
-      "trip_id": "6_17712524",
+      "trip_id": "6_17740706",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -76704,7 +76704,7 @@
       ]
     },
     {
-      "trip_id": "6_17712525",
+      "trip_id": "6_17740707",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -76991,7 +76991,7 @@
       ]
     },
     {
-      "trip_id": "6_17712526",
+      "trip_id": "6_17740708",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -77296,7 +77296,7 @@
       ]
     },
     {
-      "trip_id": "6_17712527",
+      "trip_id": "6_17740709",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -77583,7 +77583,7 @@
       ]
     },
     {
-      "trip_id": "6_17712528",
+      "trip_id": "6_17740710",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -77888,7 +77888,7 @@
       ]
     },
     {
-      "trip_id": "6_17712529",
+      "trip_id": "6_17740711",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -78175,7 +78175,7 @@
       ]
     },
     {
-      "trip_id": "6_17712530",
+      "trip_id": "6_17740712",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -78480,7 +78480,7 @@
       ]
     },
     {
-      "trip_id": "6_17712531",
+      "trip_id": "6_17740713",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -78767,7 +78767,7 @@
       ]
     },
     {
-      "trip_id": "6_17712532",
+      "trip_id": "6_17740714",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -79072,7 +79072,7 @@
       ]
     },
     {
-      "trip_id": "6_17712533",
+      "trip_id": "6_17740715",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -79359,7 +79359,7 @@
       ]
     },
     {
-      "trip_id": "6_17712534",
+      "trip_id": "6_17740716",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -79664,7 +79664,7 @@
       ]
     },
     {
-      "trip_id": "6_17712535",
+      "trip_id": "6_17740717",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -79951,7 +79951,7 @@
       ]
     },
     {
-      "trip_id": "6_17712536",
+      "trip_id": "6_17740718",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -80256,7 +80256,7 @@
       ]
     },
     {
-      "trip_id": "6_17712537",
+      "trip_id": "6_17740719",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -80543,7 +80543,7 @@
       ]
     },
     {
-      "trip_id": "6_17712538",
+      "trip_id": "6_17740720",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -80848,7 +80848,7 @@
       ]
     },
     {
-      "trip_id": "6_17712539",
+      "trip_id": "6_17740721",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -81135,7 +81135,7 @@
       ]
     },
     {
-      "trip_id": "6_17712540",
+      "trip_id": "6_17740722",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -81377,7 +81377,7 @@
       ]
     },
     {
-      "trip_id": "6_17712541",
+      "trip_id": "6_17740723",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -81610,7 +81610,7 @@
       ]
     },
     {
-      "trip_id": "6_17712542",
+      "trip_id": "6_17740724",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -81915,7 +81915,7 @@
       ]
     },
     {
-      "trip_id": "6_17712543",
+      "trip_id": "6_17740725",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -82202,7 +82202,7 @@
       ]
     },
     {
-      "trip_id": "6_17712544",
+      "trip_id": "6_17740726",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -82507,7 +82507,7 @@
       ]
     },
     {
-      "trip_id": "6_17712545",
+      "trip_id": "6_17740727",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -82794,7 +82794,7 @@
       ]
     },
     {
-      "trip_id": "6_17712546",
+      "trip_id": "6_17740728",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -83099,7 +83099,7 @@
       ]
     },
     {
-      "trip_id": "6_17712547",
+      "trip_id": "6_17740729",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -83386,7 +83386,7 @@
       ]
     },
     {
-      "trip_id": "6_17712548",
+      "trip_id": "6_17740730",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -83691,7 +83691,7 @@
       ]
     },
     {
-      "trip_id": "6_17712549",
+      "trip_id": "6_17740731",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -83978,7 +83978,7 @@
       ]
     },
     {
-      "trip_id": "6_17712550",
+      "trip_id": "6_17740732",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -84283,7 +84283,7 @@
       ]
     },
     {
-      "trip_id": "6_17712551",
+      "trip_id": "6_17740733",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -84570,7 +84570,7 @@
       ]
     },
     {
-      "trip_id": "6_17712552",
+      "trip_id": "6_17740734",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -84875,7 +84875,7 @@
       ]
     },
     {
-      "trip_id": "6_17712553",
+      "trip_id": "6_17740735",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -85162,7 +85162,7 @@
       ]
     },
     {
-      "trip_id": "6_17712554",
+      "trip_id": "6_17740736",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -85467,7 +85467,7 @@
       ]
     },
     {
-      "trip_id": "6_17712555",
+      "trip_id": "6_17740737",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -85754,7 +85754,7 @@
       ]
     },
     {
-      "trip_id": "6_17712556",
+      "trip_id": "6_17740738",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -85996,7 +85996,7 @@
       ]
     },
     {
-      "trip_id": "6_17712560",
+      "trip_id": "6_17740742",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -86031,7 +86031,7 @@
       ]
     },
     {
-      "trip_id": "6_17712561",
+      "trip_id": "6_17740743",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -86318,7 +86318,7 @@
       ]
     },
     {
-      "trip_id": "6_17712562",
+      "trip_id": "6_17740744",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -86623,7 +86623,7 @@
       ]
     },
     {
-      "trip_id": "6_17712563",
+      "trip_id": "6_17740745",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -86910,7 +86910,7 @@
       ]
     },
     {
-      "trip_id": "6_17712564",
+      "trip_id": "6_17740746",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -87215,7 +87215,7 @@
       ]
     },
     {
-      "trip_id": "6_17712565",
+      "trip_id": "6_17740747",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -87502,7 +87502,7 @@
       ]
     },
     {
-      "trip_id": "6_17712566",
+      "trip_id": "6_17740748",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -87807,7 +87807,7 @@
       ]
     },
     {
-      "trip_id": "6_17712567",
+      "trip_id": "6_17740749",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -88094,7 +88094,7 @@
       ]
     },
     {
-      "trip_id": "6_17712568",
+      "trip_id": "6_17740750",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -88399,7 +88399,7 @@
       ]
     },
     {
-      "trip_id": "6_17712569",
+      "trip_id": "6_17740751",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -88686,7 +88686,7 @@
       ]
     },
     {
-      "trip_id": "6_17712570",
+      "trip_id": "6_17740752",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -88991,7 +88991,7 @@
       ]
     },
     {
-      "trip_id": "6_17712571",
+      "trip_id": "6_17740753",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -89278,7 +89278,7 @@
       ]
     },
     {
-      "trip_id": "6_17712572",
+      "trip_id": "6_17740754",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -89583,7 +89583,7 @@
       ]
     },
     {
-      "trip_id": "6_17712573",
+      "trip_id": "6_17740755",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -89924,7 +89924,7 @@
       ]
     },
     {
-      "trip_id": "6_17712574",
+      "trip_id": "6_17740756",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -90157,7 +90157,7 @@
       ]
     },
     {
-      "trip_id": "6_17712575",
+      "trip_id": "6_17740757",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -90462,7 +90462,7 @@
       ]
     },
     {
-      "trip_id": "6_17712576",
+      "trip_id": "6_17740758",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -90749,7 +90749,7 @@
       ]
     },
     {
-      "trip_id": "6_17712577",
+      "trip_id": "6_17740759",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -91054,7 +91054,7 @@
       ]
     },
     {
-      "trip_id": "6_17712578",
+      "trip_id": "6_17740760",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -91341,7 +91341,7 @@
       ]
     },
     {
-      "trip_id": "6_17712579",
+      "trip_id": "6_17740761",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -91646,7 +91646,7 @@
       ]
     },
     {
-      "trip_id": "6_17712580",
+      "trip_id": "6_17740762",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -91933,7 +91933,7 @@
       ]
     },
     {
-      "trip_id": "6_17712581",
+      "trip_id": "6_17740763",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -92238,7 +92238,7 @@
       ]
     },
     {
-      "trip_id": "6_17712582",
+      "trip_id": "6_17740764",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -92525,7 +92525,7 @@
       ]
     },
     {
-      "trip_id": "6_17712583",
+      "trip_id": "6_17740765",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -92830,7 +92830,7 @@
       ]
     },
     {
-      "trip_id": "6_17712584",
+      "trip_id": "6_17740766",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -93117,7 +93117,7 @@
       ]
     },
     {
-      "trip_id": "6_17712585",
+      "trip_id": "6_17740767",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -93422,7 +93422,7 @@
       ]
     },
     {
-      "trip_id": "6_17712586",
+      "trip_id": "6_17740768",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -93709,7 +93709,7 @@
       ]
     },
     {
-      "trip_id": "6_17712587",
+      "trip_id": "6_17740769",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "6",
@@ -93951,7 +93951,7 @@
       ]
     },
     {
-      "trip_id": "6_17713591",
+      "trip_id": "6_17741772",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -94184,7 +94184,7 @@
       ]
     },
     {
-      "trip_id": "6_17713592",
+      "trip_id": "6_17741773",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -94489,7 +94489,7 @@
       ]
     },
     {
-      "trip_id": "6_17713593",
+      "trip_id": "6_17741774",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -94776,7 +94776,7 @@
       ]
     },
     {
-      "trip_id": "6_17713626",
+      "trip_id": "6_17741807",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "6",
@@ -94928,7 +94928,7 @@
       ]
     },
     {
-      "trip_id": "6_17713627",
+      "trip_id": "6_17741808",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "6",
@@ -95233,7 +95233,7 @@
       ]
     },
     {
-      "trip_id": "8_17719261",
+      "trip_id": "8_17747446",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -95466,7 +95466,7 @@
       ]
     },
     {
-      "trip_id": "8_17719262",
+      "trip_id": "8_17747447",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -95771,7 +95771,7 @@
       ]
     },
     {
-      "trip_id": "8_17719263",
+      "trip_id": "8_17747448",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -96058,7 +96058,7 @@
       ]
     },
     {
-      "trip_id": "8_17719264",
+      "trip_id": "8_17747449",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -96363,7 +96363,7 @@
       ]
     },
     {
-      "trip_id": "8_17719265",
+      "trip_id": "8_17747450",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -96650,7 +96650,7 @@
       ]
     },
     {
-      "trip_id": "8_17719266",
+      "trip_id": "8_17747451",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -96955,7 +96955,7 @@
       ]
     },
     {
-      "trip_id": "8_17719267",
+      "trip_id": "8_17747452",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -97242,7 +97242,7 @@
       ]
     },
     {
-      "trip_id": "8_17719268",
+      "trip_id": "8_17747453",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -97547,7 +97547,7 @@
       ]
     },
     {
-      "trip_id": "8_17719269",
+      "trip_id": "8_17747454",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -97834,7 +97834,7 @@
       ]
     },
     {
-      "trip_id": "8_17719270",
+      "trip_id": "8_17747455",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -98139,7 +98139,7 @@
       ]
     },
     {
-      "trip_id": "8_17719271",
+      "trip_id": "8_17747456",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -98426,7 +98426,7 @@
       ]
     },
     {
-      "trip_id": "8_17719272",
+      "trip_id": "8_17747457",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -98731,7 +98731,7 @@
       ]
     },
     {
-      "trip_id": "8_17719273",
+      "trip_id": "8_17747458",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -99018,7 +99018,7 @@
       ]
     },
     {
-      "trip_id": "8_17719274",
+      "trip_id": "8_17747459",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -99323,7 +99323,7 @@
       ]
     },
     {
-      "trip_id": "8_17719275",
+      "trip_id": "8_17747460",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -99610,7 +99610,7 @@
       ]
     },
     {
-      "trip_id": "8_17719276",
+      "trip_id": "8_17747461",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -99915,7 +99915,7 @@
       ]
     },
     {
-      "trip_id": "8_17719277",
+      "trip_id": "8_17747462",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -100202,7 +100202,7 @@
       ]
     },
     {
-      "trip_id": "8_17719278",
+      "trip_id": "8_17747463",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -100444,7 +100444,7 @@
       ]
     },
     {
-      "trip_id": "8_17719279",
+      "trip_id": "8_17747464",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -100794,7 +100794,7 @@
       ]
     },
     {
-      "trip_id": "8_17719280",
+      "trip_id": "8_17747465",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -101081,7 +101081,7 @@
       ]
     },
     {
-      "trip_id": "8_17719281",
+      "trip_id": "8_17747466",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -101386,7 +101386,7 @@
       ]
     },
     {
-      "trip_id": "8_17719282",
+      "trip_id": "8_17747467",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -101673,7 +101673,7 @@
       ]
     },
     {
-      "trip_id": "8_17719283",
+      "trip_id": "8_17747468",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -101978,7 +101978,7 @@
       ]
     },
     {
-      "trip_id": "8_17719284",
+      "trip_id": "8_17747469",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -102265,7 +102265,7 @@
       ]
     },
     {
-      "trip_id": "8_17719285",
+      "trip_id": "8_17747470",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -102570,7 +102570,7 @@
       ]
     },
     {
-      "trip_id": "8_17719286",
+      "trip_id": "8_17747471",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -102857,7 +102857,7 @@
       ]
     },
     {
-      "trip_id": "8_17719287",
+      "trip_id": "8_17747472",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -103162,7 +103162,7 @@
       ]
     },
     {
-      "trip_id": "8_17719288",
+      "trip_id": "8_17747473",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -103449,7 +103449,7 @@
       ]
     },
     {
-      "trip_id": "8_17719289",
+      "trip_id": "8_17747474",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -103754,7 +103754,7 @@
       ]
     },
     {
-      "trip_id": "8_17719290",
+      "trip_id": "8_17747475",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -104041,7 +104041,7 @@
       ]
     },
     {
-      "trip_id": "8_17719291",
+      "trip_id": "8_17747476",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -104346,7 +104346,7 @@
       ]
     },
     {
-      "trip_id": "8_17719292",
+      "trip_id": "8_17747477",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -104633,7 +104633,7 @@
       ]
     },
     {
-      "trip_id": "8_17719293",
+      "trip_id": "8_17747478",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -104875,7 +104875,7 @@
       ]
     },
     {
-      "trip_id": "8_17719294",
+      "trip_id": "8_17747479",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -105225,7 +105225,7 @@
       ]
     },
     {
-      "trip_id": "8_17719295",
+      "trip_id": "8_17747480",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -105512,7 +105512,7 @@
       ]
     },
     {
-      "trip_id": "8_17719296",
+      "trip_id": "8_17747481",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -105817,7 +105817,7 @@
       ]
     },
     {
-      "trip_id": "8_17719297",
+      "trip_id": "8_17747482",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -106104,7 +106104,7 @@
       ]
     },
     {
-      "trip_id": "8_17719298",
+      "trip_id": "8_17747483",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -106409,7 +106409,7 @@
       ]
     },
     {
-      "trip_id": "8_17719299",
+      "trip_id": "8_17747484",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -106696,7 +106696,7 @@
       ]
     },
     {
-      "trip_id": "8_17719300",
+      "trip_id": "8_17747485",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -107001,7 +107001,7 @@
       ]
     },
     {
-      "trip_id": "8_17719301",
+      "trip_id": "8_17747486",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -107288,7 +107288,7 @@
       ]
     },
     {
-      "trip_id": "8_17719302",
+      "trip_id": "8_17747487",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -107593,7 +107593,7 @@
       ]
     },
     {
-      "trip_id": "8_17719303",
+      "trip_id": "8_17747488",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -107880,7 +107880,7 @@
       ]
     },
     {
-      "trip_id": "8_17719304",
+      "trip_id": "8_17747489",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -108185,7 +108185,7 @@
       ]
     },
     {
-      "trip_id": "8_17719305",
+      "trip_id": "8_17747490",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -108472,7 +108472,7 @@
       ]
     },
     {
-      "trip_id": "8_17719306",
+      "trip_id": "8_17747491",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -108777,7 +108777,7 @@
       ]
     },
     {
-      "trip_id": "8_17719307",
+      "trip_id": "8_17747492",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -109118,7 +109118,7 @@
       ]
     },
     {
-      "trip_id": "8_17719308",
+      "trip_id": "8_17747493",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -109351,7 +109351,7 @@
       ]
     },
     {
-      "trip_id": "8_17719309",
+      "trip_id": "8_17747494",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -109656,7 +109656,7 @@
       ]
     },
     {
-      "trip_id": "8_17719310",
+      "trip_id": "8_17747495",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -109943,7 +109943,7 @@
       ]
     },
     {
-      "trip_id": "8_17719311",
+      "trip_id": "8_17747496",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -110248,7 +110248,7 @@
       ]
     },
     {
-      "trip_id": "8_17719312",
+      "trip_id": "8_17747497",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -110535,7 +110535,7 @@
       ]
     },
     {
-      "trip_id": "8_17719313",
+      "trip_id": "8_17747498",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -110840,7 +110840,7 @@
       ]
     },
     {
-      "trip_id": "8_17719314",
+      "trip_id": "8_17747499",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -111127,7 +111127,7 @@
       ]
     },
     {
-      "trip_id": "8_17719315",
+      "trip_id": "8_17747500",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -111432,7 +111432,7 @@
       ]
     },
     {
-      "trip_id": "8_17719316",
+      "trip_id": "8_17747501",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -111719,7 +111719,7 @@
       ]
     },
     {
-      "trip_id": "8_17719317",
+      "trip_id": "8_17747502",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -112024,7 +112024,7 @@
       ]
     },
     {
-      "trip_id": "8_17719318",
+      "trip_id": "8_17747503",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -112311,7 +112311,7 @@
       ]
     },
     {
-      "trip_id": "8_17719319",
+      "trip_id": "8_17747504",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -112616,7 +112616,7 @@
       ]
     },
     {
-      "trip_id": "8_17719320",
+      "trip_id": "8_17747505",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -112957,7 +112957,7 @@
       ]
     },
     {
-      "trip_id": "8_17719321",
+      "trip_id": "8_17747506",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -113307,7 +113307,7 @@
       ]
     },
     {
-      "trip_id": "8_17719322",
+      "trip_id": "8_17747507",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -113594,7 +113594,7 @@
       ]
     },
     {
-      "trip_id": "8_17719323",
+      "trip_id": "8_17747508",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -113899,7 +113899,7 @@
       ]
     },
     {
-      "trip_id": "8_17719324",
+      "trip_id": "8_17747509",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -114186,7 +114186,7 @@
       ]
     },
     {
-      "trip_id": "8_17719325",
+      "trip_id": "8_17747510",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -114491,7 +114491,7 @@
       ]
     },
     {
-      "trip_id": "8_17719326",
+      "trip_id": "8_17747511",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -114778,7 +114778,7 @@
       ]
     },
     {
-      "trip_id": "8_17719327",
+      "trip_id": "8_17747512",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -115083,7 +115083,7 @@
       ]
     },
     {
-      "trip_id": "8_17719328",
+      "trip_id": "8_17747513",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -115370,7 +115370,7 @@
       ]
     },
     {
-      "trip_id": "8_17719329",
+      "trip_id": "8_17747514",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -115675,7 +115675,7 @@
       ]
     },
     {
-      "trip_id": "8_17719330",
+      "trip_id": "8_17747515",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -115962,7 +115962,7 @@
       ]
     },
     {
-      "trip_id": "8_17719331",
+      "trip_id": "8_17747516",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -116267,7 +116267,7 @@
       ]
     },
     {
-      "trip_id": "8_17719332",
+      "trip_id": "8_17747517",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -116554,7 +116554,7 @@
       ]
     },
     {
-      "trip_id": "8_17719333",
+      "trip_id": "8_17747518",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -116859,7 +116859,7 @@
       ]
     },
     {
-      "trip_id": "8_17719334",
+      "trip_id": "8_17747519",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -117146,7 +117146,7 @@
       ]
     },
     {
-      "trip_id": "8_17719335",
+      "trip_id": "8_17747520",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -117388,7 +117388,7 @@
       ]
     },
     {
-      "trip_id": "8_17719336",
+      "trip_id": "8_17747521",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -117621,7 +117621,7 @@
       ]
     },
     {
-      "trip_id": "8_17719337",
+      "trip_id": "8_17747522",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -117926,7 +117926,7 @@
       ]
     },
     {
-      "trip_id": "8_17719338",
+      "trip_id": "8_17747523",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -118213,7 +118213,7 @@
       ]
     },
     {
-      "trip_id": "8_17719339",
+      "trip_id": "8_17747524",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -118518,7 +118518,7 @@
       ]
     },
     {
-      "trip_id": "8_17719340",
+      "trip_id": "8_17747525",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -118805,7 +118805,7 @@
       ]
     },
     {
-      "trip_id": "8_17719341",
+      "trip_id": "8_17747526",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -119110,7 +119110,7 @@
       ]
     },
     {
-      "trip_id": "8_17719342",
+      "trip_id": "8_17747527",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -119397,7 +119397,7 @@
       ]
     },
     {
-      "trip_id": "8_17719343",
+      "trip_id": "8_17747528",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -119702,7 +119702,7 @@
       ]
     },
     {
-      "trip_id": "8_17719344",
+      "trip_id": "8_17747529",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -119989,7 +119989,7 @@
       ]
     },
     {
-      "trip_id": "8_17719345",
+      "trip_id": "8_17747530",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -120294,7 +120294,7 @@
       ]
     },
     {
-      "trip_id": "8_17719346",
+      "trip_id": "8_17747531",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -120581,7 +120581,7 @@
       ]
     },
     {
-      "trip_id": "8_17719347",
+      "trip_id": "8_17747532",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -120886,7 +120886,7 @@
       ]
     },
     {
-      "trip_id": "8_17719348",
+      "trip_id": "8_17747533",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -121173,7 +121173,7 @@
       ]
     },
     {
-      "trip_id": "8_17719349",
+      "trip_id": "8_17747534",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -121415,7 +121415,7 @@
       ]
     },
     {
-      "trip_id": "8_17719350",
+      "trip_id": "8_17747535",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -121765,7 +121765,7 @@
       ]
     },
     {
-      "trip_id": "8_17719351",
+      "trip_id": "8_17747536",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -122052,7 +122052,7 @@
       ]
     },
     {
-      "trip_id": "8_17719352",
+      "trip_id": "8_17747537",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -122357,7 +122357,7 @@
       ]
     },
     {
-      "trip_id": "8_17719353",
+      "trip_id": "8_17747538",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -122644,7 +122644,7 @@
       ]
     },
     {
-      "trip_id": "8_17719354",
+      "trip_id": "8_17747539",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -122949,7 +122949,7 @@
       ]
     },
     {
-      "trip_id": "8_17719355",
+      "trip_id": "8_17747540",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -123236,7 +123236,7 @@
       ]
     },
     {
-      "trip_id": "8_17719356",
+      "trip_id": "8_17747541",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -123541,7 +123541,7 @@
       ]
     },
     {
-      "trip_id": "8_17719357",
+      "trip_id": "8_17747542",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -123828,7 +123828,7 @@
       ]
     },
     {
-      "trip_id": "8_17719358",
+      "trip_id": "8_17747543",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -124133,7 +124133,7 @@
       ]
     },
     {
-      "trip_id": "8_17719359",
+      "trip_id": "8_17747544",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -124420,7 +124420,7 @@
       ]
     },
     {
-      "trip_id": "8_17719360",
+      "trip_id": "8_17747545",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -124725,7 +124725,7 @@
       ]
     },
     {
-      "trip_id": "8_17719361",
+      "trip_id": "8_17747546",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -125012,7 +125012,7 @@
       ]
     },
     {
-      "trip_id": "8_17719362",
+      "trip_id": "8_17747547",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -125317,7 +125317,7 @@
       ]
     },
     {
-      "trip_id": "8_17719363",
+      "trip_id": "8_17747548",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -125604,7 +125604,7 @@
       ]
     },
     {
-      "trip_id": "8_17719364",
+      "trip_id": "8_17747549",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -125909,7 +125909,7 @@
       ]
     },
     {
-      "trip_id": "8_17719365",
+      "trip_id": "8_17747550",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -126196,7 +126196,7 @@
       ]
     },
     {
-      "trip_id": "8_17719366",
+      "trip_id": "8_17747551",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -126438,7 +126438,7 @@
       ]
     },
     {
-      "trip_id": "8_17719367",
+      "trip_id": "8_17747552",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -126671,7 +126671,7 @@
       ]
     },
     {
-      "trip_id": "8_17719368",
+      "trip_id": "8_17747553",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -126976,7 +126976,7 @@
       ]
     },
     {
-      "trip_id": "8_17719369",
+      "trip_id": "8_17747554",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -127263,7 +127263,7 @@
       ]
     },
     {
-      "trip_id": "8_17719370",
+      "trip_id": "8_17747555",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -127568,7 +127568,7 @@
       ]
     },
     {
-      "trip_id": "8_17719371",
+      "trip_id": "8_17747556",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -127855,7 +127855,7 @@
       ]
     },
     {
-      "trip_id": "8_17719372",
+      "trip_id": "8_17747557",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -128160,7 +128160,7 @@
       ]
     },
     {
-      "trip_id": "8_17719373",
+      "trip_id": "8_17747558",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -128447,7 +128447,7 @@
       ]
     },
     {
-      "trip_id": "8_17719374",
+      "trip_id": "8_17747559",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -128752,7 +128752,7 @@
       ]
     },
     {
-      "trip_id": "8_17719375",
+      "trip_id": "8_17747560",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -129039,7 +129039,7 @@
       ]
     },
     {
-      "trip_id": "8_17719376",
+      "trip_id": "8_17747561",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -129344,7 +129344,7 @@
       ]
     },
     {
-      "trip_id": "8_17719377",
+      "trip_id": "8_17747562",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -129631,7 +129631,7 @@
       ]
     },
     {
-      "trip_id": "8_17719378",
+      "trip_id": "8_17747563",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -129936,7 +129936,7 @@
       ]
     },
     {
-      "trip_id": "8_17719379",
+      "trip_id": "8_17747564",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -130223,7 +130223,7 @@
       ]
     },
     {
-      "trip_id": "8_17719380",
+      "trip_id": "8_17747565",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -130528,7 +130528,7 @@
       ]
     },
     {
-      "trip_id": "8_17719381",
+      "trip_id": "8_17747566",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -130815,7 +130815,7 @@
       ]
     },
     {
-      "trip_id": "8_17719382",
+      "trip_id": "8_17747567",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -131057,7 +131057,7 @@
       ]
     },
     {
-      "trip_id": "8_17719386",
+      "trip_id": "8_17747571",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -131092,7 +131092,7 @@
       ]
     },
     {
-      "trip_id": "8_17719387",
+      "trip_id": "8_17747572",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -131379,7 +131379,7 @@
       ]
     },
     {
-      "trip_id": "8_17719388",
+      "trip_id": "8_17747573",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -131684,7 +131684,7 @@
       ]
     },
     {
-      "trip_id": "8_17719389",
+      "trip_id": "8_17747574",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -131971,7 +131971,7 @@
       ]
     },
     {
-      "trip_id": "8_17719390",
+      "trip_id": "8_17747575",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -132276,7 +132276,7 @@
       ]
     },
     {
-      "trip_id": "8_17719391",
+      "trip_id": "8_17747576",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -132563,7 +132563,7 @@
       ]
     },
     {
-      "trip_id": "8_17719392",
+      "trip_id": "8_17747577",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -132868,7 +132868,7 @@
       ]
     },
     {
-      "trip_id": "8_17719393",
+      "trip_id": "8_17747578",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -133155,7 +133155,7 @@
       ]
     },
     {
-      "trip_id": "8_17719394",
+      "trip_id": "8_17747579",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -133460,7 +133460,7 @@
       ]
     },
     {
-      "trip_id": "8_17719395",
+      "trip_id": "8_17747580",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -133747,7 +133747,7 @@
       ]
     },
     {
-      "trip_id": "8_17719396",
+      "trip_id": "8_17747581",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -134052,7 +134052,7 @@
       ]
     },
     {
-      "trip_id": "8_17719397",
+      "trip_id": "8_17747582",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -134339,7 +134339,7 @@
       ]
     },
     {
-      "trip_id": "8_17719398",
+      "trip_id": "8_17747583",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -134644,7 +134644,7 @@
       ]
     },
     {
-      "trip_id": "8_17719399",
+      "trip_id": "8_17747584",
       "direction_id": "1",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -134985,7 +134985,7 @@
       ]
     },
     {
-      "trip_id": "8_17719400",
+      "trip_id": "8_17747585",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -135218,7 +135218,7 @@
       ]
     },
     {
-      "trip_id": "8_17719401",
+      "trip_id": "8_17747586",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -135523,7 +135523,7 @@
       ]
     },
     {
-      "trip_id": "8_17719402",
+      "trip_id": "8_17747587",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -135810,7 +135810,7 @@
       ]
     },
     {
-      "trip_id": "8_17719403",
+      "trip_id": "8_17747588",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -136115,7 +136115,7 @@
       ]
     },
     {
-      "trip_id": "8_17719404",
+      "trip_id": "8_17747589",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -136402,7 +136402,7 @@
       ]
     },
     {
-      "trip_id": "8_17719405",
+      "trip_id": "8_17747590",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -136707,7 +136707,7 @@
       ]
     },
     {
-      "trip_id": "8_17719406",
+      "trip_id": "8_17747591",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -136994,7 +136994,7 @@
       ]
     },
     {
-      "trip_id": "8_17719407",
+      "trip_id": "8_17747592",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -137299,7 +137299,7 @@
       ]
     },
     {
-      "trip_id": "8_17719408",
+      "trip_id": "8_17747593",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -137586,7 +137586,7 @@
       ]
     },
     {
-      "trip_id": "8_17719409",
+      "trip_id": "8_17747594",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -137891,7 +137891,7 @@
       ]
     },
     {
-      "trip_id": "8_17719410",
+      "trip_id": "8_17747595",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -138178,7 +138178,7 @@
       ]
     },
     {
-      "trip_id": "8_17719411",
+      "trip_id": "8_17747596",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -138483,7 +138483,7 @@
       ]
     },
     {
-      "trip_id": "8_17719412",
+      "trip_id": "8_17747597",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -138770,7 +138770,7 @@
       ]
     },
     {
-      "trip_id": "8_17719413",
+      "trip_id": "8_17747598",
       "direction_id": "0",
       "headsign": "Zajezdnia OBORNICKA",
       "service_id": "8",
@@ -139012,7 +139012,7 @@
       ]
     },
     {
-      "trip_id": "8_17720417",
+      "trip_id": "8_17748601",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -139245,7 +139245,7 @@
       ]
     },
     {
-      "trip_id": "8_17720418",
+      "trip_id": "8_17748602",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
@@ -139550,7 +139550,7 @@
       ]
     },
     {
-      "trip_id": "8_17720419",
+      "trip_id": "8_17748603",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -139837,7 +139837,7 @@
       ]
     },
     {
-      "trip_id": "8_17720452",
+      "trip_id": "8_17748636",
       "direction_id": "1",
       "headsign": "BARTOSZOWICE",
       "service_id": "8",
@@ -139989,7 +139989,7 @@
       ]
     },
     {
-      "trip_id": "8_17720453",
+      "trip_id": "8_17748637",
       "direction_id": "0",
       "headsign": "Vivaldiego",
       "service_id": "8",
